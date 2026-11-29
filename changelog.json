@@ -3,7 +3,7 @@
   "date": "2026-11-29",
   "title": "Later events on the schedule",
   "items": [
-   {"type": "improved", "text": "Timeline: the Schedule now lists everything that is coming, not only the days on screen. Events that start later get a row at the bottom with their date, like TwitchCon 2027 Berlin, and events without dates yet get a dashed row, like the RuneScape Santa Hat and the RuneScape Quest Icon."},
+   {"type": "improved", "text": "Timeline: a new list under the Schedule shows everything that comes after the days on screen, each with its own dates, like TwitchCon 2027 Berlin on May 22 and 23, 2027, and the events without dates yet, like the RuneScape Santa Hat and the RuneScape Quest Icon."},
    {"type": "fixed", "text": "RuneScape & Old School RuneScape: the event stays on the Timeline until the end of December, even while its dates are not announced."}
   ]
  },

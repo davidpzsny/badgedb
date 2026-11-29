@@ -494,12 +494,6 @@ function calLaterRows(a1){
     evParts(ev).forEach(([part, bs]) => out.push(calRow(ev, part, bs, Date.parse(ev.start) || NaN, Date.parse(ev.end) || NaN, x))); });
   return out.sort((p,q) => ((p.x==="tba") - (q.x==="tba")) || ((p.s||0) - (q.s||0)) || p.ev.id.localeCompare(q.ev.id) || ((p.part==="Watch") - (q.part==="Watch")));
 }
-const fmtCalDay = t => new Date(t).toLocaleDateString(undefined, {month:'short', day:'numeric', ...(new Date(t).getFullYear() !== new Date().getFullYear() ? {year:'numeric'} : {})});
-function laterText(r, compact){
-  if(r.x==="tba") return compact ? "No dates yet" : "Dates not announced";
-  const d = Math.max(0, Math.floor((r.s - Date.now()) / DAY));      // the Speculated tag next to the name already says when the time is a guess
-  return compact ? `${fmtCalDay(r.s)}` : `${fmtCalDay(r.s)} · in ${cdp(r.ev)}${d}d`;
-}
 function calRows(a0,a1){
   const out=[];
   EVENTS.forEach(ev=>{ if(!ev.start||!ev.end) return; const s=Date.parse(ev.start), e=Date.parse(ev.end);
@@ -551,10 +545,9 @@ function renderCalendar(id){
   const cut = st.limit && rows.length > st.limit + 2;          // hiding only one or two rows is not worth a button: show them
   const shown = cut && !st.all ? rows.slice(0, st.limit) : rows, more = rows.length - (st.limit || 0);
   const W = Math.max(el.clientWidth || 1000, wk ? 760 : 1400);   // width of the day grid in px (for labels next to short bars)
-  const firstX = shown.findIndex(r => r.x);
+  const gridN = shown.filter(r => !r.x).length, later = rows.map((r, k) => r.x ? calLaterItem(r, k) : '').join('');
   const bars=shown.map((r,k)=>{
-    const sep = k===firstX ? `<div class="cal-sep"><span>Later and not dated yet</span></div>` : '';
-    if(r.x) return sep + calXRow(r, k, compact);
+    if(r.x) return '';                                        // later / not dated: listed under the grid, not on the days
     const s=Math.max(r.s,a0), e=Math.min(r.e,a1);
     const left=(s-a0)/(a1-a0)*100, width=Math.max((e-s)/(a1-a0)*100, 1.2), w=Math.min(width,100-left);
     const narrow = w < (wk ? 14 : 7), minPx = 34 + (Math.min(r.bs.length, 6) - 1) * 21;   // a short bar still fits every icon
@@ -595,26 +588,33 @@ function renderCalendar(id){
     </div>
     <div class="cal-scroll"><div class="cal-inner" style="--n:${cols};--g:${cols};${!wk&&!compact?'min-width:1400px':''}">
       <div class="cal-days">${days}</div>
-      <div class="cal-body">${rows.length?bars:`<div class="cal-empty">${READY?(id==='calTimeline'&&(evFilter!=='all'||evQuery)?'No badges match your filter in this range.':'No badges with known dates in this range.'):'Loading…'}</div>`}${nowX}</div>
+      <div class="cal-body">${gridN?bars:`<div class="cal-empty">${READY?(id==='calTimeline'&&(evFilter!=='all'||evQuery)?'No badges match your filter in this range.':'No badges with known dates in this range.'):'Loading…'}</div>`}${nowX}</div>
     </div></div>
+    ${later ? `<div class="cal-later"><div class="cal-later-h">Later and not dated yet <span>${rows.filter(r => r.x).length}</span></div>${later}</div>` : ''}
     <div class="cal-foot"><span><i style="background:rgba(52,211,153,.5)"></i>Free</span><span><i style="background:rgba(139,92,246,.6)"></i>Sub / paid</span><span><i style="border:1px dashed var(--line-2)"></i>Starts later</span>
-      <span><i class="spec-sw"></i>Speculated time</span>${firstX>=0?'<span><i class="tba-sw"></i>Dates not announced</span>':''}<span class="sp">* Ending soonest first; badges of one event share a row. Shown in your local time (${esc(Intl.DateTimeFormat().resolvedOptions().timeZone||'')}). Hover a badge for details, click to open it.</span></div>`;
+      <span><i class="spec-sw"></i>Speculated time</span><span class="sp">* Ending soonest first; badges of one event share a row. Shown in your local time (${esc(Intl.DateTimeFormat().resolvedOptions().timeZone||'')}). Hover a badge for details, click to open it.</span></div>`;
   el._rows = rows;
   if(!wk && !compact){ const sc=el.querySelector('.cal-scroll'); if(sc && now>=a0 && now<a1) sc.scrollLeft = Math.max(0,(now-a0)/(a1-a0)*sc.scrollWidth - sc.clientWidth/3); }
 }
-// a row for an event after the days on screen (a bar pinned to the right edge, with its date)
-// or without dates yet (a dashed row across the whole schedule)
-function calXRow(r, k, compact){
+// an event after the days on screen, or without dates yet: a line in the list under the schedule,
+// with its own date (so it never looks like it runs on the days shown above it)
+function calLaterItem(r, k){
   const one = r.bs.length===1, g = one ? (globalBadges.find(x=>x.imgId===r.b.img)||{}) : {}, set = g.set || "",
-        nm = r.label || (one && set ? (g.name||r.b.name) : r.ev.name), spec = !!(r.ev.time_tba || r.ev.end_tba) && r.x==="later", tag = r.x==="later" ? specTag(r.ev) : "";
+        nm = r.label || (one && set ? (g.name||r.b.name) : r.ev.name), tag = r.x==="later" ? specTag(r.ev) : "";
   const icon = r.bs.slice(0, 6).map((b, i) => { const bset = (globalBadges.find(x=>x.imgId===b.img)||{}).set || "";
                return `<span class="cal-ico${bset ? ' go' : ''}" data-bi="${i}"${bset ? ` data-bset="${esc(bset)}"` : ''}>${b.img ? `<img src="${esc(cdn(b.img))}" alt="${esc(b.name)}" loading="lazy">` : `<span class="ph">?</span>`}</span>`; }).join('')
              + (r.bs.length > 6 ? `<span class="more">+${r.bs.length - 6}</span>` : '');
-  const go = set ? `data-set="${esc(set)}"` : `data-ev="${esc(r.ev.id)}"`, when = laterText(r, compact);
-  if(compact) return `<button class="cal-m ${r.cost} x-${r.x} ${spec?'spec':''}" data-k="${k}" ${go}>
-      <span class="cal-mtop">${icon}<span class="nm">${esc(nm)}</span>${tag}<span class="lft">${esc(when)}</span></span>
-      <span class="cal-mtrack"><i></i></span></button>`;
-  return `<div class="cal-row"><button class="cal-bar cal-x ${r.x} ${r.cost} ${spec?'spec':''} ${r.x==='later'?'soon cut-r':''}" data-k="${k}" ${go}>${icon}<span class="nm">${esc(nm)}</span>${tag}<span class="lft">${esc(when)}${r.x==='later'?' →':''}</span></button></div>`;
+  const go = set ? `data-set="${esc(set)}"` : `data-ev="${esc(r.ev.id)}"`;
+  let when;
+  if(r.x==="later"){
+    const tz = r.ev.time_tba ? {timeZone:'UTC'} : {}, md = x => new Date(x).toLocaleDateString(undefined, {month:'short', day:'numeric', ...tz});
+    const y = new Date(r.s).getUTCFullYear(), sameDay = isNaN(r.e) || md(r.s) === md(r.e);
+    const range = (sameDay ? md(r.s) : `${md(r.s)} – ${md(r.e)}`) + (y !== new Date().getFullYear() ? `, ${y}` : '');
+    const d = Math.max(1, Math.round((r.s - Date.now()) / DAY));
+    when = `<span class="cl-date"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>${range}</span><span class="cl-in">in ${cdp(r.ev)}${d} day${d===1?'':'s'}</span>`;
+  } else when = `<span class="cl-date tba">Dates not announced</span><span class="cl-in"></span>`;
+  const cat = r.ev.category && r.ev.category !== "Unknown" ? r.ev.category : "";
+  return `<button class="cal-lt ${r.cost} ${r.x}" data-k="${k}" ${go}><span class="cl-ico">${icon}</span><span class="cl-nm"><span class="cl-t"><b>${esc(nm)}</b>${tag}</span>${cat?`<small>${esc(cat)}</small>`:''}</span><span class="cl-when">${when}</span><span class="cl-go" aria-hidden="true">›</span></button>`;
 }
 function renderCalendars(){ renderCalendar('calHome'); renderCalendar('calTimeline'); }
 document.addEventListener('click', e=>{
@@ -622,12 +622,12 @@ document.addEventListener('click', e=>{
   const ca=e.target.closest('[data-calall]'); if(ca){ const id=ca.dataset.calall; CAL[id].all=!CAL[id].all; renderCalendar(id); return; }
   const vw=e.target.closest('[data-calview] button'); if(vw){ const id=vw.parentElement.dataset.calview; CAL[id].span=+vw.dataset.span; CAL[id].offset=0; renderCalendar(id); return; }
   const ic=e.target.closest('.cal-ico[data-bset]'); if(ic){ e.stopImmediatePropagation(); hideTip(); navigate('/badges/'+encodeURIComponent(ic.dataset.bset)+'/'); return; }
-  const cb=e.target.closest('.cal-bar[data-set], .cal-m[data-set], .cal-out[data-set]'); if(cb){ hideTip(); navigate('/badges/'+encodeURIComponent(cb.dataset.set)+'/'); }
+  const cb=e.target.closest('.cal-bar[data-set], .cal-m[data-set], .cal-out[data-set], .cal-lt[data-set]'); if(cb){ hideTip(); navigate('/badges/'+encodeURIComponent(cb.dataset.set)+'/'); }
 });
 const calTip = document.createElement('div'); calTip.id='calTip'; document.body.appendChild(calTip);
 function hideTip(){ calTip.classList.remove('show'); }
 document.addEventListener('mouseover', e=>{
-  const b=e.target.closest('.cal-bar'); if(!b || window.matchMedia('(hover:none)').matches){ hideTip(); return; }
+  const b=e.target.closest('.cal-bar, .cal-lt'); if(!b || window.matchMedia('(hover:none)').matches){ hideTip(); return; }
   const cal=b.closest('.cal'), r=cal && cal._rows && cal._rows[+b.dataset.k]; if(!r) return;
   const bn = b => (globalBadges.find(x=>x.imgId===b.img)||{}).name||b.name, ic = e.target.closest('.cal-ico');
   const one = !!ic || r.bs.length===1, bb = ic ? (r.bs[+ic.dataset.bi] || r.b) : r.b;
