@@ -57,7 +57,8 @@
     "desc": "This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.",
     "how_src": "manual"
    }
-  ]
+  ],
+  "tba_until": "2026-12-31T23:59:00Z"
  },
  {
   "id": "minecraft-golden-frog",
