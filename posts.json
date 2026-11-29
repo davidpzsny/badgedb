@@ -1350,5 +1350,26 @@
   "posted": "2026-11-26T12:00:58+00:00",
   "replied": true,
   "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "ending:elden-q3": {
+  "tweet": "",
+  "title": "Warrior Jar Alexander",
+  "set": "warrior-jar-alexander",
+  "replied": "discord only",
+  "posted": "2026-11-29T07:00:52+00:00"
+ },
+ "xending:elden-q3": {
+  "tweet": "2126934418535145836",
+  "title": "Warrior Jar Alexander",
+  "set": "warrior-jar-alexander",
+  "sets": [
+   "warrior-jar-alexander"
+  ],
+  "titles": [
+   "Warrior Jar Alexander"
+  ],
+  "posted": "2026-11-29T07:00:56+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
