@@ -28,27 +28,35 @@
   "channel": "any"
  },
  {
-  "id": "runescape-december",
-  "name": "RuneScape & Old School RuneScape",
-  "category": "RuneScape · Old School RuneScape",
-  "categories": [
-   "RuneScape",
-   "Old School RuneScape"
-  ],
-  "start": "",
-  "end": "",
+  "id": "osrs-santa-hat",
+  "name": "Old School RuneScape Santa Hat",
+  "category": "Old School RuneScape",
+  "start": "2026-12-01T00:00:00Z",
+  "end": "2026-12-27T23:59:00Z",
   "dates_src": "manual",
   "name_src": "manual",
-  "note": "Dates not announced yet. The Santa Hat is for December 2026.",
   "badges": [
    {
     "name": "RuneScape Santa Hat",
     "img": "2bee9264-647c-4bdc-921f-cb5e651b1c64",
-    "how": "Watch 60 minutes in the Old School RuneScape category during December 2026.",
+    "how": "Watch 60 minutes in the category.",
     "cost": "free",
-    "desc": "This badge was earned by watching 60 minutes of any channel streaming in the Old School RuneScape category during December 2026.",
+    "desc": "This badge was earned by watching 60 minutes of any channel streaming in the Old School RuneScape category in December 2026.",
     "how_src": "manual"
-   },
+   }
+  ],
+  "channel": "any"
+ },
+ {
+  "id": "runescape-december",
+  "name": "RuneScape",
+  "category": "RuneScape",
+  "start": "",
+  "end": "",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "note": "Dates not announced yet.",
+  "badges": [
    {
     "name": "RuneScape Quest Icon",
     "img": "bf75cdff-7b3a-4ba6-a1d5-e00563b9877e",

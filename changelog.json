@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-11-30",
+  "title": "RuneScape Santa Hat has dates",
+  "items": [
+   {"type": "new", "text": "Old School RuneScape Santa Hat: watch 1 hour in the Old School RuneScape category between December 1, 00:00 UTC and December 27, 23:59 UTC. It now has its own event with a countdown."},
+   {"type": "improved", "text": "RuneScape Quest Icon: still waiting for dates, listed on its own under Date not announced."}
+  ]
+ },
+ {
+  "date": "2026-11-30",
   "title": "Every last-chance badge on the home page",
   "items": [
    {"type": "fixed", "text": "Home: Last chance now lists every badge that ends within 48 hours, not only the first eight. On phones you can swipe through them."},
