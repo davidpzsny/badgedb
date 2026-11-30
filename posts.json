@@ -1468,5 +1468,26 @@
   "posted": "2026-11-30T08:15:34+00:00",
   "replied": true,
   "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "giving": {
+  "tweet": "2127480456723456036",
+  "title": "Giving",
+  "set": "giving",
+  "posted": "2026-11-30T19:10:42+00:00",
+  "replied": false
+ },
+ "givinger": {
+  "tweet": "2127480466873729217",
+  "title": "Giving-er",
+  "set": "givinger",
+  "posted": "2026-11-30T19:10:44+00:00",
+  "replied": false
+ },
+ "givingest": {
+  "tweet": "2127480475006447731",
+  "title": "Giving-est",
+  "set": "givingest",
+  "posted": "2026-11-30T19:10:46+00:00",
+  "replied": false
  }
 }
