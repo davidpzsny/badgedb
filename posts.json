@@ -1445,5 +1445,28 @@
   "posted": "2026-11-30T08:05:35+00:00",
   "replied": true,
   "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "ending:osrs-hardcore-worlds": {
+  "tweet": "",
+  "title": "RuneScape Bones",
+  "set": "runescape-bones",
+  "replied": "discord only",
+  "posted": "2026-11-30T08:15:33+00:00"
+ },
+ "xending:osrs-hardcore-worlds": {
+  "tweet": "2127315588280148343",
+  "title": "RuneScape Bones",
+  "set": "runescape-bones",
+  "sets": [
+   "runescape-bones",
+   "runescape-gnome-plush"
+  ],
+  "titles": [
+   "RuneScape Bones",
+   "RuneScape Gnome Plush"
+  ],
+  "posted": "2026-11-30T08:15:34+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
