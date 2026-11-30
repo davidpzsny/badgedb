@@ -242,7 +242,8 @@ def badge_page(s, ev, evb, related, now, stale=False):
                ("Version ID", f'<code>1</code>{" of " + str(len(s["versions"])) if len(s["versions"]) > 1 else ""}')]
     if s["added"]: details.append(("Added", day(s["added"])))
     if s["users"]: details.append(("Users", f'{s["users"]:,}'))
-    details.append(("Cost", {"free": "Free", "paid": "Paid (subscription / gift sub)"}.get(cost, "—")))
+    paid = "Paid (donation)" if re.search(r"donat", how or "", re.I) else "Paid (ticket)" if re.search(r"ticket", how or "", re.I) else "Paid (subscription / gift sub)"
+    details.append(("Cost", {"free": "Free", "paid": paid}.get(cost, "—")))
     cat_link = f'<a href="https://www.twitch.tv/directory/category/{e(re.sub(r"[^a-z0-9]+", "-", cat.lower()).strip("-"))}?filter=drops" target="_blank" rel="noopener">{e(cat)}</a>' if real_cat(cat) else (e(cat) or "—")
     eventish = bool(info.get("objective") or info.get("category"))
     avail = [("Status", ("Ended (dates were never announced)" if stale else {"live": "Active", "soon": "Upcoming", "ended": "Ended", "tba": "Date not announced"}[st]) if ev

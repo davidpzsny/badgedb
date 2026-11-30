@@ -578,6 +578,8 @@ function renderCalendar(id){
   el._rows = rows;
   if(!wk && !compact){ const sc=el.querySelector('.cal-scroll'); if(sc && now>=a0 && now<a1) sc.scrollLeft = Math.max(0,(now-a0)/(a1-a0)*sc.scrollWidth - sc.clientWidth/3); }
 }
+// what "paid" means for this badge: most are a sub or gift sub, a few are a donation or a TwitchCon ticket
+const paidLabel = how => /donat/i.test(how||'') ? 'Paid (donation)' : /ticket/i.test(how||'') ? 'Paid (ticket)' : 'Paid (subscription / gift sub)';
 function renderCalendars(){ renderCalendar('calHome'); renderCalendar('calTimeline'); }
 document.addEventListener('click', e=>{
   const nv=e.target.closest('[data-calnav] button'); if(nv){ const id=nv.parentElement.dataset.calnav, d=+nv.dataset.d; CAL[id].offset = d===0?0:CAL[id].offset+d; renderCalendar(id); return; }
@@ -1387,7 +1389,7 @@ function renderBadgePage(set){
           <dt>Version ID</dt><dd><code>${esc(String(bpVersion+1))}</code>${b.versions.length>1?` of ${b.versions.length}`:''}</dd>
           ${b.added?`<dt>Added</dt><dd>${fmt(b.added)}</dd>`:''}
           ${b.users?`<dt>Users</dt><dd>${num(b.users)}</dd>`:''}
-          <dt>Cost</dt><dd>${ev&&ev.b.cost==='paid'?'Paid (subscription / gift sub)':ev&&ev.b.cost==='free'?'Free':b.free||(!ev&&info.cost==='free')?'Free':(!ev&&info.cost==='paid')?'Paid (subscription / gift sub)':'—'}</dd>
+          <dt>Cost</dt><dd>${ev&&ev.b.cost==='paid'?paidLabel(ev.b.how):ev&&ev.b.cost==='free'?'Free':b.free||(!ev&&info.cost==='free')?'Free':(!ev&&info.cost==='paid')?'Paid (subscription / gift sub)':'—'}</dd>
         </dl>
       </div>
       <div class="card2"><h3>Availability${isNew ? ` <span class="pill new" title="This badge is available again in a new event">New</span>` : ""}</h3>
