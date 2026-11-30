@@ -1474,20 +1474,20 @@
   "title": "Giving",
   "set": "giving",
   "posted": "2026-11-30T19:10:42+00:00",
-  "replied": false
+  "replied": true
  },
  "givinger": {
   "tweet": "2127480466873729217",
   "title": "Giving-er",
   "set": "givinger",
   "posted": "2026-11-30T19:10:44+00:00",
-  "replied": false
+  "replied": true
  },
  "givingest": {
   "tweet": "2127480475006447731",
   "title": "Giving-est",
   "set": "givingest",
   "posted": "2026-11-30T19:10:46+00:00",
-  "replied": false
+  "replied": true
  }
 }
