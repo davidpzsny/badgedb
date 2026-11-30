@@ -1421,5 +1421,29 @@
   "posted": "2026-11-30T08:00:56+00:00",
   "replied": true,
   "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "xending:gta-6#Watch": {
+  "tweet": "2127313073208013278",
+  "title": "Purple Chain",
+  "set": "purple-chain",
+  "sets": [
+   "purple-chain",
+   "bronze-chain",
+   "silver-chain",
+   "gold-chain",
+   "diamond-chain",
+   "miami-chain"
+  ],
+  "titles": [
+   "Purple Chain",
+   "Bronze Chain",
+   "Silver Chain",
+   "Gold Chain",
+   "Diamond Chain",
+   "Miami Chain"
+  ],
+  "posted": "2026-11-30T08:05:35+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
