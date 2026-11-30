@@ -475,31 +475,18 @@ function calRange(st){
   const a0=d.getTime(), end=new Date(d); end.setDate(end.getDate() + calDays(st));   // calendar days, so a clock change (DST) doesn't shift them
   return [a0, end.getTime()];
 }
-// one row per event (its badges together, like a schedule). An event with both sub and watch badges gets two rows,
-// "(Subscribe)" and "(Watch)"; a row is free when any of its badges can be earned for free
-function evParts(ev){
-  const paid = ev.badges.filter(b => b.cost==="paid"), rest = ev.badges.filter(b => b.cost!=="paid");
-  return paid.length && rest.length ? [["Subscribe", paid], ["Watch", rest]] : [[null, ev.badges]];
-}
-function calRow(ev, part, bs, s, e, x){
-  const cost = bs.some(b => b.cost==="free") ? "free" : bs.some(b => b.cost==="paid") ? "paid" : "na";
-  return {ev, b:bs[0], bs, cost, s, e, st:status(ev), part, label: part ? `${ev.name} (${part})` : null, x};
-}
-// the Timeline's schedule also lists, at the bottom, the events that start after the days on screen ("later")
-// and the ones whose dates are not announced yet ("tba"), so every upcoming badge has a row
-function calLaterRows(a1){
-  const out=[];
-  allEvents().forEach(ev=>{ if(!ev.badges.length) return; const st=status(ev);
-    const x = st==="soon" && Date.parse(ev.start) >= a1 ? "later" : st==="tba" && !isStale(ev) ? "tba" : null; if(!x) return;
-    evParts(ev).forEach(([part, bs]) => out.push(calRow(ev, part, bs, Date.parse(ev.start) || NaN, Date.parse(ev.end) || NaN, x))); });
-  return out.sort((p,q) => ((p.x==="tba") - (q.x==="tba")) || ((p.s||0) - (q.s||0)) || p.ev.id.localeCompare(q.ev.id) || ((p.part==="Watch") - (q.part==="Watch")));
-}
 function calRows(a0,a1){
   const out=[];
   EVENTS.forEach(ev=>{ if(!ev.start||!ev.end) return; const s=Date.parse(ev.start), e=Date.parse(ev.end);
     if(!(s<a1 && e>a0)) return;
     if(!ev.badges.length) return;
-    evParts(ev).forEach(([part, bs]) => out.push(calRow(ev, part, bs, s, e))); });
+    // one row per event (its badges together, like a schedule). An event with both sub and watch badges gets two rows,
+    // "(Subscribe)" and "(Watch)"; a row is free when any of its badges can be earned for free
+    const paid = ev.badges.filter(b => b.cost==="paid"), rest = ev.badges.filter(b => b.cost!=="paid");
+    const parts = paid.length && rest.length ? [["Subscribe", paid], ["Watch", rest]] : [[null, ev.badges]];
+    parts.forEach(([part, bs]) => {
+      const cost = bs.some(b => b.cost==="free") ? "free" : bs.some(b => b.cost==="paid") ? "paid" : "na";
+      out.push({ev, b:bs[0], bs, cost, s, e, st:status(ev), part, label: part ? `${ev.name} (${part})` : null}); }); });
   // schedule order: running events first, the one that ends soonest on top; then upcoming ones by their start
   const rank = r => r.st==="live" ? 0 : r.st==="soon" ? 1 : 2;
   return out.sort((x,y)=> (rank(x)-rank(y)) || (rank(x)===0 ? x.e-y.e : x.s-y.s) || (x.s-y.s) || x.ev.id.localeCompare(y.ev.id) || ((x.part==="Watch") - (y.part==="Watch")));
@@ -519,7 +506,6 @@ function leftText(r){
   const p = cdp(r.ev);
   if(r.st==="soon") return "starts in "+p+fmtD(r.s-now);
   if(r.st==="live") return p+fmtD(r.e-now)+" left";
-  if(r.st==="tba") return "dates not announced";
   return "ended";
 }
 // width of a text in the site's bold font, for placing labels next to short calendar bars
@@ -534,8 +520,7 @@ function calMatch(r){
 }
 function renderCalendar(id){
   const el=document.getElementById(id); if(!el) return; const st=CAL[id];
-  const [a0,a1]=calRange(st), n=calDays(st), wk=st.span===7, now=Date.now(), rows=calRows(a0,a1).filter(r => r.st!=='ended' && (id!=='calTimeline' || calMatch(r)))
-    .concat(id==='calTimeline' ? calLaterRows(a1).filter(calMatch) : []);   // the Timeline also shows what comes later
+  const [a0,a1]=calRange(st), n=calDays(st), wk=st.span===7, now=Date.now(), rows=calRows(a0,a1).filter(r => r.st!=='ended' && (id!=='calTimeline' || calMatch(r)));
   const compact = window.matchMedia('(max-width:640px)').matches;
   const cols = compact && !wk ? 4 : n;                           // phones: 4 week columns instead of 28 day columns
   const days=Array.from({length:cols},(_,i)=>{ const step = cols===n ? DAY : 7*DAY, d=new Date(a0); d.setDate(d.getDate() + i * (cols===n ? 1 : 7));
@@ -545,9 +530,7 @@ function renderCalendar(id){
   const cut = st.limit && rows.length > st.limit + 2;          // hiding only one or two rows is not worth a button: show them
   const shown = cut && !st.all ? rows.slice(0, st.limit) : rows, more = rows.length - (st.limit || 0);
   const W = Math.max(el.clientWidth || 1000, wk ? 760 : 1400);   // width of the day grid in px (for labels next to short bars)
-  const gridN = shown.filter(r => !r.x).length, later = rows.map((r, k) => r.x ? calLaterItem(r, k) : '').join('');
   const bars=shown.map((r,k)=>{
-    if(r.x) return '';                                        // later / not dated: listed under the grid, not on the days
     const s=Math.max(r.s,a0), e=Math.min(r.e,a1);
     const left=(s-a0)/(a1-a0)*100, width=Math.max((e-s)/(a1-a0)*100, 1.2), w=Math.min(width,100-left);
     const narrow = w < (wk ? 14 : 7), minPx = 34 + (Math.min(r.bs.length, 6) - 1) * 21;   // a short bar still fits every icon
@@ -588,33 +571,12 @@ function renderCalendar(id){
     </div>
     <div class="cal-scroll"><div class="cal-inner" style="--n:${cols};--g:${cols};${!wk&&!compact?'min-width:1400px':''}">
       <div class="cal-days">${days}</div>
-      <div class="cal-body">${gridN?bars:`<div class="cal-empty">${READY?(id==='calTimeline'&&(evFilter!=='all'||evQuery)?'No badges match your filter in this range.':'No badges with known dates in this range.'):'Loading…'}</div>`}${nowX}</div>
+      <div class="cal-body">${rows.length?bars:`<div class="cal-empty">${READY?(id==='calTimeline'&&(evFilter!=='all'||evQuery)?'No badges match your filter in this range.':'No badges with known dates in this range.'):'Loading…'}</div>`}${nowX}</div>
     </div></div>
-    ${later ? `<div class="cal-later"><div class="cal-later-h">Later and not dated yet <span>${rows.filter(r => r.x).length}</span></div>${later}</div>` : ''}
     <div class="cal-foot"><span><i style="background:rgba(52,211,153,.5)"></i>Free</span><span><i style="background:rgba(139,92,246,.6)"></i>Sub / paid</span><span><i style="border:1px dashed var(--line-2)"></i>Starts later</span>
       <span><i class="spec-sw"></i>Speculated time</span><span class="sp">* Ending soonest first; badges of one event share a row. Shown in your local time (${esc(Intl.DateTimeFormat().resolvedOptions().timeZone||'')}). Hover a badge for details, click to open it.</span></div>`;
   el._rows = rows;
   if(!wk && !compact){ const sc=el.querySelector('.cal-scroll'); if(sc && now>=a0 && now<a1) sc.scrollLeft = Math.max(0,(now-a0)/(a1-a0)*sc.scrollWidth - sc.clientWidth/3); }
-}
-// an event after the days on screen, or without dates yet: a line in the list under the schedule,
-// with its own date (so it never looks like it runs on the days shown above it)
-function calLaterItem(r, k){
-  const one = r.bs.length===1, g = one ? (globalBadges.find(x=>x.imgId===r.b.img)||{}) : {}, set = g.set || "",
-        nm = r.label || (one && set ? (g.name||r.b.name) : r.ev.name), tag = r.x==="later" ? specTag(r.ev) : "";
-  const icon = r.bs.slice(0, 6).map((b, i) => { const bset = (globalBadges.find(x=>x.imgId===b.img)||{}).set || "";
-               return `<span class="cal-ico${bset ? ' go' : ''}" data-bi="${i}"${bset ? ` data-bset="${esc(bset)}"` : ''}>${b.img ? `<img src="${esc(cdn(b.img))}" alt="${esc(b.name)}" loading="lazy">` : `<span class="ph">?</span>`}</span>`; }).join('')
-             + (r.bs.length > 6 ? `<span class="more">+${r.bs.length - 6}</span>` : '');
-  const go = set ? `data-set="${esc(set)}"` : `data-ev="${esc(r.ev.id)}"`;
-  let when;
-  if(r.x==="later"){
-    const tz = r.ev.time_tba ? {timeZone:'UTC'} : {}, md = x => new Date(x).toLocaleDateString(undefined, {month:'short', day:'numeric', ...tz});
-    const y = new Date(r.s).getUTCFullYear(), sameDay = isNaN(r.e) || md(r.s) === md(r.e);
-    const range = (sameDay ? md(r.s) : `${md(r.s)} – ${md(r.e)}`) + (y !== new Date().getFullYear() ? `, ${y}` : '');
-    const d = Math.max(1, Math.round((r.s - Date.now()) / DAY));
-    when = `<span class="cl-date"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>${range}</span><span class="cl-in">in ${cdp(r.ev)}${d} day${d===1?'':'s'}</span>`;
-  } else when = `<span class="cl-date tba">Dates not announced</span><span class="cl-in"></span>`;
-  const cat = r.ev.category && r.ev.category !== "Unknown" ? r.ev.category : "";
-  return `<button class="cal-lt ${r.cost} ${r.x}" data-k="${k}" ${go}><span class="cl-ico">${icon}</span><span class="cl-nm"><span class="cl-t"><b>${esc(nm)}</b>${tag}</span>${cat?`<small>${esc(cat)}</small>`:''}</span><span class="cl-when">${when}</span><span class="cl-go" aria-hidden="true">›</span></button>`;
 }
 function renderCalendars(){ renderCalendar('calHome'); renderCalendar('calTimeline'); }
 document.addEventListener('click', e=>{
@@ -622,18 +584,17 @@ document.addEventListener('click', e=>{
   const ca=e.target.closest('[data-calall]'); if(ca){ const id=ca.dataset.calall; CAL[id].all=!CAL[id].all; renderCalendar(id); return; }
   const vw=e.target.closest('[data-calview] button'); if(vw){ const id=vw.parentElement.dataset.calview; CAL[id].span=+vw.dataset.span; CAL[id].offset=0; renderCalendar(id); return; }
   const ic=e.target.closest('.cal-ico[data-bset]'); if(ic){ e.stopImmediatePropagation(); hideTip(); navigate('/badges/'+encodeURIComponent(ic.dataset.bset)+'/'); return; }
-  const cb=e.target.closest('.cal-bar[data-set], .cal-m[data-set], .cal-out[data-set], .cal-lt[data-set]'); if(cb){ hideTip(); navigate('/badges/'+encodeURIComponent(cb.dataset.set)+'/'); }
+  const cb=e.target.closest('.cal-bar[data-set], .cal-m[data-set], .cal-out[data-set]'); if(cb){ hideTip(); navigate('/badges/'+encodeURIComponent(cb.dataset.set)+'/'); }
 });
 const calTip = document.createElement('div'); calTip.id='calTip'; document.body.appendChild(calTip);
 function hideTip(){ calTip.classList.remove('show'); }
 document.addEventListener('mouseover', e=>{
-  const b=e.target.closest('.cal-bar, .cal-lt'); if(!b || window.matchMedia('(hover:none)').matches){ hideTip(); return; }
+  const b=e.target.closest('.cal-bar'); if(!b || window.matchMedia('(hover:none)').matches){ hideTip(); return; }
   const cal=b.closest('.cal'), r=cal && cal._rows && cal._rows[+b.dataset.k]; if(!r) return;
   const bn = b => (globalBadges.find(x=>x.imgId===b.img)||{}).name||b.name, ic = e.target.closest('.cal-ico');
   const one = !!ic || r.bs.length===1, bb = ic ? (r.bs[+ic.dataset.bi] || r.b) : r.b;
   calTip.innerHTML = `<b>${esc(one ? bn(bb) : (r.label || r.ev.name))}</b><div style="color:var(--muted)">${esc(one ? r.ev.name : r.bs.map(bn).join(', '))}${r.ev.category&&r.ev.category!=="Unknown"?` · ${esc(r.ev.category)}`:''}</div>
-    <div class="r"><span>Starts</span><span>${isNaN(r.s) ? 'Not announced' : r.ev.time_tba ? fmtSpecDay(r.s) : fmtShort(r.s)}</span></div><div class="r"><span>Ends</span><span>${isNaN(r.e) ? 'Not announced' : r.ev.time_tba || r.ev.end_tba ? fmtSpecDay(r.e) : fmtShort(r.e)}</span></div>
-    ${r.ev.note ? `<div style="margin-top:6px;color:var(--muted)">${esc(r.ev.note)}</div>` : ''}
+    <div class="r"><span>Starts</span><span>${r.ev.time_tba ? fmtSpecDay(r.s) : fmtShort(r.s)}</span></div><div class="r"><span>Ends</span><span>${r.ev.time_tba || r.ev.end_tba ? fmtSpecDay(r.e) : fmtShort(r.e)}</span></div>
     ${r.ev.time_tba || r.ev.end_tba ? `<div style="margin-top:6px;color:#fbbf24">${r.ev.time_tba ? SPEC_TIP : SPEC_END_TIP}</div>` : ''}
     ${one?`<div class="r"><span>Cost</span><span>${{free:'Free',paid:'Sub / paid',na:'Unknown'}[bb.cost||'na']}</span></div>`:''}
     <div class="r"><span>Status</span><span>${leftText(r)}</span></div>
@@ -948,11 +909,11 @@ function fillSlider(el, cards, secPerItem = 3.2){
 /* ---------- home: "Last chance" (badges ending within 48 hours) ---------- */
 function renderLastChance(){
   const el = $('#lastChance'); if(!el || !READY) return;
-  const list = globalBadges.filter(b => badgeState(b) === "ending").sort((a, b) => Date.parse(EV_BY_IMG[a.imgId].ev.end) - Date.parse(EV_BY_IMG[b.imgId].ev.end));
+  const list = globalBadges.filter(b => badgeState(b) === "ending").sort((a, b) => Date.parse(EV_BY_IMG[a.imgId].ev.end) - Date.parse(EV_BY_IMG[b.imgId].ev.end) || a.name.localeCompare(b.name));
   el.hidden = !list.length; if(!list.length){ el.innerHTML = ""; return; }
   el.innerHTML = `<div class="lc-head"><span class="lc-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12M6 22h12M7 2v4a5 5 0 0 0 10 0V2M7 22v-4a5 5 0 0 1 10 0v4"/></svg></span>
       <b>Last chance</b><span>${list.length} badge${list.length > 1 ? "s" : ""} ${list.length > 1 ? "end" : "ends"} within 48 hours</span></div>
-    <div class="lc-list">${list.slice(0, 8).map(b => { const ev = EV_BY_IMG[b.imgId].ev;
+    <div class="lc-list">${list.map(b => { const ev = EV_BY_IMG[b.imgId].ev;
       return `<a class="lc-it" href="/badges/${encodeURIComponent(b.set)}/" title="${esc(b.name)}">${tile(b)}<span><b>${esc(b.name)}</b><small><i class="${isFree(b) ? "f" : "p"}">${isFree(b) ? "Free" : "Sub"}</i><span data-cd="${ev.end}">${countdown(ev.end)}</span> left</small></span></a>`; }).join("")}</div>`;
 }
 setInterval(() => { if(READY) renderLastChance(); }, 60000);
