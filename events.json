@@ -1,5 +1,28 @@
 [
  {
+  "id": "two-point-museum",
+  "name": "Two Point Museum",
+  "category": "Two Point Museum",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Two Point Dino",
+    "img": "b950d645-267a-4517-9be6-f2249a4bd0f9",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Two Point Museum category."
+   },
+   {
+    "name": "Two Point Pet Rock",
+    "img": "dde17460-284c-43f8-b694-1766dfe3e1bb",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Two Point Museum category for 30 minutes"
+   }
+  ]
+ },
+ {
   "id": "world-of-tanks",
   "name": "World of Tanks Holiday Ops 2027",
   "category": "World of Tanks",
