@@ -1,7 +1,7 @@
 [
  {
   "id": "rust",
-  "name": "Rust",
+  "name": "Rustmas 2026",
   "category": "Rust",
   "start": "",
   "end": "",
@@ -13,7 +13,10 @@
     "cost": "paid",
     "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Rust category during Rustmas 2026"
    }
-  ]
+  ],
+  "name_src": "manual",
+  "note": "Dates not announced yet.",
+  "channel": "any"
  },
  {
   "id": "dragonwilds-prayer-icon",

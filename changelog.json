@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-01",
+  "title": "Rustmas 2026 badge",
+  "items": [
+   {"type": "new", "text": "New: Rustmas 2026, for a Tier 1 sub or gift sub in the Rust category during Rustmas 2026. Dates are not announced yet."}
+  ]
+ },
+ {
+  "date": "2026-12-01",
   "title": "Witcher Holidays dates and Dragonwilds Prayer Icon",
   "items": [
    {"type": "improved", "text": "Witcher Holidays has dates: December 1 11:04 UTC to December 14 10:59 UTC. Witcher Holidays Ciri for a Tier 1 sub or gift sub, Witcher Holidays Geralt for watching 30 minutes."},
