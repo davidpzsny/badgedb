@@ -1552,5 +1552,21 @@
   "set": "dragonwilds-prayer-icon",
   "posted": "2026-12-01T11:30:53+00:00",
   "replied": true
+ },
+ "live:witcher-3-wild-hunt-remastered": {
+  "tweet": "2127729561391808533",
+  "title": "Witcher Holidays Ciri",
+  "set": "witcher-holidays-ciri",
+  "sets": [
+   "witcher-holidays-ciri",
+   "witcher-holidays-geralt"
+  ],
+  "titles": [
+   "Witcher Holidays Ciri",
+   "Witcher Holidays Geralt"
+  ],
+  "posted": "2026-12-01T11:40:33+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
