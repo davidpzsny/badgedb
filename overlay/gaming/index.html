@@ -106,6 +106,10 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 .info small{display:flex;align-items:center;gap:8px;white-space:nowrap;margin-top:4px;font-size:17px;font-weight:700;color:#8b8b93;font-variant-numeric:tabular-nums}
 .info small i{font-style:normal;padding:1px 7px;border-radius:5px;font-size:14px}
 .free{background:#123920;color:#4ADE80}.paid{background:#2d1a4d;color:#C4A1FF}
+.info small i.mix{display:inline-flex;padding:0;overflow:hidden}
+.info small i.mix b{display:inline;font-size:14px;font-weight:700;padding:1px 6px;line-height:inherit}
+.info small i.mix b:first-child{background:#123920;color:#4ADE80}
+.info small i.mix b:last-child{background:#2d1a4d;color:#C4A1FF}
 .info small.hot{color:#F87171}
 .empty{padding:22px 18px;font-size:20px;color:#8b8b93;line-height:1.4}
 .side .foot{padding:12px 18px;border-top:1px solid rgba(255,255,255,.08);font-size:18px;font-weight:700;color:#8b8b93;display:flex;justify-content:space-between}
@@ -191,15 +195,19 @@ function left(ms, approx){
   const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4), s = Math.floor(ms % 6e4 / 1e3);
   return (approx ? '~' : '') + (d ? `${d}d ${h}h` : h ? `${h}h ${m}m` : `${m}m ${String(s).padStart(2,'0')}s`);
 }
+function costPill(ev){
+  const free = ev.badges.some(b => b.cost === 'free'), paid = ev.badges.some(b => b.cost === 'paid');
+  return free && paid ? '<i class="mix"><b>FREE</b><b>SUB</b></i>' : free ? '<i class="free">FREE</i>' : paid ? '<i class="paid">SUB</i>' : '';
+}
 function rowHtml(ev, now){
-  const imgs = ev.badges.filter(b => b.img), ms = Date.parse(ev.end) - now, cost = ev.badges.some(b => b.cost === 'free') ? 'free' : ev.badges.some(b => b.cost === 'paid') ? 'paid' : '';
+  const imgs = ev.badges.filter(b => b.img), ms = Date.parse(ev.end) - now;
   return `<div class="row"><span class="imgs">${imgs.slice(0, 2).map(b => `<img src="${esc(CDN(b.img))}" alt="">`).join('')}${imgs.length > 2 ? `<span class="more">+${imgs.length - 2}</span>` : ''}</span>
-    <span class="info"><b class="bc">${esc(ev.name)}</b><small class="${ms < 864e5 ? 'hot' : ''}">${cost ? `<i class="${cost}">${cost === 'free' ? 'FREE' : 'SUB'}</i>` : ''}<span data-end="${Date.parse(ev.end)}" data-approx="${ev.time_tba || ev.end_tba ? 1 : ''}">${left(ms, ev.time_tba || ev.end_tba)}</span> left</small></span></div>`;
+    <span class="info"><b class="bc">${esc(ev.name)}</b><small class="${ms < 864e5 ? 'hot' : ''}">${costPill(ev)}<span data-end="${Date.parse(ev.end)}" data-approx="${ev.time_tba || ev.end_tba ? 1 : ''}">${left(ms, ev.time_tba || ev.end_tba)}</span> left</small></span></div>`;
 }
 function nextHtml(ev, now){
-  const imgs = ev.badges.filter(b => b.img), cost = ev.badges.some(b => b.cost === 'free') ? 'free' : ev.badges.some(b => b.cost === 'paid') ? 'paid' : '';
+  const imgs = ev.badges.filter(b => b.img);
   return `<div class="row"><span class="imgs">${imgs.slice(0, 2).map(b => `<img src="${esc(CDN(b.img))}" alt="">`).join('')}${imgs.length > 2 ? `<span class="more">+${imgs.length - 2}</span>` : ''}</span>
-    <span class="info"><b class="bc">${esc(ev.name)}</b><small>${cost ? `<i class="${cost}">${cost === 'free' ? 'FREE' : 'SUB'}</i>` : ''}in&nbsp;<span data-start="${Date.parse(ev.start)}">${left(Date.parse(ev.start) - now)}</span></small></span></div>`;
+    <span class="info"><b class="bc">${esc(ev.name)}</b><small>${costPill(ev)}in&nbsp;<span data-start="${Date.parse(ev.start)}">${left(Date.parse(ev.start) - now)}</span></small></span></div>`;
 }
 function render(){
   const now = Date.now(), soon = upcoming(now), nx = document.getElementById('next');
