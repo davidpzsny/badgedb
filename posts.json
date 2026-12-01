@@ -1581,13 +1581,13 @@
   "title": "Festive Gift",
   "set": "festive-gift",
   "posted": "2026-12-01T12:40:43+00:00",
-  "replied": false
+  "replied": true
  },
  "festive-skull": {
   "tweet": "2127744707111633028",
   "title": "Festive Skull",
   "set": "festive-skull",
   "posted": "2026-12-01T12:40:44+00:00",
-  "replied": false
+  "replied": true
  }
 }
