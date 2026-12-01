@@ -1,8 +1,8 @@
 [
  {
   "id": "witcher-3-wild-hunt-remastered",
-  "name": "Witcher 3: Wild Hunt Remastered",
-  "category": "Witcher 3: Wild Hunt Remastered",
+  "name": "Witcher Holidays",
+  "category": "The Witcher 3: Wild Hunt Remastered",
   "start": "",
   "end": "",
   "badges": [
@@ -20,14 +20,17 @@
     "cost": "free",
     "desc": "This badge was earned by watching a streamer in The Witcher 3: Wild Hunt Remastered category for 30 minutes"
    }
-  ]
+  ],
+  "name_src": "manual",
+  "note": "Dates not announced yet.",
+  "channel": "any"
  },
  {
   "id": "two-point-museum",
   "name": "Two Point Museum",
   "category": "Two Point Museum",
-  "start": "",
-  "end": "",
+  "start": "2026-12-01T15:00:00Z",
+  "end": "2026-12-29T14:58:00Z",
   "badges": [
    {
     "name": "Two Point Dino",
@@ -43,7 +46,9 @@
     "cost": "free",
     "desc": "This badge was earned by watching a streamer in the Two Point Museum category for 30 minutes"
    }
-  ]
+  ],
+  "dates_src": "manual",
+  "channel": "any"
  },
  {
   "id": "world-of-tanks",
