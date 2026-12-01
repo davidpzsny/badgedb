@@ -1,7 +1,7 @@
 [
  {
   "id": "world-of-tanks",
-  "name": "World of Tanks",
+  "name": "World of Tanks Holiday Ops 2027",
   "category": "World of Tanks",
   "start": "",
   "end": "",
@@ -11,25 +11,33 @@
     "img": "c36a1cee-b233-4e3a-8850-de5c5b87fd6b",
     "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
     "cost": "paid",
-    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the World of Tanks category during Holiday Ops 2027"
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the World of Tanks category during Holiday Ops 2027",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "name_src": "manual",
+  "note": "Dates not announced yet.",
+  "channel": "any"
  },
  {
   "id": "fallout-76-world-pets",
   "name": "Fallout 76: World Pets",
-  "category": "Unknown",
-  "start": "",
-  "end": "",
+  "category": "Fallout 76",
+  "start": "2026-12-01T17:00:00Z",
+  "end": "2026-12-28T16:59:00Z",
   "badges": [
    {
     "name": "Fallout 76: World Pets",
     "img": "966e7cee-132a-408b-be36-6f3a28098177",
-    "how": "Subscribe (Tier 1) or gift a Tier 1 sub.",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
     "cost": "paid",
-    "desc": "This badge was earned by subscribing or gifting a sub to a Fallout 76 creator during the launch of Fallout 76 World Pets."
+    "desc": "This badge was earned by subscribing or gifting a sub to a Fallout 76 creator during the launch of Fallout 76 World Pets.",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "dates_src": "manual",
+  "name_src": "manual",
+  "channel": "any"
  },
  {
   "id": "together-for-good-2026",
