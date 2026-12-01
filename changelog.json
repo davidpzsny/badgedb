@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-01",
+  "title": "Charity badges arrive after a week",
+  "items": [
+   {"type": "improved", "text": "Together for Good 2026: the charity badges arrive about a week after your donation, this is now shown on the event."}
+  ]
+ },
+ {
+  "date": "2026-12-01",
   "title": "Sea of Thieves, Escape from Tarkov and Clixmas badges",
   "items": [
    {"type": "improved", "text": "Together for Good 2026 has dates: December 1 17:00 UTC to December 13. Giving ($5), Giving-er ($50) and Giving-est ($100) for donating through the Twitch charity tool."},
