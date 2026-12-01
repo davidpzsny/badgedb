@@ -1,5 +1,37 @@
 [
  {
+  "id": "pinata-mvp",
+  "name": "Piñata MVP 1",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Piñata MVP 1",
+    "img": "8d86e708-cf99-4141-9d1f-46e68ab0504a",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "Top contributor on 1 or more Hype Train Piñatas in this channel"
+   }
+  ]
+ },
+ {
+  "id": "pinata-breaker",
+  "name": "Piñata Breaker 1",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Piñata Breaker 1",
+    "img": "d0ab8d1d-d0b1-409c-b937-7bab3a9ee35f",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "Landed the final hit on 1 or more Hype Train Piñatas in this channel"
+   }
+  ]
+ },
+ {
   "id": "twitch-recap-2026",
   "name": "Twitch Recap 2026",
   "category": "Any",
