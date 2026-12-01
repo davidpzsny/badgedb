@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-01",
+  "title": "Apex Legends and Twitch Recap badges",
+  "items": [
+   {"type": "new", "text": "Apex Legends: Apex Sigil for watching 30 minutes, Predator Icon for a Tier 1 sub or gift sub in the Apex Legends category. Dates are not announced yet."},
+   {"type": "new", "text": "Twitch Recap 2026: Purple Recap, Silver Recap and Gold Recap for checking out your 2026 Twitch Recap. Dates and objectives are not announced yet."}
+  ]
+ },
+ {
+  "date": "2026-12-01",
   "title": "Charity badges arrive after a week",
   "items": [
    {"type": "improved", "text": "Together for Good 2026: the charity badges arrive about a week after your donation, this is now shown on the event."}
