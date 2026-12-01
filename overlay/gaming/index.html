@@ -6,7 +6,8 @@
 <!--
   Overlay for gameplay scenes on the 24/7 stream (OBS Browser Source, 1920x1080, transparent).
   The game goes in the frame on the left (x 24, y 96, 1560 x 878); this page draws everything around it:
-  date and UTC clock, logo, the badges that are active right now with countdowns, a ticker at the bottom,
+  date and UTC clock, logo, the badges that are active right now with countdowns, the ones starting soon,
+  a bottom bar with the chat commands, the event that ends next and the site,
   and a faint THIS IS LIVE / NOT A VOD mark on the game picture.
   Data: events.json of badgedatabase.com (the same file the site uses), refreshed every few minutes.
 -->
@@ -36,10 +37,10 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 
 /* the game picture sits here (OBS source under this page) */
 .frame{position:absolute;left:24px;top:96px;width:1560px;height:878px;border-radius:14px;box-shadow:0 0 0 2px rgba(139,92,246,.55),0 0 0 9999px rgba(9,9,11,.0)}
-.mark{position:absolute;font-size:58px;font-weight:800;letter-spacing:.32em;color:rgba(255,255,255,.13);white-space:nowrap;
-  text-shadow:0 1px 2px rgba(0,0,0,.15);pointer-events:none}
-.mark.l{left:70px;top:535px;transform:translate(-50%,-50%) rotate(-90deg)}
-.mark.r{left:1538px;top:535px;transform:translate(-50%,-50%) rotate(90deg)}
+.mark{position:absolute;font-size:56px;font-weight:800;letter-spacing:.34em;color:rgba(255,255,255,.22);white-space:nowrap;
+  text-shadow:0 0 10px rgba(0,0,0,.28),0 1px 2px rgba(0,0,0,.3);pointer-events:none;z-index:2}
+.mark.l{left:84px;top:535px;transform:translate(-50%,-50%) rotate(-90deg)}
+.mark.r{left:1524px;top:535px;transform:translate(-50%,-50%) rotate(90deg)}
 
 /* active badges */
 .side{position:absolute;left:1608px;top:96px;width:288px;height:878px;border-radius:14px;overflow:hidden;
@@ -67,15 +68,23 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 .side .foot{padding:12px 18px;border-top:1px solid rgba(255,255,255,.08);font-size:18px;font-weight:700;color:#A1A1AA;display:flex;justify-content:space-between}
 .side .foot b{color:#EDEBE7}
 
+/* up next */
+.next{border-top:1px solid rgba(255,255,255,.08);flex:none}
+.next h3{display:flex;align-items:center;justify-content:space-between;padding:12px 18px 6px;font-size:22px;font-weight:800;color:#FBBF24}
+.next h3 span{display:flex;align-items:center;gap:10px}
+.next h3 span::before{content:"";width:10px;height:10px;border-radius:50%;background:#FBBF24}
+.next .row{padding:9px 18px}
+.next .info small{color:#FBBF24}
+.next[hidden]{display:none}
+
 /* ticker */
-.tick{position:absolute;left:0;right:0;bottom:0;height:92px;display:flex;align-items:center;overflow:hidden;background:linear-gradient(0deg,rgba(9,9,11,.94),rgba(9,9,11,.8))}
-.tick .lane{display:flex;gap:0;white-space:nowrap;animation:roll 60s linear infinite;will-change:transform}
-.tick .it{display:inline-flex;align-items:center;gap:14px;padding:0 44px;font-size:30px;font-weight:800;color:#D4D4D8}
-.tick .it.dim{color:#71717A}
-.tick .it svg{width:30px;height:30px;fill:currentColor}
-.tick .it.purple{color:#A78BFA}
-.tick .sep{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3F3F46;align-self:center}
-@keyframes roll{to{transform:translateX(-50%)}}
+.tick{position:absolute;left:0;right:0;bottom:0;height:92px;display:flex;align-items:center;justify-content:center;gap:0;background:linear-gradient(0deg,rgba(9,9,11,.94),rgba(9,9,11,.8))}
+.tick .it{display:inline-flex;align-items:center;gap:12px;padding:0 40px;font-size:30px;font-weight:800;color:#D4D4D8;white-space:nowrap}
+.tick .it i{font-style:normal;color:#A78BFA}
+.tick .it em{font-style:normal;color:#71717A}
+.tick .it.end b{max-width:520px;overflow:hidden;text-overflow:ellipsis}
+.tick .it.end i{color:#F87171;font-variant-numeric:tabular-nums}
+.tick .sep{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3F3F46}
 </style>
 </head>
 <body>
@@ -92,16 +101,17 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 <div class="side">
   <h2 class="bc"><span>Active now</span><em id="count"></em></h2>
   <div class="list" id="list"></div>
+  <div class="next" id="next" hidden><h3 class="bc"><span>Starting soon</span></h3><div id="nextList"></div></div>
   <div class="foot bc"><span>Full list</span><b>badgedatabase.com</b></div>
 </div>
 
-<div class="tick bc"><div class="lane" id="lane"></div></div>
+<div class="tick bc" id="tick"></div>
 
 <script>
 'use strict';
 const SOURCES = ['https://raw.githubusercontent.com/davidpzsny/badgedb/main/', 'https://badgedatabase.com/'];
 const CDN = id => `https://static-cdn.jtvnw.net/badges/v1/${id}/3`;
-const PER_PAGE = 9, PAGE_MS = 10000, DATA_MS = 5 * 60e3;
+const PER_PAGE = 9, NEXT_MAX = 3, NEXT_WINDOW = 7 * 864e5, PAGE_MS = 10000, DATA_MS = 5 * 60e3;
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let events = [], page = 0;
 
@@ -125,6 +135,12 @@ function active(now){
   return events.filter(ev => ev.start && ev.end && Date.parse(ev.start) <= now && now < Date.parse(ev.end) && !awaiting(ev) && (ev.badges || []).some(b => b.img))
                .sort((a, b) => Date.parse(a.end) - Date.parse(b.end) || a.name.localeCompare(b.name));
 }
+// starting soon: has a real start time within a week and its badges are out (no undated or TBA events)
+function upcoming(now){
+  return events.filter(ev => ev.start && ev.end && !ev.time_tba && !awaiting(ev) && (ev.badges || []).some(b => b.img)
+                             && Date.parse(ev.start) > now && Date.parse(ev.start) - now < NEXT_WINDOW)
+               .sort((a, b) => Date.parse(a.start) - Date.parse(b.start) || a.name.localeCompare(b.name)).slice(0, NEXT_MAX);
+}
 function left(ms, approx){
   const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4), s = Math.floor(ms % 6e4 / 1e3);
   return (approx ? '~' : '') + (d ? `${d}d ${h}h` : h ? `${h}h ${m}m` : `${m}m ${String(s).padStart(2,'0')}s`);
@@ -134,13 +150,22 @@ function rowHtml(ev, now){
   return `<div class="row"><span class="imgs">${imgs.slice(0, 2).map(b => `<img src="${esc(CDN(b.img))}" alt="">`).join('')}${imgs.length > 2 ? `<span class="more">+${imgs.length - 2}</span>` : ''}</span>
     <span class="info"><b class="bc">${esc(ev.name)}</b><small class="${ms < 864e5 ? 'hot' : ''}">${cost ? `<i class="${cost}">${cost === 'free' ? 'FREE' : 'SUB'}</i>` : ''}<span data-end="${Date.parse(ev.end)}" data-approx="${ev.time_tba || ev.end_tba ? 1 : ''}">${left(ms, ev.time_tba || ev.end_tba)}</span> left</small></span></div>`;
 }
+function nextHtml(ev, now){
+  const imgs = ev.badges.filter(b => b.img), cost = ev.badges.some(b => b.cost === 'free') ? 'free' : ev.badges.some(b => b.cost === 'paid') ? 'paid' : '';
+  return `<div class="row"><span class="imgs">${imgs.slice(0, 2).map(b => `<img src="${esc(CDN(b.img))}" alt="">`).join('')}${imgs.length > 2 ? `<span class="more">+${imgs.length - 2}</span>` : ''}</span>
+    <span class="info"><b class="bc">${esc(ev.name)}</b><small>${cost ? `<i class="${cost}">${cost === 'free' ? 'FREE' : 'SUB'}</i>` : ''}in&nbsp;<span data-start="${Date.parse(ev.start)}">${left(Date.parse(ev.start) - now)}</span></small></span></div>`;
+}
 function render(){
-  const now = Date.now(), list = active(now), pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
+  const now = Date.now(), soon = upcoming(now), nx = document.getElementById('next');
+  nx.hidden = !soon.length;
+  document.getElementById('nextList').innerHTML = soon.map(ev => nextHtml(ev, now)).join('');
+  const per = soon.length ? Math.max(3, PER_PAGE - soon.length - 1) : PER_PAGE;
+  const list = active(now), pages = Math.max(1, Math.ceil(list.length / per));
   page = page % pages;
   document.getElementById('count').textContent = list.length ? `${list.length} event${list.length > 1 ? 's' : ''}` : '';
   const box = document.getElementById('list'), old = box.querySelector('.page');
   const el = document.createElement('div'); el.className = 'page out';
-  el.innerHTML = list.length ? list.slice(page * PER_PAGE, (page + 1) * PER_PAGE).map(ev => rowHtml(ev, now)).join('')
+  el.innerHTML = list.length ? list.slice(page * per, (page + 1) * per).map(ev => rowHtml(ev, now)).join('')
                              : '<div class="empty">No badge event is running right now. Type !soon in chat for the next one.</div>';
   box.appendChild(el); requestAnimationFrame(() => requestAnimationFrame(() => el.classList.remove('out')));
   if(old){ old.classList.add('out'); setTimeout(() => old.remove(), 650); }
@@ -149,16 +174,17 @@ function render(){
 function tickCountdowns(){
   const now = Date.now();
   document.querySelectorAll('[data-end]').forEach(s => { const ms = +s.dataset.end - now; s.textContent = ms > 0 ? left(ms, !!s.dataset.approx) : 'ended'; });
+  document.querySelectorAll('[data-start]').forEach(s => { const ms = +s.dataset.start - now; s.textContent = ms > 0 ? left(ms) : 'now'; });
 }
 
 /* ---------- ticker ---------- */
-const ICON_X = '<svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h6.9l4.8 6.3zm-1.2 18h1.9L6.4 3.9H4.4z"/></svg>';
-const ICON_TW = '<svg viewBox="0 0 24 24"><path d="M4.3 3 3 6.4V20h4.6v2.5h2.6l2.5-2.5h3.7l5-5V3zm15.5 11-2.9 2.9h-4.6l-2.5 2.5v-2.5H6V4.7h13.8zM16.3 7.8h1.7v5h-1.7zm-4.6 0h1.7v5h-1.7z"/></svg>';
-const TICK = [['THIS IS LIVE', ''], ['NOT A VOD', 'dim'], [ICON_TW + 'TWITCH.TV/BADGE_DB', ''], ['BADGEDATABASE.COM', 'purple'], [ICON_X + '@BADGEDATABASE', ''],
-              ['ACTIVE BADGES: !BADGES', ''], ['UPCOMING: !SOON', 'dim']];
+// bottom bar: the chat commands, the event that ends next and the site
 function ticker(){
-  const one = TICK.map(([t, c]) => `<span class="it ${c}">${t}</span><span class="sep"></span>`).join('');
-  document.getElementById('lane').innerHTML = one + one;   // twice, so the loop is seamless
+  const now = Date.now(), first = active(now)[0];
+  const parts = [`<span class="it">Active badges <i>!badges</i></span>`, `<span class="it">Upcoming <i>!soon</i></span>`];
+  if(first) parts.push(`<span class="it end"><em>Ends next</em><b>${esc(first.name)}</b><i data-end="${Date.parse(first.end)}" data-approx="${first.time_tba || first.end_tba ? 1 : ''}">${left(Date.parse(first.end) - now, first.time_tba || first.end_tba)}</i></span>`);
+  parts.push(`<span class="it"><i>badgedatabase.com</i></span>`);
+  document.getElementById('tick').innerHTML = parts.join('<span class="sep"></span>');
 }
 
 /* ---------- reload when a new version of this page is published ---------- */
@@ -169,8 +195,7 @@ async function checkVersion(){
 }
 
 clock(); setInterval(clock, 1000);
-ticker();
-load().then(render); setInterval(() => load(), DATA_MS);
+load().then(() => { render(); ticker(); }); setInterval(ticker, 60e3); setInterval(() => load(), DATA_MS);
 setInterval(render, PAGE_MS); setInterval(tickCountdowns, 1000);
 checkVersion(); setInterval(checkVersion, 120e3);
 </script>
