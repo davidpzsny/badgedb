@@ -1503,5 +1503,19 @@
   "set": "support-a-streamer-2027",
   "posted": "2026-11-30T23:01:05+00:00",
   "replied": true
+ },
+ "live:osrs-santa-hat": {
+  "tweet": "2127553545142435914",
+  "title": "RuneScape Santa Hat",
+  "set": "runescape-santa-hat",
+  "sets": [
+   "runescape-santa-hat"
+  ],
+  "titles": [
+   "RuneScape Santa Hat"
+  ],
+  "posted": "2026-12-01T00:01:09+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
