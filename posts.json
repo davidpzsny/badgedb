@@ -1523,13 +1523,13 @@
   "title": "Two Point Dino",
   "set": "two-point-dino",
   "posted": "2026-12-01T10:20:31+00:00",
-  "replied": false
+  "replied": true
  },
  "two-point-pet-rock": {
   "tweet": "2127709427801456921",
   "title": "Two Point Pet Rock",
   "set": "two-point-pet-rock",
   "posted": "2026-12-01T10:20:33+00:00",
-  "replied": false
+  "replied": true
  }
 }
