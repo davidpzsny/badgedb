@@ -1664,13 +1664,13 @@
   "title": "Apex Sigil",
   "set": "apex-sigil",
   "posted": "2026-12-01T18:25:39+00:00",
-  "replied": false
+  "replied": true
  },
  "predator-icon": {
   "tweet": "2127831514222309774",
   "title": "Predator Icon",
   "set": "predator-icon",
   "posted": "2026-12-01T18:25:41+00:00",
-  "replied": false
+  "replied": true
  }
 }
