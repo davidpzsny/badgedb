@@ -1,5 +1,53 @@
 [
  {
+  "id": "silver-recap",
+  "name": "Silver Recap",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Silver Recap",
+    "img": "1e7369dc-890d-4ca2-9462-5124c81ff1b3",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "This badge was earned by checking out your 2026 Twitch Recap."
+   }
+  ]
+ },
+ {
+  "id": "purple-recap",
+  "name": "Purple Recap",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Purple Recap",
+    "img": "dd99dfc1-45c1-4c38-a327-8e2986476b44",
+    "how": "Watch a stream.",
+    "cost": "free",
+    "desc": "This badge was earned by viewing your 2026 Twitch Recap and watching streams."
+   }
+  ]
+ },
+ {
+  "id": "gold-recap",
+  "name": "Gold Recap",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Gold Recap",
+    "img": "0256bae9-c609-46e6-ae1e-3ff95e98b63d",
+    "how": "Watch a stream.",
+    "cost": "free",
+    "desc": "This badge was earned by viewing your 2026 Twitch Recap and watching even more streams. Legendary!"
+   }
+  ]
+ },
+ {
   "id": "apex-legends",
   "name": "Apex Legends",
   "category": "Apex Legends",
