@@ -93,8 +93,10 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 @keyframes p{70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
 .side h2 em{font-style:normal;font-size:18px;color:#6b6b73}
 .list{flex:1;position:relative;overflow:hidden}
-.page{position:absolute;inset:0;padding:6px 0;transition:opacity .6s ease,transform .6s ease}
-.page.out{opacity:0;transform:translateY(-14px)}
+/* the active list scrolls up one row at a time, like a phone feed, when it does not fit */
+.feed{padding:6px 0;will-change:transform}
+.list.scrolls{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18px,#000 calc(100% - 46px),transparent 100%);
+  mask-image:linear-gradient(180deg,transparent 0,#000 18px,#000 calc(100% - 46px),transparent 100%)}
 .row{display:flex;gap:12px;align-items:center;padding:11px 18px;border-bottom:1px solid rgba(255,255,255,.05)}
 .imgs{display:flex;flex:none}
 .imgs img{width:40px;height:40px;object-fit:contain;border-radius:8px;background:rgba(0,0,0,.35);padding:2px}
@@ -158,9 +160,9 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 'use strict';
 const SOURCES = ['https://raw.githubusercontent.com/davidpzsny/badgedb/main/', 'https://badgedatabase.com/'];
 const CDN = id => `https://static-cdn.jtvnw.net/badges/v1/${id}/3`;
-const PER_PAGE = 9, NEXT_MAX = 3, NEXT_WINDOW = 7 * 864e5, PAGE_MS = 10000, DATA_MS = 5 * 60e3;
+const NEXT_MAX = 3, NEXT_WINDOW = 7 * 864e5, PAGE_MS = 10000, DATA_MS = 5 * 60e3, STEP_MS = 2800;
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let events = [], page = 0;
+let events = [], feedSig = '', feedIdx = 0, feedPos = 0;
 
 /* ---------- clock (UTC) ---------- */
 const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -194,7 +196,8 @@ function left(ms, approx){
 }
 function costPill(ev){
   const free = ev.badges.some(b => b.cost === 'free'), paid = ev.badges.some(b => b.cost === 'paid');
-  return free && paid ? '<i class="mix"><b>FREE</b><b>SUB</b></i>' : free ? '<i class="free">FREE</i>' : paid ? '<i class="paid">SUB</i>' : '';
+  const pl = ev.badges.some(b => b.cost === 'paid' && /donat/i.test(b.how || '')) ? 'DONATE' : 'SUB';   // charity badges are not subs
+  return free && paid ? `<i class="mix"><b>FREE</b><b>${pl}</b></i>` : free ? '<i class="free">FREE</i>' : paid ? `<i class="paid">${pl}</i>` : '';
 }
 function rowHtml(ev, now){
   const imgs = ev.badges.filter(b => b.img), ms = Date.parse(ev.end) - now;
@@ -210,17 +213,28 @@ function render(){
   const now = Date.now(), soon = upcoming(now), nx = document.getElementById('next');
   nx.hidden = !soon.length;
   document.getElementById('nextList').innerHTML = soon.map(ev => nextHtml(ev, now)).join('');
-  const per = soon.length ? Math.max(3, PER_PAGE - soon.length - 1) : PER_PAGE;
-  const list = active(now), pages = Math.max(1, Math.ceil(list.length / per));
-  page = page % pages;
+  const list = active(now);
   document.getElementById('count').textContent = list.length ? `${list.length} event${list.length > 1 ? 's' : ''}` : '';
-  const box = document.getElementById('list'), old = box.querySelector('.page');
-  const el = document.createElement('div'); el.className = 'page out';
-  el.innerHTML = list.length ? list.slice(page * per, (page + 1) * per).map(ev => rowHtml(ev, now)).join('')
-                             : '<div class="empty">No badge event is running right now. Type !soon in chat for the next one.</div>';
-  box.appendChild(el); requestAnimationFrame(() => requestAnimationFrame(() => el.classList.remove('out')));
-  if(old){ old.classList.add('out'); setTimeout(() => old.remove(), 650); }
-  page++;
+  const sig = list.map(ev => ev.id + ev.end).join('|') + '#' + soon.map(ev => ev.id).join('|');
+  if(sig === feedSig) return;                          // same events: keep scrolling where it is
+  feedSig = sig; feedIdx = 0; feedPos = 0;
+  const box = document.getElementById('list');
+  box.innerHTML = `<div class="feed" id="feed">${list.length ? list.map(ev => rowHtml(ev, now)).join('')
+                    : '<div class="empty">No badge event is running right now. Type !soon in chat for the next one.</div>'}</div>`;
+  requestAnimationFrame(() => {
+    const feed = document.getElementById('feed'), fits = feed.scrollHeight <= box.clientHeight;
+    box.classList.toggle('scrolls', !fits);
+    if(!fits){ feed.dataset.n = feed.children.length; feed.insertAdjacentHTML('beforeend', feed.innerHTML); }  // second copy: the loop has no gap
+  });
+}
+// one row up every few seconds with a soft swipe; after the last row it jumps back to the identical first copy
+function stepFeed(){
+  const feed = document.getElementById('feed'); if(!feed || !feed.dataset.n) return;
+  const n = +feed.dataset.n;
+  feedPos += feed.children[feedIdx].offsetHeight; feedIdx++;
+  feed.style.transition = 'transform .85s cubic-bezier(.22,.8,.24,1)';
+  feed.style.transform = `translateY(${-feedPos}px)`;
+  if(feedIdx >= n) setTimeout(() => { feed.style.transition = 'none'; feedIdx = 0; feedPos = 0; feed.style.transform = 'translateY(0)'; }, 900);
 }
 function tickCountdowns(){
   const now = Date.now();
@@ -440,7 +454,7 @@ async function checkVersion(){
 clock(); setInterval(clock, 1000);
 ticker();
 load().then(() => { render(); loadCategory(); }); setInterval(loadCategory, 30000); setInterval(renderAvail, 1000); setInterval(() => load(), DATA_MS);
-setInterval(render, PAGE_MS); setInterval(tickCountdowns, 1000);
+setInterval(render, PAGE_MS); setInterval(stepFeed, STEP_MS); setInterval(tickCountdowns, 1000);
 checkVersion(); setInterval(checkVersion, 120e3);
 </script>
 </body>
