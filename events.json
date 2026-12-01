@@ -1,5 +1,21 @@
 [
  {
+  "id": "dragonwilds-prayer-icon",
+  "name": "Dragonwilds Prayer Icon",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Dragonwilds Prayer Icon",
+    "img": "ab888886-d15d-47d5-925a-69255dbc9fb4",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. "
+   }
+  ]
+ },
+ {
   "id": "witcher-3-wild-hunt-remastered",
   "name": "Witcher Holidays",
   "category": "The Witcher 3: Wild Hunt Remastered",
