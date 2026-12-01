@@ -1658,5 +1658,19 @@
   "posted": "2026-12-01T17:55:29+00:00",
   "replied": true,
   "reply": "Objective, channels and exact dates: {url}"
+ },
+ "apex-sigil": {
+  "tweet": "2127831508467822802",
+  "title": "Apex Sigil",
+  "set": "apex-sigil",
+  "posted": "2026-12-01T18:25:39+00:00",
+  "replied": false
+ },
+ "predator-icon": {
+  "tweet": "2127831514222309774",
+  "title": "Predator Icon",
+  "set": "predator-icon",
+  "posted": "2026-12-01T18:25:41+00:00",
+  "replied": false
  }
 }
