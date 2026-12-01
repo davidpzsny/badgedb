@@ -46,10 +46,13 @@ def day(iso):
     if not iso: return ""
     return datetime.date.fromisoformat(iso[:10]).strftime("%b %-d, %Y")
 
+def awaiting(ev):   # only the days are announced and the badge isn't out yet: Upcoming until it appears (same rule as assets/app.js)
+    return bool(ev and ev.get("time_tba") and ev.get("badges") and all(not b.get("img") for b in ev["badges"]))
+
 def status(ev, now):
     if not ev or not ev.get("start"): return "tba"
-    if now < ev["start"]: return "soon"
     if now > ev["end"]: return "ended"
+    if now < ev["start"] or awaiting(ev): return "soon"
     return "live"
 
 # ---------------------------------------------------------------- data

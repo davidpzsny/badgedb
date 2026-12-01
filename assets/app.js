@@ -150,7 +150,11 @@ function fmtWhen(iso, tba){             // local time + the same moment in UTC (
 const num = n => n.toLocaleString();
 let toastT = 0;
 const toast = (m, ms = 2200) => { const t=$('#toast'); t.textContent=m; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(()=>t.classList.remove('show'), ms); };
-const status = ev => { if(!ev.start) return "tba"; const n=Date.now(); if(n<Date.parse(ev.start)) return "soon"; if(n>Date.parse(ev.end)) return "ended"; return "live"; };
+// only the days are announced and the badge itself isn't out yet (a placeholder without an image):
+// it stays Upcoming, "Starts December 1", until the badge appears, even after the start day began
+function awaiting(ev){ return !!(ev && ev.time_tba && ev.badges && ev.badges.length && ev.badges.every(b => !b.img)); }
+const startsDay = ev => new Date(ev.start).toLocaleDateString('en-US', {month:'long', day:'numeric', timeZone:'UTC'});
+const status = ev => { if(!ev.start) return "tba"; const n=Date.now(); if(n>Date.parse(ev.end)) return "ended"; if(n<Date.parse(ev.start) || awaiting(ev)) return "soon"; return "live"; };
 function countdown(iso){ let d=Math.max(0,Date.parse(iso)-Date.now()); const days=Math.floor(d/864e5); d-=days*864e5; const h=Math.floor(d/36e5); d-=h*36e5; const m=Math.floor(d/6e4), s=Math.floor((d%6e4)/1e3); return days?`${days}d ${h}h ${m}m`:`${h}h ${String(m).padStart(2,'0')}m ${String(s).padStart(2,'0')}s`; }
 const evCost = ev => ev.badges.some(b=>b.cost==="free")?"free":ev.badges.some(b=>b.cost==="paid")?"paid":"na";
 // events with only the days known (time_tba): the times are a guess, so they are marked "Speculated" and countdowns get a "~"
@@ -417,6 +421,7 @@ function eventCard(ev, st){
   const target = st==="live"?ev.end:ev.start, hoursLeft = st==="live"?(Date.parse(ev.end)-Date.now())/36e5:99, urgent = hoursLeft<48, cost = evCost(ev);
   const imgs = ev.badges.length>1 ? `<span class="tile multi">${ev.badges.slice(0,3).map(b=>tile({...b,img:cdn(b.img)})).join('')}</span>` : tile({...ev.badges[0],img:cdn(ev.badges[0].img)});
   const foot = st==="live"?`<span class="st live"></span><span class="lbl">Ends in</span><span class="${urgent?'urgent':''}" data-cd="${target}" data-cdp="${cdp(ev)}">${cdp(ev)}${countdown(target)}</span>${specTag(ev)}`
+    : st==="soon"&&awaiting(ev)?`<span class="st soon"></span><span class="lbl">Starts ${esc(startsDay(ev))}</span>`
     : st==="soon"?`<span class="st soon"></span><span class="lbl">Starts in</span><span data-cd="${target}" data-cdp="${cdp(ev)}">${cdp(ev)}${countdown(target)}</span>${specTag(ev)}`
     : st==="ended"?`<span class="st ended"></span><span class="lbl">Ended ${fmt(ev.end)}</span>`:`<span class="st tba"></span><span class="lbl">Dates not announced</span>`;
   return `<button class="ev ${st}" data-ev="${ev.id}"><span class="top">${imgs}<span><span class="title">${esc(ev.name)}</span><span class="cat">${esc(ev.category)}${ev.badges.length>1?` · ${ev.badges.length} badges`:''}</span></span></span><span class="obj">${esc(ev.badges[0].how)}${ev.badges.length>1?' …':''}</span>${st==="live"?`<span class="bar ${urgent?'urgent':''}"><i style="width:${progress(ev).toFixed(1)}%"></i></span>`:''}<span class="foot">${foot}<span class="pill ${cost}">${{free:"Free",paid:"Sub / paid",na:"TBA"}[cost]}</span></span></button>`;
@@ -507,6 +512,7 @@ const fmtSpecDay = t => new Date(t).toLocaleDateString(undefined,{weekday:'short
 function leftText(r){
   const now=Date.now(), fmtD = ms => { const d=Math.floor(ms/DAY), hh=Math.floor(ms%DAY/36e5); return d ? `${d}d ${hh}h` : `${hh}h ${Math.floor(ms%36e5/6e4)}m`; };
   const p = cdp(r.ev);
+  if(r.st==="soon" && awaiting(r.ev)) return "starts "+startsDay(r.ev);
   if(r.st==="soon") return "starts in "+p+fmtD(r.s-now);
   if(r.st==="live") return p+fmtD(r.e-now)+" left";
   return "ended";

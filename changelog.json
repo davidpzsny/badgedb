@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-01",
+  "title": "Questline 4 waits for its badge",
+  "items": [
+   {"type": "fixed", "text": "Timeline: an event whose days are announced but whose badge isn't out yet now stays Upcoming with \"Starts December 1\" and its dates, instead of counting down to a guessed end. First one: Questline 4: Path of Shadows, the St. Trina badge in the ELDEN RING category, December 1 to 28."}
+  ]
+ },
+ {
+  "date": "2026-12-01",
   "title": "RuneScape Sant Hat marked as removed",
   "items": [
    {"type": "improved", "text": "Badges: the RuneScape Sant Hat is now greyed out and marked Removed, on its page and in the badge list. It was a duplicate of the RuneScape Santa Hat that Twitch removed on November 23. The real badge is the RuneScape Santa Hat."}

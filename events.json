@@ -1936,12 +1936,13 @@
    {
     "name": "St. Trina",
     "img": "",
-    "how": "Details not announced yet.",
+    "how": "The St. Trina badge will be available in the ELDEN RING category.",
     "cost": "na"
    }
   ],
   "time_tba": true,
-  "dates_src": "manual"
+  "dates_src": "manual",
+  "note": "The St. Trina badge will be available in the ELDEN RING category."
  },
  {
   "id": "twitchcon-berlin",

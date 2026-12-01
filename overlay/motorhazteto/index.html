@@ -202,7 +202,7 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 </div>
 
 <script>
-const OVERLAY_V = "2026-12-01.1";   // bump together with version.json after every change
+const OVERLAY_V = "2026-12-01.2";   // bump together with version.json after every change
 
 /* =========================== EDIT YOUR CONTENT HERE ===========================
    Left column: filled automatically from badgedatabase.com (every badge set added in the
@@ -382,7 +382,8 @@ function siteEventCards(now){
     return true;
   }).flatMap(ev => {
     const card = (e, slot, title, desc) => ({ slot, imgs: e.badges.map(b => b.img).filter(Boolean), title: noLongDash(title), desc: noLongDash(desc || eventDesc(e)),
-                                             start: ev.start || null, end: ev.end || null, tba: !!ev.time_tba, endTba: !!ev.end_tba });
+                                             start: ev.start || null, end: ev.end || null, tba: !!ev.time_tba, endTba: !!ev.end_tba,
+                                             awaiting: !!ev.time_tba && ev.badges.every(b => !b.img) });   // badge not out yet: stays UPCOMING (same rule as the site)
     const name = EVENT_TITLES[ev.id] || ev.name, paid = ev.badges.filter(b => b.cost === 'paid'), rest = ev.badges.filter(b => b.cost !== 'paid');
     if(ev.badges.length > SPLIT_OVER && paid.length && rest.length)   // many sub + watch badges (e.g. GTA VI): two cards, like the site's schedule
       return [card({ ...ev, badges: paid }, ev.id, `${name} (Subscribe)`, EVENT_DESC[ev.id + '#Subscribe']),
@@ -408,7 +409,7 @@ const ARCHIVE_ONLY = Object.keys(REMOVED);
 function siteCounts(now){                     // same rules as the site: badge counts, TBA older than 21 days = ended
   const evs = site.events; if(!evs) return null;
   const STALE = 21 * 864e5, badges = site.badges || [], byImg = evByImg();
-  const st = e => !e.start ? 'tba' : now < Date.parse(e.start) ? 'soon' : now > Date.parse(e.end) ? 'ended' : 'live';
+  const st = e => !e.start ? 'tba' : now > Date.parse(e.end) ? 'ended' : now < Date.parse(e.start) || (e.time_tba && (e.badges || []).every(b => !b.img)) ? 'soon' : 'live';
   const added = ev => (ev.badges || []).map(b => (badges.find(g => g.imgs.includes(b.img)) || {}).added).filter(Boolean).sort()[0];
   const stale = ev => { if(ev.start) return false; const a = added(ev); return !!a && now - Date.parse(a) > STALE; };
   const orphans = badges.filter(b => !b.imgs.some(i => byImg[i]) && !ARCHIVE_ONLY.includes(b.set) && b.added && now - Date.parse(b.added) < STALE);
@@ -521,6 +522,7 @@ function autoAvailable(now){
     if(!(now < end) || !(any || inStreamCategory(ev))) return;
     if(any && now < start) return;                     // any-category badges: only once they can be earned
     if(now < start && (ev.time_tba || start - now > SOON_MS)) return;   // later ones (e.g. LoL fan badges days away) stay out of the header
+    if(ev.time_tba && (ev.badges || []).every(b => !b.img)) return;     // the badge isn't out yet
     if(CHIP_GROUPS[ev.id] && !any && CHIP_PANEL[ev.id] && now >= start){
       const seg = g => ({ imgs: g.names.map(n => ((ev.badges || []).find(b => b.name === n) || {}).img).filter(Boolean),
                           label: g.label, action: g.short || g.action, actionColor: g.color });
@@ -615,6 +617,7 @@ const ENDING_MS = 24 * 36e5;   // an active event with less than this left is sh
 function eventView(e, now){
   const start = e.start ? Date.parse(e.start) : null, end = e.end ? Date.parse(e.end) : null;
   if(start === null) return { e, status: 'UPCOMING', bg: '#d99e1e', fg: '#1a1205', cdTo: null, cdText: 'DATE TBA', startLabel: 'STARTS' };
+  if(e.awaiting && (end === null || now < end)){ const d = new Date(start); return { e, status: 'UPCOMING', bg: '#d99e1e', fg: '#1a1205', cdText: `STARTS ${M[d.getUTCMonth()]} ${d.getUTCDate()}`, cdTo: null, startLabel: 'STARTS' }; }
   if(now < start && e.tba){ const d = new Date(start); return { e, status: 'UPCOMING', bg: '#d99e1e', fg: '#1a1205', cdText: `SPECULATED · ${MS[d.getUTCMonth()]} ${d.getUTCDate()}`, cdTo: null, startLabel: 'STARTS' }; }   // only the day is known: speculated time
   if(now < start)    return { e, status: 'UPCOMING', bg: '#d99e1e', fg: '#1a1205', cdTo: start, prefix: 'STARTS IN', startLabel: 'STARTS' };
   if(end === null || now < end){
