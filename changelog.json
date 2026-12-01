@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-01",
+  "title": "Witcher Holidays dates and Dragonwilds Prayer Icon",
+  "items": [
+   {"type": "improved", "text": "Witcher Holidays has dates: December 1 11:04 UTC to December 14 10:59 UTC. Witcher Holidays Ciri for a Tier 1 sub or gift sub, Witcher Holidays Geralt for watching 30 minutes."},
+   {"type": "new", "text": "New: Dragonwilds Prayer Icon, for watching an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance and the Prayer skill. Dates are not announced yet."}
+  ]
+ },
+ {
+  "date": "2026-12-01",
   "title": "Two Point Museum and Witcher Holidays badges",
   "items": [
    {"type": "new", "text": "Two Point Museum: Two Point Dino (Tier 1 sub or gift sub) and Two Point Pet Rock (watch 30 minutes), December 1 15:00 UTC to December 29 14:58 UTC."},
