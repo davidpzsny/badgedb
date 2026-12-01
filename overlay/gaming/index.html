@@ -7,8 +7,7 @@
   Overlay for gameplay scenes on the 24/7 stream (OBS Browser Source, 1920x1080, transparent).
   The game goes in the frame on the left (x 24, y 96, 1560 x 878); this page draws everything around it:
   date and UTC clock, logo, the badges that are active right now with countdowns, the ones starting soon,
-  a bottom bar with THIS IS LIVE / NOT A VOD, the chat commands and the site,
-  and a faint THIS IS LIVE / NOT A VOD mark on the game picture.
+  and a bottom bar with THIS IS LIVE / NOT A VOD, the chat commands and the site.
   Data: events.json of badgedatabase.com (the same file the site uses), refreshed every few minutes.
 -->
 <style>
@@ -145,8 +144,6 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 </div>
 
 <div class="frame"></div>
-<div class="mark l bc">This is live</div>
-<div class="mark r bc">Not a VOD</div>
 
 <div class="side">
   <h2 class="bc"><span>Active now</span><em id="count"></em></h2>
