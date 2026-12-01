@@ -1,5 +1,28 @@
 [
  {
+  "id": "sea-of-thieves",
+  "name": "Sea of Thieves",
+  "category": "Sea of Thieves",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Festive Gift",
+    "img": "5b63e522-4e0b-4051-bf00-fdeaa7681d0c",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting two subs to a streamer in the Sea of Thieves category during Festival of Giving."
+   },
+   {
+    "name": "Festive Skull",
+    "img": "65dd8be5-ce43-4edb-b51e-6b2e4894746b",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting three subs to a streamer in the Sea of Thieves category during Festival of Giving."
+   }
+  ]
+ },
+ {
   "id": "rust",
   "name": "Rustmas 2026",
   "category": "Rust",

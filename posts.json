@@ -1575,5 +1575,19 @@
   "set": "rustmas-2026",
   "posted": "2026-12-01T12:15:33+00:00",
   "replied": true
+ },
+ "festive-gift": {
+  "tweet": "2127744700585218501",
+  "title": "Festive Gift",
+  "set": "festive-gift",
+  "posted": "2026-12-01T12:40:43+00:00",
+  "replied": false
+ },
+ "festive-skull": {
+  "tweet": "2127744707111633028",
+  "title": "Festive Skull",
+  "set": "festive-skull",
+  "posted": "2026-12-01T12:40:44+00:00",
+  "replied": false
  }
 }
