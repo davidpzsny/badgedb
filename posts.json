@@ -1640,5 +1640,23 @@
   "posted": "2026-12-01T17:01:12+00:00",
   "replied": true,
   "reply": "Objective, channels and exact dates: {url}"
+ },
+ "live:together-for-good-2026": {
+  "tweet": "2127823914311315499",
+  "title": "Giving",
+  "set": "giving",
+  "sets": [
+   "giving",
+   "givinger",
+   "givingest"
+  ],
+  "titles": [
+   "Giving",
+   "Giving-er",
+   "Giving-est"
+  ],
+  "posted": "2026-12-01T17:55:29+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
