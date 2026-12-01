@@ -1678,20 +1678,20 @@
   "title": "Gold Recap",
   "set": "gold-recap",
   "posted": "2026-12-01T20:45:36+00:00",
-  "replied": false
+  "replied": true
  },
  "purple-recap": {
   "tweet": "2127866736728752514",
   "title": "Purple Recap",
   "set": "purple-recap",
   "posted": "2026-12-01T20:45:38+00:00",
-  "replied": false
+  "replied": true
  },
  "silver-recap": {
   "tweet": "2127866742609240428",
   "title": "Silver Recap",
   "set": "silver-recap",
   "posted": "2026-12-01T20:45:40+00:00",
-  "replied": false
+  "replied": true
  }
 }
