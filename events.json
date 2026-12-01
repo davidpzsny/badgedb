@@ -1,5 +1,21 @@
 [
  {
+  "id": "rust",
+  "name": "Rust",
+  "category": "Rust",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Rustmas 2026",
+    "img": "5901a8f4-a868-42db-89ab-4cfde32099c0",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Rust category during Rustmas 2026"
+   }
+  ]
+ },
+ {
   "id": "dragonwilds-prayer-icon",
   "name": "RuneScape: Dragonwilds Luminance",
   "category": "RuneScape: Dragonwilds",

@@ -1568,5 +1568,12 @@
   "posted": "2026-12-01T11:40:33+00:00",
   "replied": true,
   "reply": "Objective, channels and exact dates: {url}"
+ },
+ "rustmas-2026": {
+  "tweet": "2127738370801766824",
+  "title": "Rustmas 2026",
+  "set": "rustmas-2026",
+  "posted": "2026-12-01T12:15:33+00:00",
+  "replied": false
  }
 }
