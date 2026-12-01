@@ -26,5 +26,9 @@
  "fallout-76-world-pets": {
   "id": "1577114697155481621",
   "sig": "[{\"description\": \"\\u2022 Fallout 76: World Pets: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/fallout-76-world-pets/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/fallout-76-world-pets/\"}, \"name\": \"Fallout 76: World Pets\", \"scheduled_end_time\": \"2026-12-28T16:59:00Z\"}, \"2026-12-01T17:00:00Z\"]"
+ },
+ "two-point-museum": {
+  "id": "1577282026640506893",
+  "sig": "[{\"description\": \"\\u2022 Two Point Dino: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\\n\\u2022 Two Point Pet Rock: Watch 30 minutes in the category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/two-point-dino/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/two-point-dino/\"}, \"name\": \"Two Point Museum\", \"scheduled_end_time\": \"2026-12-29T14:58:00Z\"}, \"2026-12-01T15:00:00Z\"]"
  }
 }

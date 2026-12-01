@@ -1537,13 +1537,13 @@
   "title": "Witcher Holidays Ciri",
   "set": "witcher-holidays-ciri",
   "posted": "2026-12-01T11:10:38+00:00",
-  "replied": false
+  "replied": true
  },
  "witcher-holidays-geralt": {
   "tweet": "2127722038638829610",
   "title": "Witcher Holidays Geralt",
   "set": "witcher-holidays-geralt",
   "posted": "2026-12-01T11:10:40+00:00",
-  "replied": false
+  "replied": true
  }
 }
