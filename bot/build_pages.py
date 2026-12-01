@@ -171,6 +171,8 @@ def crumbs_ld(*items):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": n, **({"item": SITE + h} if h else {})} for i, (n, h) in enumerate(items)]}
 
+# badges Twitch took away again: kept in the list, greyed out and marked Removed (same list in assets/app.js and the overlay)
+REMOVED = {"runescape-sant-hat": {"date": "2026-11-23", "see": "runescape-santa-hat", "see_name": "RuneScape Santa Hat", "why": "A duplicate of the RuneScape Santa Hat that Twitch removed again. The real badge is the RuneScape Santa Hat."}}
 PILL = {"live": '<span class="pill live">Active</span>', "ending": '<span class="pill ending">Ends soon</span>',
         "soon": '<span class="pill soon">Upcoming</span>', "tba": '<span class="pill tba">Date not announced</span>', "ended": '<span class="pill ended">Ended</span>'}
 def state_of(ev, by_img, now):
@@ -211,9 +213,10 @@ def tile(img, alt=""):
 
 def brow(s, state=None, cost=None):
     free = (cost == "free") if cost in ("free", "paid") else s["free"]
-    pills = ('<span class="pill free">Free</span>' if free else "") + (PILL.get(state, "") if state else "")
-    meta = " · ".join(x for x in [f"Added {day(s['added'])}" if s["added"] else "", f"{s['users']:,} users" if s["users"] else ""] if x)
-    return (f'<a class="brow" href="/badges/{e(s["set"])}/" data-badge="{e(s["set"])}" data-type="global">{tile(s["img"], s["name"])}'
+    rm = REMOVED.get(s["set"])
+    pills = '<span class="pill removed">Removed</span>' if rm else ('<span class="pill free">Free</span>' if free else "") + (PILL.get(state, "") if state else "")
+    meta = " · ".join(x for x in [f"Added {day(s['added'])}" if s["added"] else "", f"{s['users']:,} users" if s["users"] else "", f"Removed {day(rm['date'])}" if rm else ""] if x)
+    return (f'<a class="brow{" removed" if rm else ""}" href="/badges/{e(s["set"])}/" data-badge="{e(s["set"])}" data-type="global">{tile(s["img"], s["name"])}'
             f'<span class="t"><span class="n">{e(s["name"])}</span><span class="m">{pills}<span>{meta}</span></span></span></a>')
 
 # ---------------------------------------------------------------- pages
@@ -228,7 +231,8 @@ def badge_page(s, ev, evb, related, now, stale=False):
     when = f"Available {day(ev['start'])} – {day(ev['end'])}." if ev and ev.get("start") else ""
     meta = f"{s['name']} is a Twitch global badge. {how or desc_text} {when}".strip()
     meta = (meta[:157] + "…") if len(meta) > 158 else meta
-    pills = ('<span class="pill free">Free</span> ' if cost == "free" else "") + \
+    rm = REMOVED.get(s["set"])
+    pills = '<span class="pill removed">Removed</span>' if rm else ('<span class="pill free">Free</span> ' if cost == "free" else "") + \
             {"live": '<span class="pill live">Active</span>', "soon": '<span class="pill soon">Upcoming</span>', "ended": '<span class="pill na">Ended</span>', "tba": ""}[st]
     base = CDN.format(s["img"])[:-1]
     sizes = "".join(f'<a href="{base}{n}" target="_blank" rel="noopener"><span class="box"><img src="{base}{n}" width="{w}" height="{w}" alt=""></span>{lbl}</a>'
@@ -242,11 +246,12 @@ def badge_page(s, ev, evb, related, now, stale=False):
                ("Version ID", f'<code>1</code>{" of " + str(len(s["versions"])) if len(s["versions"]) > 1 else ""}')]
     if s["added"]: details.append(("Added", day(s["added"])))
     if s["users"]: details.append(("Users", f'{s["users"]:,}'))
+    if rm: details.append(("Removed", day(rm["date"])))
     paid = "Paid (donation)" if re.search(r"donat", how or "", re.I) else "Paid (ticket)" if re.search(r"ticket", how or "", re.I) else "Paid (subscription / gift sub)"
-    details.append(("Cost", {"free": "Free", "paid": paid}.get(cost, "—")))
+    details.append(("Cost", "N/A" if rm else {"free": "Free", "paid": paid}.get(cost, "—")))
     cat_link = f'<a href="https://www.twitch.tv/directory/category/{e(re.sub(r"[^a-z0-9]+", "-", cat.lower()).strip("-"))}?filter=drops" target="_blank" rel="noopener">{e(cat)}</a>' if real_cat(cat) else (e(cat) or "—")
     eventish = bool(info.get("objective") or info.get("category"))
-    avail = [("Status", ("Ended (dates were never announced)" if stale else {"live": "Active", "soon": "Upcoming", "ended": "Ended", "tba": "Date not announced"}[st]) if ev
+    avail = [("Status", "Removed from Twitch" if rm else ("Ended (dates were never announced)" if stale else {"live": "Active", "soon": "Upcoming", "ended": "Ended", "tba": "Date not announced"}[st]) if ev
                         else ("Ended — exact dates weren't recorded" if eventish else "Not a timed event")),
              ("Objective", e(how) if how else "—"), ("Category", cat_link),
              ("Channels", channels_html(ev, cat) if ev else "Any"),
@@ -258,12 +263,12 @@ def badge_page(s, ev, evb, related, now, stale=False):
     rel = ""
     if related:
         rel = f'<h2>{"More from this event" if ev and len(ev.get("badges", [])) > 1 else "Recently added badges"}</h2><div class="blist">' + "".join(brow(r) for r in related) + "</div>"
-    body = f"""<div class="page-head"><div><h1>{e(s['name'])}</h1><p class="lead">Everything you need to know about this Twitch global badge.</p></div><div>{pills}</div></div>
+    body = f"""<div class="page-head"><div><h1>{e(s['name'])}{' <span class="pill removed">Removed</span>' if rm else ''}</h1><p class="lead">Everything you need to know about this Twitch global badge.</p></div><div>{pills}</div></div>
 <div class="bp-grid">
   <div class="card2"><h3>Images</h3><div class="sizes" style="--bp-bg:#18181b">{sizes}</div>{vers}</div>
   <div class="card2"><h3>Details</h3>{dl(details)}</div>
   <div class="card2"><h3>Availability</h3>{dl(avail)}</div>
-  <div class="card2"><h3>Context</h3><p class="ctx">{e(context)}</p><h3 style="margin-top:18px">History</h3>{dl([("Added", day(s["added"]) or "Before tracking started")])}</div>
+  <div class="card2"><h3>Context</h3><p class="ctx">{e(rm["why"]) + f' <a href="/badges/{e(rm["see"])}/">See the {e(rm["see_name"])}</a>' if rm else e(context)}</p><h3 style="margin-top:18px">History</h3>{dl([("Added", day(s["added"]) or "Before tracking started")] + ([("Removed", day(rm["date"]))] if rm else []))}</div>
 </div>{rel}"""
     ld_page = {"@context": "https://schema.org", "@type": "WebPage", "name": f"{s['name']} – Twitch Global Badge", "description": meta,
                "url": f"{SITE}/badges/{s['set']}/", "primaryImageOfPage": {"@type": "ImageObject", "url": CDN.format(s["img"])},

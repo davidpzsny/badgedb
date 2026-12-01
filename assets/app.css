@@ -1329,3 +1329,11 @@ h3{font-weight:650;letter-spacing:-.01em}
   .lc-it{scroll-snap-align:start}
   .lc-it small{white-space:nowrap}
 }
+
+/* badges Twitch removed again: greyed out with a red Removed pill */
+.pill.removed{background:rgba(239,68,68,.14);color:#FCA5A5}
+[data-theme="light"] .pill.removed{color:#DC2626}
+.brow.removed{opacity:.55}
+.brow.removed:hover{opacity:.85}
+.brow.removed .n{text-decoration:line-through;text-decoration-color:rgba(var(--ink),.35)}
+h1 .pill.removed{vertical-align:middle;font-size:.32em;margin-left:10px}

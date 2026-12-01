@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-01",
+  "title": "RuneScape Sant Hat marked as removed",
+  "items": [
+   {"type": "improved", "text": "Badges: the RuneScape Sant Hat is now greyed out and marked Removed, on its page and in the badge list. It was a duplicate of the RuneScape Santa Hat that Twitch removed on November 23. The real badge is the RuneScape Santa Hat."}
+  ]
+ },
+ {
+  "date": "2026-12-01",
   "title": "Fallout 76 and World of Tanks badges",
   "items": [
    {"type": "new", "text": "Fallout 76: World Pets: subscribe or gift a Tier 1 sub in the Fallout 76 category between December 1, 17:00 UTC and December 28, 16:59 UTC."},

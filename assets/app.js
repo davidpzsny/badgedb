@@ -430,7 +430,10 @@ function evAdded(ev){
 function isStale(ev){ if(ev.start) return false; if(ev.tba_until) return Date.now() > Date.parse(ev.tba_until);   // undated, but known to belong to a period
   const a = evAdded(ev); return !!a && (Date.now() - a) > STALE_DAYS*864e5; }
 // badges that only belong in the archive (e.g. a duplicate Twitch added by mistake): never shown as an event
-const ARCHIVE_ONLY = new Set(['runescape-sant-hat']);
+// badges Twitch took away again: kept in the list, greyed out and marked Removed
+// (the same list is in bot/build_pages.py and the stream overlay)
+const REMOVED = {'runescape-sant-hat': {date: '2026-11-23', see: 'runescape-santa-hat', seeName: 'RuneScape Santa Hat', why: "A duplicate of the RuneScape Santa Hat that Twitch removed again. The real badge is the RuneScape Santa Hat."}};
+const ARCHIVE_ONLY = new Set(Object.keys(REMOVED));
 function orphanEvents(){
   const seen = new Set(Object.keys(EV_BY_IMG));
   return globalBadges.filter(b => !seen.has(b.imgId) && !ARCHIVE_ONLY.has(b.set) && b.added && (Date.now() - Date.parse(b.added)) < STALE_DAYS*864e5)
@@ -637,8 +640,8 @@ function badgeRow(b, type){
   const meta = type==='global'
     ? [ b.added?`Added ${fmt(b.added)}`:'', b.users?`${num(b.users)} users`:'' ].filter(Boolean).join(' · ')
     : (b.versions.length>1 ? `${b.versions.length} versions` : 'Details');
-  const tag = type==='global' ? `a href="/badges/${encodeURIComponent(b.set)}/"` : 'button';
-  return `<${tag} class="brow" data-badge="${esc(b.set)}" data-type="${type}">${tile(b)}<span class="t"><span class="n">${esc(b.name)}</span><span class="m">${isFree(b)?'<span class="pill free">Free</span>':''}${bs?STATE_PILL[bs]:''}<span>${meta}</span></span></span></${type==='global'?'a':'button'}>`;
+  const tag = type==='global' ? `a href="/badges/${encodeURIComponent(b.set)}/"` : 'button', rm = type==='global' && REMOVED[b.set];
+  return `<${tag} class="brow${rm?' removed':''}" data-badge="${esc(b.set)}" data-type="${type}">${tile(b)}<span class="t"><span class="n">${esc(b.name)}</span><span class="m">${rm?'<span class="pill removed">Removed</span>':(isFree(b)?'<span class="pill free">Free</span>':'')+(bs?STATE_PILL[bs]:'')}<span>${meta}${rm?` · Removed ${fmt(rm.date)}`:''}</span></span></span></${type==='global'?'a':'button'}>`;
 }
 function renderGlobal(){
   let list = globalBadges.filter(b => !gQuery || (b.name+" "+b.set).toLowerCase().includes(gQuery));
@@ -1354,7 +1357,8 @@ function renderBadgePage(set){
   const chan = ev && /channel:\s*(\S+)/i.exec(ev.ev.category)?.[1];
   const twitchDesc = (b.how && b.how.toLowerCase()!==b.name.toLowerCase() ? b.how : "") || (ev && ev.b.desc) || "";
   const desc = twitchDesc || (ev ? `This badge is earned during the ${ev.ev.name} event: ${ev.b.how}` : "Twitch does not provide a description for this badge.");
-  const context = ev ? (ev.ev.about || ev.ev.note || `This badge was added to promote ${ev.ev.name}${cat && !/any|unknown|twitch/i.test(cat) ? ` in the ${cat} category` : ""} on Twitch.`) : "";
+  const rm = REMOVED[b.set];
+  const context = rm ? rm.why : ev ? (ev.ev.about || ev.ev.note || `This badge was added to promote ${ev.ev.name}${cat && !/any|unknown|twitch/i.test(cat) ? ` in the ${cat} category` : ""} on Twitch.`) : "";
   const sp = ev && (ev.ev.time_tba || ev.ev.end_tba) ? " (speculated time)" : "", sps = ev && ev.ev.time_tba ? " (speculated time)" : "", p = ev ? cdp(ev.ev) : "";
   const cd = st==="live" ? `<div class="bp-cd" data-cd="${ev.ev.end}" data-cdp="${p}">${p}${countdown(ev.ev.end)}<small>until it ends${sp}</small></div>` : st==="soon" ? `<div class="bp-cd" data-cd="${ev.ev.start}" data-cdp="${p}">${p}${countdown(ev.ev.start)}<small>until it starts${sps}</small></div>` : "";
   const bg = bpTheme==="dark" ? "#18181b" : "#f7f7f8";
@@ -1370,7 +1374,7 @@ function renderBadgePage(set){
           <button class="btn ghost" data-ev="${esc(o.ev.id)}">Open event</button></div>`).join('')}
       </div>` : "";
   box.innerHTML = `
-    <div class="page-head"><div><h1>${esc(v.title||b.name)}</h1><p class="lead">Everything you need to know about this Twitch global badge.</p></div>
+    <div class="page-head"><div><h1>${esc(v.title||b.name)}${rm?' <span class="pill removed">Removed</span>':''}</h1><p class="lead">Everything you need to know about this Twitch global badge.</p></div>
       <div class="bp-side">${ev ? remindHtml(ev.ev, "bp-share") : ""}<button class="btn ghost bp-share" data-share="${esc(location.origin+'/badges/'+encodeURIComponent(b.set)+'/')}" data-share-title="${esc(v.title||b.name)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Share</button>${isFree(b)?'<span class="pill free">Free</span> ':''}${st==="live"?'<span class="pill live">Active</span>':st==="soon"?'<span class="pill soon">Upcoming</span>':st==="ended"?'<span class="pill na">Ended</span>':''}</div></div>
     ${ev ? watchNowHtml(ev.ev) : ""}
     ${previewCard(v.img)}
@@ -1389,13 +1393,14 @@ function renderBadgePage(set){
           <dt>Version ID</dt><dd><code>${esc(String(bpVersion+1))}</code>${b.versions.length>1?` of ${b.versions.length}`:''}</dd>
           ${b.added?`<dt>Added</dt><dd>${fmt(b.added)}</dd>`:''}
           ${b.users?`<dt>Users</dt><dd>${num(b.users)}</dd>`:''}
-          <dt>Cost</dt><dd>${ev&&ev.b.cost==='paid'?paidLabel(ev.b.how):ev&&ev.b.cost==='free'?'Free':b.free||(!ev&&info.cost==='free')?'Free':(!ev&&info.cost==='paid')?'Paid (subscription / gift sub)':'—'}</dd>
+          ${rm?`<dt>Removed</dt><dd>${fmt(rm.date)}</dd>`:''}
+          <dt>Cost</dt><dd>${rm?'N/A':ev&&ev.b.cost==='paid'?paidLabel(ev.b.how):ev&&ev.b.cost==='free'?'Free':b.free||(!ev&&info.cost==='free')?'Free':(!ev&&info.cost==='paid')?'Paid (subscription / gift sub)':'—'}</dd>
         </dl>
       </div>
       <div class="card2"><h3>Availability${isNew ? ` <span class="pill new" title="This badge is available again in a new event">New</span>` : ""}</h3>
         ${cd}
         <dl class="kv2">
-          <dt>Status</dt><dd>${st?(st==="tba"&&isStale(ev.ev)?"Ended (dates were never announced)":{live:"Active",soon:"Upcoming",ended:"Ended",tba:"Date not announced"}[st])
+          <dt>Status</dt><dd>${rm?"Removed from Twitch":st?(st==="tba"&&isStale(ev.ev)?"Ended (dates were never announced)":{live:"Active",soon:"Upcoming",ended:"Ended",tba:"Date not announced"}[st])
                                   :(info.objective||info.category)?"Ended — exact dates weren't recorded":"Not a timed event"}</dd>
           <dt>Objective</dt><dd>${ev&&ev.b.how&&!/^objective not/i.test(ev.b.how)?esc(ev.b.how):esc(info.objective||"—")}</dd>
           <dt>Category</dt><dd>${cat && !/any|unknown|twitch/i.test(cat)?`<a href="${catUrl(cat)}?filter=drops" target="_blank" rel="noopener">${esc(cat)}</a>`:esc(cat||"—")}</dd>
@@ -1406,8 +1411,8 @@ function renderBadgePage(set){
         ${ev?`<div class="actions" style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-ev="${ev.ev.id}">Open event</button>${calendarMenu(ev.ev)}</div>`:''}
       </div>
       ${othersCard}
-      <div class="card2"><h3>Context</h3><p class="ctx">${context?esc(context):"No additional context yet. Follow twitch.tv/badge_db for updates."}</p>
-        <h3 style="margin-top:18px">History</h3><dl class="kv2"><dt>Added</dt><dd>${b.added?fmt(b.added):"Before tracking started"}</dd></dl>
+      <div class="card2"><h3>Context</h3><p class="ctx">${context?esc(context):"No additional context yet. Follow twitch.tv/badge_db for updates."}${rm?` <a href="/badges/${esc(rm.see)}/">See the ${esc(rm.seeName)}</a>`:''}</p>
+        <h3 style="margin-top:18px">History</h3><dl class="kv2"><dt>Added</dt><dd>${b.added?fmt(b.added):"Before tracking started"}</dd>${rm?`<dt>Removed</dt><dd>${fmt(rm.date)}</dd>`:''}</dl>
         <div class="actions" style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn ghost" href="${esc(v.img)}" target="_blank" rel="noopener">Open image</a><button class="btn ghost" data-copy="${esc(v.img)}">Copy image URL</button><button class="btn ghost" data-copy="${esc(location.origin+'/badges/'+encodeURIComponent(b.set)+'/')}">Copy page link</button><a class="report-link" href="/contact/?topic=fix&badge=${encodeURIComponent(b.name)}&link=${encodeURIComponent(location.origin+'/badges/'+encodeURIComponent(b.set)+'/')}" style="align-self:center;margin-left:auto">Report a mistake</a></div>
       </div>
     </div>`;

@@ -86,6 +86,8 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 .evcols{flex:1;min-height:0;display:flex;gap:16px}
 
 .item{background:#121214;border:1px solid #1f1f23;border-radius:8px;overflow:hidden;margin-bottom:10px;flex:none}
+.item.removed{opacity:.5}
+.item.removed .title{text-decoration:line-through;text-decoration-color:rgba(255,255,255,.4)}
 .item .bar{display:flex;align-items:center;justify-content:space-between;padding:9px 14px;background:#0c0c0e;border-bottom:1px solid #1f1f23}
 .item .added{font-weight:700;font-size:14px;letter-spacing:.8px;color:#a970ff;white-space:nowrap}
 .item .right{display:flex;align-items:center;gap:8px;flex:none}
@@ -200,7 +202,7 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 </div>
 
 <script>
-const OVERLAY_V = "2026-11-24.2";   // bump together with version.json after every change
+const OVERLAY_V = "2026-12-01.1";   // bump together with version.json after every change
 
 /* =========================== EDIT YOUR CONTENT HERE ===========================
    Left column: filled automatically from badgedatabase.com (every badge set added in the
@@ -401,7 +403,8 @@ function groupBadges(rows){
     return { set, name: p[0], img: p[1], added: p[2] || '', free: rs.some(x => x[3] === 1), users: Math.max(...rs.map(x => x[4] || 0)), imgs: rs.map(x => x[1]) }; });
 }
 function evByImg(){ const map = {}; (site.events || []).forEach(ev => (ev.badges || []).forEach(b => { if(b.img) map[b.img] = { ev, b }; })); return map; }
-const ARCHIVE_ONLY = ['runescape-sant-hat'];   // badges that only belong in the archive, never counted as an event (same list as the site)
+const REMOVED = {'runescape-sant-hat': '2026-11-23'};   // badges Twitch removed again: greyed out with REMOVED, never counted (same list as the site)
+const ARCHIVE_ONLY = Object.keys(REMOVED);
 function siteCounts(now){                     // same rules as the site: badge counts, TBA older than 21 days = ended
   const evs = site.events; if(!evs) return null;
   const STALE = 21 * 864e5, badges = site.badges || [], byImg = evByImg();
@@ -423,7 +426,7 @@ function siteItems(now){                      // every badge set added in the la
   return list.map(b => { const e = b.imgs.map(i => byImg[i]).find(Boolean);
     const cost = e && e.b.cost && e.b.cost !== 'na' ? e.b.cost : b.free ? 'free' : '';
     const d = new Date(b.added + 'T00:00:00Z'), users = sdb[b.set] || pop[b.set] || b.users || 0;   // admin button counts, else PotatBotat; 0 = N/A
-    return { slot: 'auto-' + b.set, state: state(e && e.ev), day: b.added, added: `${M[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`, users: users ? users.toLocaleString('en-US') : 'N/A', cost, title: b.name, sub: 'Global Badge', img: b.img }; });
+    return { slot: 'auto-' + b.set, removed: !!REMOVED[b.set], state: REMOVED[b.set] ? '' : state(e && e.ev), day: b.added, added: `${M[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`, users: users ? users.toLocaleString('en-US') : 'N/A', cost, title: b.name, sub: 'Global Badge', img: b.img }; });
 }
 
 /* ---------- current stream category: DecAPI (about a minute fresh), else the site bot's live.json (15 min) ---------- */
@@ -637,9 +640,10 @@ function titleNew(title, isNew){
 }
 function itemCard(it, now){
   const isNew = Date.parse(it.day || it.added) >= now - NEW_DAYS * 864e5;   // NEW tag only for the last 7 days
-  const cost = it.cost ? `<span class="pill" style="color:${it.cost === 'free' ? '#4ade80' : '#c4a1ff'};background:${it.cost === 'free' ? '#123920' : '#2d1a4d'}">${esc(it.cost.toUpperCase())}</span>` : '';
-  return `<div class="item"><div class="bar"><span class="added bsc">ADDED: ${esc(it.added)}</span><span class="right">${cost}<span class="users bsc">USERS: ${esc(it.users)}</span></span></div>
-    <div class="main"><span class="pic">${img(it.img)}${it.state ? `<i class="dot ${it.state}"></i>` : ''}</span><div style="line-height:1.1;min-width:0"><div class="title b">${titleNew(it.title, isNew)}</div>
+  const cost = it.removed ? '<span class="pill" style="color:#fca5a5;background:#3b1418">Removed</span>'
+    : it.cost ? `<span class="pill" style="color:${it.cost === 'free' ? '#4ade80' : '#c4a1ff'};background:${it.cost === 'free' ? '#123920' : '#2d1a4d'}">${esc(it.cost.toUpperCase())}</span>` : '';
+  return `<div class="item${it.removed ? ' removed' : ''}"><div class="bar"><span class="added bsc">ADDED: ${esc(it.added)}</span><span class="right">${cost}<span class="users bsc">USERS: ${esc(it.users)}</span></span></div>
+    <div class="main"><span class="pic">${img(it.img)}${it.state ? `<i class="dot ${it.state}"></i>` : ''}</span><div style="line-height:1.1;min-width:0"><div class="title b">${titleNew(it.title, isNew && !it.removed)}</div>
       <div class="sub bc">${esc(it.sub)}</div></div></div></div>`;
 }
 
