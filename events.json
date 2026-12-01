@@ -1,55 +1,57 @@
 [
  {
-  "id": "santa-clix",
-  "name": "Santa Clix",
-  "category": "Unknown",
-  "start": "",
-  "end": "",
-  "badges": [
-   {
-    "name": "Santa Clix",
-    "img": "094fe97c-a0ae-4028-b172-4a843c02794b",
-    "how": "Subscribe (Tier 1) or gift a Tier 1 sub.",
-    "cost": "paid",
-    "desc": "This badge was earned by gifting 3 subs in Clix's channel during Clixmas."
-   }
-  ]
- },
- {
   "id": "clixmas",
   "name": "Clixmas",
-  "category": "Unknown",
+  "category": "Any",
   "start": "",
   "end": "",
   "badges": [
    {
     "name": "Clixmas",
     "img": "0ae5be58-e857-48be-bcba-79237374eee1",
-    "how": "Watch a stream.",
+    "how": "Watch Clix's channel during Clixmas.",
     "cost": "free",
-    "desc": "This badge was earned by watching Clix during Clixmas!"
+    "desc": "This badge was earned by watching Clix during Clixmas!",
+    "how_src": "manual"
+   },
+   {
+    "name": "Santa Clix",
+    "img": "094fe97c-a0ae-4028-b172-4a843c02794b",
+    "how": "Gift 3 Tier 1 subs in Clix's channel during Clixmas.",
+    "cost": "paid",
+    "desc": "This badge was earned by gifting 3 subs in Clix's channel during Clixmas.",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "name_src": "manual",
+  "channels": [
+   "Clix"
+  ],
+  "note": "Dates not announced yet. Only on the Clix channel."
  },
  {
   "id": "eft",
-  "name": "EFT",
-  "category": "EFT",
+  "name": "Escape from Tarkov: Hold the Point",
+  "category": "Escape from Tarkov",
   "start": "",
   "end": "",
   "badges": [
    {
     "name": "Extraction_in",
     "img": "bb2454a9-57b8-42e5-8fa1-d5f34d13438b",
-    "how": "Watch 15 minutes in the category.",
+    "how": "Watch 15 minutes in the Escape from Tarkov category.",
     "cost": "free",
-    "desc": "Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \"Extraction_in\" chat badge!"
+    "desc": "Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \"Extraction_in\" chat badge!",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates not announced yet."
  },
  {
   "id": "sea-of-thieves",
-  "name": "Sea of Thieves",
+  "name": "Sea of Thieves Festival of Giving",
   "category": "Sea of Thieves",
   "start": "",
   "end": "",
@@ -57,18 +59,23 @@
    {
     "name": "Festive Gift",
     "img": "5b63e522-4e0b-4051-bf00-fdeaa7681d0c",
-    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "how": "Subscribe or gift 2 Tier 1 subs in the Sea of Thieves category.",
     "cost": "paid",
-    "desc": "This badge was earned by subscribing or gifting two subs to a streamer in the Sea of Thieves category during Festival of Giving."
+    "desc": "This badge was earned by subscribing or gifting two subs to a streamer in the Sea of Thieves category during Festival of Giving.",
+    "how_src": "manual"
    },
    {
     "name": "Festive Skull",
     "img": "65dd8be5-ce43-4edb-b51e-6b2e4894746b",
-    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "how": "Subscribe or gift 3 Tier 1 subs in the Sea of Thieves category.",
     "cost": "paid",
-    "desc": "This badge was earned by subscribing or gifting three subs to a streamer in the Sea of Thieves category during Festival of Giving."
+    "desc": "This badge was earned by subscribing or gifting three subs to a streamer in the Sea of Thieves category during Festival of Giving.",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates not announced yet."
  },
  {
   "id": "rust",
@@ -203,11 +210,11 @@
   "id": "together-for-good-2026",
   "name": "Twitch Together for Good 2026",
   "category": "Charity streams",
-  "start": "",
-  "end": "",
+  "start": "2026-12-01T17:00:00Z",
+  "end": "2026-12-13T23:59:00Z",
   "dates_src": "manual",
   "name_src": "manual",
-  "note": "Dates not announced yet. The badges go to viewers who donate to an eligible charity during the event.",
+  "note": "The badges go to viewers who donate through the Twitch charity tool during the event.",
   "badges": [
    {
     "name": "Giving",
@@ -234,7 +241,8 @@
     "how_src": "manual"
    }
   ],
-  "channel": "any"
+  "channel": "any",
+  "end_tba": true
  },
  {
   "id": "osrs-hardcore-worlds",
@@ -288,11 +296,10 @@
   "id": "runescape-december",
   "name": "RuneScape",
   "category": "RuneScape",
-  "start": "",
-  "end": "",
+  "start": "2026-12-02T11:00:00Z",
+  "end": "2026-12-17T23:59:00Z",
   "dates_src": "manual",
   "name_src": "manual",
-  "note": "Dates not announced yet.",
   "badges": [
    {
     "name": "RuneScape Quest Icon",
@@ -302,8 +309,7 @@
     "desc": "This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.",
     "how_src": "manual"
    }
-  ],
-  "tba_until": "2026-12-31T23:59:00Z"
+  ]
  },
  {
   "id": "minecraft-golden-frog",

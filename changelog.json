@@ -1,6 +1,17 @@
 [
  {
   "date": "2026-12-01",
+  "title": "Sea of Thieves, Escape from Tarkov and Clixmas badges",
+  "items": [
+   {"type": "improved", "text": "Together for Good 2026 has dates: December 1 17:00 UTC to December 13. Giving ($5), Giving-er ($50) and Giving-est ($100) for donating through the Twitch charity tool."},
+   {"type": "improved", "text": "RuneScape Quest Icon has dates: December 2 11:00 UTC to December 17 23:59 UTC, for watching 1 hour in the RuneScape category."},
+   {"type": "new", "text": "Sea of Thieves Festival of Giving: Festive Gift for 2 Tier 1 subs or gift subs, Festive Skull for 3. Dates are not announced yet."},
+   {"type": "new", "text": "Escape from Tarkov: Extraction_in for watching 15 minutes in the Escape from Tarkov category. Dates are not announced yet."},
+   {"type": "new", "text": "Clixmas: Clixmas for watching Clix, Santa Clix for gifting 3 Tier 1 subs in his channel. Dates are not announced yet."}
+  ]
+ },
+ {
+  "date": "2026-12-01",
   "title": "Rustmas 2026 badge",
   "items": [
    {"type": "new", "text": "New: Rustmas 2026, for a Tier 1 sub or gift sub in the Rust category during Rustmas 2026. Dates are not announced yet."}
