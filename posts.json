@@ -1531,5 +1531,19 @@
   "set": "two-point-pet-rock",
   "posted": "2026-12-01T10:20:33+00:00",
   "replied": true
+ },
+ "witcher-holidays-ciri": {
+  "tweet": "2127722031495930118",
+  "title": "Witcher Holidays Ciri",
+  "set": "witcher-holidays-ciri",
+  "posted": "2026-12-01T11:10:38+00:00",
+  "replied": false
+ },
+ "witcher-holidays-geralt": {
+  "tweet": "2127722038638829610",
+  "title": "Witcher Holidays Geralt",
+  "set": "witcher-holidays-geralt",
+  "posted": "2026-12-01T11:10:40+00:00",
+  "replied": false
  }
 }
