@@ -55,6 +55,28 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 .right .k{font-weight:700;font-size:15px;letter-spacing:2.5px;color:#7d7d86}
 .right .v{font-weight:800;font-size:26px;letter-spacing:.5px;color:#efeff1;margin-top:5px;line-height:1.05}
 .right .v i{font-style:normal;color:#A78BFA}
+.right[hidden],.avail[hidden]{display:none}
+/* "Available here": the badges of badge_db's current category, same as the main overlay */
+.avail{justify-self:end;display:flex;align-items:center;justify-content:flex-end;gap:18px;min-width:0;max-width:820px}
+.avail .head{text-align:right;line-height:1;flex:none;max-width:300px}
+.avail .k{font-weight:700;font-size:15px;letter-spacing:2.5px;color:#7d7d86}
+.avail .t{font-weight:800;font-size:24px;letter-spacing:.5px;color:#efeff1;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.avail .sep{width:1px;height:46px;background:#26262b;flex:none}
+.avail .list{display:flex;align-items:center;gap:10px;min-width:0;overflow:hidden}
+.chip{display:flex;align-items:center;gap:11px;padding:7px 14px 7px 7px;background:#121214;border:1px solid #232328;border-radius:12px;flex:none}
+.avail .list.rot .chip{display:none}
+.avail .list.rot{justify-content:flex-end}
+.avail .list.rot .chip.on{display:flex;animation:chipIn .45s ease-out}
+@keyframes chipIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.chip .imgs{display:flex;align-items:center;gap:4px}
+.chip .imgs img{width:44px;height:44px;border-radius:9px}
+.chip.panel{gap:0;padding:9px 4px}
+.chip.panel .seg{display:flex;flex-direction:column;align-items:center;padding:0 14px}
+.chip.panel .imgs img{width:36px;height:36px;border-radius:8px}
+.chip.panel .a{margin-top:7px;font-size:12.5px}
+.chip.panel .dv{width:1px;align-self:stretch;margin:2px 0;background:#2a2a31}
+.chip .l{font-family:'Barlow',sans-serif;font-weight:700;font-size:17px;color:#efeff1;white-space:nowrap;text-transform:none;letter-spacing:0}
+.chip .a{font-weight:700;font-size:13px;letter-spacing:1.2px;white-space:nowrap;margin-top:5px;font-variant-numeric:tabular-nums}
 
 /* the game picture sits here (OBS source under this page) */
 .frame{position:absolute;left:24px;top:96px;width:1560px;height:878px;border-radius:14px;box-shadow:0 0 0 2px rgba(139,92,246,.55),0 0 0 9999px rgba(9,9,11,.0)}
@@ -114,7 +136,8 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 <div class="top">
   <div class="clock bc"><div class="d" id="date">–</div><div class="t" id="time">--:--:--<small>UTC</small></div></div>
   <div class="brand"><span class="lw"><img class="logo" src="../../logo-320.png" alt=""></span><div class="wm"><span>Badge</span><span>Database</span></div></div>
-  <div class="right bc"><div class="k">Twitch global badges</div><div class="v">Type <i>!badges</i> · <i>!soon</i></div></div>
+  <div class="avail bc" id="avail" hidden><div class="head"><div class="k" id="availHead">Available Here</div><div class="t" id="availTitle"></div></div><span class="sep"></span><div class="list" id="available"></div></div>
+  <div class="right bc" id="cmds"><div class="k">Twitch global badges</div><div class="v">Type <i>!badges</i> · <i>!soon</i></div></div>
 </div>
 
 <div class="frame"></div>
@@ -209,6 +232,199 @@ function ticker(){
   document.getElementById('tick').innerHTML = parts.join('<span class="sep"></span>');
 }
 
+/* ---------- "Available here": badge_db's current category and the badges you can earn in it (same rules as the main overlay) ---------- */
+const HIDE_AVAILABLE_IN = ['Always On'];
+const ANY_CATEGORY_BADGES_IN = ['Just Chatting'];
+const CHANNEL = 'badge_db';
+const EVENT_TITLES = {
+  'twitchcon-sd': 'TwitchCon 2026 San Diego', 'elden-q2': 'Elden Ring · Path of the Cardinal Sin', 'ffxiv': 'FFXIV Fan Festival 2026 JP', 'ffxiv-quest-complete-chat': 'FFXIV Fan Festival 2026 JP · Quest Complete Chat',
+  'dragon-s-dogma-ii': "Dragon's Dogma 2", 'gastly': 'Pokémon Night Out 2026', 'vaultbreakers': 'Vaultbreakers', 'dayz': 'DayZ · Badlands',
+  'call-of-duty-modern-warfare-4': 'Call of Duty: Modern Warfare 4', 'witchspire': 'Witchspire · Haunted Magick', 'pokemon-evo': 'Pokémon Evolution Badges',
+  'ultramarine': 'Warhammer 40,000: Space Marine II', 'rematch-blue-lock': 'Rematch', 'dnd-dungeon-masters': 'Dungeons & Dragons: Dungeon Masters',
+  'witcher-3': 'The Witcher 3: Wild Hunt', 'ace-combat-8-nugget': 'ACE COMBAT 8: WINGS OF THEVE', 'alien-isolation': 'Alien: Isolation',
+};
+const site = { get events(){ return events.length ? events : null; } };
+async function getJson(file){
+  for(const base of SOURCES){
+    try{ const r = await fetch(base + file + '?t=' + Date.now(), {cache: 'no-store'}); if(r.ok) return await r.json(); }catch(e){}
+  }
+  return null;
+}
+/* ---------- current stream category: DecAPI (about a minute fresh), else the site bot's live.json (15 min) ---------- */
+let streamCat = null, live = null;            // streamCat null = unknown: only the EXTRA_AVAILABLE chips show
+/* 1) Twitch itself (the category set in the stream manager, the moment it changes, with its id),
+   2) DecAPI, 3) the bot's live.json (every 5 minutes) */
+let gqlFails = 0, streamCatId = null;
+async function gqlCategory(){
+  if(gqlFails >= 3) return null;                     // not reachable from here: stop asking
+  try{
+    const r = await fetch('https://gql.twitch.tv/gql', { method: 'POST', cache: 'no-store',
+      headers: { 'Client-Id': 'kimne78kx3ncx6brgo4mv6wki5h1ko', 'Content-Type': 'text/plain;charset=UTF-8' },
+      body: JSON.stringify({ query: `query { user(login: "${CHANNEL}") { broadcastSettings { game { id name displayName } } } }` }) });
+    if(!r.ok) throw new Error(r.status);
+    const g = (((await r.json()).data || {}).user || {}).broadcastSettings;
+    gqlFails = 0;
+    return g && g.game ? { id: String(g.game.id), name: g.game.name || g.game.displayName } : { id: null, name: '' };
+  }catch(e){ gqlFails++; return null; }
+}
+async function loadCategory(){
+  const [gq, dec, j] = await Promise.all([
+    gqlCategory(),
+    fetch('https://decapi.me/twitch/game/' + CHANNEL + '?t=' + Date.now(), {cache: 'no-store'}).then(r => r.ok ? r.text() : '').catch(() => ''),
+    getJson('live.json')]);
+  if(j && typeof j === 'object') live = j;
+  const t = String(dec || '').trim();
+  if(gq && gq.name){ streamCat = gq.name; streamCatId = gq.id; }
+  else if(t && t.length < 80 && !/not found|error|invalid|rate limit|<html/i.test(t)){ streamCat = t; streamCatId = null; }
+  else if(live && live.our_live && live.our_game){ streamCat = live.our_game; streamCatId = live.our_game_id || null; }
+  renderAvail();
+}
+
+/* badges of the current category: matched by Twitch category id (the bot writes the ids and Twitch's own names into
+   live.json), else by the exact category name */
+const GENERIC_CAT = ['any', 'various', 'multiple', 'eligible', 'categories', 'unknown', 'twitchcon'];
+const normCat = t => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+function inStreamCategory(ev){
+  const cat = String(ev.category || '');
+  if(!streamCat || !cat || GENERIC_CAT.some(w => cat.toLowerCase().includes(w))) return false;   // a list like "A, B" never equals one category
+  const chans = (ev.channels || []).map(c => String(c).trim().toLowerCase()).filter(Boolean);
+  if(chans.length && !chans.includes(CHANNEL)) return false;              // only on certain channels, not ours
+  const gid = live && ((live.events && live.events[ev.id] && live.events[ev.id].game_id) || (live.upcoming && live.upcoming[ev.id]));
+  if(gid){
+    if(streamCatId) return gid === streamCatId;                          // Twitch's own category id: exact
+    const name = live.game_names && live.game_names[gid];
+    if(name) return normCat(name) === normCat(streamCat);
+    if(live.our_game_id && normCat(live.our_game) === normCat(streamCat)) return gid === live.our_game_id;
+  }
+  return normCat(cat) === normCat(streamCat);
+}
+const OTHER_CHANNEL = /twitch\.tv\/|(^|\s)\/[a-z0-9_]{3,}/i, OUR_CHANNEL_RE = new RegExp('(twitch\\.tv)?/' + CHANNEL + '\\b', 'i');
+function badgeAction(b){
+  const how = String(b.how || '');
+  const daily = how.match(/watch[^0-9]*(\d+)\s*(?:minutes?|mins?)\s*a day for (\d+) days/i);
+  if(daily) return { text: `Watch ${daily[1]} min × ${daily[2]} days`, color: '#4ade80' };
+  if(OTHER_CHANNEL.test(how) && !OUR_CHANNEL_RE.test(how)) return null;      // must be earned on another channel
+  if(/\b(eligible|participating) [^.]*channels?\b/i.test(how)) return null;   // only on a list of channels (badge_db is not one)
+  if(b.cost === 'paid') return /ticket/i.test(how) ? null : { text: 'Sub or Gift', color: '#c4a1ff' };
+  const m = how.match(/watch[^0-9]*(\d+)\s*(minutes?|mins?|hours?|h)\b/i);
+  if(m){ const n = +m[1], hrs = /^h/i.test(m[2]) ? n : n >= 60 && n % 60 === 0 ? n / 60 : 0;    // 240 minutes reads "Watch 4 hours"
+    return { text: hrs ? `Watch ${hrs} ${hrs === 1 ? 'hour' : 'hours'}` : `Watch ${n} min`, color: '#4ade80' }; }
+  if(b.cost === 'free' || /watch/i.test(how)) return { text: 'Watch', color: '#4ade80' };
+  return { text: 'Objective TBA', color: '#9a9aa3' };
+}
+// badges of any category: category "Any" (not "Any · channel: …") and no channel list without badge_db
+function anyCategory(ev){
+  const cat = String(ev.category || '').trim(), chans = (ev.channels || []).map(c => String(c).trim().toLowerCase()).filter(Boolean);
+  return /^any\b/i.test(cat) && !/channel/i.test(cat) && !(chans.length && !chans.includes(CHANNEL));
+}
+// events that list their eligible categories (e.g. Pokémon Night Out: Just Chatting, Art, Pokémon GO, ...)
+const inCategoryList = ev => Array.isArray(ev.categories) && !!streamCat && ev.categories.some(c => normCat(c) === normCat(streamCat))
+  && !((ev.channels || []).length && !(ev.channels || []).map(c => String(c).trim().toLowerCase()).includes(CHANNEL));
+const SOON_MS = 24 * 3600e3;                 // upcoming badges get a "STARTS IN" chip from this long before their start
+/* hand-made header chips for a big event in its own category (by event id), instead of the automatic grouping:
+   each chip lists its badges by name, with its own label and action line */
+/* these events: their chips grouped into panels by label, short captions; the panels take turns in the header
+   (watch badges, then sub badges, ...) */
+const CHIP_PANEL = { 'gta-6': [['Bling Badges'], ['Heist Collection', 'Golden Iguana']] };
+const CHIP_GROUPS = {
+  'gta-6': [
+    { names: ['Purple Chain', 'Bronze Chain', 'Silver Chain', 'Gold Chain', 'Diamond Chain', 'Miami Chain'], label: 'Bling Badges', action: 'Watch 1 hour a day · 1 badge per day', short: 'Watch 1h a day', color: '#4ade80' },
+    { names: ['Welcome 2 Miami', 'Scored Big', 'Bleed Miami'], label: 'Heist Collection', action: '1 sub = 1 random · 3 subs = all', short: '1 sub = 1 random', color: '#c4a1ff' },
+    { names: ['Golden Iguana'], label: 'Golden Iguana', action: 'Collect every badge & emote', short: 'Collect all', color: '#f5b83d' },
+  ],
+};
+function autoAvailable(now){
+  if(!streamCat || !site.events) return [];
+  const chips = [], withAny = ANY_CATEGORY_BADGES_IN.some(c => normCat(c) === normCat(streamCat));
+  site.events.forEach(ev => {
+    if(!ev.start || !ev.end) return;
+    const start = Date.parse(ev.start), end = Date.parse(ev.end), any = (withAny && anyCategory(ev)) || inCategoryList(ev);
+    if(!(now < end) || !(any || inStreamCategory(ev))) return;
+    if(any && now < start) return;                     // any-category badges: only once they can be earned
+    if(now < start && (ev.time_tba || start - now > SOON_MS)) return;   // later ones (e.g. LoL fan badges days away) stay out of the header
+    if(ev.time_tba && (ev.badges || []).every(b => !b.img)) return;     // the badge isn't out yet
+    if(CHIP_GROUPS[ev.id] && !any && CHIP_PANEL[ev.id] && now >= start){
+      const seg = g => ({ imgs: g.names.map(n => ((ev.badges || []).find(b => b.name === n) || {}).img).filter(Boolean),
+                          label: g.label, action: g.short || g.action, actionColor: g.color });
+      const turns = Array.isArray(CHIP_PANEL[ev.id]) ? CHIP_PANEL[ev.id] : [CHIP_GROUPS[ev.id].map(g => g.label)];
+      turns.forEach(labels => {
+        const segs = CHIP_GROUPS[ev.id].filter(g => labels.includes(g.label)).map(seg).filter(x => x.imgs.length);
+        if(segs.length) chips.push({ panel: segs, label: EVENT_TITLES[ev.id] || ev.name });
+      });
+      return;
+    }
+    if(CHIP_GROUPS[ev.id] && !any){
+      CHIP_GROUPS[ev.id].forEach(g => {
+        const imgs = g.names.map(n => ((ev.badges || []).find(b => b.name === n) || {}).img).filter(Boolean);
+        if(!imgs.length) return;
+        chips.push(now < start ? { imgs, label: g.label, cdTo: start, soon: true } : { imgs, label: g.label, action: g.action, actionColor: g.color });
+      });
+      return;
+    }
+    const groups = new Map();                  // badges of one event with the same objective share a chip (e.g. 5 LoL badges)
+    (ev.badges || []).forEach(b => {
+      const act = badgeAction(b); if(!act) return;
+      if(any && act.text === 'Objective TBA') return;          // not earnable yet
+      // any-category events (Pokémon Night Out): one chip for the event; otherwise the free (watch) badges of an event
+      // share one chip and the sub badges another (e.g. PAYDAY 3: Joy, Clover and Pearl together, KawaiiDozer on its own)
+      const key = now < start ? 'soon' : any ? 'all' : /^watch/i.test(act.text) ? 'watch' : act.text;
+      if(!groups.has(key)) groups.set(key, { act, badges: [] });
+      groups.get(key).badges.push(b);
+    });
+    if(groups.has('all')){                     // one action line for the whole event, even if the badges' objectives differ a bit
+      const g = groups.get('all'), acts = [...new Set(g.badges.map(b => badgeAction(b).text))];
+      if(acts.length > 1){
+        const mins = [...new Set(g.badges.map(b => ((String(b.how).match(/watch[^0-9]*(\d+)\s*min/i) || [])[1])).filter(Boolean))];
+        const daily = g.badges.some(b => /a day for \d+ days/i.test(b.how || ''));
+        g.act = acts.every(t => /^watch/i.test(t)) && mins.length === 1 ? { text: `Watch ${mins[0]} min${daily ? ' a day' : ''}`, color: '#4ade80' }
+              : acts.every(t => /^watch/i.test(t)) ? { text: 'Watch', color: '#4ade80' } : { text: 'Sub, gift or watch', color: '#4ade80' };
+      }
+    }
+    if(groups.has('watch')){                   // different watch times in one chip: "Watch 30 to 90 min"
+      const g = groups.get('watch'), acts = [...new Set(g.badges.map(b => badgeAction(b).text))];
+      if(acts.length > 1){
+        const mins = g.badges.map(b => +((String(b.how).match(/watch[^0-9]*(\d+)\s*min/i) || [])[1] || 0)).filter(Boolean).sort((a, b) => a - b);
+        g.act = { ...g.act, text: mins.length === g.badges.length ? `Watch ${mins[0]} to ${mins[mins.length - 1]} min` : 'Watch' };
+      }
+    }
+    groups.forEach(({act, badges}) => {
+      const label = badges.length === 1 ? badges[0].name : (EVENT_TITLES[ev.id] || ev.name), imgs = badges.slice(0, any ? 3 : 5).map(b => b.img);
+      chips.push(now < start ? { imgs, label, cdTo: start, soon: true } : { imgs, label, action: act.text, actionColor: act.color });
+    });
+  });
+  return chips;
+}
+function countdown(ms, prefix){
+  if(ms <= 0) return 'JUST NOW';
+  const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4), s = Math.floor(ms % 6e4 / 1e3), p = n => String(n).padStart(2, '0');
+  return d ? `${prefix} ${d}D ${p(h)}H ${p(m)}M` : h ? `${prefix} ${h}H ${p(m)}M ${p(s)}S` : `${prefix} ${m}M ${p(s)}S`;
+}
+const chipImg = u => u ? `<img src="${esc(CDN(u))}" alt="">` : '';
+let availSig = '', chipIdx = 0;
+function renderAvail(){
+  const now = Date.now(), hideAll = streamCat && HIDE_AVAILABLE_IN.some(c => c.toLowerCase() === streamCat.toLowerCase());
+  const avail = hideAll ? [] : autoAvailable(now);
+  document.getElementById('avail').hidden = !avail.length;
+  document.getElementById('cmds').hidden = !!avail.length;       // nothing to earn here: the chat commands instead
+  const html = avail.map(a => {
+    if(a.panel) return `<div class="chip panel">${a.panel.map(g => `<div class="seg"><div class="imgs">${g.imgs.map(chipImg).join('')}</div><div class="a bc" style="color:${g.actionColor}">${esc(g.action)}</div></div>`).join('<i class="dv"></i>')}</div>`;
+    const action = a.soon ? `<div class="a bc" style="color:#f5b83d" data-to="${a.cdTo}" data-prefix="STARTS IN"></div>` : `<div class="a bc" style="color:${a.actionColor}">${esc(a.action)}</div>`;
+    return `<div class="chip"><div class="imgs">${a.imgs.map(chipImg).join('')}</div><div style="line-height:1;min-width:0"><div class="l">${esc(a.label)}</div>${action}</div></div>`; }).join('');
+  document.getElementById('availHead').textContent = avail.length && avail.every(a => a.soon) ? 'Coming Here' : 'Available Here';
+  document.getElementById('availTitle').textContent = streamCat || '';
+  if(html !== availSig){
+    availSig = html; const list = document.getElementById('available'); list.innerHTML = html;
+    list.classList.remove('rot'); list.style.width = ''; chipIdx = 0;
+    if(list.children.length > 1){ const w = Math.max(...[...list.children].map(c => c.offsetWidth)); list.classList.add('rot'); list.children[0].classList.add('on'); list.style.width = w + 'px'; }
+  }
+  document.querySelectorAll('#available [data-to]').forEach(el => { el.textContent = countdown(+el.dataset.to - now, el.dataset.prefix); });
+}
+setInterval(() => {                                   // more than one chip: they take turns every 6 seconds
+  const list = document.getElementById('available'); if(!list.classList.contains('rot') || !list.children.length) return;
+  list.children[chipIdx % list.children.length].classList.remove('on');
+  chipIdx = (chipIdx + 1) % list.children.length; list.children[chipIdx].classList.add('on');
+}, 6000);
+
 /* ---------- reload when a new version of this page is published ---------- */
 let version = null;
 async function checkVersion(){
@@ -218,7 +434,7 @@ async function checkVersion(){
 
 clock(); setInterval(clock, 1000);
 ticker();
-load().then(render); setInterval(() => load(), DATA_MS);
+load().then(() => { render(); loadCategory(); }); setInterval(loadCategory, 30000); setInterval(renderAvail, 1000); setInterval(() => load(), DATA_MS);
 setInterval(render, PAGE_MS); setInterval(tickCountdowns, 1000);
 checkVersion(); setInterval(checkVersion, 120e3);
 </script>
