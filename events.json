@@ -2340,9 +2340,10 @@
   "badges": [
    {
     "name": "St. Trina",
-    "img": "",
+    "img": "b7fd4adc-12f3-4813-b65d-fb5c22f820a9",
     "how": "The St. Trina badge will be available in the ELDEN RING category.",
-    "cost": "na"
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category."
    }
   ],
   "time_tba": true,

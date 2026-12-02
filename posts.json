@@ -1734,13 +1734,20 @@
   "title": "Piplup",
   "set": "piplup",
   "posted": "2026-12-02T00:20:49+00:00",
-  "replied": false
+  "replied": true
  },
  "prinplup": {
   "tweet": "2127920893624238237",
   "title": "Prinplup",
   "set": "prinplup",
   "posted": "2026-12-02T00:20:50+00:00",
+  "replied": true
+ },
+ "st-trina": {
+  "tweet": "2127923386320052568",
+  "title": "St Trina",
+  "set": "st-trina",
+  "posted": "2026-12-02T00:30:45+00:00",
   "replied": false
  }
 }
