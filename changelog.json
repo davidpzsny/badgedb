@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-02",
+  "title": "Discord is back",
+  "items": [
+   {"type": "new", "text": "The Discord server is back: join at discord.gg/badgedatabase. Every Discord link on the site points to the new invite."}
+  ]
+ },
+ {
+  "date": "2026-12-02",
   "title": "New link preview banner",
   "items": [
    {"type": "improved", "text": "New link preview image: when you share badgedatabase.com on Discord, X or anywhere else, it shows a cleaner banner with the logo, live countdowns, upcoming drops and the archive."}

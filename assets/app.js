@@ -105,7 +105,7 @@ const CONFIG = {
   socials: {
     twitch:  "https://twitch.tv/badge_db",
     x:       "https://x.com/BadgeDatabase",
-    discord: "https://discord.gg/QkuRDXcZH5",
+    discord: "https://discord.gg/badgedatabase",
     reddit:  "",
   },
   pushApi: "https://api.badgedatabase.com",

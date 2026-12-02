@@ -7,7 +7,7 @@ channel campaign badges, global emotes, badge popularity and statistics. New bad
 [X @BadgeDatabase](https://x.com/BadgeDatabase) the moment they appear.
 
 - 24/7 stream: [twitch.tv/badge_db](https://twitch.tv/badge_db)
-- Discord: [discord.gg/QkuRDXcZH5](https://discord.gg/QkuRDXcZH5)
+- Discord: [discord.gg/badgedatabase](https://discord.gg/badgedatabase)
 - Contact: support@badgedatabase.com
 
 ---
