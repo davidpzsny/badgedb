@@ -1786,5 +1786,12 @@
   "posted": "2026-12-02T11:01:04+00:00",
   "replied": true,
   "reply": "Objective, channels and exact dates: {url}"
+ },
+ "jeff-pool": {
+  "tweet": "2128094482826399954",
+  "title": "Jeff-Pool",
+  "set": "jeff-pool",
+  "posted": "2026-12-02T11:50:37+00:00",
+  "replied": false
  }
 }
