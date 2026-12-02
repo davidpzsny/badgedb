@@ -110,7 +110,7 @@ const CONFIG = {
   },
   pushApi: "https://api.badgedatabase.com",
   goatcounter: "badgedatabase",   // visitor statistics at https://badgedatabase.goatcounter.com (no cookies). "" = off.   // "Remind me" push server (push-server/ on the VM). "" = no Remind me buttons.
-  discordDown: true,     // true = notice "Discord is temporarily unavailable" + Discord links paused. Set to false when it works again.
+  discordDown: false,    // true = notice "Discord is temporarily unavailable" + Discord links paused. Set to false when it works again.
   clientId: "",
   repo: "davidpzsny/badgedb",        // used by the #admin page to save events.json
 };
