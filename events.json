@@ -1,5 +1,21 @@
 [
  {
+  "id": "ace-combat-8-tasha",
+  "name": "ACE COMBAT 8 Tasha",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "ACE COMBAT 8 Tasha",
+    "img": "8f276a6e-7c1a-4563-bab5-9adfdc70d13a",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer."
+   }
+  ]
+ },
+ {
   "id": "snorlax",
   "name": "Snorlax",
   "category": "Unknown",
