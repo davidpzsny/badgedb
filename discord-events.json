@@ -62,5 +62,13 @@
  "evo-squirtle": {
   "id": "1577566421725220965",
   "sig": "[{\"description\": \"\\u2022 Wartortle: Unlock Squirtle, then watch 20 minutes a day for 3 days.\\n\\u2022 Blastoise: Unlock Wartortle, then watch 20 minutes a day for 3 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/wartortle/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/wartortle/\"}, \"name\": \"Evolution for Squirtle\", \"scheduled_end_time\": \"2027-01-30T22:59:00Z\"}, \"2026-10-16T17:00:00Z\"]"
+ },
+ "ace-combat-8-tasha": {
+  "id": "1577615482557825065",
+  "sig": "[{\"description\": \"\\u2022 ACE COMBAT 8 Tasha: Subscribe or gift a Tier 1 sub in the ACE COMBAT 8: WINGS OF THEVE category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/ace-combat-8-tasha/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/ace-combat-8-tasha/\"}, \"name\": \"ACE COMBAT 8: WINGS OF THEVE\", \"scheduled_end_time\": \"2026-12-31T07:59:00Z\"}, \"2026-12-03T08:00:00Z\"]"
+ },
+ "clixmas": {
+  "id": "1577615487972409406",
+  "sig": "[{\"description\": \"\\u2022 Clixmas: Watch Clix's channel for 3 hours during Clixmas.\\n\\u2022 Santa Clix: Gift 3 Tier 1 subs in Clix's channel during Clixmas.\\n\\nDetails and all dates: https://badgedatabase.com/badges/clixmas/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/clixmas/\"}, \"name\": \"Clixmas\", \"scheduled_end_time\": \"2026-12-13T23:29:00Z\"}, \"2026-12-02T08:00:00Z\"]"
  }
 }

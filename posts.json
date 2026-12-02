@@ -1756,5 +1756,21 @@
   "set": "ace-combat-8-tasha",
   "posted": "2026-12-02T01:10:32+00:00",
   "replied": true
+ },
+ "live:clixmas": {
+  "tweet": "2128056743645290585",
+  "title": "Clixmas",
+  "set": "clixmas",
+  "sets": [
+   "clixmas",
+   "santa-clix"
+  ],
+  "titles": [
+   "Clixmas",
+   "Santa Clix"
+  ],
+  "posted": "2026-12-02T09:20:40+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
