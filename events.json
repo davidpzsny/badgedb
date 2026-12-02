@@ -1,7 +1,7 @@
 [
  {
   "id": "ace-combat-8-tasha",
-  "name": "ACE COMBAT 8: Wings of Theve",
+  "name": "ACE COMBAT 8: WINGS OF THEVE",
   "category": "ACE COMBAT 8: WINGS OF THEVE",
   "start": "",
   "end": "",
@@ -20,8 +20,8 @@
   "note": "Dates not announced yet."
  },
  {
-  "id": "pokemon-winter-drops-fest-2026",
-  "name": "Pokémon Winter Drops Fest 2026",
+  "id": "psyduck-golduck",
+  "name": "Psyduck & Golduck",
   "category": "Unknown",
   "start": "",
   "end": "",
@@ -41,39 +41,19 @@
     "cost": "free",
     "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
     "how_src": "manual"
-   },
-   {
-    "name": "Munchlax",
-    "img": "4163706b-00b8-44ac-8421-e398a5f66f2a",
-    "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Munchlax.",
-    "cost": "paid",
-    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-    "how_src": "manual"
-   },
-   {
-    "name": "Snorlax",
-    "img": "482e3561-7121-4392-be67-c49d496ae670",
-    "how": "Unlock Munchlax, then keep watching.",
-    "cost": "free",
-    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-    "how_src": "manual"
-   },
-   {
-    "name": "Slowpoke",
-    "img": "5290dd39-b20b-466f-8bbf-3c5bf5f9e362",
-    "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Slowpoke.",
-    "cost": "paid",
-    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-    "how_src": "manual"
-   },
-   {
-    "name": "Slowbro",
-    "img": "8fbead8b-3535-47b3-a938-8e49eb738a12",
-    "how": "Unlock Slowpoke, then keep watching.",
-    "cost": "free",
-    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-    "how_src": "manual"
-   },
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates and eligible categories are not announced yet."
+ },
+ {
+  "id": "piplup-evolutions",
+  "name": "Piplup & evolutions",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
    {
     "name": "Piplup",
     "img": "6e915083-f23b-4cd3-ab99-516e47b7229a",
@@ -94,6 +74,62 @@
     "name": "Empoleon",
     "img": "fd111d6c-715a-4b52-8d83-28a438a7d3d1",
     "how": "Unlock Prinplup, then keep watching.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates and eligible categories are not announced yet."
+ },
+ {
+  "id": "munchlax-snorlax",
+  "name": "Munchlax & Snorlax",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Munchlax",
+    "img": "4163706b-00b8-44ac-8421-e398a5f66f2a",
+    "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Munchlax.",
+    "cost": "paid",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Snorlax",
+    "img": "482e3561-7121-4392-be67-c49d496ae670",
+    "how": "Unlock Munchlax, then keep watching.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates and eligible categories are not announced yet."
+ },
+ {
+  "id": "slowpoke-slowbro",
+  "name": "Slowpoke & Slowbro",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Slowpoke",
+    "img": "5290dd39-b20b-466f-8bbf-3c5bf5f9e362",
+    "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Slowpoke.",
+    "cost": "paid",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Slowbro",
+    "img": "8fbead8b-3535-47b3-a938-8e49eb738a12",
+    "how": "Unlock Slowpoke, then keep watching.",
     "cost": "free",
     "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
     "how_src": "manual"
@@ -133,7 +169,7 @@
  },
  {
   "id": "twitch-recap-2026",
-  "name": "Twitch Recap 2026",
+  "name": "Twitch Recap",
   "category": "Any",
   "start": "",
   "end": "",
@@ -226,7 +262,7 @@
  },
  {
   "id": "eft",
-  "name": "Escape from Tarkov: Hold the Point",
+  "name": "Escape From Tarkov",
   "category": "Escape from Tarkov",
   "start": "",
   "end": "",
@@ -246,7 +282,7 @@
  },
  {
   "id": "sea-of-thieves",
-  "name": "Sea of Thieves Festival of Giving",
+  "name": "Sea of Thieves",
   "category": "Sea of Thieves",
   "start": "",
   "end": "",
@@ -274,7 +310,7 @@
  },
  {
   "id": "rust",
-  "name": "Rustmas 2026",
+  "name": "RUST",
   "category": "Rust",
   "start": "",
   "end": "",
@@ -293,7 +329,7 @@
  },
  {
   "id": "dragonwilds-prayer-icon",
-  "name": "RuneScape: Dragonwilds Luminance",
+  "name": "RuneScape: Dragonwilds",
   "category": "RuneScape: Dragonwilds",
   "start": "",
   "end": "",
@@ -308,11 +344,11 @@
    }
   ],
   "name_src": "manual",
-  "note": "Dates and the eligible channel are not announced yet."
+  "note": "Dates and channels are not announced yet."
  },
  {
   "id": "witcher-3-wild-hunt-remastered",
-  "name": "Witcher Holidays",
+  "name": "The Witcher 3: Wild Hunt – Remastered",
   "category": "The Witcher 3: Wild Hunt Remastered",
   "start": "2026-12-01T11:04:00Z",
   "end": "2026-12-14T10:59:00Z",
@@ -363,7 +399,7 @@
  },
  {
   "id": "world-of-tanks",
-  "name": "World of Tanks Holiday Ops 2027",
+  "name": "World of Tanks",
   "category": "World of Tanks",
   "start": "",
   "end": "",
@@ -383,7 +419,7 @@
  },
  {
   "id": "fallout-76-world-pets",
-  "name": "Fallout 76: World Pets",
+  "name": "Fallout 76",
   "category": "Fallout 76",
   "start": "2026-12-01T17:00:00Z",
   "end": "2026-12-28T16:59:00Z",
@@ -403,7 +439,7 @@
  },
  {
   "id": "together-for-good-2026",
-  "name": "Twitch Together for Good 2026",
+  "name": "Together For Good 2026",
   "category": "Charity streams",
   "start": "2026-12-01T17:00:00Z",
   "end": "2026-12-13T23:59:00Z",
@@ -469,7 +505,7 @@
  },
  {
   "id": "osrs-santa-hat",
-  "name": "Old School RuneScape Santa Hat",
+  "name": "Old School RuneScape",
   "category": "Old School RuneScape",
   "start": "2026-12-01T00:00:00Z",
   "end": "2026-12-27T23:59:00Z",
@@ -489,7 +525,7 @@
  },
  {
   "id": "runescape-december",
-  "name": "RuneScape",
+  "name": "Runescape",
   "category": "RuneScape",
   "start": "2026-12-02T11:00:00Z",
   "end": "2026-12-17T23:59:00Z",
@@ -1424,7 +1460,7 @@
  },
  {
   "id": "gastly",
-  "name": "Pokémon Night Out 2026",
+  "name": "Pokemon Night Out 2026",
   "category": "20 eligible categories",
   "start": "2026-10-16T17:00:00Z",
   "end": "2027-01-30T22:59:00Z",
@@ -2308,7 +2344,7 @@
  },
  {
   "id": "elden-ring-st-trina",
-  "name": "ELDEN RING",
+  "name": "Elden Ring",
   "category": "ELDEN RING",
   "channel": "any",
   "start": "2026-12-04T00:00:00Z",
@@ -2346,8 +2382,102 @@
   "dates_src": "manual"
  },
  {
-  "id": "pokemon-evo",
-  "name": "Pokémon First Partners evolutions",
+  "id": "evo-pichu",
+  "name": "Evolution for Pichu",
+  "category": "20 eligible categories",
+  "start": "2026-10-16T17:00:00Z",
+  "end": "2027-01-30T22:59:00Z",
+  "badges": [
+   {
+    "name": "Pikachu",
+    "img": "b9dd6905-474f-45d1-a4ff-8ba138208afc",
+    "how": "Unlock Pichu, then watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "about": "Evolutions of the Pokémon First Partners Collection badges, open since Oct 16. Pichu evolves if it was unlocked before October 1; Bulbasaur, Charmander and Squirtle if unlocked by November 1.",
+  "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The starter (Bulbasaur, Charmander, Squirtle) must be unlocked by Nov 1, Pichu had to be unlocked before Oct 1; Great Balls can no longer be bought but can still be unlocked until Nov 1.",
+  "dates_src": "manual",
+  "categories": [
+   "Just Chatting",
+   "DJs",
+   "Art",
+   "Special Events",
+   "Sports",
+   "Music",
+   "Talk Shows & Podcasts",
+   "Animals, Aquariums, and Zoos",
+   "Co-working & Studying",
+   "Makers & Crafting",
+   "Pokémon FireRed/LeafGreen",
+   "Pokémon Pokopia",
+   "Pokémon UNITE",
+   "Pokémon Champions",
+   "Pokémon GO",
+   "Pokémon Legends: Z-A",
+   "Pokémon Scarlet/Violet",
+   "Pokémon Trading Card Game",
+   "Pokémon Trading Card Game Pocket",
+   "Pokémon Trading Card Game Live"
+  ]
+ },
+ {
+  "id": "evo-charmander",
+  "name": "Evolution for Charmander",
+  "category": "20 eligible categories",
+  "start": "2026-10-16T17:00:00Z",
+  "end": "2027-01-30T22:59:00Z",
+  "badges": [
+   {
+    "name": "Charmeleon",
+    "img": "d9698627-aff7-434c-8002-1351b2c59984",
+    "how": "Unlock Charmander, then watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Charizard",
+    "img": "ac097350-add0-44c4-b405-e70aa746389b",
+    "how": "Unlock Charmeleon, then watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "about": "Evolutions of the Pokémon First Partners Collection badges, open since Oct 16. Pichu evolves if it was unlocked before October 1; Bulbasaur, Charmander and Squirtle if unlocked by November 1.",
+  "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The starter (Bulbasaur, Charmander, Squirtle) must be unlocked by Nov 1, Pichu had to be unlocked before Oct 1; Great Balls can no longer be bought but can still be unlocked until Nov 1.",
+  "dates_src": "manual",
+  "categories": [
+   "Just Chatting",
+   "DJs",
+   "Art",
+   "Special Events",
+   "Sports",
+   "Music",
+   "Talk Shows & Podcasts",
+   "Animals, Aquariums, and Zoos",
+   "Co-working & Studying",
+   "Makers & Crafting",
+   "Pokémon FireRed/LeafGreen",
+   "Pokémon Pokopia",
+   "Pokémon UNITE",
+   "Pokémon Champions",
+   "Pokémon GO",
+   "Pokémon Legends: Z-A",
+   "Pokémon Scarlet/Violet",
+   "Pokémon Trading Card Game",
+   "Pokémon Trading Card Game Pocket",
+   "Pokémon Trading Card Game Live"
+  ]
+ },
+ {
+  "id": "evo-bulbasaur",
+  "name": "Evolution for Bulbasaur",
   "category": "20 eligible categories",
   "start": "2026-10-16T17:00:00Z",
   "end": "2027-01-30T22:59:00Z",
@@ -2367,23 +2497,42 @@
     "cost": "free",
     "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
     "how_src": "manual"
-   },
-   {
-    "name": "Charmeleon",
-    "img": "d9698627-aff7-434c-8002-1351b2c59984",
-    "how": "Unlock Charmander, then watch 20 minutes a day for 3 days.",
-    "cost": "free",
-    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
-    "how_src": "manual"
-   },
-   {
-    "name": "Charizard",
-    "img": "ac097350-add0-44c4-b405-e70aa746389b",
-    "how": "Unlock Charmeleon, then watch 20 minutes a day for 3 days.",
-    "cost": "free",
-    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
-    "how_src": "manual"
-   },
+   }
+  ],
+  "name_src": "manual",
+  "about": "Evolutions of the Pokémon First Partners Collection badges, open since Oct 16. Pichu evolves if it was unlocked before October 1; Bulbasaur, Charmander and Squirtle if unlocked by November 1.",
+  "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The starter (Bulbasaur, Charmander, Squirtle) must be unlocked by Nov 1, Pichu had to be unlocked before Oct 1; Great Balls can no longer be bought but can still be unlocked until Nov 1.",
+  "dates_src": "manual",
+  "categories": [
+   "Just Chatting",
+   "DJs",
+   "Art",
+   "Special Events",
+   "Sports",
+   "Music",
+   "Talk Shows & Podcasts",
+   "Animals, Aquariums, and Zoos",
+   "Co-working & Studying",
+   "Makers & Crafting",
+   "Pokémon FireRed/LeafGreen",
+   "Pokémon Pokopia",
+   "Pokémon UNITE",
+   "Pokémon Champions",
+   "Pokémon GO",
+   "Pokémon Legends: Z-A",
+   "Pokémon Scarlet/Violet",
+   "Pokémon Trading Card Game",
+   "Pokémon Trading Card Game Pocket",
+   "Pokémon Trading Card Game Live"
+  ]
+ },
+ {
+  "id": "evo-squirtle",
+  "name": "Evolution for Squirtle",
+  "category": "20 eligible categories",
+  "start": "2026-10-16T17:00:00Z",
+  "end": "2027-01-30T22:59:00Z",
+  "badges": [
    {
     "name": "Wartortle",
     "img": "15a0db5d-bef1-49bb-8594-e3925e1ec248",
@@ -2396,14 +2545,6 @@
     "name": "Blastoise",
     "img": "2b975e12-fd49-4e54-85c4-6cc042453dbb",
     "how": "Unlock Wartortle, then watch 20 minutes a day for 3 days.",
-    "cost": "free",
-    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
-    "how_src": "manual"
-   },
-   {
-    "name": "Pikachu",
-    "img": "b9dd6905-474f-45d1-a4ff-8ba138208afc",
-    "how": "Unlock Pichu, then watch 20 minutes a day for 3 days.",
     "cost": "free",
     "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
     "how_src": "manual"

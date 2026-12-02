@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-02",
+  "title": "Events match the official campaigns",
+  "items": [
+   {"type": "improved", "text": "Event names now follow the official campaign names, for example Fallout 76, Old School RuneScape, The Witcher 3: Wild Hunt – Remastered, Together For Good 2026, RUST and Sea of Thieves."},
+   {"type": "improved", "text": "The Pokémon First Partners evolutions are split into Evolution for Pichu, Charmander, Bulbasaur and Squirtle."},
+   {"type": "improved", "text": "The Pokémon Winter Drops Fest badges are split into Psyduck & Golduck, Piplup & evolutions, Munchlax & Snorlax and Slowpoke & Slowbro."}
+  ]
+ },
+ {
+  "date": "2026-12-02",
   "title": "St. Trina moved to its own ELDEN RING event",
   "items": [
    {"type": "improved", "text": "St. Trina now has its own ELDEN RING event (Tier 1 sub or gift sub in the ELDEN RING category, December 4 to December 31). Questline 4: Path of Shadows points to it."}
