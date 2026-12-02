@@ -13,6 +13,15 @@
   <url><loc>https://badgedatabase.com/contact/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://badgedatabase.com/leaderboard/</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://badgedatabase.com/changelog/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://badgedatabase.com/badges/snorlax/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://badgedatabase.com/badges/slowpoke/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://badgedatabase.com/badges/slowbro/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://badgedatabase.com/badges/psyduck/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://badgedatabase.com/badges/prinplup/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://badgedatabase.com/badges/piplup/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://badgedatabase.com/badges/munchlax/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://badgedatabase.com/badges/golduck/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://badgedatabase.com/badges/empoleon/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://badgedatabase.com/badges/witcher-holidays-geralt/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://badgedatabase.com/badges/witcher-holidays-ciri/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://badgedatabase.com/badges/two-point-pet-rock/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>

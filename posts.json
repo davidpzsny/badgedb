@@ -1707,5 +1707,40 @@
   "set": "pinata-mvp",
   "posted": "2026-12-01T23:10:36+00:00",
   "replied": true
+ },
+ "empoleon": {
+  "tweet": "2127920868655579401",
+  "title": "Empoleon",
+  "set": "empoleon",
+  "posted": "2026-12-02T00:20:45+00:00",
+  "replied": false
+ },
+ "golduck": {
+  "tweet": "2127920878772203604",
+  "title": "Golduck",
+  "set": "golduck",
+  "posted": "2026-12-02T00:20:47+00:00",
+  "replied": false
+ },
+ "munchlax": {
+  "tweet": "2127920883641864416",
+  "title": "Munchlax",
+  "set": "munchlax",
+  "posted": "2026-12-02T00:20:48+00:00",
+  "replied": false
+ },
+ "piplup": {
+  "tweet": "2127920888528113842",
+  "title": "Piplup",
+  "set": "piplup",
+  "posted": "2026-12-02T00:20:49+00:00",
+  "replied": false
+ },
+ "prinplup": {
+  "tweet": "2127920893624238237",
+  "title": "Prinplup",
+  "set": "prinplup",
+  "posted": "2026-12-02T00:20:50+00:00",
+  "replied": false
  }
 }

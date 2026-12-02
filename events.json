@@ -1,5 +1,149 @@
 [
  {
+  "id": "snorlax",
+  "name": "Snorlax",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Snorlax",
+    "img": "482e3561-7121-4392-be67-c49d496ae670",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+   }
+  ]
+ },
+ {
+  "id": "slowpoke",
+  "name": "Slowpoke",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Slowpoke",
+    "img": "5290dd39-b20b-466f-8bbf-3c5bf5f9e362",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+   }
+  ]
+ },
+ {
+  "id": "slowbro",
+  "name": "Slowbro",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Slowbro",
+    "img": "8fbead8b-3535-47b3-a938-8e49eb738a12",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+   }
+  ]
+ },
+ {
+  "id": "psyduck",
+  "name": "Psyduck",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Psyduck",
+    "img": "062343f5-b042-4347-b4e0-c488050eeecd",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+   }
+  ]
+ },
+ {
+  "id": "prinplup",
+  "name": "Prinplup",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Prinplup",
+    "img": "0624b98c-a99c-41fa-8335-0d91e73ad104",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+   }
+  ]
+ },
+ {
+  "id": "piplup",
+  "name": "Piplup",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Piplup",
+    "img": "6e915083-f23b-4cd3-ab99-516e47b7229a",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+   }
+  ]
+ },
+ {
+  "id": "munchlax",
+  "name": "Munchlax",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Munchlax",
+    "img": "4163706b-00b8-44ac-8421-e398a5f66f2a",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+   }
+  ]
+ },
+ {
+  "id": "golduck",
+  "name": "Golduck",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Golduck",
+    "img": "31e58b42-5431-4244-bc64-a0b0669576d3",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+   }
+  ]
+ },
+ {
+  "id": "empoleon",
+  "name": "Empoleon",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Empoleon",
+    "img": "fd111d6c-715a-4b52-8d83-28a438a7d3d1",
+    "how": "Objective not announced yet.",
+    "cost": "na",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+   }
+  ]
+ },
+ {
   "id": "pinata-mvp",
   "name": "Piñata MVP 1",
   "category": "Unknown",
