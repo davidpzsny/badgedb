@@ -127,7 +127,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 
 /* ticker */
 .tick{position:absolute;left:0;right:0;bottom:0;height:92px;display:flex;align-items:center;justify-content:center;gap:0;background:linear-gradient(0deg,rgba(9,9,11,.94),rgba(9,9,11,.8))}
-.tick .it{display:inline-flex;align-items:center;gap:12px;padding:0 40px;font-size:30px;font-weight:800;color:#D4D4D8;white-space:nowrap}
+.tick .it{display:inline-flex;align-items:center;gap:12px;padding:0 30px;font-size:30px;font-weight:800;color:#D4D4D8;white-space:nowrap}
 .tick .it i{font-style:normal;color:#A78BFA}
 .tick .it em{font-style:normal;color:#6b6b73}
 .tick .it.live{color:#efeff1}
@@ -247,7 +247,7 @@ function tickCountdowns(){
 function ticker(){
   const parts = [`<span class="it live">This is live</span>`, `<span class="it vod">Not a VOD</span>`,
                  `<span class="it">Active badges <i>!badges</i></span>`, `<span class="it">Upcoming <i>!soon</i></span>`,
-                 `<span class="it"><i>badgedatabase.com</i></span>`];
+                 `<span class="it"><i>badgedatabase.com</i></span>`, `<span class="it dc"><svg viewBox="0 0 24 24" width="28" height="28" fill="#8b9cff" aria-label="Discord"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.3 18.3 0 0 0-5.5 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 0 13.6.3 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.8-13.7zM8.5 15.4c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg><i>discord.gg/badgedatabase</i></span>`];
   document.getElementById('tick').innerHTML = parts.join('<span class="sep"></span>');
 }
 

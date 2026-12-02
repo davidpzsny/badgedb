@@ -127,7 +127,10 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 
 /* footer */
 .foot{height:64px;flex:none;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 30px;border-top:2px solid #9146ff;background:#09090b}
-.foot .x{display:flex;align-items:center;gap:12px}
+.foot .soc{position:relative;height:40px}
+.foot .x{position:absolute;left:0;top:0;height:40px;display:flex;align-items:center;gap:12px;transition:opacity .6s ease,transform .6s ease}
+.foot .x.off{opacity:0;transform:translateY(8px)}
+.foot .xi.dc{background:#5865F2;border-color:#5865F2}
 .foot .xi{width:32px;height:32px;border-radius:7px;background:#000;border:1px solid #2a2a2e;display:flex;align-items:center;justify-content:center;flex:none}
 .foot .big{font-weight:700;font-size:26px;letter-spacing:1px;color:#efeff1}
 .foot .counts{display:flex;align-items:center;gap:48px}
@@ -181,10 +184,11 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 
   <!-- ================= FOOTER COUNTERS ================= -->
   <div class="foot">
-    <div class="x">
+    <div class="soc"><div class="x" id="socX">
       <span class="xi"><svg viewBox="0 0 24 24" width="17" height="17" fill="#fff" aria-label="X"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>
       <span class="big bc">@BadgeDatabase</span>
     </div>
+    <div class="x off" id="socDc"><span class="xi dc"><svg viewBox="0 0 24 24" width="19" height="19" fill="#fff" aria-label="Discord"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.3 18.3 0 0 0-5.5 0L8.6 3a19.7 19.7 0 0 0-4.9 1.4C.6 9 0 13.6.3 18.1a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a12.9 12.9 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.8-13.7zM8.5 15.4c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm7 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg></span><span class="big bc">discord.gg/badgedatabase</span></div></div>
     <div class="counts">
       <div class="c"><span class="dot" style="background:#3ba55d;box-shadow:0 0 10px rgba(59,165,93,.8)"></span><span class="ck bc">Active Now</span><span class="cv b" id="cActive"></span></div>
       <span class="vsep"></span>
@@ -202,7 +206,9 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 </div>
 
 <script>
-const OVERLAY_V = "2026-12-02.1";   // bump together with version.json after every change
+const OVERLAY_V = "2026-12-02.2";
+// footer: the X handle and the Discord invite take turns every 8 seconds
+setInterval(() => { document.getElementById('socX').classList.toggle('off'); document.getElementById('socDc').classList.toggle('off'); }, 8000);   // bump together with version.json after every change
 
 /* =========================== EDIT YOUR CONTENT HERE ===========================
    Left column: filled automatically from badgedatabase.com (every badge set added in the
