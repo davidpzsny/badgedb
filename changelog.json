@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-02",
+  "title": "New link preview banner",
+  "items": [
+   {"type": "improved", "text": "New link preview image: when you share badgedatabase.com on Discord, X or anywhere else, it shows a cleaner banner with the logo, live countdowns, upcoming drops and the archive."}
+  ]
+ },
+ {
+  "date": "2026-12-02",
   "title": "Marvel Rivals Jeff-Pool badge",
   "items": [
    {"type": "new", "text": "New: Marvel Rivals, Jeff-Pool for a Tier 1 sub or gift sub in the Marvel Rivals category. Dates are not announced yet."}
