@@ -3,8 +3,8 @@
   "id": "ace-combat-8-tasha",
   "name": "ACE COMBAT 8: WINGS OF THEVE",
   "category": "ACE COMBAT 8: WINGS OF THEVE",
-  "start": "",
-  "end": "",
+  "start": "2026-12-03T08:00:00Z",
+  "end": "2026-12-31T07:59:00Z",
   "badges": [
    {
     "name": "ACE COMBAT 8 Tasha",
@@ -17,7 +17,7 @@
   ],
   "name_src": "manual",
   "channel": "any",
-  "note": "Dates not announced yet."
+  "dates_src": "manual"
  },
  {
   "id": "psyduck-golduck",
@@ -233,14 +233,14 @@
  {
   "id": "clixmas",
   "name": "Clixmas",
-  "category": "Any",
-  "start": "",
-  "end": "",
+  "category": "Special Events",
+  "start": "2026-12-02T08:00:00Z",
+  "end": "2026-12-13T23:29:00Z",
   "badges": [
    {
     "name": "Clixmas",
     "img": "0ae5be58-e857-48be-bcba-79237374eee1",
-    "how": "Watch Clix's channel during Clixmas.",
+    "how": "Watch Clix's channel for 3 hours during Clixmas.",
     "cost": "free",
     "desc": "This badge was earned by watching Clix during Clixmas!",
     "how_src": "manual"
@@ -258,7 +258,8 @@
   "channels": [
    "Clix"
   ],
-  "note": "Dates not announced yet. Only on the Clix channel."
+  "note": "Only on the Clix channel.",
+  "dates_src": "manual"
  },
  {
   "id": "eft",
