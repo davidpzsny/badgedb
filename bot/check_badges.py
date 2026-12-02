@@ -730,6 +730,7 @@ def announce_live(events, live):
             resp = tweepy.Client(**kw).create_tweet(text=text, media_ids=media_ids)
             tweet_id = (resp.data or {}).get("id")
             print(f"now-available: posted for {ev['name']} -> {tweet_id}")
+            discord_x(tweet_id)
         except Exception as e:
             print(f"now-available: X post failed for {ev['name']} ->", e)
         try:
@@ -844,6 +845,36 @@ def update_live_channels(token, events, per_event=8):
     status("live_channels", f"{len(out)} running events, {n} live streams" + (f", {OUR_CHANNEL} live" if ours else ""))
     print(f"live channels: {len(out)} running events, {n} streams" + (f" (our channel live in {ours.get('game_name')})" if ours else ""))
 
+# ---------- #x-posts on Discord: every post our X account makes is shared there too ----------
+X_HANDLE = (os.environ.get("X_HANDLE") or "BadgeDatabase").strip().lstrip("@")
+X_POSTS_CHANNEL = re.sub(r"\D", "", os.environ.get("DISCORD_X_CHANNEL") or "1558852206206390344")
+_role_cache = {}
+def discord_role_by_name(name, hdr):
+    if name in _role_cache: return _role_cache[name]
+    rid = ""
+    try:
+        guild = re.sub(r"\D", "", os.environ.get("DISCORD_GUILD_ID") or "") or "1549031412638679083"
+        roles = requests.get(f"https://discord.com/api/v10/guilds/{guild}/roles", headers=hdr, timeout=30).json()
+        rid = next((r["id"] for r in roles if r.get("name", "").strip().lower() == name.lower()), "")
+    except Exception as e: print("discord: role lookup failed ->", e)
+    _role_cache[name] = rid
+    return rid
+
+def discord_x(tweet_id):
+    """Share a new post of our X account in #x-posts (Discord shows the X preview), pinging the X Posts role."""
+    token = (os.environ.get("DISCORD_BOT_TOKEN") or "").strip()
+    if not tweet_id or not token or not X_POSTS_CHANNEL: return
+    if DRY_RUN: print("DRY_RUN x-posts:", tweet_id); return
+    try:
+        hdr = {"Authorization": f"Bot {token}", "User-Agent": "BadgeDatabaseBot (https://badgedatabase.com, 1.0)"}
+        role = re.sub(r"\D", "", os.environ.get("DISCORD_ROLE_X_POSTS") or "") or discord_role_by_name("X Posts", hdr)
+        url = f"https://x.com/{X_HANDLE}/status/{tweet_id}"
+        payload = {"content": (f"<@&{role}> " if role else "") + f"New post from @{X_HANDLE} on X\n{url}",
+                   "allowed_mentions": {"parse": [], "roles": [role] if role else []}}
+        r = requests.post(f"https://discord.com/api/v10/channels/{X_POSTS_CHANNEL}/messages", json=payload, headers=hdr, timeout=30)
+        print("posted to Discord (x):", tweet_id) if r.status_code < 300 else print("discord x: failed", r.status_code, r.text[:200])
+    except Exception as e: print("discord x: skipped ->", e)
+
 # ---------- #stream-live on Discord: our own streams + the channels named by a running badge event ----------
 STREAM_CHANNEL = re.sub(r"\D", "", os.environ.get("DISCORD_STREAM_CHANNEL") or "1558852116104089710")
 def announce_streams(ours, live_events, events, max_posts=5):
@@ -854,12 +885,7 @@ def announce_streams(ours, live_events, events, max_posts=5):
     hdr = {"Authorization": f"Bot {token}", "User-Agent": "BadgeDatabaseBot (https://badgedatabase.com, 1.0)"}
     role = re.sub(r"\D", "", os.environ.get("DISCORD_ROLE_STREAM_LIVE") or "")
     posts = load_json(POSTS_DB, {})
-    if not role:                                                 # no variable set: find the "Stream Live" role by name
-        try:
-            guild = re.sub(r"\D", "", os.environ.get("DISCORD_GUILD_ID") or "") or "1549031412638679083"
-            roles = requests.get(f"https://discord.com/api/v10/guilds/{guild}/roles", headers=hdr, timeout=30).json()
-            role = next((r["id"] for r in roles if r.get("name", "").strip().lower() == "stream live"), "")
-        except Exception as e: print("discord streams: role lookup failed ->", e)
+    if not role: role = discord_role_by_name("Stream Live", hdr)
     by_id = {e["id"]: e for e in events}
     todo = []
     if ours and ours.get("sid"): todo.append((ours, None))
@@ -1023,6 +1049,7 @@ def post_to_x(badge, image_bytes):
         print("media upload failed, posting text only:", e)
     resp = client.create_tweet(text=text, media_ids=media_ids)
     print("posted to X:", resp.data)
+    discord_x((resp.data or {}).get("id"))
     return (resp.data or {}).get("id")
 
 # ---------- X: reply with the badge's page link once it is live ----------
@@ -1269,6 +1296,7 @@ def announce_last_chance_x(events, live, max_per_run=2):
             resp = tweepy.Client(**kw).create_tweet(text=text, media_ids=media_ids)
             tweet_id = (resp.data or {}).get("id")
             print(f"last chance: posted for {ev['name']} -> {tweet_id}")
+            discord_x(tweet_id)
         except Exception as e:
             print(f"last chance: X post failed for {ev['name']} ->", e)
         posts = load_json(POSTS_DB, {})             # remembered even when X failed, so it's never posted twice
