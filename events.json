@@ -9,11 +9,15 @@
    {
     "name": "Jeff-Pool",
     "img": "116f319d-a955-464e-bf5f-583c355c0277",
-    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "how": "Subscribe or gift a Tier 1 sub in the Marvel Rivals category.",
     "cost": "paid",
-    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Rivals category during Marvel Rivals' 2nd Anniversary!"
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Rivals category during Marvel Rivals' 2nd Anniversary!",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "channel": "any",
+  "note": "Dates not announced yet.",
+  "name_src": "manual"
  },
  {
   "id": "ace-combat-8-tasha",
