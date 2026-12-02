@@ -1772,5 +1772,19 @@
   "posted": "2026-12-02T09:20:40+00:00",
   "replied": true,
   "reply": "Objective, channels and exact dates: {url}"
+ },
+ "live:runescape-december": {
+  "tweet": "2128082012053365123",
+  "title": "RuneScape Quest Icon",
+  "set": "runescape-quest-icon",
+  "sets": [
+   "runescape-quest-icon"
+  ],
+  "titles": [
+   "RuneScape Quest Icon"
+  ],
+  "posted": "2026-12-02T11:01:04+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
