@@ -55,7 +55,7 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 .brand .wm{position:relative;display:flex;flex-direction:column;align-items:flex-start;font-family:'Manrope',sans-serif;font-weight:800;font-size:31px;line-height:.95;letter-spacing:-.04em;color:#f2f2f5}
 .brand .wm span:last-child{color:#a78bfa}
 .avail{display:flex;align-items:center;justify-content:flex-end;gap:18px;min-width:0}
-.avail .head{text-align:right;line-height:1;flex:none;max-width:300px}
+.avail .head{text-align:right;line-height:1;flex:none;max-width:440px}
 .avail .k{font-weight:700;font-size:15px;letter-spacing:2.5px;text-transform:uppercase;color:#7d7d86}
 .avail .t{font-weight:800;font-size:24px;letter-spacing:.5px;text-transform:uppercase;color:#efeff1;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .avail .sep{width:1px;height:46px;background:#26262b;flex:none}
@@ -206,7 +206,7 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 </div>
 
 <script>
-const OVERLAY_V = "2026-12-02.6";
+const OVERLAY_V = "2026-12-02.7";
 // footer: the X handle and the Discord invite take turns every 8 seconds
 setInterval(() => { document.getElementById('socX').classList.toggle('off'); document.getElementById('socDc').classList.toggle('off'); }, 8000);   // bump together with version.json after every change
 
@@ -526,7 +526,7 @@ function charityChips(now){
   const ev = (site.events || []).find(e => e.id === CHARITY.id);
   if(!ev || !ev.start || !ev.end || now < Date.parse(ev.start) || now >= Date.parse(ev.end)) return [];
   return (ev.badges || []).filter(b => b.img).map(b => ({ imgs: [b.img], label: b.name,
-    action: `Donate ${(String(b.how).match(/\$\d+/) || ['$?'])[0]}`, actionColor: '#f472b6' }));
+    action: `Donate ${(String(b.how).match(/\$\d+/) || ['$?'])[0]} to charity`, actionColor: '#f472b6', charity: true }));
 }
 function autoAvailable(now){
   if(!streamCat || !site.events) return charityChips(now);
@@ -696,7 +696,8 @@ function render(){
     return `<div class="chip"><div class="imgs">${a.imgs.map(u => img(u)).join('')}</div><div style="line-height:1;min-width:0"><div class="l b">${esc(a.label)}</div>${action}</div></div>`; }).join(''));
   if(chipsChanged){ fillCountdowns(now, $('available')); fitChips(); }   // measured with the countdown text in
   $('availHead').textContent = avail.length && avail.every(a => a.soon) ? 'Coming Here' : 'Available Here';
-  $('availTitle').textContent = auto.length ? streamCat : [...new Set(extra.map(a => a.game).filter(Boolean))].join(' · ');
+  const gameTitle = auto.some(a => !a.charity) ? streamCat : [...new Set(extra.map(a => a.game).filter(Boolean))].join(' · ');
+  $('availTitle').textContent = auto.some(a => a.charity) ? (gameTitle ? gameTitle + ' & TogetherForGood' : 'TogetherForGood') : gameTitle;
 
   const sc = siteCounts(now) || FALLBACK_COUNTS;
   $('cActive').textContent = sc.active; $('cUpcoming').textContent = sc.upcoming; $('cTba').textContent = sc.tba; $('cFree').textContent = sc.free;
