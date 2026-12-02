@@ -99,13 +99,15 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 .list.scrolls{-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18px,#000 calc(100% - 46px),transparent 100%);
   mask-image:linear-gradient(180deg,transparent 0,#000 18px,#000 calc(100% - 46px),transparent 100%)}
 .row{display:flex;gap:12px;align-items:center;padding:11px 18px;border-bottom:1px solid rgba(255,255,255,.05)}
-.imgs{display:flex;flex:none}
-.imgs img{width:40px;height:40px;object-fit:contain;border-radius:8px;background:rgba(0,0,0,.35);padding:2px}
-.imgs img + img{margin-left:-14px}
-.imgs .more{font-size:16px;font-weight:800;color:#8b8b93;align-self:center;margin-left:6px}
+/* same width for 1 or 2 badge images, so every name starts at the same place */
+.imgs{position:relative;display:flex;flex:none;width:68px;height:42px;align-items:center}
+.imgs img{width:42px;height:42px;object-fit:contain;border-radius:9px;background:#0d0d10;padding:2px;box-shadow:0 0 0 2px #18181b}
+.imgs img + img{margin-left:-16px}
+.imgs .more{position:absolute;right:-2px;bottom:-6px;min-width:24px;height:20px;padding:0 5px;border-radius:10px;background:#3f3f46;color:#efeff1;
+  font-size:13px;font-weight:800;line-height:20px;text-align:center;box-shadow:0 0 0 2px #18181b}
 .info{min-width:0;flex:1}
 .info b{display:block;font-size:22px;font-weight:700;line-height:1.08;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-.info small{display:flex;align-items:center;gap:8px;white-space:nowrap;margin-top:4px;font-size:17px;font-weight:700;color:#8b8b93;font-variant-numeric:tabular-nums}
+.info small{display:flex;align-items:center;gap:7px;white-space:nowrap;overflow:hidden;margin-top:4px;font-size:16px;font-weight:700;color:#8b8b93;font-variant-numeric:tabular-nums}
 .info small i{font-style:normal;padding:1px 7px;border-radius:5px;font-size:14px}
 .free{background:#123920;color:#4ADE80}.paid{background:#2d1a4d;color:#C4A1FF}
 .info small i.mix{display:inline-flex;padding:0;overflow:hidden}
