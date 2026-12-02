@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-02",
+  "title": "St. Trina back in Questline 4",
+  "items": [
+   {"type": "improved", "text": "St. Trina is back in Questline 4: Path of Shadows, earned with a Tier 1 sub or gift sub in the ELDEN RING category."},
+   {"type": "improved", "text": "Together For Good 2026 ends on December 13, no longer marked as speculated."}
+  ]
+ },
+ {
+  "date": "2026-12-02",
   "title": "Events match the official campaigns",
   "items": [
    {"type": "improved", "text": "Event names now follow the official campaign names, for example Fallout 76, Old School RuneScape, The Witcher 3: Wild Hunt – Remastered, Together For Good 2026, RUST and Sea of Thieves."},

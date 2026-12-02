@@ -472,8 +472,7 @@
     "how_src": "manual"
    }
   ],
-  "channel": "any",
-  "end_tba": true
+  "channel": "any"
  },
  {
   "id": "osrs-hardcore-worlds",
@@ -2326,27 +2325,7 @@
  {
   "id": "elden-q4",
   "name": "Questline 4: Path of Shadows",
-  "category": "Questline",
-  "start": "2026-12-04T00:00:00Z",
-  "end": "2026-12-31T23:59:00Z",
-  "badges": [
-   {
-    "name": "Questline 4 badges",
-    "img": "",
-    "how": "The St. Trina badge is in the ELDEN RING category (see ELDEN RING).",
-    "cost": "na",
-    "how_src": "manual"
-   }
-  ],
-  "time_tba": true,
-  "dates_src": "manual",
-  "note": "The St. Trina badge is in the ELDEN RING category (see ELDEN RING)."
- },
- {
-  "id": "elden-ring-st-trina",
-  "name": "Elden Ring",
   "category": "ELDEN RING",
-  "channel": "any",
   "start": "2026-12-04T00:00:00Z",
   "end": "2026-12-31T23:59:00Z",
   "badges": [
@@ -2361,8 +2340,7 @@
   ],
   "time_tba": true,
   "dates_src": "manual",
-  "name_src": "manual",
-  "note": "Part of Questline 4: Path of Shadows. Exact times are not announced yet."
+  "note": "The St. Trina badge is earned in the ELDEN RING category. Exact times are not announced yet."
  },
  {
   "id": "twitchcon-berlin",
