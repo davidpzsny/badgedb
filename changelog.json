@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-02",
+  "title": "St. Trina, ACE COMBAT 8 and Pokémon Winter Drops Fest badges",
+  "items": [
+   {"type": "improved", "text": "Questline 4: Path of Shadows: the St. Trina badge is out. Subscribe or gift a Tier 1 sub in the ELDEN RING category, December 4 to December 31."},
+   {"type": "new", "text": "ACE COMBAT 8: Wings of Theve: ACE COMBAT 8 Tasha for a Tier 1 sub or gift sub. Dates are not announced yet."},
+   {"type": "new", "text": "Pokémon Winter Drops Fest 2026: Psyduck, Munchlax and Slowpoke (1 in 3 chance per sub) with Golduck, Snorlax and Slowbro as their evolutions, and Piplup, Prinplup and Empoleon for watching. Dates are not announced yet."},
+   {"type": "new", "text": "Hype Train Piñata: Piñata MVP for the top contributor and Piñata Breaker for the final hit on a Hype Train Piñata."}
+  ]
+ },
+ {
   "date": "2026-12-01",
   "title": "Apex Legends and Twitch Recap badges",
   "items": [

@@ -1,71 +1,27 @@
 [
  {
   "id": "ace-combat-8-tasha",
-  "name": "ACE COMBAT 8 Tasha",
-  "category": "Unknown",
+  "name": "ACE COMBAT 8: Wings of Theve",
+  "category": "ACE COMBAT 8: WINGS OF THEVE",
   "start": "",
   "end": "",
   "badges": [
    {
     "name": "ACE COMBAT 8 Tasha",
     "img": "8f276a6e-7c1a-4563-bab5-9adfdc70d13a",
-    "how": "Subscribe (Tier 1) or gift a Tier 1 sub.",
+    "how": "Subscribe or gift a Tier 1 sub in the ACE COMBAT 8: WINGS OF THEVE category.",
     "cost": "paid",
-    "desc": "This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer."
+    "desc": "This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer.",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates not announced yet."
  },
  {
-  "id": "snorlax",
-  "name": "Snorlax",
-  "category": "Unknown",
-  "start": "",
-  "end": "",
-  "badges": [
-   {
-    "name": "Snorlax",
-    "img": "482e3561-7121-4392-be67-c49d496ae670",
-    "how": "Objective not announced yet.",
-    "cost": "na",
-    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
-   }
-  ]
- },
- {
-  "id": "slowpoke",
-  "name": "Slowpoke",
-  "category": "Unknown",
-  "start": "",
-  "end": "",
-  "badges": [
-   {
-    "name": "Slowpoke",
-    "img": "5290dd39-b20b-466f-8bbf-3c5bf5f9e362",
-    "how": "Objective not announced yet.",
-    "cost": "na",
-    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
-   }
-  ]
- },
- {
-  "id": "slowbro",
-  "name": "Slowbro",
-  "category": "Unknown",
-  "start": "",
-  "end": "",
-  "badges": [
-   {
-    "name": "Slowbro",
-    "img": "8fbead8b-3535-47b3-a938-8e49eb738a12",
-    "how": "Objective not announced yet.",
-    "cost": "na",
-    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
-   }
-  ]
- },
- {
-  "id": "psyduck",
-  "name": "Psyduck",
+  "id": "pokemon-winter-drops-fest-2026",
+  "name": "Pokémon Winter Drops Fest 2026",
   "category": "Unknown",
   "start": "",
   "end": "",
@@ -73,123 +29,107 @@
    {
     "name": "Psyduck",
     "img": "062343f5-b042-4347-b4e0-c488050eeecd",
-    "how": "Objective not announced yet.",
-    "cost": "na",
-    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
-   }
-  ]
- },
- {
-  "id": "prinplup",
-  "name": "Prinplup",
-  "category": "Unknown",
-  "start": "",
-  "end": "",
-  "badges": [
-   {
-    "name": "Prinplup",
-    "img": "0624b98c-a99c-41fa-8335-0d91e73ad104",
-    "how": "Objective not announced yet.",
-    "cost": "na",
-    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
-   }
-  ]
- },
- {
-  "id": "piplup",
-  "name": "Piplup",
-  "category": "Unknown",
-  "start": "",
-  "end": "",
-  "badges": [
-   {
-    "name": "Piplup",
-    "img": "6e915083-f23b-4cd3-ab99-516e47b7229a",
-    "how": "Objective not announced yet.",
-    "cost": "na",
-    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
-   }
-  ]
- },
- {
-  "id": "munchlax",
-  "name": "Munchlax",
-  "category": "Unknown",
-  "start": "",
-  "end": "",
-  "badges": [
-   {
-    "name": "Munchlax",
-    "img": "4163706b-00b8-44ac-8421-e398a5f66f2a",
-    "how": "Objective not announced yet.",
-    "cost": "na",
-    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
-   }
-  ]
- },
- {
-  "id": "golduck",
-  "name": "Golduck",
-  "category": "Unknown",
-  "start": "",
-  "end": "",
-  "badges": [
+    "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Psyduck.",
+    "cost": "paid",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
    {
     "name": "Golduck",
     "img": "31e58b42-5431-4244-bc64-a0b0669576d3",
-    "how": "Objective not announced yet.",
-    "cost": "na",
-    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
-   }
-  ]
- },
- {
-  "id": "empoleon",
-  "name": "Empoleon",
-  "category": "Unknown",
-  "start": "",
-  "end": "",
-  "badges": [
+    "how": "Unlock Psyduck, then keep watching.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Munchlax",
+    "img": "4163706b-00b8-44ac-8421-e398a5f66f2a",
+    "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Munchlax.",
+    "cost": "paid",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Snorlax",
+    "img": "482e3561-7121-4392-be67-c49d496ae670",
+    "how": "Unlock Munchlax, then keep watching.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Slowpoke",
+    "img": "5290dd39-b20b-466f-8bbf-3c5bf5f9e362",
+    "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Slowpoke.",
+    "cost": "paid",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Slowbro",
+    "img": "8fbead8b-3535-47b3-a938-8e49eb738a12",
+    "how": "Unlock Slowpoke, then keep watching.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Piplup",
+    "img": "6e915083-f23b-4cd3-ab99-516e47b7229a",
+    "how": "Watch a stream in an eligible category.",
+    "cost": "free",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Prinplup",
+    "img": "0624b98c-a99c-41fa-8335-0d91e73ad104",
+    "how": "Unlock Piplup, then keep watching.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
    {
     "name": "Empoleon",
     "img": "fd111d6c-715a-4b52-8d83-28a438a7d3d1",
-    "how": "Objective not announced yet.",
-    "cost": "na",
-    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign."
+    "how": "Unlock Prinplup, then keep watching.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates and eligible categories are not announced yet."
  },
  {
-  "id": "pinata-mvp",
-  "name": "Piñata MVP 1",
-  "category": "Unknown",
+  "id": "hype-train-pinata",
+  "name": "Hype Train Piñata",
+  "category": "Any",
   "start": "",
   "end": "",
   "badges": [
    {
     "name": "Piñata MVP 1",
     "img": "8d86e708-cf99-4141-9d1f-46e68ab0504a",
-    "how": "Objective not announced yet.",
-    "cost": "na",
-    "desc": "Top contributor on 1 or more Hype Train Piñatas in this channel"
-   }
-  ]
- },
- {
-  "id": "pinata-breaker",
-  "name": "Piñata Breaker 1",
-  "category": "Unknown",
-  "start": "",
-  "end": "",
-  "badges": [
+    "how": "Be the top contributor on a Hype Train Piñata in the channel.",
+    "cost": "paid",
+    "desc": "Top contributor on 1 or more Hype Train Piñatas in this channel",
+    "how_src": "manual"
+   },
    {
     "name": "Piñata Breaker 1",
     "img": "d0ab8d1d-d0b1-409c-b937-7bab3a9ee35f",
-    "how": "Objective not announced yet.",
-    "cost": "na",
-    "desc": "Landed the final hit on 1 or more Hype Train Piñatas in this channel"
+    "how": "Land the final hit on a Hype Train Piñata in the channel.",
+    "cost": "paid",
+    "desc": "Landed the final hit on 1 or more Hype Train Piñatas in this channel",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Earned during a Hype Train Piñata in a channel. Not a time-limited event."
  },
  {
   "id": "twitch-recap-2026",
@@ -2351,20 +2291,21 @@
   "id": "elden-q4",
   "name": "Questline 4: Path of Shadows",
   "category": "ELDEN RING",
-  "start": "2026-12-01T00:00:00Z",
-  "end": "2026-12-28T23:59:00Z",
+  "start": "2026-12-04T00:00:00Z",
+  "end": "2026-12-31T23:59:00Z",
   "badges": [
    {
     "name": "St. Trina",
     "img": "b7fd4adc-12f3-4813-b65d-fb5c22f820a9",
-    "how": "The St. Trina badge will be available in the ELDEN RING category.",
+    "how": "Subscribe or gift a Tier 1 sub in the ELDEN RING category.",
     "cost": "paid",
-    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category."
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category.",
+    "how_src": "manual"
    }
   ],
   "time_tba": true,
   "dates_src": "manual",
-  "note": "The St. Trina badge will be available in the ELDEN RING category."
+  "note": "The St. Trina badge is earned in the ELDEN RING category. Exact times are not announced yet."
  },
  {
   "id": "twitchcon-berlin",
