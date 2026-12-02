@@ -5,7 +5,7 @@
 <title>Badge Database · Gaming overlay</title>
 <!--
   Overlay for gameplay scenes on the 24/7 stream (OBS Browser Source, 1920x1080, transparent).
-  The game goes in the frame on the left (x 24, y 96, 1560 x 878); this page draws everything around it:
+  The game goes in the frame on the left (x 24, y 130, 1440 x 810); this page draws everything around it:
   date and UTC clock, logo, the badges that are active right now with countdowns, the ones starting soon,
   and a bottom bar with THIS IS LIVE / NOT A VOD, the chat commands and the site.
   Data: events.json of badgedatabase.com (the same file the site uses), refreshed every few minutes.
@@ -79,7 +79,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 .chip .a{font-weight:700;font-size:13px;letter-spacing:1.2px;white-space:nowrap;margin-top:5px;font-variant-numeric:tabular-nums}
 
 /* the game picture sits here (OBS source under this page) */
-.frame{position:absolute;left:24px;top:96px;width:1560px;height:878px;border-radius:14px;box-shadow:0 0 0 2px rgba(139,92,246,.55),0 0 0 9999px rgba(9,9,11,.0)}
+.frame{position:absolute;left:24px;top:130px;width:1440px;height:810px;border-radius:14px;box-shadow:0 0 0 2px rgba(139,92,246,.55),0 0 0 9999px rgba(9,9,11,.0)}
 .mark{position:absolute;font-size:56px;font-weight:800;letter-spacing:.34em;color:rgba(255,255,255,.22);white-space:nowrap;
   text-shadow:0 1px 2px rgba(0,0,0,.18);pointer-events:none;z-index:2}
 .mark.bl,.mark.br{top:930px;color:rgba(255,255,255,.4);font-size:34px;letter-spacing:.26em;transform:translateY(-50%)}
@@ -87,7 +87,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 .mark.br{right:368px;letter-spacing:.26em;margin-right:-.26em}
 
 /* active badges */
-.side{position:absolute;left:1608px;top:96px;width:288px;height:878px;border-radius:14px;overflow:hidden;
+.side{position:absolute;left:1488px;top:96px;width:408px;height:878px;border-radius:14px;overflow:hidden;
   background:rgba(14,14,16,.9);box-shadow:inset 0 0 0 1px rgba(255,255,255,.07);display:flex;flex-direction:column}
 .side h2{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 12px;font-size:26px;font-weight:800;border-bottom:1px solid rgba(255,255,255,.08)}
 .side h2 span{display:flex;align-items:center;gap:10px}
