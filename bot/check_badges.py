@@ -778,7 +778,8 @@ def update_live_channels(token, events, per_event=8):
 
     def row(s):
         return {"login": s.get("user_login", ""), "name": s.get("user_name", ""), "viewers": s.get("viewer_count", 0),
-                "title": (s.get("title") or "")[:100], "lang": s.get("language", ""), "game": s.get("game_name", "")}
+                "title": (s.get("title") or "")[:100], "lang": s.get("language", ""), "game": s.get("game_name", ""),
+                "sid": s.get("id", ""), "started": s.get("started_at", "")}
 
     ours = None
     try:
@@ -832,6 +833,9 @@ def update_live_channels(token, events, per_event=8):
     except Exception as e:
         print("live channels: game names failed ->", e)
 
+    try: announce_streams(ours and row(ours), out, events)
+    except Exception as e: print("discord streams: skipped ->", e)
+
     json.dump({"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "our_channel": OUR_CHANNEL,
                "our_live": bool(ours), "our_game": (ours or {}).get("game_name", ""), "our_game_id": (ours or {}).get("game_id", ""),
                "events": out, "upcoming": upcoming, "game_names": game_names, "game_ids": game_ids},
@@ -839,6 +843,60 @@ def update_live_channels(token, events, per_event=8):
     n = sum(len(v["streams"]) for v in out.values())
     status("live_channels", f"{len(out)} running events, {n} live streams" + (f", {OUR_CHANNEL} live" if ours else ""))
     print(f"live channels: {len(out)} running events, {n} streams" + (f" (our channel live in {ours.get('game_name')})" if ours else ""))
+
+# ---------- #stream-live on Discord: our own streams + the channels named by a running badge event ----------
+STREAM_CHANNEL = re.sub(r"\D", "", os.environ.get("DISCORD_STREAM_CHANNEL") or "1558852116104089710")
+def announce_streams(ours, live_events, events, max_posts=5):
+    """Posted with the Discord bot (DISCORD_BOT_TOKEN) once per stream: when badge_db goes live, and when a channel
+    from a running event's own channel list goes live in the event's category. Remembered in posts.json as stream:<id>."""
+    token = (os.environ.get("DISCORD_BOT_TOKEN") or "").strip()
+    if not token or not STREAM_CHANNEL: return
+    hdr = {"Authorization": f"Bot {token}", "User-Agent": "BadgeDatabaseBot (https://badgedatabase.com, 1.0)"}
+    role = re.sub(r"\D", "", os.environ.get("DISCORD_ROLE_STREAM_LIVE") or "")
+    posts = load_json(POSTS_DB, {})
+    if not role:                                                 # no variable set: find the "Stream Live" role by name
+        try:
+            guild = re.sub(r"\D", "", os.environ.get("DISCORD_GUILD_ID") or "") or "1549031412638679083"
+            roles = requests.get(f"https://discord.com/api/v10/guilds/{guild}/roles", headers=hdr, timeout=30).json()
+            role = next((r["id"] for r in roles if r.get("name", "").strip().lower() == "stream live"), "")
+        except Exception as e: print("discord streams: role lookup failed ->", e)
+    by_id = {e["id"]: e for e in events}
+    todo = []
+    if ours and ours.get("sid"): todo.append((ours, None))
+    for eid, v in live_events.items():
+        ev = by_id.get(eid) or {}
+        if not ev.get("channels"): continue                     # category-wide events would flood the channel
+        for r in [r for r in v.get("streams", []) if not r.get("ours")][:3]:
+            todo.append((r, ev))
+    fresh = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=2)
+    sent = 0
+    for r, ev in todo:
+        key = f"stream:{r.get('sid')}"
+        if not r.get("sid") or key in posts or sent >= max_posts: continue
+        if r.get("started") and _dt(r["started"]) < fresh and ev is not None:   # don't announce hours-old streams
+            posts[key] = {"skipped": "old", "login": r["login"]}; continue
+        url = f"https://twitch.tv/{r['login']}"
+        if ev is None:
+            title, desc, color = f"{r['name']} is live on Twitch!", r.get("title") or "", 0x9146FF
+        else:
+            title = f"{r['name']} is live: {ev.get('name')} badge"
+            desc = (r.get("title") or "") + f"\n\nWatch this channel to earn the badge. All badge events: {site_url()}/"
+            color = 0x34D399
+        embed = {"title": title[:250], "url": url, "description": desc[:1500], "color": color,
+                 "fields": [{"name": "Category", "value": r.get("game") or "-", "inline": True},
+                            {"name": "Viewers", "value": str(r.get("viewers", 0)), "inline": True}],
+                 "image": {"url": f"https://static-cdn.jtvnw.net/previews-ttv/live_user_{r['login']}-1280x720.jpg?t={int(time.time())}"},
+                 "footer": {"text": "BadgeDatabase • badgedatabase.com"}}
+        payload = {"embeds": [embed], "allowed_mentions": {"parse": [], "roles": [role] if role else []},
+                   "components": [{"type": 1, "components": [{"type": 2, "style": 5, "label": "Watch on Twitch", "url": url}]}]}
+        if role: payload["content"] = f"<@&{role}>"
+        if DRY_RUN: print("DRY_RUN stream-live:", title); continue
+        rr = requests.post(f"https://discord.com/api/v10/channels/{STREAM_CHANNEL}/messages", json=payload, timeout=30, headers=hdr)
+        if rr.status_code >= 300:
+            print("discord streams: post failed", rr.status_code, rr.text[:200]); status("discord_streams", f"post failed {rr.status_code}"); break
+        posts[key] = {"login": r["login"], "event": (ev or {}).get("id", ""), "posted": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")}
+        sent += 1; print("posted to Discord (stream):", title)
+    if not DRY_RUN: json.dump(posts, open(POSTS_DB, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 # ---------- top Twitch categories right now (official Helix API) ----------
 TOPCAT_DB = os.path.join(ROOT, "top-categories.json")
