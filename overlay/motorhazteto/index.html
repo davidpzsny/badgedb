@@ -206,7 +206,7 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 </div>
 
 <script>
-const OVERLAY_V = "2026-12-02.5";
+const OVERLAY_V = "2026-12-02.6";
 // footer: the X handle and the Discord invite take turns every 8 seconds
 setInterval(() => { document.getElementById('socX').classList.toggle('off'); document.getElementById('socDc').classList.toggle('off'); }, 8000);   // bump together with version.json after every change
 
@@ -526,7 +526,7 @@ function charityChips(now){
   const ev = (site.events || []).find(e => e.id === CHARITY.id);
   if(!ev || !ev.start || !ev.end || now < Date.parse(ev.start) || now >= Date.parse(ev.end)) return [];
   return (ev.badges || []).filter(b => b.img).map(b => ({ imgs: [b.img], label: b.name,
-    action: `Donate ${(String(b.how).match(/\$\d+/) || ['$?'])[0]} to ${CHARITY.to}`, actionColor: '#f472b6' }));
+    action: `Donate ${(String(b.how).match(/\$\d+/) || ['$?'])[0]}`, actionColor: '#f472b6' }));
 }
 function autoAvailable(now){
   if(!streamCat || !site.events) return charityChips(now);
