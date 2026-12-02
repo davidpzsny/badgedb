@@ -58,6 +58,7 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 .avail .head{text-align:right;line-height:1;flex:none;max-width:440px}
 .avail .k{font-weight:700;font-size:15px;letter-spacing:2.5px;text-transform:uppercase;color:#7d7d86}
 .avail .t{font-weight:800;font-size:24px;letter-spacing:.5px;text-transform:uppercase;color:#efeff1;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.avail .t .t2{display:block;font-size:.72em;color:#f472b6;margin-top:3px;letter-spacing:.06em}
 .avail .sep{width:1px;height:46px;background:#26262b;flex:none}
 .avail .list{display:flex;align-items:center;gap:10px;min-width:0;overflow:hidden}
 .chip{display:flex;align-items:center;gap:11px;padding:7px 14px 7px 7px;background:#121214;border:1px solid #232328;border-radius:12px;flex:none}
@@ -206,7 +207,7 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 </div>
 
 <script>
-const OVERLAY_V = "2026-12-02.7";
+const OVERLAY_V = "2026-12-02.8";
 // footer: the X handle and the Discord invite take turns every 8 seconds
 setInterval(() => { document.getElementById('socX').classList.toggle('off'); document.getElementById('socDc').classList.toggle('off'); }, 8000);   // bump together with version.json after every change
 
@@ -697,7 +698,7 @@ function render(){
   if(chipsChanged){ fillCountdowns(now, $('available')); fitChips(); }   // measured with the countdown text in
   $('availHead').textContent = avail.length && avail.every(a => a.soon) ? 'Coming Here' : 'Available Here';
   const gameTitle = auto.some(a => !a.charity) ? streamCat : [...new Set(extra.map(a => a.game).filter(Boolean))].join(' · ');
-  $('availTitle').textContent = auto.some(a => a.charity) ? (gameTitle ? gameTitle + ' & TogetherForGood' : 'TogetherForGood') : gameTitle;
+  $('availTitle').innerHTML = auto.some(a => a.charity) ? (gameTitle ? `${esc(gameTitle)}<span class="t2">&amp; Together For Good</span>` : 'Together For Good') : esc(gameTitle);
 
   const sc = siteCounts(now) || FALLBACK_COUNTS;
   $('cActive').textContent = sc.active; $('cUpcoming').textContent = sc.upcoming; $('cTba').textContent = sc.tba; $('cFree').textContent = sc.free;

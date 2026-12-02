@@ -60,6 +60,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 .avail .head{text-align:right;line-height:1;flex:none;max-width:440px}
 .avail .k{font-weight:700;font-size:15px;letter-spacing:2.5px;color:#7d7d86}
 .avail .t{font-weight:800;font-size:24px;letter-spacing:.5px;color:#efeff1;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.avail .t .t2{display:block;font-size:.72em;color:#f472b6;margin-top:3px;letter-spacing:.06em}
 .avail .sep{width:1px;height:46px;background:#26262b;flex:none}
 .avail .list{display:flex;align-items:center;gap:10px;min-width:0;overflow:hidden}
 .chip{display:flex;align-items:center;gap:11px;padding:7px 14px 7px 7px;background:#121214;border:1px solid #232328;border-radius:12px;flex:none}
@@ -463,7 +464,7 @@ function renderAvail(){
     return `<div class="chip"><div class="imgs">${a.imgs.map(chipImg).join('')}</div><div style="line-height:1;min-width:0"><div class="l">${esc(a.label)}</div>${action}</div></div>`; }).join('');
   document.getElementById('availHead').textContent = avail.length && avail.every(a => a.soon) ? 'Coming Here' : 'Available Here';
   const charity = avail.some(a => a.charity), game = avail.some(a => !a.charity) ? (streamCat || '') : '';
-  document.getElementById('availTitle').textContent = charity ? (game ? game + ' & TogetherForGood' : 'TogetherForGood') : (streamCat || '');
+  document.getElementById('availTitle').innerHTML = charity ? (game ? `${esc(game)}<span class="t2">&amp; Together For Good</span>` : 'Together For Good') : esc(streamCat || '');
   if(html !== availSig){
     availSig = html; const list = document.getElementById('available'); list.innerHTML = html;
     list.classList.remove('rot'); list.style.width = ''; chipIdx = 0;
