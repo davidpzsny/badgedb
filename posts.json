@@ -1831,5 +1831,19 @@
   "set": "mega-man",
   "posted": "2026-12-03T05:20:32+00:00",
   "replied": true
+ },
+ "live:ace-combat-8-tasha": {
+  "tweet": "2128399077167833088",
+  "title": "ACE COMBAT 8 Tasha",
+  "set": "ace-combat-8-tasha",
+  "sets": [
+   "ace-combat-8-tasha"
+  ],
+  "titles": [
+   "ACE COMBAT 8 Tasha"
+  ],
+  "posted": "2026-12-03T08:00:59+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
