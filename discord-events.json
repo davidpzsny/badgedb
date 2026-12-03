@@ -1,7 +1,7 @@
 {
  "elden-q4": {
   "id": "1559111259771764798",
-  "sig": "[{\"description\": \"\\u2022 St. Trina: Subscribe or gift a Tier 1 sub in the ELDEN RING category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/st-trina/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/st-trina/\"}, \"name\": \"Questline 4: Path of Shadows\", \"scheduled_end_time\": \"2026-12-31T23:59:00Z\"}, \"2026-12-04T00:00:00Z\"]"
+  "sig": "[{\"description\": \"\\u2022 St. Trina: Subscribe or gift a Tier 1 sub in the ELDEN RING category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/st-trina/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/st-trina/\"}, \"name\": \"Questline 4: Path of Shadows\", \"scheduled_end_time\": \"2027-01-01T07:59:00Z\"}, \"2026-12-04T08:00:00Z\"]"
  },
  "gastly": {
   "id": "1560699105381064957",
@@ -70,5 +70,13 @@
  "clixmas": {
   "id": "1577615487972409406",
   "sig": "[{\"description\": \"\\u2022 Clixmas: Watch Clix's channel for 3 hours during Clixmas.\\n\\u2022 Santa Clix: Gift 3 Tier 1 subs in Clix's channel during Clixmas.\\n\\nDetails and all dates: https://badgedatabase.com/badges/clixmas/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/clixmas/\"}, \"name\": \"Clixmas\", \"scheduled_end_time\": \"2026-12-13T23:29:00Z\"}, \"2026-12-02T08:00:00Z\"]"
+ },
+ "aion-2": {
+  "id": "1577991701660700806",
+  "sig": "[{\"description\": \"\\u2022 Aion 2: Subscribe or gift a Tier 1 sub in the AION 2 category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/aion-2/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/aion-2/\"}, \"name\": \"Aion 2 Season 2 Launch\", \"scheduled_end_time\": \"2026-12-19T07:58:00Z\"}, \"2026-12-04T08:00:00Z\"]"
+ },
+ "marvel-rivals": {
+  "id": "1577991705108418570",
+  "sig": "[{\"description\": \"\\u2022 Jeff-Pool: Subscribe or gift a Tier 1 sub in the Marvel Rivals category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/jeff-pool/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/jeff-pool/\"}, \"name\": \"Marvel Rivals\", \"scheduled_end_time\": \"2026-12-19T07:58:00Z\"}, \"2026-12-04T08:00:00Z\"]"
  }
 }
