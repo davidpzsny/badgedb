@@ -1,2793 +1,2793 @@
 [
-  {
-    "id": "merlies",
-    "name": "The Merlies",
-    "category": "The Merlies",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Merlies",
-        "img": "73fdb5b6-59dc-41ff-8557-8f09144415b2",
-        "how": "Watch 30 minutes in The Merlies category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in The Merlies category for 30min",
-        "how_src": "manual"
-      }
-    ],
-    "channel": "any",
-    "note": "Dates not announced yet.",
-    "name_src": "manual"
-  },
-  {
-    "id": "mega-man",
-    "name": "Capcom",
-    "category": "Unknown",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Mega Man",
-        "img": "a26e8324-4b69-47ae-9624-71c6e8d639ee",
-        "how": "Subscribe or gift a Tier 1 sub in an eligible Capcom category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in select Capcom categories during Winter Drops Fest 2026!",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "note": "Dates and the 3 eligible Capcom categories are not announced yet."
-  },
-  {
-    "id": "aion-2",
-    "name": "Aion 2 Season 2 Launch",
-    "category": "AION 2",
-    "start": "2026-12-04T08:00:00Z",
-    "end": "2026-12-19T07:58:00Z",
-    "badges": [
-      {
-        "name": "Aion 2",
-        "img": "e7e38c47-21b8-4d2f-ab02-43ca47fa43c8",
-        "how": "Subscribe or gift a Tier 1 sub in the AION 2 category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "dates_src": "manual"
-  },
-  {
-    "id": "nioh-3",
-    "name": "Nioh 3",
-    "category": "Nioh 3",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Chijiko",
-        "img": "ec4cdf6c-b33a-4add-b3a5-3300793ea43f",
-        "how": "Subscribe or gift a Tier 1 sub in the Nioh 3 category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Nioh 3 category during the 10th anniversary of the Nioh franchise!",
-        "how_src": "manual"
-      }
-    ],
-    "channel": "any",
-    "note": "Dates not announced yet.",
-    "name_src": "manual"
-  },
-  {
-    "id": "fast53",
-    "name": "Fast 53",
-    "category": "Fast53",
-    "start": "2026-12-04T08:00:00Z",
-    "end": "2026-12-07T07:59:00Z",
-    "badges": [
-      {
-        "name": "Fast53",
-        "img": "4a6680d9-aa36-4b90-ae9a-55a696bc4499",
-        "how": "Watch 10 hours in the Fast53 category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching Ludwig's Fast53 event!",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "dates_src": "manual"
-  },
-  {
-    "id": "marvel-rivals",
-    "name": "Marvel Rivals",
-    "category": "Marvel Rivals",
-    "start": "2026-12-04T08:00:00Z",
-    "end": "2026-12-19T07:58:00Z",
-    "badges": [
-      {
-        "name": "Jeff-Pool",
-        "img": "116f319d-a955-464e-bf5f-583c355c0277",
-        "how": "Subscribe or gift a Tier 1 sub in the Marvel Rivals category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Rivals category during Marvel Rivals' 2nd Anniversary!",
-        "how_src": "manual"
-      }
-    ],
-    "channel": "any",
-    "name_src": "manual",
-    "dates_src": "manual"
-  },
-  {
-    "id": "ace-combat-8-tasha",
-    "name": "ACE COMBAT 8: WINGS OF THEVE",
-    "category": "ACE COMBAT 8: WINGS OF THEVE",
-    "start": "2026-12-03T08:00:00Z",
-    "end": "2026-12-31T07:59:00Z",
-    "badges": [
-      {
-        "name": "ACE COMBAT 8 Tasha",
-        "img": "8f276a6e-7c1a-4563-bab5-9adfdc70d13a",
-        "how": "Subscribe or gift a Tier 1 sub in the ACE COMBAT 8: WINGS OF THEVE category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "dates_src": "manual"
-  },
-  {
-    "id": "psyduck-golduck",
-    "name": "Psyduck & Golduck",
-    "category": "Unknown",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Psyduck",
-        "img": "062343f5-b042-4347-b4e0-c488050eeecd",
-        "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Psyduck.",
-        "cost": "paid",
-        "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Golduck",
-        "img": "31e58b42-5431-4244-bc64-a0b0669576d3",
-        "how": "Unlock Psyduck, then keep watching.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "note": "Dates and eligible categories are not announced yet."
-  },
-  {
-    "id": "piplup-evolutions",
-    "name": "Piplup & evolutions",
-    "category": "Unknown",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Piplup",
-        "img": "6e915083-f23b-4cd3-ab99-516e47b7229a",
-        "how": "Watch a stream in an eligible category.",
-        "cost": "free",
-        "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Prinplup",
-        "img": "0624b98c-a99c-41fa-8335-0d91e73ad104",
-        "how": "Unlock Piplup, then keep watching.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Empoleon",
-        "img": "fd111d6c-715a-4b52-8d83-28a438a7d3d1",
-        "how": "Unlock Prinplup, then keep watching.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "note": "Dates and eligible categories are not announced yet."
-  },
-  {
-    "id": "munchlax-snorlax",
-    "name": "Munchlax & Snorlax",
-    "category": "Unknown",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Munchlax",
-        "img": "4163706b-00b8-44ac-8421-e398a5f66f2a",
-        "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Munchlax.",
-        "cost": "paid",
-        "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Snorlax",
-        "img": "482e3561-7121-4392-be67-c49d496ae670",
-        "how": "Unlock Munchlax, then keep watching.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "note": "Dates and eligible categories are not announced yet."
-  },
-  {
-    "id": "slowpoke-slowbro",
-    "name": "Slowpoke & Slowbro",
-    "category": "Unknown",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Slowpoke",
-        "img": "5290dd39-b20b-466f-8bbf-3c5bf5f9e362",
-        "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Slowpoke.",
-        "cost": "paid",
-        "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Slowbro",
-        "img": "8fbead8b-3535-47b3-a938-8e49eb738a12",
-        "how": "Unlock Slowpoke, then keep watching.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "note": "Dates and eligible categories are not announced yet."
-  },
-  {
-    "id": "hype-train-pinata",
-    "name": "Hype Train Piñata",
-    "category": "Any",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Piñata MVP 1",
-        "img": "8d86e708-cf99-4141-9d1f-46e68ab0504a",
-        "how": "Be the top contributor on a Hype Train Piñata in the channel.",
-        "cost": "paid",
-        "desc": "Top contributor on 1 or more Hype Train Piñatas in this channel",
-        "how_src": "manual"
-      },
-      {
-        "name": "Piñata Breaker 1",
-        "img": "d0ab8d1d-d0b1-409c-b937-7bab3a9ee35f",
-        "how": "Land the final hit on a Hype Train Piñata in the channel.",
-        "cost": "paid",
-        "desc": "Landed the final hit on 1 or more Hype Train Piñatas in this channel",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "note": "Earned during a Hype Train Piñata in a channel. Not a time-limited event."
-  },
-  {
-    "id": "twitch-recap-2026",
-    "name": "Twitch Recap",
-    "category": "Any",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Purple Recap",
-        "img": "dd99dfc1-45c1-4c38-a327-8e2986476b44",
-        "how": "View your 2026 Twitch Recap. The exact objective is not announced yet.",
-        "cost": "free",
-        "desc": "This badge was earned by viewing your 2026 Twitch Recap and watching streams.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Silver Recap",
-        "img": "1e7369dc-890d-4ca2-9462-5124c81ff1b3",
-        "how": "View your 2026 Twitch Recap. The exact objective is not announced yet.",
-        "cost": "free",
-        "desc": "This badge was earned by checking out your 2026 Twitch Recap.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Gold Recap",
-        "img": "0256bae9-c609-46e6-ae1e-3ff95e98b63d",
-        "how": "View your 2026 Twitch Recap. The exact objective is not announced yet.",
-        "cost": "free",
-        "desc": "This badge was earned by viewing your 2026 Twitch Recap and watching even more streams. Legendary!",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "note": "Dates and objectives not announced yet. The badges go to viewers who check out their 2026 Twitch Recap."
-  },
-  {
-    "id": "apex-legends",
-    "name": "Apex Legends",
-    "category": "Apex Legends",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Apex Sigil",
-        "img": "990f5027-ad94-473b-88d9-7c9dd74b8edd",
-        "how": "Watch 30 minutes in the Apex Legends category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Apex Legends category for 30 minutes",
-        "how_src": "manual"
-      },
-      {
-        "name": "Predator Icon",
-        "img": "e9ef330a-86fc-40fc-b171-a0773acb8f6c",
-        "how": "Subscribe or gift a Tier 1 sub in the Apex Legends category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Apex Legends category",
-        "how_src": "manual"
-      }
-    ],
-    "channel": "any",
-    "note": "Dates not announced yet."
-  },
-  {
-    "id": "clixmas",
+ {
+  "id": "merlies",
+  "name": "The Merlies",
+  "category": "The Merlies",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Merlies",
+    "img": "73fdb5b6-59dc-41ff-8557-8f09144415b2",
+    "how": "Watch 30 minutes in The Merlies category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in The Merlies category for 30min",
+    "how_src": "manual"
+   }
+  ],
+  "channel": "any",
+  "note": "Dates not announced yet.",
+  "name_src": "manual"
+ },
+ {
+  "id": "mega-man",
+  "name": "Capcom",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Mega Man",
+    "img": "a26e8324-4b69-47ae-9624-71c6e8d639ee",
+    "how": "Subscribe or gift a Tier 1 sub in an eligible Capcom category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in select Capcom categories during Winter Drops Fest 2026!",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates and the 3 eligible Capcom categories are not announced yet."
+ },
+ {
+  "id": "aion-2",
+  "name": "Aion 2 Season 2 Launch",
+  "category": "AION 2",
+  "start": "2026-12-04T08:00:00Z",
+  "end": "2026-12-19T07:58:00Z",
+  "badges": [
+   {
+    "name": "Aion 2",
+    "img": "e7e38c47-21b8-4d2f-ab02-43ca47fa43c8",
+    "how": "Subscribe or gift a Tier 1 sub in the AION 2 category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "dates_src": "manual"
+ },
+ {
+  "id": "nioh-3",
+  "name": "Nioh 3",
+  "category": "Nioh 3",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Chijiko",
+    "img": "ec4cdf6c-b33a-4add-b3a5-3300793ea43f",
+    "how": "Subscribe or gift a Tier 1 sub in the Nioh 3 category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Nioh 3 category during the 10th anniversary of the Nioh franchise!",
+    "how_src": "manual"
+   }
+  ],
+  "channel": "any",
+  "note": "Dates not announced yet.",
+  "name_src": "manual"
+ },
+ {
+  "id": "fast53",
+  "name": "Fast 53",
+  "category": "Fast53",
+  "start": "2026-12-04T08:00:00Z",
+  "end": "2026-12-07T07:59:00Z",
+  "badges": [
+   {
+    "name": "Fast53",
+    "img": "4a6680d9-aa36-4b90-ae9a-55a696bc4499",
+    "how": "Watch 10 hours in the Fast53 category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching Ludwig's Fast53 event!",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "dates_src": "manual"
+ },
+ {
+  "id": "marvel-rivals",
+  "name": "Marvel Rivals",
+  "category": "Marvel Rivals",
+  "start": "2026-12-04T08:00:00Z",
+  "end": "2026-12-19T07:58:00Z",
+  "badges": [
+   {
+    "name": "Jeff-Pool",
+    "img": "116f319d-a955-464e-bf5f-583c355c0277",
+    "how": "Subscribe or gift a Tier 1 sub in the Marvel Rivals category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Marvel Rivals category during Marvel Rivals' 2nd Anniversary!",
+    "how_src": "manual"
+   }
+  ],
+  "channel": "any",
+  "name_src": "manual",
+  "dates_src": "manual"
+ },
+ {
+  "id": "ace-combat-8-tasha",
+  "name": "ACE COMBAT 8: WINGS OF THEVE",
+  "category": "ACE COMBAT 8: WINGS OF THEVE",
+  "start": "2026-12-03T08:00:00Z",
+  "end": "2026-12-31T07:59:00Z",
+  "badges": [
+   {
+    "name": "ACE COMBAT 8 Tasha",
+    "img": "8f276a6e-7c1a-4563-bab5-9adfdc70d13a",
+    "how": "Subscribe or gift a Tier 1 sub in the ACE COMBAT 8: WINGS OF THEVE category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to an ACE COMBAT streamer.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "dates_src": "manual"
+ },
+ {
+  "id": "psyduck-golduck",
+  "name": "Psyduck & Golduck",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Psyduck",
+    "img": "062343f5-b042-4347-b4e0-c488050eeecd",
+    "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Psyduck.",
+    "cost": "paid",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Golduck",
+    "img": "31e58b42-5431-4244-bc64-a0b0669576d3",
+    "how": "Unlock Psyduck, then keep watching.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates and eligible categories are not announced yet."
+ },
+ {
+  "id": "piplup-evolutions",
+  "name": "Piplup & evolutions",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Piplup",
+    "img": "6e915083-f23b-4cd3-ab99-516e47b7229a",
+    "how": "Watch a stream in an eligible category.",
+    "cost": "free",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Prinplup",
+    "img": "0624b98c-a99c-41fa-8335-0d91e73ad104",
+    "how": "Unlock Piplup, then keep watching.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Empoleon",
+    "img": "fd111d6c-715a-4b52-8d83-28a438a7d3d1",
+    "how": "Unlock Prinplup, then keep watching.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates and eligible categories are not announced yet."
+ },
+ {
+  "id": "munchlax-snorlax",
+  "name": "Munchlax & Snorlax",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Munchlax",
+    "img": "4163706b-00b8-44ac-8421-e398a5f66f2a",
+    "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Munchlax.",
+    "cost": "paid",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Snorlax",
+    "img": "482e3561-7121-4392-be67-c49d496ae670",
+    "how": "Unlock Munchlax, then keep watching.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates and eligible categories are not announced yet."
+ },
+ {
+  "id": "slowpoke-slowbro",
+  "name": "Slowpoke & Slowbro",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Slowpoke",
+    "img": "5290dd39-b20b-466f-8bbf-3c5bf5f9e362",
+    "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Slowpoke.",
+    "cost": "paid",
+    "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Slowbro",
+    "img": "8fbead8b-3535-47b3-a938-8e49eb738a12",
+    "how": "Unlock Slowpoke, then keep watching.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates and eligible categories are not announced yet."
+ },
+ {
+  "id": "hype-train-pinata",
+  "name": "Hype Train Piñata",
+  "category": "Any",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Piñata MVP 1",
+    "img": "8d86e708-cf99-4141-9d1f-46e68ab0504a",
+    "how": "Be the top contributor on a Hype Train Piñata in the channel.",
+    "cost": "paid",
+    "desc": "Top contributor on 1 or more Hype Train Piñatas in this channel",
+    "how_src": "manual"
+   },
+   {
+    "name": "Piñata Breaker 1",
+    "img": "d0ab8d1d-d0b1-409c-b937-7bab3a9ee35f",
+    "how": "Land the final hit on a Hype Train Piñata in the channel.",
+    "cost": "paid",
+    "desc": "Landed the final hit on 1 or more Hype Train Piñatas in this channel",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Earned during a Hype Train Piñata in a channel. Not a time-limited event."
+ },
+ {
+  "id": "twitch-recap-2026",
+  "name": "Twitch Recap",
+  "category": "Any",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Purple Recap",
+    "img": "dd99dfc1-45c1-4c38-a327-8e2986476b44",
+    "how": "View your 2026 Twitch Recap. The exact objective is not announced yet.",
+    "cost": "free",
+    "desc": "This badge was earned by viewing your 2026 Twitch Recap and watching streams.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Silver Recap",
+    "img": "1e7369dc-890d-4ca2-9462-5124c81ff1b3",
+    "how": "View your 2026 Twitch Recap. The exact objective is not announced yet.",
+    "cost": "free",
+    "desc": "This badge was earned by checking out your 2026 Twitch Recap.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Gold Recap",
+    "img": "0256bae9-c609-46e6-ae1e-3ff95e98b63d",
+    "how": "View your 2026 Twitch Recap. The exact objective is not announced yet.",
+    "cost": "free",
+    "desc": "This badge was earned by viewing your 2026 Twitch Recap and watching even more streams. Legendary!",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates and objectives not announced yet. The badges go to viewers who check out their 2026 Twitch Recap."
+ },
+ {
+  "id": "apex-legends",
+  "name": "Apex Legends",
+  "category": "Apex Legends",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Apex Sigil",
+    "img": "990f5027-ad94-473b-88d9-7c9dd74b8edd",
+    "how": "Watch 30 minutes in the Apex Legends category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Apex Legends category for 30 minutes",
+    "how_src": "manual"
+   },
+   {
+    "name": "Predator Icon",
+    "img": "e9ef330a-86fc-40fc-b171-a0773acb8f6c",
+    "how": "Subscribe or gift a Tier 1 sub in the Apex Legends category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Apex Legends category",
+    "how_src": "manual"
+   }
+  ],
+  "channel": "any",
+  "note": "Dates not announced yet."
+ },
+ {
+  "id": "clixmas",
+  "name": "Clixmas",
+  "category": "Special Events",
+  "start": "2026-12-02T08:00:00Z",
+  "end": "2026-12-13T23:29:00Z",
+  "badges": [
+   {
     "name": "Clixmas",
-    "category": "Special Events",
-    "start": "2026-12-02T08:00:00Z",
-    "end": "2026-12-13T23:29:00Z",
-    "badges": [
-      {
-        "name": "Clixmas",
-        "img": "0ae5be58-e857-48be-bcba-79237374eee1",
-        "how": "Watch Clix's channel for 3 hours during Clixmas.",
-        "cost": "free",
-        "desc": "This badge was earned by watching Clix during Clixmas!",
-        "how_src": "manual"
-      },
-      {
-        "name": "Santa Clix",
-        "img": "094fe97c-a0ae-4028-b172-4a843c02794b",
-        "how": "Gift 3 Tier 1 subs in Clix's channel during Clixmas.",
-        "cost": "paid",
-        "desc": "This badge was earned by gifting 3 subs in Clix's channel during Clixmas.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channels": [
-      "Clix"
-    ],
-    "note": "Only on the Clix channel.",
-    "dates_src": "manual"
-  },
-  {
-    "id": "eft",
-    "name": "Escape From Tarkov",
-    "category": "Escape from Tarkov",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Extraction_in",
-        "img": "bb2454a9-57b8-42e5-8fa1-d5f34d13438b",
-        "how": "Watch 15 minutes in the Escape from Tarkov category.",
-        "cost": "free",
-        "desc": "Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \"Extraction_in\" chat badge!",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "note": "Dates not announced yet."
-  },
-  {
-    "id": "sea-of-thieves",
-    "name": "Sea of Thieves",
-    "category": "Sea of Thieves",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Festive Gift",
-        "img": "5b63e522-4e0b-4051-bf00-fdeaa7681d0c",
-        "how": "Subscribe or gift 2 Tier 1 subs in the Sea of Thieves category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting two subs to a streamer in the Sea of Thieves category during Festival of Giving.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Festive Skull",
-        "img": "65dd8be5-ce43-4edb-b51e-6b2e4894746b",
-        "how": "Subscribe or gift 3 Tier 1 subs in the Sea of Thieves category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting three subs to a streamer in the Sea of Thieves category during Festival of Giving.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "note": "Dates not announced yet."
-  },
-  {
-    "id": "rust",
-    "name": "RUST",
-    "category": "Rust",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Rustmas 2026",
-        "img": "5901a8f4-a868-42db-89ab-4cfde32099c0",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Rust category during Rustmas 2026"
-      }
-    ],
-    "name_src": "manual",
-    "note": "Dates not announced yet.",
-    "channel": "any"
-  },
-  {
-    "id": "dragonwilds-prayer-icon",
-    "name": "RuneScape: Dragonwilds",
-    "category": "RuneScape: Dragonwilds",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Dragonwilds Prayer Icon",
-        "img": "ab888886-d15d-47d5-925a-69255dbc9fb4",
-        "how": "Watch an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance (the Prayer skill).",
-        "cost": "free",
-        "desc": "This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. ",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "note": "Dates and channels are not announced yet."
-  },
-  {
-    "id": "witcher-3-wild-hunt-remastered",
-    "name": "The Witcher 3: Wild Hunt – Remastered",
-    "category": "The Witcher 3: Wild Hunt Remastered",
-    "start": "2026-12-01T11:04:00Z",
-    "end": "2026-12-14T10:59:00Z",
-    "badges": [
-      {
-        "name": "Witcher Holidays Ciri",
-        "img": "6384f1b7-ba6d-4caf-8b00-330182524219",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in The Witcher 3: Wild Hunt Remastered category"
-      },
-      {
-        "name": "Witcher Holidays Geralt",
-        "img": "36680bf1-6216-4261-ae66-9b4d1d2a0d4d",
-        "how": "Watch 30 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in The Witcher 3: Wild Hunt Remastered category for 30 minutes"
-      }
-    ],
-    "name_src": "manual",
-    "channel": "any",
-    "dates_src": "manual"
-  },
-  {
-    "id": "two-point-museum",
-    "name": "Two Point Museum",
-    "category": "Two Point Museum",
-    "start": "2026-12-01T15:00:00Z",
-    "end": "2026-12-29T14:58:00Z",
-    "badges": [
-      {
-        "name": "Two Point Dino",
-        "img": "b950d645-267a-4517-9be6-f2249a4bd0f9",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Two Point Museum category."
-      },
-      {
-        "name": "Two Point Pet Rock",
-        "img": "dde17460-284c-43f8-b694-1766dfe3e1bb",
-        "how": "Watch 30 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Two Point Museum category for 30 minutes"
-      }
-    ],
-    "dates_src": "manual",
-    "channel": "any"
-  },
-  {
-    "id": "world-of-tanks",
-    "name": "World of Tanks",
-    "category": "World of Tanks",
-    "start": "",
-    "end": "",
-    "badges": [
-      {
-        "name": "Support a Streamer 2027",
-        "img": "c36a1cee-b233-4e3a-8850-de5c5b87fd6b",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the World of Tanks category during Holiday Ops 2027",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "note": "Dates not announced yet.",
-    "channel": "any"
-  },
-  {
-    "id": "fallout-76-world-pets",
-    "name": "Fallout 76",
-    "category": "Fallout 76",
-    "start": "2026-12-01T17:00:00Z",
-    "end": "2026-12-28T16:59:00Z",
-    "badges": [
-      {
-        "name": "Fallout 76: World Pets",
-        "img": "966e7cee-132a-408b-be36-6f3a28098177",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a Fallout 76 creator during the launch of Fallout 76 World Pets.",
-        "how_src": "manual"
-      }
-    ],
-    "dates_src": "manual",
-    "name_src": "manual",
-    "channel": "any"
-  },
-  {
-    "id": "together-for-good-2026",
-    "name": "Together For Good 2026",
-    "category": "Charity streams",
-    "start": "2026-12-01T17:00:00Z",
-    "end": "2026-12-13T23:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "note": "The badges go to viewers who donate through the Twitch charity tool during the event. You will get your badges after a week.",
-    "badges": [
-      {
-        "name": "Giving",
-        "img": "9c93e189-9078-42a4-8b76-a36fb964faa2",
-        "how": "Donate $5 or more to an eligible charity during Together for Good 2026. You will get your badge after a week.",
-        "cost": "paid",
-        "desc": "This badge was earned by donating $5 or more during Twitch Together for Good 2026!",
-        "how_src": "manual"
-      },
-      {
-        "name": "Giving-er",
-        "img": "c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e",
-        "how": "Donate $50 or more to an eligible charity during Together for Good 2026. You will get your badge after a week.",
-        "cost": "paid",
-        "desc": "This badge was earned by donating $50 or more during Twitch Together for Good 2026!",
-        "how_src": "manual"
-      },
-      {
-        "name": "Giving-est",
-        "img": "2707c6a5-51a4-4a9d-a726-8f53c964e76a",
-        "how": "Donate $100 or more to an eligible charity during Together for Good 2026. You will get your badge after a week.",
-        "cost": "paid",
-        "desc": "This badge was earned by donating $100 or more during Twitch Together for Good 2026!",
-        "how_src": "manual"
-      }
-    ],
-    "channel": "any"
-  },
-  {
-    "id": "osrs-hardcore-worlds",
-    "name": "Old School RuneScape Hardcore Worlds",
-    "category": "Old School RuneScape",
-    "start": "2026-11-18T13:04:00Z",
-    "end": "2026-11-30T23:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "badges": [
-      {
-        "name": "RuneScape Bones",
-        "img": "95507c79-f87e-4a0d-9940-92af830b3b36",
-        "how": "Watch 60 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching 60 minutes of any channel streaming in the Old School RuneScape category.",
-        "how_src": "manual"
-      },
-      {
-        "name": "RuneScape Gnome Plush",
-        "img": "8b5bf6d2-3f89-4c24-a6c2-c5eda04ce1e6",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to any channel streaming in the Old School RuneScape category.",
-        "how_src": "manual"
-      }
-    ],
-    "channel": "any"
-  },
-  {
-    "id": "osrs-santa-hat",
-    "name": "Old School RuneScape",
-    "category": "Old School RuneScape",
-    "start": "2026-12-01T00:00:00Z",
-    "end": "2026-12-27T23:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "badges": [
-      {
-        "name": "RuneScape Santa Hat",
-        "img": "2bee9264-647c-4bdc-921f-cb5e651b1c64",
-        "how": "Watch 60 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching 60 minutes of any channel streaming in the Old School RuneScape category during December 2026.",
-        "how_src": "manual"
-      }
-    ],
-    "channel": "any"
-  },
-  {
-    "id": "runescape-december",
-    "name": "Runescape",
-    "category": "RuneScape",
-    "start": "2026-12-02T11:00:00Z",
-    "end": "2026-12-17T23:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "badges": [
-      {
-        "name": "RuneScape Quest Icon",
-        "img": "bf75cdff-7b3a-4ba6-a1d5-e00563b9877e",
-        "how": "Watch 60 minutes in the RuneScape category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "minecraft-golden-frog",
-    "name": "The Streamer Awards 2026: Minecraft Golden Frog",
-    "category": "The Streamer Awards",
-    "start": "2026-11-13T03:00:00Z",
-    "end": "2026-11-13T05:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "channels": [
-      "QTCinderella"
-    ],
-    "note": "Only during The Streamer Awards 2026 show on twitch.tv/qtcinderella.",
-    "badges": [
-      {
-        "name": "Minecraft Golden Frog",
-        "img": "8d2de51b-76ac-4680-89c8-89e710663b09",
-        "how": "Watch 15 minutes on twitch.tv/qtcinderella in The Streamer Awards category.",
-        "cost": "free",
-        "desc": "The Minecraft Golden Frog badge was earned by watching 15 minutes of The Streamer Awards 2026!",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "streamer-awards-2026-vote-nov",
-    "name": "The Streamer Awards 2026 (November)",
-    "category": "The Streamer Awards",
-    "start": "2026-11-12T17:00:00Z",
-    "end": "2026-11-13T07:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "channels": [
-      "QTCinderella"
-    ],
-    "note": "Only on twitch.tv/qtcinderella. The badge could also be earned in the October window.",
-    "badges": [
-      {
-        "name": "Streamer Awards 2026 Vote",
-        "img": "941f3939-ae1c-4b47-a5fd-9adc53d3a4f4",
-        "how": "Watch 15 minutes on twitch.tv/qtcinderella in The Streamer Awards category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching and voting on the 2026 Streamer Awards!",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "jordan-x-space-jam-nov19",
-    "name": "Space Jam's 30th Anniversary (Nov 19)",
-    "category": "Grand Theft Auto VI",
-    "start": "2026-11-19T20:00:00Z",
-    "end": "2026-11-20T20:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "channels": [
-      "Samham"
-    ],
-    "note": "A fourth window of the Jordan x Space Jam badge, on twitch.tv/samham in the Grand Theft Auto VI category.",
-    "badges": [
-      {
-        "name": "Jordan x Space Jam",
-        "img": "f7d0e088-2870-4b20-93e8-ab0fedfe50e4",
-        "how": "Watch 15 minutes on twitch.tv/samham in the Grand Theft Auto VI category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching Jordan x Space Jam streams during TwitchCon San Diego 2026!",
-        "how_src": "manual"
-      }
-    ],
-    "about": "Jordan Brand's Jumpman badge for the 30th anniversary of Space Jam, given out on changing channels during TwitchCon San Diego 2026."
-  },
-  {
-    "id": "jordan-x-space-jam",
-    "name": "Space Jam's 30th Anniversary",
-    "category": "Unknown",
-    "start": "2026-11-15T22:00:00Z",
-    "end": "2026-11-15T22:45:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "note": "Third window, only 45 minutes, on two eligible channels that are not named yet. The earlier windows used twitch.tv/samham, twitch.tv/realkatieb and twitch.tv/itspikaaa.",
-    "badges": [
-      {
-        "name": "Jordan x Space Jam",
-        "img": "f7d0e088-2870-4b20-93e8-ab0fedfe50e4",
-        "how": "Watch 15 minutes on one of the two eligible channels (not named yet).",
-        "cost": "free",
-        "desc": "This badge was earned by watching Jordan x Space Jam streams during TwitchCon San Diego 2026!",
-        "how_src": "manual"
-      }
-    ],
-    "channels": [],
-    "about": "Jordan Brand's Jumpman badge for the 30th anniversary of Space Jam, given out on changing channels during TwitchCon San Diego 2026."
-  },
-  {
-    "id": "jordan-x-space-jam-nov14",
-    "name": "Space Jam's 30th Anniversary (Nov 14)",
-    "category": "IRL",
-    "start": "2026-11-14T18:15:00Z",
-    "end": "2026-11-14T19:29:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "channels": [
-      "RealKatieB",
-      "itspikaaa",
-      "Samham"
-    ],
-    "note": "An earlier window of the Jordan x Space Jam badge.",
-    "badges": [
-      {
-        "name": "Jordan x Space Jam",
-        "img": "f7d0e088-2870-4b20-93e8-ab0fedfe50e4",
-        "how": "Watch 15 minutes on twitch.tv/realkatieb, twitch.tv/itspikaaa or twitch.tv/samham.",
-        "cost": "free",
-        "desc": "This badge was earned by watching Jordan x Space Jam streams during TwitchCon San Diego 2026!",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "jordan-x-space-jam-nov13",
-    "name": "Space Jam's 30th Anniversary (Nov 13)",
-    "category": "IRL",
-    "start": "2026-11-13T20:25:00Z",
-    "end": "2026-11-14T07:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "channels": [
-      "Samham"
-    ],
-    "note": "An earlier window of the Jordan x Space Jam badge.",
-    "badges": [
-      {
-        "name": "Jordan x Space Jam",
-        "img": "f7d0e088-2870-4b20-93e8-ab0fedfe50e4",
-        "how": "Watch 15 minutes on twitch.tv/samham.",
-        "cost": "free",
-        "desc": "This badge was earned by watching Jordan x Space Jam streams during TwitchCon San Diego 2026!",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "metaphor-refantazio",
-    "name": "Metaphor: ReFantazio",
-    "category": "Metaphor: ReFantazio",
-    "start": "2026-11-14T18:00:00Z",
-    "end": "2026-12-12T17:59:00Z",
-    "badges": [
-      {
-        "name": "Gallica",
-        "img": "d2adf631-2045-4246-9c34-201487e809ae",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Metaphor: ReFantazio category during the Switch 2 launch!"
-      }
-    ],
-    "dates_src": "manual"
-  },
-  {
-    "id": "doom-the-dark-ages",
+    "img": "0ae5be58-e857-48be-bcba-79237374eee1",
+    "how": "Watch Clix's channel for 3 hours during Clixmas.",
+    "cost": "free",
+    "desc": "This badge was earned by watching Clix during Clixmas!",
+    "how_src": "manual"
+   },
+   {
+    "name": "Santa Clix",
+    "img": "094fe97c-a0ae-4028-b172-4a843c02794b",
+    "how": "Gift 3 Tier 1 subs in Clix's channel during Clixmas.",
+    "cost": "paid",
+    "desc": "This badge was earned by gifting 3 subs in Clix's channel during Clixmas.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channels": [
+   "Clix"
+  ],
+  "note": "Only on the Clix channel.",
+  "dates_src": "manual"
+ },
+ {
+  "id": "eft",
+  "name": "Escape From Tarkov",
+  "category": "Escape from Tarkov",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Extraction_in",
+    "img": "bb2454a9-57b8-42e5-8fa1-d5f34d13438b",
+    "how": "Watch 15 minutes in the Escape from Tarkov category.",
+    "cost": "free",
+    "desc": "Hold the Point is in Escape from Tarkov! Watch EFT streamers fight off massive waves of Scavs on Woods while you earn in-game rewards just for tuning in!\nPlus, watch any streamer live in the EFT category for 15 min to unlock the exclusive \"Extraction_in\" chat badge!",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates not announced yet."
+ },
+ {
+  "id": "sea-of-thieves",
+  "name": "Sea of Thieves",
+  "category": "Sea of Thieves",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Festive Gift",
+    "img": "5b63e522-4e0b-4051-bf00-fdeaa7681d0c",
+    "how": "Subscribe or gift 2 Tier 1 subs in the Sea of Thieves category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting two subs to a streamer in the Sea of Thieves category during Festival of Giving.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Festive Skull",
+    "img": "65dd8be5-ce43-4edb-b51e-6b2e4894746b",
+    "how": "Subscribe or gift 3 Tier 1 subs in the Sea of Thieves category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting three subs to a streamer in the Sea of Thieves category during Festival of Giving.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates not announced yet."
+ },
+ {
+  "id": "rust",
+  "name": "RUST",
+  "category": "Rust",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Rustmas 2026",
+    "img": "5901a8f4-a868-42db-89ab-4cfde32099c0",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Rust category during Rustmas 2026"
+   }
+  ],
+  "name_src": "manual",
+  "note": "Dates not announced yet.",
+  "channel": "any"
+ },
+ {
+  "id": "dragonwilds-prayer-icon",
+  "name": "RuneScape: Dragonwilds",
+  "category": "RuneScape: Dragonwilds",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Dragonwilds Prayer Icon",
+    "img": "ab888886-d15d-47d5-925a-69255dbc9fb4",
+    "how": "Watch an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance (the Prayer skill).",
+    "cost": "free",
+    "desc": "This badge was awarded to viewers who tuned in to an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance, including the Prayer Skill. ",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "note": "Dates and channels are not announced yet."
+ },
+ {
+  "id": "witcher-3-wild-hunt-remastered",
+  "name": "The Witcher 3: Wild Hunt – Remastered",
+  "category": "The Witcher 3: Wild Hunt Remastered",
+  "start": "2026-12-01T11:04:00Z",
+  "end": "2026-12-14T10:59:00Z",
+  "badges": [
+   {
+    "name": "Witcher Holidays Ciri",
+    "img": "6384f1b7-ba6d-4caf-8b00-330182524219",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in The Witcher 3: Wild Hunt Remastered category"
+   },
+   {
+    "name": "Witcher Holidays Geralt",
+    "img": "36680bf1-6216-4261-ae66-9b4d1d2a0d4d",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in The Witcher 3: Wild Hunt Remastered category for 30 minutes"
+   }
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "dates_src": "manual"
+ },
+ {
+  "id": "two-point-museum",
+  "name": "Two Point Museum",
+  "category": "Two Point Museum",
+  "start": "2026-12-01T15:00:00Z",
+  "end": "2026-12-29T14:58:00Z",
+  "badges": [
+   {
+    "name": "Two Point Dino",
+    "img": "b950d645-267a-4517-9be6-f2249a4bd0f9",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Two Point Museum category."
+   },
+   {
+    "name": "Two Point Pet Rock",
+    "img": "dde17460-284c-43f8-b694-1766dfe3e1bb",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Two Point Museum category for 30 minutes"
+   }
+  ],
+  "dates_src": "manual",
+  "channel": "any"
+ },
+ {
+  "id": "world-of-tanks",
+  "name": "World of Tanks",
+  "category": "World of Tanks",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Support a Streamer 2027",
+    "img": "c36a1cee-b233-4e3a-8850-de5c5b87fd6b",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the World of Tanks category during Holiday Ops 2027",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "note": "Dates not announced yet.",
+  "channel": "any"
+ },
+ {
+  "id": "fallout-76-world-pets",
+  "name": "Fallout 76",
+  "category": "Fallout 76",
+  "start": "2026-12-01T17:00:00Z",
+  "end": "2026-12-28T16:59:00Z",
+  "badges": [
+   {
+    "name": "Fallout 76: World Pets",
+    "img": "966e7cee-132a-408b-be36-6f3a28098177",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a Fallout 76 creator during the launch of Fallout 76 World Pets.",
+    "how_src": "manual"
+   }
+  ],
+  "dates_src": "manual",
+  "name_src": "manual",
+  "channel": "any"
+ },
+ {
+  "id": "together-for-good-2026",
+  "name": "Together For Good 2026",
+  "category": "Charity streams",
+  "start": "2026-12-01T17:00:00Z",
+  "end": "2026-12-13T23:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "note": "The badges go to viewers who donate through the Twitch charity tool during the event. You will get your badges after a week.",
+  "badges": [
+   {
+    "name": "Giving",
+    "img": "9c93e189-9078-42a4-8b76-a36fb964faa2",
+    "how": "Donate $5 or more to an eligible charity during Together for Good 2026. You will get your badge after a week.",
+    "cost": "paid",
+    "desc": "This badge was earned by donating $5 or more during Twitch Together for Good 2026!",
+    "how_src": "manual"
+   },
+   {
+    "name": "Giving-er",
+    "img": "c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e",
+    "how": "Donate $50 or more to an eligible charity during Together for Good 2026. You will get your badge after a week.",
+    "cost": "paid",
+    "desc": "This badge was earned by donating $50 or more during Twitch Together for Good 2026!",
+    "how_src": "manual"
+   },
+   {
+    "name": "Giving-est",
+    "img": "2707c6a5-51a4-4a9d-a726-8f53c964e76a",
+    "how": "Donate $100 or more to an eligible charity during Together for Good 2026. You will get your badge after a week.",
+    "cost": "paid",
+    "desc": "This badge was earned by donating $100 or more during Twitch Together for Good 2026!",
+    "how_src": "manual"
+   }
+  ],
+  "channel": "any"
+ },
+ {
+  "id": "osrs-hardcore-worlds",
+  "name": "Old School RuneScape Hardcore Worlds",
+  "category": "Old School RuneScape",
+  "start": "2026-11-18T13:04:00Z",
+  "end": "2026-11-30T23:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "badges": [
+   {
+    "name": "RuneScape Bones",
+    "img": "95507c79-f87e-4a0d-9940-92af830b3b36",
+    "how": "Watch 60 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching 60 minutes of any channel streaming in the Old School RuneScape category.",
+    "how_src": "manual"
+   },
+   {
+    "name": "RuneScape Gnome Plush",
+    "img": "8b5bf6d2-3f89-4c24-a6c2-c5eda04ce1e6",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to any channel streaming in the Old School RuneScape category.",
+    "how_src": "manual"
+   }
+  ],
+  "channel": "any"
+ },
+ {
+  "id": "osrs-santa-hat",
+  "name": "Old School RuneScape",
+  "category": "Old School RuneScape",
+  "start": "2026-12-01T00:00:00Z",
+  "end": "2026-12-27T23:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "badges": [
+   {
+    "name": "RuneScape Santa Hat",
+    "img": "2bee9264-647c-4bdc-921f-cb5e651b1c64",
+    "how": "Watch 60 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching 60 minutes of any channel streaming in the Old School RuneScape category during December 2026.",
+    "how_src": "manual"
+   }
+  ],
+  "channel": "any"
+ },
+ {
+  "id": "runescape-december",
+  "name": "Runescape",
+  "category": "RuneScape",
+  "start": "2026-12-02T11:00:00Z",
+  "end": "2026-12-17T23:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "badges": [
+   {
+    "name": "RuneScape Quest Icon",
+    "img": "bf75cdff-7b3a-4ba6-a1d5-e00563b9877e",
+    "how": "Watch 60 minutes in the RuneScape category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching 60 minutes of any channel streaming in the RuneScape category.",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "minecraft-golden-frog",
+  "name": "The Streamer Awards 2026: Minecraft Golden Frog",
+  "category": "The Streamer Awards",
+  "start": "2026-11-13T03:00:00Z",
+  "end": "2026-11-13T05:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "channels": [
+   "QTCinderella"
+  ],
+  "note": "Only during The Streamer Awards 2026 show on twitch.tv/qtcinderella.",
+  "badges": [
+   {
+    "name": "Minecraft Golden Frog",
+    "img": "8d2de51b-76ac-4680-89c8-89e710663b09",
+    "how": "Watch 15 minutes on twitch.tv/qtcinderella in The Streamer Awards category.",
+    "cost": "free",
+    "desc": "The Minecraft Golden Frog badge was earned by watching 15 minutes of The Streamer Awards 2026!",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "streamer-awards-2026-vote-nov",
+  "name": "The Streamer Awards 2026 (November)",
+  "category": "The Streamer Awards",
+  "start": "2026-11-12T17:00:00Z",
+  "end": "2026-11-13T07:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "channels": [
+   "QTCinderella"
+  ],
+  "note": "Only on twitch.tv/qtcinderella. The badge could also be earned in the October window.",
+  "badges": [
+   {
+    "name": "Streamer Awards 2026 Vote",
+    "img": "941f3939-ae1c-4b47-a5fd-9adc53d3a4f4",
+    "how": "Watch 15 minutes on twitch.tv/qtcinderella in The Streamer Awards category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching and voting on the 2026 Streamer Awards!",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "jordan-x-space-jam-nov19",
+  "name": "Space Jam's 30th Anniversary (Nov 19)",
+  "category": "Grand Theft Auto VI",
+  "start": "2026-11-19T20:00:00Z",
+  "end": "2026-11-20T20:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "channels": [
+   "Samham"
+  ],
+  "note": "A fourth window of the Jordan x Space Jam badge, on twitch.tv/samham in the Grand Theft Auto VI category.",
+  "badges": [
+   {
+    "name": "Jordan x Space Jam",
+    "img": "f7d0e088-2870-4b20-93e8-ab0fedfe50e4",
+    "how": "Watch 15 minutes on twitch.tv/samham in the Grand Theft Auto VI category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching Jordan x Space Jam streams during TwitchCon San Diego 2026!",
+    "how_src": "manual"
+   }
+  ],
+  "about": "Jordan Brand's Jumpman badge for the 30th anniversary of Space Jam, given out on changing channels during TwitchCon San Diego 2026."
+ },
+ {
+  "id": "jordan-x-space-jam",
+  "name": "Space Jam's 30th Anniversary",
+  "category": "Unknown",
+  "start": "2026-11-15T22:00:00Z",
+  "end": "2026-11-15T22:45:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "note": "Third window, only 45 minutes, on two eligible channels that are not named yet. The earlier windows used twitch.tv/samham, twitch.tv/realkatieb and twitch.tv/itspikaaa.",
+  "badges": [
+   {
+    "name": "Jordan x Space Jam",
+    "img": "f7d0e088-2870-4b20-93e8-ab0fedfe50e4",
+    "how": "Watch 15 minutes on one of the two eligible channels (not named yet).",
+    "cost": "free",
+    "desc": "This badge was earned by watching Jordan x Space Jam streams during TwitchCon San Diego 2026!",
+    "how_src": "manual"
+   }
+  ],
+  "channels": [],
+  "about": "Jordan Brand's Jumpman badge for the 30th anniversary of Space Jam, given out on changing channels during TwitchCon San Diego 2026."
+ },
+ {
+  "id": "jordan-x-space-jam-nov14",
+  "name": "Space Jam's 30th Anniversary (Nov 14)",
+  "category": "IRL",
+  "start": "2026-11-14T18:15:00Z",
+  "end": "2026-11-14T19:29:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "channels": [
+   "RealKatieB",
+   "itspikaaa",
+   "Samham"
+  ],
+  "note": "An earlier window of the Jordan x Space Jam badge.",
+  "badges": [
+   {
+    "name": "Jordan x Space Jam",
+    "img": "f7d0e088-2870-4b20-93e8-ab0fedfe50e4",
+    "how": "Watch 15 minutes on twitch.tv/realkatieb, twitch.tv/itspikaaa or twitch.tv/samham.",
+    "cost": "free",
+    "desc": "This badge was earned by watching Jordan x Space Jam streams during TwitchCon San Diego 2026!",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "jordan-x-space-jam-nov13",
+  "name": "Space Jam's 30th Anniversary (Nov 13)",
+  "category": "IRL",
+  "start": "2026-11-13T20:25:00Z",
+  "end": "2026-11-14T07:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "channels": [
+   "Samham"
+  ],
+  "note": "An earlier window of the Jordan x Space Jam badge.",
+  "badges": [
+   {
+    "name": "Jordan x Space Jam",
+    "img": "f7d0e088-2870-4b20-93e8-ab0fedfe50e4",
+    "how": "Watch 15 minutes on twitch.tv/samham.",
+    "cost": "free",
+    "desc": "This badge was earned by watching Jordan x Space Jam streams during TwitchCon San Diego 2026!",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "metaphor-refantazio",
+  "name": "Metaphor: ReFantazio",
+  "category": "Metaphor: ReFantazio",
+  "start": "2026-11-14T18:00:00Z",
+  "end": "2026-12-12T17:59:00Z",
+  "badges": [
+   {
+    "name": "Gallica",
+    "img": "d2adf631-2045-4246-9c34-201487e809ae",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Metaphor: ReFantazio category during the Switch 2 launch!"
+   }
+  ],
+  "dates_src": "manual"
+ },
+ {
+  "id": "doom-the-dark-ages",
+  "name": "DOOM: The Dark Ages",
+  "category": "DOOM: The Dark Ages",
+  "start": "2026-11-16T17:00:00Z",
+  "end": "2026-12-11T16:59:00Z",
+  "badges": [
+   {
     "name": "DOOM: The Dark Ages",
-    "category": "DOOM: The Dark Ages",
-    "start": "2026-11-16T17:00:00Z",
-    "end": "2026-12-11T16:59:00Z",
-    "badges": [
-      {
-        "name": "DOOM: The Dark Ages",
-        "img": "80e404b7-673b-4ca8-ab69-1779f9685eec",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the DOOM: The Dark Ages category during the launch of Slaughter Mode!"
-      }
-    ],
-    "dates_src": "manual"
-  },
-  {
-    "id": "gta-6",
-    "name": "Grand Theft Auto VI",
-    "category": "Grand Theft Auto VI",
-    "start": "2026-11-18T11:00:00Z",
-    "end": "2026-12-01T07:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "note": "Nov 18 to 30. Bling Badges: watch 1 hour on different days, one badge per day (in a row or not, max one per day). Heist Collection: each sub gives one random badge and emote combo. Also: the Heist Train (a GTAVI Hype Train with six pixel-art rewards) and surprise daily drops of GTAVI Ultimate Edition codes for viewers.",
-    "badges": [
-      {
-        "name": "Welcome 2 Miami",
-        "img": "1c51d343-754e-4fee-a717-ec95cafb5482",
-        "how": "Each Tier 1 sub (or gift) in the category gives one random Heist badge + emote; 3 subs give all.",
-        "cost": "paid",
-        "desc": "This badge was earned by subbing to a GTAVI streamer during launch.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Scored Big",
-        "img": "2acfc5b8-7907-4b05-9b30-e211a93ffc63",
-        "how": "Each Tier 1 sub (or gift) in the category gives one random Heist badge + emote; 3 subs give all.",
-        "cost": "paid",
-        "desc": "This badge was earned by subbing to a GTAVI streamer during launch.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Bleed Miami",
-        "img": "c7b8fc7d-7ebd-46e1-8f57-cc58ce51a9d1",
-        "how": "Each Tier 1 sub (or gift) in the category gives one random Heist badge + emote; 3 subs give all.",
-        "cost": "paid",
-        "desc": "This badge was earned by subbing to a GTAVI streamer during launch.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Purple Chain",
-        "img": "07fdf1d1-f160-4415-821e-391a90852db6",
-        "how": "Watch 1 hour a day in the category for 1 day.",
-        "cost": "free",
-        "desc": "This badge was earned for watching 1 day of GTAVI during launch week.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Bronze Chain",
-        "img": "2e7cf17d-12ba-41cd-8f9d-4d96c5f69d45",
-        "how": "Watch 1 hour a day in the category for 2 days.",
-        "cost": "free",
-        "desc": "This badge was earned for watching 2 days of GTAVI during launch week.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Silver Chain",
-        "img": "b8b5b601-d707-41c9-9fb6-9610280285e6",
-        "how": "Watch 1 hour a day in the category for 3 days.",
-        "cost": "free",
-        "desc": "This badge was earned for watching 3 days of GTAVI during launch week.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Gold Chain",
-        "img": "b7974da7-9af4-4ff6-8029-a9ca95b8b037",
-        "how": "Watch 1 hour a day in the category for 4 days.",
-        "cost": "free",
-        "desc": "This badge was earned for watching 4 days of GTAVI during launch week.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Diamond Chain",
-        "img": "7498db8a-8085-4262-ac9c-b2d13591b75f",
-        "how": "Watch 1 hour a day in the category for 5 days.",
-        "cost": "free",
-        "desc": "This badge was earned for watching 5 days of GTAVI during launch week.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Miami Chain",
-        "img": "015f3db0-1a3f-4e4a-970d-bea3adb3a331",
-        "how": "Watch 1 hour a day in the category for 6 days.",
-        "cost": "free",
-        "desc": "This badge was earned for watching 6 days of GTAVI during launch week.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Golden Iguana",
-        "img": "62c3816a-87d6-4ca0-bce0-fca6bcfa719f",
-        "how": "Collect every GTAVI badge and emote.",
-        "cost": "paid",
-        "desc": "This badge was earned by securing all the Emotes and Badges from the GTAVI launch. ",
-        "how_src": "manual"
-      }
-    ],
-    "about": "Twitch's GTAVI launch campaign: six VI pendant Bling Badges for watching (purple, rose gold, silver, gold, diamond and iridescent), the Heist Collection for subscribing (three badges, each with an emote), and the rare Golden Iguana for collecting everything."
-  },
-  {
-    "id": "payday-3",
-    "name": "PAYDAY 3",
-    "category": "PAYDAY 3",
-    "start": "2026-11-06T12:00:00Z",
-    "end": "2026-11-27T11:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "badges": [
-      {
-        "name": "Joy",
-        "img": "e8ff781d-a445-4ed3-9790-9514a2eb45f0",
-        "how": "Watch 90 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Payday 3 category for 90 minutes",
-        "how_src": "manual"
-      },
-      {
-        "name": "Clover",
-        "img": "1495822f-a2a6-46f7-8e0b-48db278621d9",
-        "how": "Watch 30 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Payday 3 category for 30 minutes",
-        "how_src": "manual"
-      },
-      {
-        "name": "KawaiiDozer",
-        "img": "a1bf84a7-cebc-496b-acf2-411938b18d9f",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Payday 3 category",
-        "how_src": "manual"
-      },
-      {
-        "name": "Pearl",
-        "img": "8346da26-6494-4edb-945d-63a50a6e416b",
-        "how": "Watch 60 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Payday 3 category for 60 minutes",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "wow-forever",
-    "name": "World of Warcraft: Forever",
-    "category": "World of Warcraft",
-    "start": "2026-11-04T16:00:00Z",
-    "end": "2026-12-01T07:58:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "about": "Celebrating the launch of WoW: Forever.",
-    "badges": [
-      {
-        "name": "Horde",
-        "img": "8dfb6f30-1ec1-497a-91e4-028a704b4f57",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "FOR THE HORDE! This badge was unlocked by subscribing or gifting a sub to a streamer during the launch of WoW: Forever.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Alliance",
-        "img": "59d5bb2e-0d62-4116-a6bc-79cd5afe9246",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "FOR THE ALLIANCE! This badge was unlocked by subscribing or gifting a sub to a streamer during the launch of WoW: Forever.",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "dbd-halloween-2026",
-    "name": "Dead by Daylight",
-    "category": "Dead by Daylight",
-    "start": "2026-10-30T21:00:00Z",
-    "end": "2026-11-09T07:58:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "about": "Part of Twitch Rivals of Terror and Stream-o-Ween 2026.",
-    "badges": [
-      {
-        "name": "DbD Halloween 2026",
-        "img": "0f60fb82-232f-4e16-a6a8-549866f99873",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer during Twitch Rivals of Terror and Stream-o-Ween 2026!",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "hunt-showdown-1896",
-    "name": "Hunt: Showdown 1896",
-    "category": "Hunt: Showdown 1896",
-    "start": "2026-10-26T14:54:00Z",
-    "end": "2026-11-09T13:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "about": "Hunt: Showdown 1896's Twitch Drops for Stream-o-Ween. Subscribing also unlocks in-game rewards.",
-    "badges": [
-      {
-        "name": "Hunt Red",
-        "img": "3433db97-62af-4475-a76d-2cc97f3af012",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Hunt: Showdown 1896 category",
-        "how_src": "manual"
-      },
-      {
-        "name": "Hunt White",
-        "img": "20dd1791-9c66-44a8-b077-fa97d0c8b88b",
-        "how": "Watch 15 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Hunt: Showdown 1896 category",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "qsmp-2-season-2",
-    "name": "QSMP 2 Season 2",
-    "category": "QSMP",
-    "start": "2026-10-21T13:00:00Z",
-    "end": "2026-11-18T12:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "channels": [
-      "QSMP",
-      "Quackity",
-      "QuackityToo"
-    ],
-    "note": "Only on twitch.tv/qsmp, twitch.tv/quackity and twitch.tv/quackitytoo. The QSMP2 badge from the March 2026 launch is back for Season 2.",
-    "about": "Quackity's QSMP 2 is back for Season 2, and so is its badge.",
-    "badges": [
-      {
-        "name": "QSMP2",
-        "img": "2fa68fb9-fcdd-4795-bfab-f408e10efaef",
-        "how": "Watch 1 hour on twitch.tv/qsmp, twitch.tv/quackity or twitch.tv/quackitytoo (QSMP category).",
-        "cost": "free",
-        "desc": "This badge was earned for watching QSMP during the initial 2026 launch!",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "qsmp-2-launch",
-    "name": "QSMP 2 Launch",
-    "category": "QSMP",
-    "start": "2026-03-14T18:00:00Z",
-    "end": "2026-07-01T14:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "channels": [
-      "Quackity",
-      "QSMP",
-      "QuackityToo"
-    ],
-    "note": "Only on twitch.tv/qsmp, twitch.tv/quackity and twitch.tv/quackitytoo. The first window of the QSMP2 badge, at the QSMP 2 launch.",
-    "badges": [
-      {
-        "name": "QSMP2",
-        "img": "2fa68fb9-fcdd-4795-bfab-f408e10efaef",
-        "how": "Watch 1 hour on twitch.tv/qsmp, twitch.tv/quackity or twitch.tv/quackitytoo (QSMP category).",
-        "cost": "free",
-        "desc": "This badge was earned for watching QSMP during the initial 2026 launch!",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "cyberpunk-2077-the-mox",
-    "name": "Cyberpunk 2077: The Mox",
-    "category": "Cyberpunk 2077",
-    "start": "2026-10-22T10:00:00Z",
-    "end": "2026-11-19T09:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "badges": [
-      {
-        "name": "The Mox",
-        "img": "1b9b6fbf-9100-4b2c-9bdf-8be0f1456ff9",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Cyberpunk 2077 category",
-        "how_src": "manual"
-      }
-    ],
-    "about": "Celebrating Cyberpunk 2077's 2.5 update."
-  },
-  {
-    "id": "cyberpunk-2077",
-    "name": "Cyberpunk: Edgerunners 2",
-    "category": "Cyberpunk 2077",
-    "start": "2026-10-19T22:01:00Z",
-    "end": "2026-10-20T22:00:00Z",
-    "badges": [
-      {
-        "name": "Edgerunners D",
-        "img": "99095484-4036-40e6-a1f6-c451e93abdeb",
-        "how": "Watch 15 minutes on twitch.tv/cdprojektred or twitch.tv/cdprojektredjapan.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Cyberpunk 2077 category during the Cyberpunk: Edgerunners 2: Twitch Co-Streaming",
-        "how_src": "manual"
-      },
-      {
-        "name": "Edgerunners Talia",
-        "img": "37886d76-944e-46ed-81ee-348d43a17922",
-        "how": "Watch 15 minutes on twitch.tv/cdprojektred or twitch.tv/cdprojektredjapan.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Cyberpunk 2077 category during the Cyberpunk: Edgerunners 2: Twitch Co-Streaming",
-        "how_src": "manual"
-      },
-      {
-        "name": "Edgerunners Weak",
-        "img": "053062de-0527-4263-a595-740dc0ec2674",
-        "how": "Watch 15 minutes on twitch.tv/cdprojektred or twitch.tv/cdprojektredjapan.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Cyberpunk 2077 category during the Cyberpunk: Edgerunners 2: Twitch Co-Streaming",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "dates_src": "manual",
-    "channels": [
-      "cdprojektred",
-      "cdprojektredjapan"
-    ],
-    "note": "Only on the CD PROJEKT RED channels. They stream it again on Oct 20 at 10:00 and 19:00 UTC."
-  },
-  {
-    "id": "gray-zone-warfare-gold",
-    "name": "Gray Zone Warfare",
-    "category": "Gray Zone Warfare",
-    "start": "2026-10-22T16:00:00Z",
-    "end": "2026-11-06T12:58:00Z",
-    "name_src": "manual",
-    "badges": [
-      {
-        "name": "Gray Zone Warfare (Gold)",
-        "img": "29bd60c0-72a3-4151-8bb8-73153add8f85",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub on one of the 38 participating Gray Zone Warfare channels.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Gray Zone Warfare category",
-        "how_src": "manual"
-      }
-    ],
-    "note": "Only on the 38 participating Gray Zone Warfare channels.",
-    "dates_src": "manual",
-    "channels": [
-      "2TwistedTV",
-      "actionjaxon",
-      "Bigfry",
-      "Crash8",
-      "DamnitBennett",
-      "OperatorDrewski",
-      "iiizwerg",
-      "jenntacles",
-      "KapitanRutain",
-      "Klean",
-      "Triple_G",
-      "CyborgAngel",
-      "TheJan11",
-      "Xyko_tv",
-      "Sixquatre",
-      "Onepeg",
-      "SgtPrepperTV",
-      "Kotton",
-      "Alpacasnackpack",
-      "bearki",
-      "thesaintglizzy",
-      "JesseKazam",
-      "Credard",
-      "TyyPlays",
-      "stankRat",
-      "HiTower_",
-      "JarH3ad_TV",
-      "ArcadeBulls",
-      "RikOnAir",
-      "Conducteir77",
-      "typecheck",
-      "Kouinia",
-      "Altair",
-      "Xos93",
-      "Xnapycz",
-      "WillerZ",
-      "SOA_SnakeEyes",
-      "AirwingMarine"
-    ],
-    "about": "For Gray Zone Warfare's 0.5 update."
-  },
-  {
-    "id": "beagoldfish",
-    "name": "Apple TV",
-    "category": "Any",
-    "start": "2026-10-20T19:00:00Z",
-    "end": "2026-11-03T19:59:59Z",
-    "badges": [
-      {
-        "name": "BeAGoldfish",
-        "img": "fa5a8b25-f4e4-443b-98c6-623c65a89296",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub on any channel.",
-        "cost": "paid",
-        "desc": "Subbed to a streamer and got 1 month of Apple TV!",
-        "how_src": "manual"
-      },
-      {
-        "name": "BelieveInRichmond",
-        "img": "07374c1e-6858-443f-8f57-cfbbe38364ca",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub on any channel.",
-        "cost": "paid",
-        "desc": "Subbed to a streamer and got 1 month of Apple TV!",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "note": "Subscribers also get 1 month of Apple TV (terms apply).",
-    "dates_src": "twitch",
-    "twitch_campaign": "b5557155-92cd-49d4-afce-5661565b8898",
-    "about": "Get two exclusive Ted Lasso Chat Badges with the purchase of a new sub or gift sub. Terms apply."
-  },
-  {
-    "id": "streamer-awards-2026-vote",
-    "name": "The Streamer Awards 2026",
-    "category": "The Streamer Awards",
-    "start": "2026-10-16T17:00:00Z",
-    "end": "2026-10-17T04:59:00Z",
-    "badges": [
-      {
-        "name": "Streamer Awards 2026 Vote",
-        "img": "941f3939-ae1c-4b47-a5fd-9adc53d3a4f4",
-        "how": "Watch 20 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching and voting on the 2026 Streamer Awards!",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "dates_src": "manual"
-  },
-  {
-    "id": "enshrouded",
-    "name": "Enshrouded 1.0 launch",
-    "category": "Enshrouded",
-    "start": "2026-10-15T08:00:00Z",
-    "end": "2026-10-29T22:58:00Z",
-    "badges": [
-      {
-        "name": "Flameborn Sigil",
-        "img": "66ccfcbb-8b82-4746-8b61-2c38f69731c7",
-        "how": "Watch 15 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Enshrouded category during the v1.0 game launch",
-        "how_src": "manual"
-      }
-    ],
-    "dates_src": "manual",
-    "name_src": "manual"
-  },
-  {
-    "id": "castlevania-belmont-s-curse",
-    "name": "Castlevania: Belmont's Curse",
-    "category": "Castlevania: Belmont's Curse",
-    "start": "2026-10-15T04:00:00Z",
-    "end": "2026-11-02T03:59:00Z",
-    "badges": [
-      {
-        "name": "Castlevania Belmont's Curse",
-        "img": "e073c4ac-2d87-4f4b-8239-a2081f4a06e1",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Castlevania: Belmont's Curse category during the game launch!"
-      }
-    ],
-    "dates_src": "manual"
-  },
-  {
-    "id": "lol-worlds-2026",
-    "name": "LoL 2026 World Championship",
-    "category": "League of Legends",
-    "start": "2026-10-14T19:00:00Z",
-    "end": "2026-11-15T18:59:00Z",
-    "badges": [
-      {
-        "name": "Worlds 2026 Supporter",
-        "img": "031a4882-d8e6-4dd6-97d8-40620f59d288",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub on one of the 105 eligible League of Legends channels.",
-        "cost": "paid",
-        "desc": "This Chat Badge was earned by supporting the 2026 League of Legends World Championship!",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "dates_src": "manual",
-    "note": "Only counts on the 105 eligible League of Legends channels.",
-    "channels": [
-      "riotgames",
-      "lolesportstw",
-      "ltaespanol",
-      "lolesportsla",
-      "lolesports",
-      "LCS",
-      "LEC",
-      "LeagueofLegendsJP",
-      "leagueoflegendsth",
-      "CBLOL",
-      "RTPArenaLoL",
-      "esport2tv",
-      "telekomgoodgame",
-      "LES",
-      "Nervarien",
-      "Fortuna",
-      "otplol_",
-      "HITPOINTCZ",
-      "Tolkin",
-      "RiotGamesTurkish",
-      "lolesports_ar",
-      "adamshoutcaster",
-      "Akofena_",
-      "alfrea",
-      "Alois_NL",
-      "Baiano",
-      "BanaPlayzz",
-      "bbbb87",
-      "Blaire",
-      "Broeki",
-      "Cabramaravilla",
-      "Caedrel",
-      "Caltys",
-      "coatpustmain",
-      "comp_lol",
-      "Czekolad_",
-      "Diamondprox_LoL",
-      "ducmanhblv",
-      "dudstheboy",
-      "Dynquedo1",
-      "entych",
-      "EragonUK",
-      "feviknight",
-      "FooYa",
-      "frajgo_",
-      "Freezecz",
-      "gtroubleinc",
-      "Halpern",
-      "HoangLuanBLV",
-      "ibai",
-      "imls",
-      "Jamada",
-      "Jankos",
-      "JimRsng",
-      "Jonnijuro",
-      "JordiLMK",
-      "Kamet0",
-      "KamusLoL",
-      "karsalol",
-      "KenRhen",
-      "kiittwy",
-      "Lastcrosser",
-      "LightFuryLF",
-      "lol_nemesis",
-      "Lourlo",
-      "MalzaharBerkut",
-      "MercyPlaysTW",
-      "Meteos",
-      "mfreak00",
-      "midbeast",
-      "MrsChimChim",
-      "muramina",
-      "nahovsky",
-      "NeVeR_LosEs",
-      "Nickdaboom",
-      "niikoletaa",
-      "Nix",
-      "Nymaera",
-      "Obsess3",
-      "Paresz",
-      "Pobelter",
-      "PresenceLoL",
-      "saineginjo",
-      "Send0o",
-      "sendo_yuuhi",
-      "Skyyart",
-      "Smurf_tv",
-      "sneakylol",
-      "Starky",
-      "syaruru3",
-      "takayaspecial",
-      "Takluz",
-      "Terenas",
-      "Teshrak",
-      "TL_Nero",
-      "ToadAmarillo",
-      "TraYtoNlol",
-      "TTobias_lol",
-      "Viper",
-      "wuant",
-      "Xnapycz",
-      "YamatoCannon",
-      "yutapongo",
-      "Zaboutine",
-      "zod0416"
-    ]
-  },
-  {
-    "id": "lol-worlds-2026-heartsteel",
-    "name": "Worlds 2026: Heartsteel Fan",
-    "category": "League of Legends",
-    "start": "2026-10-14T16:00:00Z",
-    "end": "2026-10-27T15:59:00Z",
-    "badges": [
-      {
-        "name": "Heartsteel Fan",
-        "img": "e97f6718-9d36-4b35-8a6f-a36545ab81ff",
-        "how": "Watch 30 minutes in the category.",
-        "cost": "free",
-        "desc": "This Chat Badge was earned by supporting the 2026 League of Legends World Championship!",
-        "how_src": "manual"
-      }
-    ],
-    "dates_src": "manual",
-    "name_src": "manual"
-  },
-  {
-    "id": "lol-worlds-2026-fans",
-    "name": "Worlds 2026: True Damage Fan",
-    "category": "League of Legends",
-    "start": "2026-10-27T16:00:00Z",
-    "end": "2026-11-07T15:59:00Z",
-    "badges": [
-      {
-        "name": "True Damage Fan",
-        "img": "06c27674-9c56-479d-8acf-a3dfd5680425",
-        "how": "Watch 30 minutes in the category.",
-        "cost": "free",
-        "desc": "This Chat Badge was earned by supporting the 2026 League of Legends World Championship!",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "dates_src": "manual"
-  },
-  {
-    "id": "lol-worlds-2026-pentakill",
-    "name": "Worlds 2026: Pentakill Fan",
-    "category": "League of Legends",
-    "start": "2026-11-07T16:00:00Z",
-    "end": "2026-11-13T15:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "badges": [
-      {
-        "name": "Pentakill Fan",
-        "img": "721fe947-d819-4b13-9b7a-92debcd9393b",
-        "how": "Watch 30 minutes in the category.",
-        "cost": "free",
-        "desc": "This Chat Badge was earned by supporting the 2026 League of Legends World Championship!",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "lol-worlds-2026-kda",
-    "name": "Worlds 2026: K/DA Fan",
-    "category": "League of Legends",
-    "start": "2026-11-13T16:00:00Z",
-    "end": "2026-11-15T15:59:00Z",
-    "dates_src": "manual",
-    "name_src": "manual",
-    "badges": [
-      {
-        "name": "K/DA Fan",
-        "img": "cf6ff3ab-9153-483b-bdac-f07577e6e202",
-        "how": "Watch 30 minutes in the category.",
-        "cost": "free",
-        "desc": "This Chat Badge was earned by supporting the 2026 League of Legends World Championship!",
-        "how_src": "manual"
-      }
-    ]
-  },
-  {
-    "id": "call-of-duty-modern-warfare-4",
-    "name": "Call of Duty: Modern Warfare 4",
-    "category": "Call of Duty: Modern Warfare 4",
-    "start": "2026-10-23T17:00:00Z",
-    "end": "2026-11-13T17:59:00Z",
-    "badges": [
-      {
-        "name": "Modern Warfare 4",
-        "img": "41505da3-121e-4d81-985f-95185a79186c",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Call of Duty Modern Warfare 4 category during the launch.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "dates_src": "manual",
-    "about": "For the launch of Call of Duty: Modern Warfare 4."
-  },
-  {
-    "id": "witchspire",
-    "name": "Witchspire",
-    "category": "Witchspire",
-    "start": "2026-10-21T16:00:00Z",
-    "end": "2026-10-31T07:59:00Z",
-    "badges": [
-      {
-        "name": "Gold Stamp",
-        "img": "94f4c9cb-de1d-44a0-a3fd-5e0b205451c0",
-        "how": "Watch 240 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Witchspire category for 240 minutes"
-      },
-      {
-        "name": "Witchspire Logo",
-        "img": "9be56234-70e5-414f-a6a0-78ec9cbb08f7",
-        "how": "Watch 60 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Witchspire category for 60 minutes"
-      },
-      {
-        "name": "Witch Hat",
-        "img": "52fc3c6b-f177-4f68-8334-4172d0555923",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Witchspire category"
-      }
-    ],
-    "dates_src": "manual"
-  },
-  {
-    "id": "sonic-racing-crossworlds",
+    "img": "80e404b7-673b-4ca8-ab69-1779f9685eec",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the DOOM: The Dark Ages category during the launch of Slaughter Mode!"
+   }
+  ],
+  "dates_src": "manual"
+ },
+ {
+  "id": "gta-6",
+  "name": "Grand Theft Auto VI",
+  "category": "Grand Theft Auto VI",
+  "start": "2026-11-18T11:00:00Z",
+  "end": "2026-12-01T07:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "note": "Nov 18 to 30. Bling Badges: watch 1 hour on different days, one badge per day (in a row or not, max one per day). Heist Collection: each sub gives one random badge and emote combo. Also: the Heist Train (a GTAVI Hype Train with six pixel-art rewards) and surprise daily drops of GTAVI Ultimate Edition codes for viewers.",
+  "badges": [
+   {
+    "name": "Welcome 2 Miami",
+    "img": "1c51d343-754e-4fee-a717-ec95cafb5482",
+    "how": "Each Tier 1 sub (or gift) in the category gives one random Heist badge + emote; 3 subs give all.",
+    "cost": "paid",
+    "desc": "This badge was earned by subbing to a GTAVI streamer during launch.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Scored Big",
+    "img": "2acfc5b8-7907-4b05-9b30-e211a93ffc63",
+    "how": "Each Tier 1 sub (or gift) in the category gives one random Heist badge + emote; 3 subs give all.",
+    "cost": "paid",
+    "desc": "This badge was earned by subbing to a GTAVI streamer during launch.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Bleed Miami",
+    "img": "c7b8fc7d-7ebd-46e1-8f57-cc58ce51a9d1",
+    "how": "Each Tier 1 sub (or gift) in the category gives one random Heist badge + emote; 3 subs give all.",
+    "cost": "paid",
+    "desc": "This badge was earned by subbing to a GTAVI streamer during launch.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Purple Chain",
+    "img": "07fdf1d1-f160-4415-821e-391a90852db6",
+    "how": "Watch 1 hour a day in the category for 1 day.",
+    "cost": "free",
+    "desc": "This badge was earned for watching 1 day of GTAVI during launch week.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Bronze Chain",
+    "img": "2e7cf17d-12ba-41cd-8f9d-4d96c5f69d45",
+    "how": "Watch 1 hour a day in the category for 2 days.",
+    "cost": "free",
+    "desc": "This badge was earned for watching 2 days of GTAVI during launch week.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Silver Chain",
+    "img": "b8b5b601-d707-41c9-9fb6-9610280285e6",
+    "how": "Watch 1 hour a day in the category for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned for watching 3 days of GTAVI during launch week.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Gold Chain",
+    "img": "b7974da7-9af4-4ff6-8029-a9ca95b8b037",
+    "how": "Watch 1 hour a day in the category for 4 days.",
+    "cost": "free",
+    "desc": "This badge was earned for watching 4 days of GTAVI during launch week.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Diamond Chain",
+    "img": "7498db8a-8085-4262-ac9c-b2d13591b75f",
+    "how": "Watch 1 hour a day in the category for 5 days.",
+    "cost": "free",
+    "desc": "This badge was earned for watching 5 days of GTAVI during launch week.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Miami Chain",
+    "img": "015f3db0-1a3f-4e4a-970d-bea3adb3a331",
+    "how": "Watch 1 hour a day in the category for 6 days.",
+    "cost": "free",
+    "desc": "This badge was earned for watching 6 days of GTAVI during launch week.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Golden Iguana",
+    "img": "62c3816a-87d6-4ca0-bce0-fca6bcfa719f",
+    "how": "Collect every GTAVI badge and emote.",
+    "cost": "paid",
+    "desc": "This badge was earned by securing all the Emotes and Badges from the GTAVI launch. ",
+    "how_src": "manual"
+   }
+  ],
+  "about": "Twitch's GTAVI launch campaign: six VI pendant Bling Badges for watching (purple, rose gold, silver, gold, diamond and iridescent), the Heist Collection for subscribing (three badges, each with an emote), and the rare Golden Iguana for collecting everything."
+ },
+ {
+  "id": "payday-3",
+  "name": "PAYDAY 3",
+  "category": "PAYDAY 3",
+  "start": "2026-11-06T12:00:00Z",
+  "end": "2026-11-27T11:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "badges": [
+   {
+    "name": "Joy",
+    "img": "e8ff781d-a445-4ed3-9790-9514a2eb45f0",
+    "how": "Watch 90 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Payday 3 category for 90 minutes",
+    "how_src": "manual"
+   },
+   {
+    "name": "Clover",
+    "img": "1495822f-a2a6-46f7-8e0b-48db278621d9",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Payday 3 category for 30 minutes",
+    "how_src": "manual"
+   },
+   {
+    "name": "KawaiiDozer",
+    "img": "a1bf84a7-cebc-496b-acf2-411938b18d9f",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Payday 3 category",
+    "how_src": "manual"
+   },
+   {
+    "name": "Pearl",
+    "img": "8346da26-6494-4edb-945d-63a50a6e416b",
+    "how": "Watch 60 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Payday 3 category for 60 minutes",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "wow-forever",
+  "name": "World of Warcraft: Forever",
+  "category": "World of Warcraft",
+  "start": "2026-11-04T16:00:00Z",
+  "end": "2026-12-01T07:58:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "about": "Celebrating the launch of WoW: Forever.",
+  "badges": [
+   {
+    "name": "Horde",
+    "img": "8dfb6f30-1ec1-497a-91e4-028a704b4f57",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "FOR THE HORDE! This badge was unlocked by subscribing or gifting a sub to a streamer during the launch of WoW: Forever.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Alliance",
+    "img": "59d5bb2e-0d62-4116-a6bc-79cd5afe9246",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "FOR THE ALLIANCE! This badge was unlocked by subscribing or gifting a sub to a streamer during the launch of WoW: Forever.",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "dbd-halloween-2026",
+  "name": "Dead by Daylight",
+  "category": "Dead by Daylight",
+  "start": "2026-10-30T21:00:00Z",
+  "end": "2026-11-09T07:58:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "about": "Part of Twitch Rivals of Terror and Stream-o-Ween 2026.",
+  "badges": [
+   {
+    "name": "DbD Halloween 2026",
+    "img": "0f60fb82-232f-4e16-a6a8-549866f99873",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer during Twitch Rivals of Terror and Stream-o-Ween 2026!",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "hunt-showdown-1896",
+  "name": "Hunt: Showdown 1896",
+  "category": "Hunt: Showdown 1896",
+  "start": "2026-10-26T14:54:00Z",
+  "end": "2026-11-09T13:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "about": "Hunt: Showdown 1896's Twitch Drops for Stream-o-Ween. Subscribing also unlocks in-game rewards.",
+  "badges": [
+   {
+    "name": "Hunt Red",
+    "img": "3433db97-62af-4475-a76d-2cc97f3af012",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Hunt: Showdown 1896 category",
+    "how_src": "manual"
+   },
+   {
+    "name": "Hunt White",
+    "img": "20dd1791-9c66-44a8-b077-fa97d0c8b88b",
+    "how": "Watch 15 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Hunt: Showdown 1896 category",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "qsmp-2-season-2",
+  "name": "QSMP 2 Season 2",
+  "category": "QSMP",
+  "start": "2026-10-21T13:00:00Z",
+  "end": "2026-11-18T12:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "channels": [
+   "QSMP",
+   "Quackity",
+   "QuackityToo"
+  ],
+  "note": "Only on twitch.tv/qsmp, twitch.tv/quackity and twitch.tv/quackitytoo. The QSMP2 badge from the March 2026 launch is back for Season 2.",
+  "about": "Quackity's QSMP 2 is back for Season 2, and so is its badge.",
+  "badges": [
+   {
+    "name": "QSMP2",
+    "img": "2fa68fb9-fcdd-4795-bfab-f408e10efaef",
+    "how": "Watch 1 hour on twitch.tv/qsmp, twitch.tv/quackity or twitch.tv/quackitytoo (QSMP category).",
+    "cost": "free",
+    "desc": "This badge was earned for watching QSMP during the initial 2026 launch!",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "qsmp-2-launch",
+  "name": "QSMP 2 Launch",
+  "category": "QSMP",
+  "start": "2026-03-14T18:00:00Z",
+  "end": "2026-07-01T14:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "channels": [
+   "Quackity",
+   "QSMP",
+   "QuackityToo"
+  ],
+  "note": "Only on twitch.tv/qsmp, twitch.tv/quackity and twitch.tv/quackitytoo. The first window of the QSMP2 badge, at the QSMP 2 launch.",
+  "badges": [
+   {
+    "name": "QSMP2",
+    "img": "2fa68fb9-fcdd-4795-bfab-f408e10efaef",
+    "how": "Watch 1 hour on twitch.tv/qsmp, twitch.tv/quackity or twitch.tv/quackitytoo (QSMP category).",
+    "cost": "free",
+    "desc": "This badge was earned for watching QSMP during the initial 2026 launch!",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "cyberpunk-2077-the-mox",
+  "name": "Cyberpunk 2077: The Mox",
+  "category": "Cyberpunk 2077",
+  "start": "2026-10-22T10:00:00Z",
+  "end": "2026-11-19T09:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "badges": [
+   {
+    "name": "The Mox",
+    "img": "1b9b6fbf-9100-4b2c-9bdf-8be0f1456ff9",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Cyberpunk 2077 category",
+    "how_src": "manual"
+   }
+  ],
+  "about": "Celebrating Cyberpunk 2077's 2.5 update."
+ },
+ {
+  "id": "cyberpunk-2077",
+  "name": "Cyberpunk: Edgerunners 2",
+  "category": "Cyberpunk 2077",
+  "start": "2026-10-19T22:01:00Z",
+  "end": "2026-10-20T22:00:00Z",
+  "badges": [
+   {
+    "name": "Edgerunners D",
+    "img": "99095484-4036-40e6-a1f6-c451e93abdeb",
+    "how": "Watch 15 minutes on twitch.tv/cdprojektred or twitch.tv/cdprojektredjapan.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Cyberpunk 2077 category during the Cyberpunk: Edgerunners 2: Twitch Co-Streaming",
+    "how_src": "manual"
+   },
+   {
+    "name": "Edgerunners Talia",
+    "img": "37886d76-944e-46ed-81ee-348d43a17922",
+    "how": "Watch 15 minutes on twitch.tv/cdprojektred or twitch.tv/cdprojektredjapan.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Cyberpunk 2077 category during the Cyberpunk: Edgerunners 2: Twitch Co-Streaming",
+    "how_src": "manual"
+   },
+   {
+    "name": "Edgerunners Weak",
+    "img": "053062de-0527-4263-a595-740dc0ec2674",
+    "how": "Watch 15 minutes on twitch.tv/cdprojektred or twitch.tv/cdprojektredjapan.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Cyberpunk 2077 category during the Cyberpunk: Edgerunners 2: Twitch Co-Streaming",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "dates_src": "manual",
+  "channels": [
+   "cdprojektred",
+   "cdprojektredjapan"
+  ],
+  "note": "Only on the CD PROJEKT RED channels. They stream it again on Oct 20 at 10:00 and 19:00 UTC."
+ },
+ {
+  "id": "gray-zone-warfare-gold",
+  "name": "Gray Zone Warfare",
+  "category": "Gray Zone Warfare",
+  "start": "2026-10-22T16:00:00Z",
+  "end": "2026-11-06T12:58:00Z",
+  "name_src": "manual",
+  "badges": [
+   {
+    "name": "Gray Zone Warfare (Gold)",
+    "img": "29bd60c0-72a3-4151-8bb8-73153add8f85",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub on one of the 38 participating Gray Zone Warfare channels.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Gray Zone Warfare category",
+    "how_src": "manual"
+   }
+  ],
+  "note": "Only on the 38 participating Gray Zone Warfare channels.",
+  "dates_src": "manual",
+  "channels": [
+   "2TwistedTV",
+   "actionjaxon",
+   "Bigfry",
+   "Crash8",
+   "DamnitBennett",
+   "OperatorDrewski",
+   "iiizwerg",
+   "jenntacles",
+   "KapitanRutain",
+   "Klean",
+   "Triple_G",
+   "CyborgAngel",
+   "TheJan11",
+   "Xyko_tv",
+   "Sixquatre",
+   "Onepeg",
+   "SgtPrepperTV",
+   "Kotton",
+   "Alpacasnackpack",
+   "bearki",
+   "thesaintglizzy",
+   "JesseKazam",
+   "Credard",
+   "TyyPlays",
+   "stankRat",
+   "HiTower_",
+   "JarH3ad_TV",
+   "ArcadeBulls",
+   "RikOnAir",
+   "Conducteir77",
+   "typecheck",
+   "Kouinia",
+   "Altair",
+   "Xos93",
+   "Xnapycz",
+   "WillerZ",
+   "SOA_SnakeEyes",
+   "AirwingMarine"
+  ],
+  "about": "For Gray Zone Warfare's 0.5 update."
+ },
+ {
+  "id": "beagoldfish",
+  "name": "Apple TV",
+  "category": "Any",
+  "start": "2026-10-20T19:00:00Z",
+  "end": "2026-11-03T19:59:59Z",
+  "badges": [
+   {
+    "name": "BeAGoldfish",
+    "img": "fa5a8b25-f4e4-443b-98c6-623c65a89296",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub on any channel.",
+    "cost": "paid",
+    "desc": "Subbed to a streamer and got 1 month of Apple TV!",
+    "how_src": "manual"
+   },
+   {
+    "name": "BelieveInRichmond",
+    "img": "07374c1e-6858-443f-8f57-cfbbe38364ca",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub on any channel.",
+    "cost": "paid",
+    "desc": "Subbed to a streamer and got 1 month of Apple TV!",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "note": "Subscribers also get 1 month of Apple TV (terms apply).",
+  "dates_src": "twitch",
+  "twitch_campaign": "b5557155-92cd-49d4-afce-5661565b8898",
+  "about": "Get two exclusive Ted Lasso Chat Badges with the purchase of a new sub or gift sub. Terms apply."
+ },
+ {
+  "id": "streamer-awards-2026-vote",
+  "name": "The Streamer Awards 2026",
+  "category": "The Streamer Awards",
+  "start": "2026-10-16T17:00:00Z",
+  "end": "2026-10-17T04:59:00Z",
+  "badges": [
+   {
+    "name": "Streamer Awards 2026 Vote",
+    "img": "941f3939-ae1c-4b47-a5fd-9adc53d3a4f4",
+    "how": "Watch 20 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching and voting on the 2026 Streamer Awards!",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "dates_src": "manual"
+ },
+ {
+  "id": "enshrouded",
+  "name": "Enshrouded 1.0 launch",
+  "category": "Enshrouded",
+  "start": "2026-10-15T08:00:00Z",
+  "end": "2026-10-29T22:58:00Z",
+  "badges": [
+   {
+    "name": "Flameborn Sigil",
+    "img": "66ccfcbb-8b82-4746-8b61-2c38f69731c7",
+    "how": "Watch 15 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Enshrouded category during the v1.0 game launch",
+    "how_src": "manual"
+   }
+  ],
+  "dates_src": "manual",
+  "name_src": "manual"
+ },
+ {
+  "id": "castlevania-belmont-s-curse",
+  "name": "Castlevania: Belmont's Curse",
+  "category": "Castlevania: Belmont's Curse",
+  "start": "2026-10-15T04:00:00Z",
+  "end": "2026-11-02T03:59:00Z",
+  "badges": [
+   {
+    "name": "Castlevania Belmont's Curse",
+    "img": "e073c4ac-2d87-4f4b-8239-a2081f4a06e1",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Castlevania: Belmont's Curse category during the game launch!"
+   }
+  ],
+  "dates_src": "manual"
+ },
+ {
+  "id": "lol-worlds-2026",
+  "name": "LoL 2026 World Championship",
+  "category": "League of Legends",
+  "start": "2026-10-14T19:00:00Z",
+  "end": "2026-11-15T18:59:00Z",
+  "badges": [
+   {
+    "name": "Worlds 2026 Supporter",
+    "img": "031a4882-d8e6-4dd6-97d8-40620f59d288",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub on one of the 105 eligible League of Legends channels.",
+    "cost": "paid",
+    "desc": "This Chat Badge was earned by supporting the 2026 League of Legends World Championship!",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "dates_src": "manual",
+  "note": "Only counts on the 105 eligible League of Legends channels.",
+  "channels": [
+   "riotgames",
+   "lolesportstw",
+   "ltaespanol",
+   "lolesportsla",
+   "lolesports",
+   "LCS",
+   "LEC",
+   "LeagueofLegendsJP",
+   "leagueoflegendsth",
+   "CBLOL",
+   "RTPArenaLoL",
+   "esport2tv",
+   "telekomgoodgame",
+   "LES",
+   "Nervarien",
+   "Fortuna",
+   "otplol_",
+   "HITPOINTCZ",
+   "Tolkin",
+   "RiotGamesTurkish",
+   "lolesports_ar",
+   "adamshoutcaster",
+   "Akofena_",
+   "alfrea",
+   "Alois_NL",
+   "Baiano",
+   "BanaPlayzz",
+   "bbbb87",
+   "Blaire",
+   "Broeki",
+   "Cabramaravilla",
+   "Caedrel",
+   "Caltys",
+   "coatpustmain",
+   "comp_lol",
+   "Czekolad_",
+   "Diamondprox_LoL",
+   "ducmanhblv",
+   "dudstheboy",
+   "Dynquedo1",
+   "entych",
+   "EragonUK",
+   "feviknight",
+   "FooYa",
+   "frajgo_",
+   "Freezecz",
+   "gtroubleinc",
+   "Halpern",
+   "HoangLuanBLV",
+   "ibai",
+   "imls",
+   "Jamada",
+   "Jankos",
+   "JimRsng",
+   "Jonnijuro",
+   "JordiLMK",
+   "Kamet0",
+   "KamusLoL",
+   "karsalol",
+   "KenRhen",
+   "kiittwy",
+   "Lastcrosser",
+   "LightFuryLF",
+   "lol_nemesis",
+   "Lourlo",
+   "MalzaharBerkut",
+   "MercyPlaysTW",
+   "Meteos",
+   "mfreak00",
+   "midbeast",
+   "MrsChimChim",
+   "muramina",
+   "nahovsky",
+   "NeVeR_LosEs",
+   "Nickdaboom",
+   "niikoletaa",
+   "Nix",
+   "Nymaera",
+   "Obsess3",
+   "Paresz",
+   "Pobelter",
+   "PresenceLoL",
+   "saineginjo",
+   "Send0o",
+   "sendo_yuuhi",
+   "Skyyart",
+   "Smurf_tv",
+   "sneakylol",
+   "Starky",
+   "syaruru3",
+   "takayaspecial",
+   "Takluz",
+   "Terenas",
+   "Teshrak",
+   "TL_Nero",
+   "ToadAmarillo",
+   "TraYtoNlol",
+   "TTobias_lol",
+   "Viper",
+   "wuant",
+   "Xnapycz",
+   "YamatoCannon",
+   "yutapongo",
+   "Zaboutine",
+   "zod0416"
+  ]
+ },
+ {
+  "id": "lol-worlds-2026-heartsteel",
+  "name": "Worlds 2026: Heartsteel Fan",
+  "category": "League of Legends",
+  "start": "2026-10-14T16:00:00Z",
+  "end": "2026-10-27T15:59:00Z",
+  "badges": [
+   {
+    "name": "Heartsteel Fan",
+    "img": "e97f6718-9d36-4b35-8a6f-a36545ab81ff",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This Chat Badge was earned by supporting the 2026 League of Legends World Championship!",
+    "how_src": "manual"
+   }
+  ],
+  "dates_src": "manual",
+  "name_src": "manual"
+ },
+ {
+  "id": "lol-worlds-2026-fans",
+  "name": "Worlds 2026: True Damage Fan",
+  "category": "League of Legends",
+  "start": "2026-10-27T16:00:00Z",
+  "end": "2026-11-07T15:59:00Z",
+  "badges": [
+   {
+    "name": "True Damage Fan",
+    "img": "06c27674-9c56-479d-8acf-a3dfd5680425",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This Chat Badge was earned by supporting the 2026 League of Legends World Championship!",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "dates_src": "manual"
+ },
+ {
+  "id": "lol-worlds-2026-pentakill",
+  "name": "Worlds 2026: Pentakill Fan",
+  "category": "League of Legends",
+  "start": "2026-11-07T16:00:00Z",
+  "end": "2026-11-13T15:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "badges": [
+   {
+    "name": "Pentakill Fan",
+    "img": "721fe947-d819-4b13-9b7a-92debcd9393b",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This Chat Badge was earned by supporting the 2026 League of Legends World Championship!",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "lol-worlds-2026-kda",
+  "name": "Worlds 2026: K/DA Fan",
+  "category": "League of Legends",
+  "start": "2026-11-13T16:00:00Z",
+  "end": "2026-11-15T15:59:00Z",
+  "dates_src": "manual",
+  "name_src": "manual",
+  "badges": [
+   {
+    "name": "K/DA Fan",
+    "img": "cf6ff3ab-9153-483b-bdac-f07577e6e202",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This Chat Badge was earned by supporting the 2026 League of Legends World Championship!",
+    "how_src": "manual"
+   }
+  ]
+ },
+ {
+  "id": "call-of-duty-modern-warfare-4",
+  "name": "Call of Duty: Modern Warfare 4",
+  "category": "Call of Duty: Modern Warfare 4",
+  "start": "2026-10-23T17:00:00Z",
+  "end": "2026-11-13T17:59:00Z",
+  "badges": [
+   {
+    "name": "Modern Warfare 4",
+    "img": "41505da3-121e-4d81-985f-95185a79186c",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Call of Duty Modern Warfare 4 category during the launch.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "dates_src": "manual",
+  "about": "For the launch of Call of Duty: Modern Warfare 4."
+ },
+ {
+  "id": "witchspire",
+  "name": "Witchspire",
+  "category": "Witchspire",
+  "start": "2026-10-21T16:00:00Z",
+  "end": "2026-10-31T07:59:00Z",
+  "badges": [
+   {
+    "name": "Gold Stamp",
+    "img": "94f4c9cb-de1d-44a0-a3fd-5e0b205451c0",
+    "how": "Watch 240 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Witchspire category for 240 minutes"
+   },
+   {
+    "name": "Witchspire Logo",
+    "img": "9be56234-70e5-414f-a6a0-78ec9cbb08f7",
+    "how": "Watch 60 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Witchspire category for 60 minutes"
+   },
+   {
+    "name": "Witch Hat",
+    "img": "52fc3c6b-f177-4f68-8334-4172d0555923",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Witchspire category"
+   }
+  ],
+  "dates_src": "manual"
+ },
+ {
+  "id": "sonic-racing-crossworlds",
+  "name": "CrossWorlds World Championship 2026",
+  "category": "Sonic Racing: CrossWorlds",
+  "start": "2026-10-09T16:00:00Z",
+  "end": "2026-10-11T03:58:00Z",
+  "badges": [
+   {
     "name": "CrossWorlds World Championship 2026",
-    "category": "Sonic Racing: CrossWorlds",
-    "start": "2026-10-09T16:00:00Z",
-    "end": "2026-10-11T03:58:00Z",
-    "badges": [
-      {
-        "name": "CrossWorlds World Championship 2026",
-        "img": "97062b99-1125-4f41-91df-b98687176d8e",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Sonic Racing: CrossWorlds category during the 2026 World Championship Finals and Club Chaos festivities."
-      }
-    ],
-    "dates_src": "twitch",
-    "name_src": "manual",
-    "about": "Sonic Racing: CrossWorlds World Championship 2026 finals in New York on October 9."
-  },
-  {
-    "id": "gastly",
-    "name": "Pokemon Night Out 2026",
-    "category": "20 eligible categories",
-    "start": "2026-10-16T17:00:00Z",
-    "end": "2027-01-30T22:59:00Z",
-    "badges": [
-      {
-        "name": "Gastly",
-        "img": "602335f3-4d73-40f9-b8e2-5c5e25f32d62",
-        "how": "Earn the Night Out Ball (subscribe Tier 1 or gift a Tier 1 sub until Oct 25, or watch 20 minutes until Oct 24, 23:59 UTC), then watch 20 minutes a day for 2 days by Nov 23, 22:59 UTC to open it.",
-        "cost": "free",
-        "desc": "This badge was earned during Pokémon Night Out 2026.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Haunter",
-        "img": "ddfbf317-aa77-482e-a99d-eb975deb2fe7",
-        "how": "Unlock Gastly, then watch 20 minutes a day for 3 days.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving the Night Out 2026 Gastly badge.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Gengar",
-        "img": "f68e567f-67cf-4d4a-8c3e-a0dcee42f095",
-        "how": "Unlock Haunter, then watch 20 minutes a day for 3 days.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving the Night Out 2026 Haunter badge.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "dates_src": "manual",
-    "twitch_campaign": "3e7f0c98-893c-47a7-9044-1c61173b8f94",
-    "about": "Summary: Disclaimer: Pokémon Night Out Themed Poke Balls must be opened within 30 days of the campaign ending. Pokémon First Partners Campaign and Night Out Campaign evolutions must be completed by January 30, 2027.\n\nParticipating categories include: Pokémon FireRed/LeafGreen, Pokémon Pokopia, Pokémon UNITE, Pokémon Champions, Pokémon GO, Pokémon Legends: Z-A, Pokémon Scarlet/Violet, Pokémon Trading Card Game, Pokémon Trading Card Game Pocket, Pokémon Trading Card Game Live, Pokémon: Diamond/Pearl, Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals/Aquariums/Zoos, Co-working & Studying, Makers & Crafting",
-    "categories": [
-      "Just Chatting",
-      "DJs",
-      "Art",
-      "Special Events",
-      "Sports",
-      "Music",
-      "Talk Shows & Podcasts",
-      "Animals, Aquariums, and Zoos",
-      "Co-working & Studying",
-      "Makers & Crafting",
-      "Pokémon FireRed/LeafGreen",
-      "Pokémon Pokopia",
-      "Pokémon UNITE",
-      "Pokémon Champions",
-      "Pokémon GO",
-      "Pokémon Legends: Z-A",
-      "Pokémon Scarlet/Violet",
-      "Pokémon Trading Card Game",
-      "Pokémon Trading Card Game Pocket",
-      "Pokémon Trading Card Game Live"
-    ],
-    "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The Night Out Ball can no longer be earned (watching ended Oct 24, buying Oct 25), but a ball already earned can still be opened until Nov 23, 22:59 UTC to get Gastly. Haunter and Gengar can be evolved until Jan 30, 2027."
-  },
-  {
-    "id": "vaultbreakers",
-    "name": "Vaultbreakers release",
-    "category": "Vaultbreakers",
-    "start": "2026-10-08T17:00:00Z",
-    "end": "2026-11-05T16:59:00Z",
-    "badges": [
-      {
-        "name": "Vaultbreakers",
-        "img": "cce20332-b825-4008-8a8c-9b75e7a67e79",
-        "how": "Watch 60 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Vaultbreakers category for 60 minutes"
-      },
-      {
-        "name": "Vaultbreakers Golden",
-        "img": "29e7e185-e4c3-4cd4-ac5b-63e16c90d401",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Vaultbreakers category"
-      }
-    ],
-    "dates_src": "twitch",
-    "name_src": "manual"
-  },
-  {
-    "id": "dayz",
-    "name": "DayZ Badlands launch",
-    "category": "DayZ",
-    "start": "2026-10-08T11:00:00Z",
-    "end": "2026-10-19T08:59:00Z",
-    "badges": [
-      {
-        "name": "DayZ Yellow King",
-        "img": "739379da-c982-4294-9bfd-75c3cc4187d3",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the DayZ category during the DayZ Badlands expansion launch!"
-      }
-    ],
-    "dates_src": "twitch",
-    "name_src": "manual"
-  },
-  {
-    "id": "dragon-s-dogma-ii",
-    "name": "Dragon's Dogma 2: Dark Arisen",
-    "category": "Dragon's Dogma II",
-    "start": "2026-10-08T12:00:00Z",
-    "end": "2026-10-31T22:58:00Z",
-    "badges": [
-      {
-        "name": "TheDragonsDogma",
-        "img": "f699b4ab-8952-46a1-88ff-a5515406f0a5",
-        "how": "Watch 60 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching Dragon's Dogma 2: Dark Arisen for 1 hour",
-        "how_src": "manual"
-      },
-      {
-        "name": "FrekiFriend",
-        "img": "2d1bfde9-94a9-4ed1-84a5-4aeb85911f1d",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Dragon's Dogma II category during the launch of Dragon's Dogma 2: Dark Arisen!"
-      }
-    ],
-    "dates_src": "twitch",
-    "name_src": "manual"
-  },
-  {
-    "id": "witcher-3",
-    "name": "Witcher 3",
-    "category": "The Witcher 3: Wild Hunt",
-    "start": "2026-09-29T10:00:00Z",
-    "end": "2026-10-27T09:59:00Z",
-    "badges": [
-      {
-        "name": "Wolf Medallion",
-        "img": "3e008d8a-4a24-4858-9e8f-74e8a3808955",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in The Witcher 3: Wild Hunt category during launch of The Witcher 3: Wild Hunt – Remastered"
-      }
-    ],
-    "dates_src": "twitch"
-  },
-  {
-    "id": "ace-combat-8-nugget",
+    "img": "97062b99-1125-4f41-91df-b98687176d8e",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Sonic Racing: CrossWorlds category during the 2026 World Championship Finals and Club Chaos festivities."
+   }
+  ],
+  "dates_src": "twitch",
+  "name_src": "manual",
+  "about": "Sonic Racing: CrossWorlds World Championship 2026 finals in New York on October 9."
+ },
+ {
+  "id": "gastly",
+  "name": "Pokemon Night Out 2026",
+  "category": "20 eligible categories",
+  "start": "2026-10-16T17:00:00Z",
+  "end": "2027-01-30T22:59:00Z",
+  "badges": [
+   {
+    "name": "Gastly",
+    "img": "602335f3-4d73-40f9-b8e2-5c5e25f32d62",
+    "how": "Earn the Night Out Ball (subscribe Tier 1 or gift a Tier 1 sub until Oct 25, or watch 20 minutes until Oct 24, 23:59 UTC), then watch 20 minutes a day for 2 days by Nov 23, 22:59 UTC to open it.",
+    "cost": "free",
+    "desc": "This badge was earned during Pokémon Night Out 2026.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Haunter",
+    "img": "ddfbf317-aa77-482e-a99d-eb975deb2fe7",
+    "how": "Unlock Gastly, then watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving the Night Out 2026 Gastly badge.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Gengar",
+    "img": "f68e567f-67cf-4d4a-8c3e-a0dcee42f095",
+    "how": "Unlock Haunter, then watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving the Night Out 2026 Haunter badge.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "dates_src": "manual",
+  "twitch_campaign": "3e7f0c98-893c-47a7-9044-1c61173b8f94",
+  "about": "Summary: Disclaimer: Pokémon Night Out Themed Poke Balls must be opened within 30 days of the campaign ending. Pokémon First Partners Campaign and Night Out Campaign evolutions must be completed by January 30, 2027.\n\nParticipating categories include: Pokémon FireRed/LeafGreen, Pokémon Pokopia, Pokémon UNITE, Pokémon Champions, Pokémon GO, Pokémon Legends: Z-A, Pokémon Scarlet/Violet, Pokémon Trading Card Game, Pokémon Trading Card Game Pocket, Pokémon Trading Card Game Live, Pokémon: Diamond/Pearl, Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals/Aquariums/Zoos, Co-working & Studying, Makers & Crafting",
+  "categories": [
+   "Just Chatting",
+   "DJs",
+   "Art",
+   "Special Events",
+   "Sports",
+   "Music",
+   "Talk Shows & Podcasts",
+   "Animals, Aquariums, and Zoos",
+   "Co-working & Studying",
+   "Makers & Crafting",
+   "Pokémon FireRed/LeafGreen",
+   "Pokémon Pokopia",
+   "Pokémon UNITE",
+   "Pokémon Champions",
+   "Pokémon GO",
+   "Pokémon Legends: Z-A",
+   "Pokémon Scarlet/Violet",
+   "Pokémon Trading Card Game",
+   "Pokémon Trading Card Game Pocket",
+   "Pokémon Trading Card Game Live"
+  ],
+  "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The Night Out Ball can no longer be earned (watching ended Oct 24, buying Oct 25), but a ball already earned can still be opened until Nov 23, 22:59 UTC to get Gastly. Haunter and Gengar can be evolved until Jan 30, 2027."
+ },
+ {
+  "id": "vaultbreakers",
+  "name": "Vaultbreakers release",
+  "category": "Vaultbreakers",
+  "start": "2026-10-08T17:00:00Z",
+  "end": "2026-11-05T16:59:00Z",
+  "badges": [
+   {
+    "name": "Vaultbreakers",
+    "img": "cce20332-b825-4008-8a8c-9b75e7a67e79",
+    "how": "Watch 60 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Vaultbreakers category for 60 minutes"
+   },
+   {
+    "name": "Vaultbreakers Golden",
+    "img": "29e7e185-e4c3-4cd4-ac5b-63e16c90d401",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Vaultbreakers category"
+   }
+  ],
+  "dates_src": "twitch",
+  "name_src": "manual"
+ },
+ {
+  "id": "dayz",
+  "name": "DayZ Badlands launch",
+  "category": "DayZ",
+  "start": "2026-10-08T11:00:00Z",
+  "end": "2026-10-19T08:59:00Z",
+  "badges": [
+   {
+    "name": "DayZ Yellow King",
+    "img": "739379da-c982-4294-9bfd-75c3cc4187d3",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the DayZ category during the DayZ Badlands expansion launch!"
+   }
+  ],
+  "dates_src": "twitch",
+  "name_src": "manual"
+ },
+ {
+  "id": "dragon-s-dogma-ii",
+  "name": "Dragon's Dogma 2: Dark Arisen",
+  "category": "Dragon's Dogma II",
+  "start": "2026-10-08T12:00:00Z",
+  "end": "2026-10-31T22:58:00Z",
+  "badges": [
+   {
+    "name": "TheDragonsDogma",
+    "img": "f699b4ab-8952-46a1-88ff-a5515406f0a5",
+    "how": "Watch 60 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching Dragon's Dogma 2: Dark Arisen for 1 hour",
+    "how_src": "manual"
+   },
+   {
+    "name": "FrekiFriend",
+    "img": "2d1bfde9-94a9-4ed1-84a5-4aeb85911f1d",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Dragon's Dogma II category during the launch of Dragon's Dogma 2: Dark Arisen!"
+   }
+  ],
+  "dates_src": "twitch",
+  "name_src": "manual"
+ },
+ {
+  "id": "witcher-3",
+  "name": "Witcher 3",
+  "category": "The Witcher 3: Wild Hunt",
+  "start": "2026-09-29T10:00:00Z",
+  "end": "2026-10-27T09:59:00Z",
+  "badges": [
+   {
+    "name": "Wolf Medallion",
+    "img": "3e008d8a-4a24-4858-9e8f-74e8a3808955",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in The Witcher 3: Wild Hunt category during launch of The Witcher 3: Wild Hunt – Remastered"
+   }
+  ],
+  "dates_src": "twitch"
+ },
+ {
+  "id": "ace-combat-8-nugget",
+  "name": "ACE COMBAT 8 Nugget",
+  "category": "ACE COMBAT 8: WINGS OF THEVE",
+  "start": "2026-09-28T22:00:00Z",
+  "end": "2026-10-26T06:59:00Z",
+  "badges": [
+   {
     "name": "ACE COMBAT 8 Nugget",
-    "category": "ACE COMBAT 8: WINGS OF THEVE",
-    "start": "2026-09-28T22:00:00Z",
-    "end": "2026-10-26T06:59:00Z",
-    "badges": [
-      {
-        "name": "ACE COMBAT 8 Nugget",
-        "img": "8468fb6c-1d33-4482-85ef-fa1898288ee2",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ACE COMBAT 8 category during the game's launch!"
-      }
-    ],
-    "dates_src": "twitch",
-    "categories": [
-      "ACE COMBAT 8: WINGS OF THEVE",
-      "Ace Combat Zero: The Belkan War"
-    ],
-    "note": "Also counts in Ace Combat Zero: The Belkan War."
-  },
-  {
-    "id": "yellow-party-hat",
-    "name": "RuneFest 2026: official livestream",
-    "category": "Old School RuneScape",
-    "start": "2026-10-03T13:00:00Z",
-    "end": "2026-10-04T22:59:00Z",
-    "badges": [
-      {
-        "name": "Yellow Party Hat",
-        "img": "6325b96b-0187-4a60-90d0-8bb45efa3fff",
-        "how": "Watch the official RuneFest 2026 livestream for 1 hour.",
-        "cost": "free",
-        "desc": "This badge was awarded to people who viewed the official 2026 RuneFest livestream for one hour.",
-        "how_src": "manual"
-      }
-    ],
-    "dates_src": "manual",
-    "name_src": "manual",
-    "channels": [
-      "Jagex",
-      "OldSchoolRS",
-      "RuneScape",
-      "RSDragonwilds"
-    ],
-    "about": "RuneFest 2026 at the NEC in Birmingham. Watch the official RuneFest livestream for one hour on one of Jagex's official channels."
-  },
-  {
-    "id": "runescape-shrimp",
-    "name": "RuneFest 2026: co-streams",
-    "category": "Old School RuneScape",
-    "start": "2026-10-03T13:00:00Z",
-    "end": "2026-10-04T22:59:00Z",
-    "badges": [
-      {
-        "name": "RuneScape Shrimp",
-        "img": "aed4a5ae-3e02-40c6-92bc-dfb8d33576f5",
-        "how": "Watch 1 hour of an eligible channel co-streaming RuneFest 2026 in the Old School RuneScape category.",
-        "cost": "free",
-        "desc": "This badge was awarded to people who viewed any eligible channel co-streaming RuneFest 2026 in the Old School RuneScape category for one hour.",
-        "how_src": "manual"
-      }
-    ],
-    "dates_src": "manual",
-    "name_src": "manual",
-    "channels": [
-      "kaoz",
-      "beggar",
-      "Widega",
-      "Clipper",
-      "Raikesy",
-      "MrNoSleep",
-      "DitterBitter",
-      "bunnybop",
-      "mightiee",
-      "Joshi",
-      "Odablock",
-      "Only_Trails",
-      "GingerBeardie",
-      "Faux",
-      "Sardaco",
-      "dais",
-      "Jessy",
-      "Purpp",
-      "MikaRS",
-      "Darock",
-      "Mr_Mammal",
-      "TheRSGuy",
-      "Hekahte",
-      "EloquentSilence",
-      "Sarahdominist",
-      "2slaya",
-      "AshShley",
-      "vulny",
-      "imxcrystal",
-      "Dakota",
-      "DaniiiRS",
-      "Edimmuz",
-      "EvilLucario",
-      "Glotzfrosch",
-      "DragonseanceRS",
-      "I_Dps_",
-      "IronCoachH",
-      "IronAraxxor",
-      "Jolly_Green_Austin",
-      "KashStack",
-      "KrityaTV",
-      "kyyodie",
-      "Legos",
-      "Liddles",
-      "LovveL_",
-      "tusoroxo",
-      "Milk_Baby",
-      "MoonFairy_x",
-      "Omid",
-      "Parally",
-      "PupRs",
-      "g0att",
-      "Rheeyo",
-      "Rocket_Cars",
-      "Rsn_Jesper",
-      "SilencedRS",
-      "RSNSoRainy",
-      "soulbug",
-      "RsStormy",
-      "WannesRS",
-      "Wazzy",
-      "weeklykiwi",
-      "Y0man",
-      "Zowskii"
-    ],
-    "about": "RuneFest 2026 at the NEC in Birmingham. Watch one hour of an eligible channel co-streaming RuneFest in the Old School RuneScape category."
-  },
-  {
-    "id": "big-walk",
+    "img": "8468fb6c-1d33-4482-85ef-fa1898288ee2",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ACE COMBAT 8 category during the game's launch!"
+   }
+  ],
+  "dates_src": "twitch",
+  "categories": [
+   "ACE COMBAT 8: WINGS OF THEVE",
+   "Ace Combat Zero: The Belkan War"
+  ],
+  "note": "Also counts in Ace Combat Zero: The Belkan War."
+ },
+ {
+  "id": "yellow-party-hat",
+  "name": "RuneFest 2026: official livestream",
+  "category": "Old School RuneScape",
+  "start": "2026-10-03T13:00:00Z",
+  "end": "2026-10-04T22:59:00Z",
+  "badges": [
+   {
+    "name": "Yellow Party Hat",
+    "img": "6325b96b-0187-4a60-90d0-8bb45efa3fff",
+    "how": "Watch the official RuneFest 2026 livestream for 1 hour.",
+    "cost": "free",
+    "desc": "This badge was awarded to people who viewed the official 2026 RuneFest livestream for one hour.",
+    "how_src": "manual"
+   }
+  ],
+  "dates_src": "manual",
+  "name_src": "manual",
+  "channels": [
+   "Jagex",
+   "OldSchoolRS",
+   "RuneScape",
+   "RSDragonwilds"
+  ],
+  "about": "RuneFest 2026 at the NEC in Birmingham. Watch the official RuneFest livestream for one hour on one of Jagex's official channels."
+ },
+ {
+  "id": "runescape-shrimp",
+  "name": "RuneFest 2026: co-streams",
+  "category": "Old School RuneScape",
+  "start": "2026-10-03T13:00:00Z",
+  "end": "2026-10-04T22:59:00Z",
+  "badges": [
+   {
+    "name": "RuneScape Shrimp",
+    "img": "aed4a5ae-3e02-40c6-92bc-dfb8d33576f5",
+    "how": "Watch 1 hour of an eligible channel co-streaming RuneFest 2026 in the Old School RuneScape category.",
+    "cost": "free",
+    "desc": "This badge was awarded to people who viewed any eligible channel co-streaming RuneFest 2026 in the Old School RuneScape category for one hour.",
+    "how_src": "manual"
+   }
+  ],
+  "dates_src": "manual",
+  "name_src": "manual",
+  "channels": [
+   "kaoz",
+   "beggar",
+   "Widega",
+   "Clipper",
+   "Raikesy",
+   "MrNoSleep",
+   "DitterBitter",
+   "bunnybop",
+   "mightiee",
+   "Joshi",
+   "Odablock",
+   "Only_Trails",
+   "GingerBeardie",
+   "Faux",
+   "Sardaco",
+   "dais",
+   "Jessy",
+   "Purpp",
+   "MikaRS",
+   "Darock",
+   "Mr_Mammal",
+   "TheRSGuy",
+   "Hekahte",
+   "EloquentSilence",
+   "Sarahdominist",
+   "2slaya",
+   "AshShley",
+   "vulny",
+   "imxcrystal",
+   "Dakota",
+   "DaniiiRS",
+   "Edimmuz",
+   "EvilLucario",
+   "Glotzfrosch",
+   "DragonseanceRS",
+   "I_Dps_",
+   "IronCoachH",
+   "IronAraxxor",
+   "Jolly_Green_Austin",
+   "KashStack",
+   "KrityaTV",
+   "kyyodie",
+   "Legos",
+   "Liddles",
+   "LovveL_",
+   "tusoroxo",
+   "Milk_Baby",
+   "MoonFairy_x",
+   "Omid",
+   "Parally",
+   "PupRs",
+   "g0att",
+   "Rheeyo",
+   "Rocket_Cars",
+   "Rsn_Jesper",
+   "SilencedRS",
+   "RSNSoRainy",
+   "soulbug",
+   "RsStormy",
+   "WannesRS",
+   "Wazzy",
+   "weeklykiwi",
+   "Y0man",
+   "Zowskii"
+  ],
+  "about": "RuneFest 2026 at the NEC in Birmingham. Watch one hour of an eligible channel co-streaming RuneFest in the Old School RuneScape category."
+ },
+ {
+  "id": "big-walk",
+  "name": "Big Walk",
+  "category": "Big Walk",
+  "start": "2026-09-25T07:00:00Z",
+  "end": "2026-10-04T06:58:00Z",
+  "badges": [
+   {
     "name": "Big Walk",
-    "category": "Big Walk",
-    "start": "2026-09-25T07:00:00Z",
-    "end": "2026-10-04T06:58:00Z",
-    "badges": [
-      {
-        "name": "Big Walk",
-        "img": "3de5a89b-533b-483a-8db2-036f9f13b9bd",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Big Walk category."
-      }
-    ]
-  },
-  {
-    "id": "clipped-that-2",
-    "name": "DJ Program Clips launch",
-    "category": "DJs",
-    "start": "2026-09-01T16:00:00Z",
-    "end": "2026-09-15T06:59:00Z",
-    "badges": [
-      {
-        "name": "Clipped That",
-        "img": "5b648ccf-dc37-4233-a96e-c6e5d693a0ae",
-        "how": "DJ Program creators only: go live, clip a moment from your own set, then download and share it to social.",
-        "cost": "free",
-        "desc": "This limited-time badge was earned by a DJ Program creator who clipped an epic mid-set moment and downloaded + shared it to social.",
-        "how_src": "manual"
-      }
-    ],
-    "dates_src": "manual",
-    "name_src": "manual"
-  },
-  {
-    "id": "rematch-blue-lock",
+    "img": "3de5a89b-533b-483a-8db2-036f9f13b9bd",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Big Walk category."
+   }
+  ]
+ },
+ {
+  "id": "clipped-that-2",
+  "name": "DJ Program Clips launch",
+  "category": "DJs",
+  "start": "2026-09-01T16:00:00Z",
+  "end": "2026-09-15T06:59:00Z",
+  "badges": [
+   {
+    "name": "Clipped That",
+    "img": "5b648ccf-dc37-4233-a96e-c6e5d693a0ae",
+    "how": "DJ Program creators only: go live, clip a moment from your own set, then download and share it to social.",
+    "cost": "free",
+    "desc": "This limited-time badge was earned by a DJ Program creator who clipped an epic mid-set moment and downloaded + shared it to social.",
+    "how_src": "manual"
+   }
+  ],
+  "dates_src": "manual",
+  "name_src": "manual"
+ },
+ {
+  "id": "rematch-blue-lock",
+  "name": "Rematch Blue Lock",
+  "category": "REMATCH",
+  "start": "2026-09-23T23:01:00Z",
+  "end": "2026-10-21T22:58:00Z",
+  "badges": [
+   {
     "name": "Rematch Blue Lock",
-    "category": "REMATCH",
-    "start": "2026-09-23T23:01:00Z",
-    "end": "2026-10-21T22:58:00Z",
-    "badges": [
-      {
-        "name": "Rematch Blue Lock",
-        "img": "13afe621-edd4-48b6-a09b-453a2dee52e9",
-        "how": "Watch 30 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the Rematch category for 30 minutes",
-        "how_src": "manual"
-      }
-    ],
-    "dates_src": "twitch"
-  },
-  {
-    "id": "control-resonant",
-    "name": "CONTROL Resonant Launch",
-    "category": "CONTROL Resonant",
-    "start": "2026-09-22T14:00:00Z",
-    "end": "2026-10-13T13:59:00Z",
-    "badges": [
-      {
-        "name": "Don't Eat The Mold",
-        "img": "f1617a53-9e8f-4bd4-b440-ab44f6f8f650",
-        "how": "Watch 60 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the CONTROL Resonant category for 1 hour"
-      },
-      {
-        "name": "The Inverted Man",
-        "img": "755022bc-26e1-47a4-8d6f-961224713355",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the CONTROL Resonant category during the game launch"
-      }
-    ]
-  },
-  {
-    "id": "alien-isolation",
-    "name": "Alien: Isolation",
-    "category": "Alien: Isolation",
-    "start": "2026-10-01T09:00:00Z",
-    "end": "2026-10-29T08:58:00Z",
-    "badges": [
-      {
-        "name": "SEEGSON Synthetics",
-        "img": "4709f62b-9cd9-4759-8953-c096527401c7",
-        "how": "Watch 30 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching the Alien Isolation category for 30 minutes"
-      },
-      {
-        "name": "Sevastopol Station",
-        "img": "a6a681a9-3253-42de-b09a-7bda7c05c342",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Alien Isolation category"
-      }
-    ],
-    "dates_src": "manual"
-  },
-  {
-    "id": "dnd-dungeon-masters-d20",
-    "name": "D&D: World of Warcraft (d20)",
-    "category": "Dungeons & Dragons",
-    "start": "2026-09-24T01:15:00Z",
-    "end": "2026-10-21T06:58:00Z",
-    "badges": [
-      {
-        "name": "d20",
-        "img": "263a5bf1-c1ea-4f26-8bf8-db42ea2ebc7c",
-        "how": "Watch twitch.tv/dnd for 30 minutes.",
-        "cost": "free",
-        "desc": "This badge was earned by watching Dungeon Masters on Twitch.",
-        "how_src": "manual"
-      }
-    ],
-    "channels": [
-      "dnd"
-    ],
-    "name_src": "manual"
-  },
-  {
-    "id": "dnd-dungeon-masters",
-    "name": "D&D: World of Warcraft (Dungeon Masters)",
-    "category": "Dungeons & Dragons",
-    "start": "2026-09-24T01:15:00Z",
-    "end": "2026-10-21T06:58:00Z",
-    "badges": [
-      {
-        "name": "Ampersand",
-        "img": "b17f6b68-4a2d-4d2a-9967-aa8ff26012a0",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing to a streamer in the Dungeons & Dragons category."
-      }
-    ],
-    "name_src": "manual"
-  },
-  {
-    "id": "atlus-2026",
-    "name": "ATLUS 2026 Celebration",
-    "category": "Persona 3 Reload",
-    "start": "2026-09-24T16:00:00Z",
-    "end": "2026-10-11T06:58:00Z",
-    "note": "Each badge belongs to a different ATLUS game category (Persona 3 Reload, Persona 4, Persona 5, Metaphor).",
-    "badges": [
-      {
-        "name": "Koromaru",
-        "img": "d08bb5f3-7638-45c6-919a-9f2eb4ef505e",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the Persona 3 Reload category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing to a streamer in the Persona 3 Reload category during the 2026 ATLUS celebration!"
-      },
-      {
-        "name": "Teddie",
-        "img": "80786dcb-bf5e-4069-ab13-32b4fa436c51",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing to a streamer in the Persona 4 Golden category during the 2026 ATLUS celebration!"
-      },
-      {
-        "name": "Morgana",
-        "img": "a0c09111-b247-4b40-88a2-7ef1cfc60f65",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing to a streamer in the Persona 5 Royal category during the 2026 ATLUS celebration!"
-      },
-      {
-        "name": "Nahobiho",
-        "img": "adc8a831-4884-471b-9723-aad8bf3e05b8",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing to a streamer in the Shin Megami Tensei V: Vengeance category during the 2026 ATLUS celebration!"
-      }
-    ]
-  },
-  {
-    "id": "homo-tenta",
+    "img": "13afe621-edd4-48b6-a09b-453a2dee52e9",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the Rematch category for 30 minutes",
+    "how_src": "manual"
+   }
+  ],
+  "dates_src": "twitch"
+ },
+ {
+  "id": "control-resonant",
+  "name": "CONTROL Resonant Launch",
+  "category": "CONTROL Resonant",
+  "start": "2026-09-22T14:00:00Z",
+  "end": "2026-10-13T13:59:00Z",
+  "badges": [
+   {
+    "name": "Don't Eat The Mold",
+    "img": "f1617a53-9e8f-4bd4-b440-ab44f6f8f650",
+    "how": "Watch 60 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the CONTROL Resonant category for 1 hour"
+   },
+   {
+    "name": "The Inverted Man",
+    "img": "755022bc-26e1-47a4-8d6f-961224713355",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the CONTROL Resonant category during the game launch"
+   }
+  ]
+ },
+ {
+  "id": "alien-isolation",
+  "name": "Alien: Isolation",
+  "category": "Alien: Isolation",
+  "start": "2026-10-01T09:00:00Z",
+  "end": "2026-10-29T08:58:00Z",
+  "badges": [
+   {
+    "name": "SEEGSON Synthetics",
+    "img": "4709f62b-9cd9-4759-8953-c096527401c7",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching the Alien Isolation category for 30 minutes"
+   },
+   {
+    "name": "Sevastopol Station",
+    "img": "a6a681a9-3253-42de-b09a-7bda7c05c342",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Alien Isolation category"
+   }
+  ],
+  "dates_src": "manual"
+ },
+ {
+  "id": "dnd-dungeon-masters-d20",
+  "name": "D&D: World of Warcraft (d20)",
+  "category": "Dungeons & Dragons",
+  "start": "2026-09-24T01:15:00Z",
+  "end": "2026-10-21T06:58:00Z",
+  "badges": [
+   {
+    "name": "d20",
+    "img": "263a5bf1-c1ea-4f26-8bf8-db42ea2ebc7c",
+    "how": "Watch twitch.tv/dnd for 30 minutes.",
+    "cost": "free",
+    "desc": "This badge was earned by watching Dungeon Masters on Twitch.",
+    "how_src": "manual"
+   }
+  ],
+  "channels": [
+   "dnd"
+  ],
+  "name_src": "manual"
+ },
+ {
+  "id": "dnd-dungeon-masters",
+  "name": "D&D: World of Warcraft (Dungeon Masters)",
+  "category": "Dungeons & Dragons",
+  "start": "2026-09-24T01:15:00Z",
+  "end": "2026-10-21T06:58:00Z",
+  "badges": [
+   {
+    "name": "Ampersand",
+    "img": "b17f6b68-4a2d-4d2a-9967-aa8ff26012a0",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing to a streamer in the Dungeons & Dragons category."
+   }
+  ],
+  "name_src": "manual"
+ },
+ {
+  "id": "atlus-2026",
+  "name": "ATLUS 2026 Celebration",
+  "category": "Persona 3 Reload",
+  "start": "2026-09-24T16:00:00Z",
+  "end": "2026-10-11T06:58:00Z",
+  "note": "Each badge belongs to a different ATLUS game category (Persona 3 Reload, Persona 4, Persona 5, Metaphor).",
+  "badges": [
+   {
+    "name": "Koromaru",
+    "img": "d08bb5f3-7638-45c6-919a-9f2eb4ef505e",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the Persona 3 Reload category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing to a streamer in the Persona 3 Reload category during the 2026 ATLUS celebration!"
+   },
+   {
+    "name": "Teddie",
+    "img": "80786dcb-bf5e-4069-ab13-32b4fa436c51",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing to a streamer in the Persona 4 Golden category during the 2026 ATLUS celebration!"
+   },
+   {
+    "name": "Morgana",
+    "img": "a0c09111-b247-4b40-88a2-7ef1cfc60f65",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing to a streamer in the Persona 5 Royal category during the 2026 ATLUS celebration!"
+   },
+   {
+    "name": "Nahobiho",
+    "img": "adc8a831-4884-471b-9723-aad8bf3e05b8",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing to a streamer in the Shin Megami Tensei V: Vengeance category during the 2026 ATLUS celebration!"
+   }
+  ]
+ },
+ {
+  "id": "homo-tenta",
+  "name": "Homo Tenta",
+  "category": "Metaphor: ReFantazio",
+  "start": "2026-09-24T16:00:00Z",
+  "end": "2026-10-11T06:58:00Z",
+  "badges": [
+   {
     "name": "Homo Tenta",
-    "category": "Metaphor: ReFantazio",
-    "start": "2026-09-24T16:00:00Z",
-    "end": "2026-10-11T06:58:00Z",
-    "badges": [
-      {
-        "name": "Homo Tenta",
-        "img": "3ec6f155-ebc7-4624-89d9-ead63122dc52",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing to a streamer in the Metaphor: ReFantazio category during the 2026 ATLUS celebration!"
-      }
-    ]
-  },
-  {
-    "id": "blue-creeper-boss",
-    "name": "TGS 2026: Blue Creeper Boss",
-    "category": "Minecraft",
-    "start": "2026-09-17T18:00:00Z",
-    "end": "2026-09-22T06:58:00Z",
-    "note": "Short window, only on Minecraft streams that have the reward enabled. Receiving a gifted sub or using Prime does not count.",
-    "badges": [
-      {
-        "name": "Blue Creeper Boss",
-        "img": "e349e84d-1d91-4086-afda-e0c946717878",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub to a streamer live in the Minecraft category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing to a streamer in the Minecraft category during TGS 2026!"
-      }
-    ]
-  },
-  {
-    "id": "ultramarine",
-    "name": "Space Marine II 2nd Anniversary",
-    "category": "Warhammer 40,000: Space Marine II",
-    "start": "2026-10-01T08:00:00Z",
-    "end": "2026-10-29T06:59:00Z",
-    "badges": [
-      {
-        "name": "Ultramarine",
-        "img": "12cb6b16-063b-4fcf-b312-c5c8f01e49ac",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Space Marine 2 category during the anniversary campaign!"
-      }
-    ],
-    "dates_src": "manual"
-  },
-  {
-    "id": "onimusha",
-    "name": "Onimusha: Way of the Sword",
-    "category": "Onimusha: Way of the Sword",
-    "start": "2026-09-04T04:00:00Z",
-    "end": "2026-09-18T03:59:00Z",
-    "badges": [
-      {
-        "name": "Onimusha Armament",
-        "img": "379bfc94-8276-4e9e-9a34-615e10c55baf",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Onimusha: Way of the Sword category during the game launch!"
-      }
-    ]
-  },
-  {
-    "id": "lego-harley",
-    "name": "LEGO Batman: Harley",
-    "category": "LEGO Batman: Legacy of the Dark Knight",
-    "start": "2026-09-01T07:00:00Z",
-    "end": "2026-09-20T06:59:00Z",
-    "badges": [
-      {
-        "name": "Harley Mayhem",
-        "img": "1d235db6-09cc-458f-9805-be2efc178e54",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a LEGO® Batman™: Legacy of the Dark Knight streamer!"
-      }
-    ]
-  },
-  {
-    "id": "resonance",
-    "name": "Resonance: A Plague Tale Legacy",
-    "category": "Resonance: A Plague Tale Legacy",
-    "start": "2026-08-26T16:00:00Z",
-    "end": "2026-09-23T15:59:00Z",
-    "badges": [
-      {
-        "name": "Resonance Minotaur",
-        "img": "63cf6329-f34c-449e-8f70-fafa1eb1de9e",
-        "how": "Watch 60 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching Resonance: A Plague Tale Legacy for 60 min"
-      }
-    ]
-  },
-  {
-    "id": "blizzcon",
-    "name": "BlizzCon 2026",
-    "category": "Diablo IV",
-    "start": "2026-09-11T17:00:00Z",
-    "end": "2026-09-26T16:59:00Z",
-    "badges": [
-      {
-        "name": "Diablo",
-        "img": "12e66b34-5748-4eb0-8cf1-63d01e925b4f",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a Diablo streamer during BlizzCon 2026!"
-      }
-    ]
-  },
-  {
-    "id": "lego-joker",
-    "name": "LEGO Batman: Joker",
-    "category": "LEGO Batman: Legacy of the Dark Knight",
-    "start": "2026-09-12T07:00:00Z",
-    "end": "2026-09-28T06:59:00Z",
-    "badges": [
-      {
-        "name": "Joker Mayhem",
-        "img": "7973c062-7a4f-41de-9a20-77d4b2edc56a",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a LEGO® Batman™: Legacy of the Dark Knight streamer!"
-      }
-    ]
-  },
-  {
-    "id": "elden-q1",
-    "name": "Questline 1: Path of the Tarnished",
-    "category": "ELDEN RING",
-    "start": "2026-09-01T07:00:00Z",
-    "end": "2026-09-29T06:59:00Z",
-    "badges": [
-      {
-        "name": "Sorcerer Rogier",
-        "img": "3d6ad3b0-0a0f-43ae-a969-c5215d8d5a06",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category."
-      }
-    ]
-  },
-  {
-    "id": "solasta",
-    "name": "Solasta II",
-    "category": "Solasta II",
-    "start": "2026-09-08T10:30:00Z",
-    "end": "2026-09-29T06:59:00Z",
-    "badges": [
-      {
-        "name": "Solasta II Multiplayer",
-        "img": "e8430418-13e9-4325-b2ad-85664d2a4ddd",
-        "how": "Watch 30 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching the Solasta II category for 30 minutes!"
-      }
-    ]
-  },
-  {
-    "id": "nopixel",
-    "name": "nopixel V",
-    "category": "Grand Theft Auto V",
-    "start": "2026-09-08T04:00:00Z",
-    "end": "2026-09-30T03:59:00Z",
-    "badges": [
-      {
-        "name": "nopixel V Launch",
-        "img": "6a34b65f-93f6-4ebd-8f75-898bdaff79e8",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing to a GTAV streamer during the nopixel V Launch!"
-      }
-    ]
-  },
-  {
-    "id": "wardogs",
-    "name": "WARDOGS",
-    "category": "WARDOGS",
-    "start": "2026-09-03T18:00:00Z",
-    "end": "2026-09-30T17:59:00Z",
-    "badges": [
-      {
-        "name": "WARDOG",
-        "img": "a00140ee-7c25-4cd1-95d9-54b9603f1f80",
-        "how": "Watch 30 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching WARDOGS for 30 minutes"
-      },
-      {
-        "name": "WARLORD",
-        "img": "233322a6-0c31-43e7-acfa-f10e732e87da",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the WARDOGS category during the Beta/Early Access period"
-      }
-    ]
-  },
-  {
-    "id": "dawnwalker",
-    "name": "The Blood of Dawnwalker Launch",
-    "category": "The Blood of Dawnwalker",
-    "start": "2026-09-03T00:00:00Z",
-    "end": "2026-09-30T23:58:00Z",
-    "badges": [
-      {
-        "name": "Launch",
-        "img": "1c04ddd1-6baa-4e5c-a685-976c621d5114",
-        "how": "Watch 60 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in The Blood of Dawnwalker category for 1 hour"
-      },
-      {
-        "name": "Supporter",
-        "img": "63076299-4910-4594-a05c-60899d32c765",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in The Blood of Dawnwalker category"
-      }
-    ]
-  },
-  {
-    "id": "pokemon",
-    "name": "Pokémon First Partners Collection",
-    "category": "20 eligible Pokémon categories",
-    "start": "2026-08-24T17:00:00Z",
-    "end": "2026-10-01T07:00:00Z",
-    "note": "Unlock the starters before Oct 1, otherwise you can't get their evolution badges later.",
-    "badges": [
-      {
-        "name": "Pichu",
-        "img": "20f214cf-36b0-4b42-8992-3b769bcb0461",
-        "how": "Watch 20 minutes a day for 3 days.",
-        "cost": "free",
-        "desc": "This badge was earned during the Pokémon First Partners Collection campaign."
-      },
-      {
-        "name": "Bulbasaur",
-        "img": "68072d07-8648-4066-9694-3f9fb594eb3d",
-        "how": "Sub / gift sub, or watch 20 min a day for 3 days (1 in 3 chance).",
-        "cost": "free",
-        "desc": "This badge was earned during the Pokémon First Partners Collection campaign."
-      },
-      {
-        "name": "Charmander",
-        "img": "afe60f97-56d1-493d-a55c-2f1cec7aca7c",
-        "how": "Sub / gift sub, or watch 20 min a day for 3 days (1 in 3 chance).",
-        "cost": "free",
-        "desc": "This badge was earned during the Pokémon First Partners Collection campaign."
-      },
-      {
-        "name": "Squirtle",
-        "img": "6e19714e-571f-4737-bc8b-865ebfb3e2c7",
-        "how": "Sub / gift sub, or watch 20 min a day for 3 days (1 in 3 chance).",
-        "cost": "free",
-        "desc": "This badge was earned during the Pokémon First Partners Collection campaign."
-      }
-    ]
-  },
-  {
-    "id": "mouseathon",
+    "img": "3ec6f155-ebc7-4624-89d9-ead63122dc52",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing to a streamer in the Metaphor: ReFantazio category during the 2026 ATLUS celebration!"
+   }
+  ]
+ },
+ {
+  "id": "blue-creeper-boss",
+  "name": "TGS 2026: Blue Creeper Boss",
+  "category": "Minecraft",
+  "start": "2026-09-17T18:00:00Z",
+  "end": "2026-09-22T06:58:00Z",
+  "note": "Short window, only on Minecraft streams that have the reward enabled. Receiving a gifted sub or using Prime does not count.",
+  "badges": [
+   {
+    "name": "Blue Creeper Boss",
+    "img": "e349e84d-1d91-4086-afda-e0c946717878",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub to a streamer live in the Minecraft category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing to a streamer in the Minecraft category during TGS 2026!"
+   }
+  ]
+ },
+ {
+  "id": "ultramarine",
+  "name": "Space Marine II 2nd Anniversary",
+  "category": "Warhammer 40,000: Space Marine II",
+  "start": "2026-10-01T08:00:00Z",
+  "end": "2026-10-29T06:59:00Z",
+  "badges": [
+   {
+    "name": "Ultramarine",
+    "img": "12cb6b16-063b-4fcf-b312-c5c8f01e49ac",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Space Marine 2 category during the anniversary campaign!"
+   }
+  ],
+  "dates_src": "manual"
+ },
+ {
+  "id": "onimusha",
+  "name": "Onimusha: Way of the Sword",
+  "category": "Onimusha: Way of the Sword",
+  "start": "2026-09-04T04:00:00Z",
+  "end": "2026-09-18T03:59:00Z",
+  "badges": [
+   {
+    "name": "Onimusha Armament",
+    "img": "379bfc94-8276-4e9e-9a34-615e10c55baf",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Onimusha: Way of the Sword category during the game launch!"
+   }
+  ]
+ },
+ {
+  "id": "lego-harley",
+  "name": "LEGO Batman: Harley",
+  "category": "LEGO Batman: Legacy of the Dark Knight",
+  "start": "2026-09-01T07:00:00Z",
+  "end": "2026-09-20T06:59:00Z",
+  "badges": [
+   {
+    "name": "Harley Mayhem",
+    "img": "1d235db6-09cc-458f-9805-be2efc178e54",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a LEGO® Batman™: Legacy of the Dark Knight streamer!"
+   }
+  ]
+ },
+ {
+  "id": "resonance",
+  "name": "Resonance: A Plague Tale Legacy",
+  "category": "Resonance: A Plague Tale Legacy",
+  "start": "2026-08-26T16:00:00Z",
+  "end": "2026-09-23T15:59:00Z",
+  "badges": [
+   {
+    "name": "Resonance Minotaur",
+    "img": "63cf6329-f34c-449e-8f70-fafa1eb1de9e",
+    "how": "Watch 60 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching Resonance: A Plague Tale Legacy for 60 min"
+   }
+  ]
+ },
+ {
+  "id": "blizzcon",
+  "name": "BlizzCon 2026",
+  "category": "Diablo IV",
+  "start": "2026-09-11T17:00:00Z",
+  "end": "2026-09-26T16:59:00Z",
+  "badges": [
+   {
+    "name": "Diablo",
+    "img": "12e66b34-5748-4eb0-8cf1-63d01e925b4f",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a Diablo streamer during BlizzCon 2026!"
+   }
+  ]
+ },
+ {
+  "id": "lego-joker",
+  "name": "LEGO Batman: Joker",
+  "category": "LEGO Batman: Legacy of the Dark Knight",
+  "start": "2026-09-12T07:00:00Z",
+  "end": "2026-09-28T06:59:00Z",
+  "badges": [
+   {
+    "name": "Joker Mayhem",
+    "img": "7973c062-7a4f-41de-9a20-77d4b2edc56a",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a LEGO® Batman™: Legacy of the Dark Knight streamer!"
+   }
+  ]
+ },
+ {
+  "id": "elden-q1",
+  "name": "Questline 1: Path of the Tarnished",
+  "category": "ELDEN RING",
+  "start": "2026-09-01T07:00:00Z",
+  "end": "2026-09-29T06:59:00Z",
+  "badges": [
+   {
+    "name": "Sorcerer Rogier",
+    "img": "3d6ad3b0-0a0f-43ae-a969-c5215d8d5a06",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category."
+   }
+  ]
+ },
+ {
+  "id": "solasta",
+  "name": "Solasta II",
+  "category": "Solasta II",
+  "start": "2026-09-08T10:30:00Z",
+  "end": "2026-09-29T06:59:00Z",
+  "badges": [
+   {
+    "name": "Solasta II Multiplayer",
+    "img": "e8430418-13e9-4325-b2ad-85664d2a4ddd",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching the Solasta II category for 30 minutes!"
+   }
+  ]
+ },
+ {
+  "id": "nopixel",
+  "name": "nopixel V",
+  "category": "Grand Theft Auto V",
+  "start": "2026-09-08T04:00:00Z",
+  "end": "2026-09-30T03:59:00Z",
+  "badges": [
+   {
+    "name": "nopixel V Launch",
+    "img": "6a34b65f-93f6-4ebd-8f75-898bdaff79e8",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing to a GTAV streamer during the nopixel V Launch!"
+   }
+  ]
+ },
+ {
+  "id": "wardogs",
+  "name": "WARDOGS",
+  "category": "WARDOGS",
+  "start": "2026-09-03T18:00:00Z",
+  "end": "2026-09-30T17:59:00Z",
+  "badges": [
+   {
+    "name": "WARDOG",
+    "img": "a00140ee-7c25-4cd1-95d9-54b9603f1f80",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching WARDOGS for 30 minutes"
+   },
+   {
+    "name": "WARLORD",
+    "img": "233322a6-0c31-43e7-acfa-f10e732e87da",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the WARDOGS category during the Beta/Early Access period"
+   }
+  ]
+ },
+ {
+  "id": "dawnwalker",
+  "name": "The Blood of Dawnwalker Launch",
+  "category": "The Blood of Dawnwalker",
+  "start": "2026-09-03T00:00:00Z",
+  "end": "2026-09-30T23:58:00Z",
+  "badges": [
+   {
+    "name": "Launch",
+    "img": "1c04ddd1-6baa-4e5c-a685-976c621d5114",
+    "how": "Watch 60 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in The Blood of Dawnwalker category for 1 hour"
+   },
+   {
+    "name": "Supporter",
+    "img": "63076299-4910-4594-a05c-60899d32c765",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in The Blood of Dawnwalker category"
+   }
+  ]
+ },
+ {
+  "id": "pokemon",
+  "name": "Pokémon First Partners Collection",
+  "category": "20 eligible Pokémon categories",
+  "start": "2026-08-24T17:00:00Z",
+  "end": "2026-10-01T07:00:00Z",
+  "note": "Unlock the starters before Oct 1, otherwise you can't get their evolution badges later.",
+  "badges": [
+   {
+    "name": "Pichu",
+    "img": "20f214cf-36b0-4b42-8992-3b769bcb0461",
+    "how": "Watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned during the Pokémon First Partners Collection campaign."
+   },
+   {
+    "name": "Bulbasaur",
+    "img": "68072d07-8648-4066-9694-3f9fb594eb3d",
+    "how": "Sub / gift sub, or watch 20 min a day for 3 days (1 in 3 chance).",
+    "cost": "free",
+    "desc": "This badge was earned during the Pokémon First Partners Collection campaign."
+   },
+   {
+    "name": "Charmander",
+    "img": "afe60f97-56d1-493d-a55c-2f1cec7aca7c",
+    "how": "Sub / gift sub, or watch 20 min a day for 3 days (1 in 3 chance).",
+    "cost": "free",
+    "desc": "This badge was earned during the Pokémon First Partners Collection campaign."
+   },
+   {
+    "name": "Squirtle",
+    "img": "6e19714e-571f-4737-bc8b-865ebfb3e2c7",
+    "how": "Sub / gift sub, or watch 20 min a day for 3 days (1 in 3 chance).",
+    "cost": "free",
+    "desc": "This badge was earned during the Pokémon First Partners Collection campaign."
+   }
+  ]
+ },
+ {
+  "id": "mouseathon",
+  "name": "Mouseathon",
+  "category": "Any · channel: ironmouse",
+  "start": "2026-09-01T08:00:00Z",
+  "end": "2026-10-01T07:00:00Z",
+  "badges": [
+   {
     "name": "Mouseathon",
-    "category": "Any · channel: ironmouse",
-    "start": "2026-09-01T08:00:00Z",
-    "end": "2026-10-01T07:00:00Z",
-    "badges": [
-      {
-        "name": "Mouseathon",
-        "img": "8bce8f4e-f53a-4922-b715-35167b0fae7b",
-        "how": "Watch ironmouse for 15 minutes.",
-        "cost": "free",
-        "desc": "This badge was earned by watching Ironmouse's 2026 Subathon!"
-      }
-    ]
-  },
-  {
-    "id": "subtember",
+    "img": "8bce8f4e-f53a-4922-b715-35167b0fae7b",
+    "how": "Watch ironmouse for 15 minutes.",
+    "cost": "free",
+    "desc": "This badge was earned by watching Ironmouse's 2026 Subathon!"
+   }
+  ]
+ },
+ {
+  "id": "subtember",
+  "name": "SUBtember 2026",
+  "category": "Any",
+  "start": "2026-08-28T17:00:00Z",
+  "end": "2026-10-01T17:00:00Z",
+  "badges": [
+   {
     "name": "SUBtember 2026",
-    "category": "Any",
-    "start": "2026-08-28T17:00:00Z",
-    "end": "2026-10-01T17:00:00Z",
-    "badges": [
-      {
-        "name": "SUBtember 2026",
-        "img": "6ae639f0-a06d-40a9-ad16-7b7e7c18a323",
-        "how": "Subscribe, gift a sub, or cheer a single Bit anywhere.",
-        "cost": "paid",
-        "desc": "Badge given to users who sub, gift, or use bits during SUBtember 2026."
-      }
-    ]
-  },
-  {
-    "id": "twitchcon-sd",
-    "name": "TwitchCon 2026 San Diego",
-    "category": "TwitchCon",
-    "start": "2026-07-22T17:00:00Z",
-    "end": "2026-11-15T23:59:00Z",
-    "badges": [
-      {
-        "name": "BeachBall",
-        "img": "b3f69c97-a9a7-4360-bb9e-485ec8db72bb",
-        "how": "Buy a 1-day TwitchCon ticket.",
-        "cost": "paid",
-        "desc": "This badge is given to anyone who purchased a 1-day ticket to TwitchCon San Diego 2026."
-      },
-      {
-        "name": "Taco",
-        "img": "aea5244a-3fb5-48f9-a17c-a377760df226",
-        "how": "Buy a 3-day TwitchCon ticket.",
-        "cost": "paid",
-        "desc": "This badge is given to anyone who purchased a 3-day ticket to TwitchCon San Diego 2026."
-      }
-    ]
-  },
-  {
-    "id": "wolverine",
+    "img": "6ae639f0-a06d-40a9-ad16-7b7e7c18a323",
+    "how": "Subscribe, gift a sub, or cheer a single Bit anywhere.",
+    "cost": "paid",
+    "desc": "Badge given to users who sub, gift, or use bits during SUBtember 2026."
+   }
+  ]
+ },
+ {
+  "id": "twitchcon-sd",
+  "name": "TwitchCon 2026 San Diego",
+  "category": "TwitchCon",
+  "start": "2026-07-22T17:00:00Z",
+  "end": "2026-11-15T23:59:00Z",
+  "badges": [
+   {
+    "name": "BeachBall",
+    "img": "b3f69c97-a9a7-4360-bb9e-485ec8db72bb",
+    "how": "Buy a 1-day TwitchCon ticket.",
+    "cost": "paid",
+    "desc": "This badge is given to anyone who purchased a 1-day ticket to TwitchCon San Diego 2026."
+   },
+   {
+    "name": "Taco",
+    "img": "aea5244a-3fb5-48f9-a17c-a377760df226",
+    "how": "Buy a 3-day TwitchCon ticket.",
+    "cost": "paid",
+    "desc": "This badge is given to anyone who purchased a 3-day ticket to TwitchCon San Diego 2026."
+   }
+  ]
+ },
+ {
+  "id": "wolverine",
+  "name": "Marvel's Wolverine",
+  "category": "Marvel's Wolverine",
+  "start": "2026-09-14T14:00:00Z",
+  "end": "2026-09-28T13:59:00Z",
+  "badges": [
+   {
     "name": "Marvel's Wolverine",
-    "category": "Marvel's Wolverine",
-    "start": "2026-09-14T14:00:00Z",
-    "end": "2026-09-28T13:59:00Z",
-    "badges": [
-      {
-        "name": "Marvel's Wolverine",
-        "img": "55090800-82e4-4d31-8b3c-f9feb5e25557",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Marvel's Wolverine category during the game launch."
-      }
-    ]
-  },
-  {
-    "id": "elden-q2",
-    "name": "Questline 2: Path of the Cardinal Sin",
-    "category": "ELDEN RING",
-    "start": "2026-10-01T07:00:00Z",
-    "end": "2026-10-29T06:59:00Z",
-    "badges": [
-      {
-        "name": "Bloody Finger ELDEN RING",
-        "img": "12266c73-c6bc-433a-ab66-dc021bb8159f",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category."
-      }
-    ],
-    "dates_src": "twitch"
-  },
-  {
-    "id": "ffxiv",
-    "name": "Final Fantasy XIV Fan Festival 2026 JP (Alpha Chat)",
-    "category": "FINAL FANTASY XIV ONLINE",
-    "start": "2026-10-30T15:00:00Z",
-    "end": "2026-11-01T14:58:00Z",
-    "badges": [
-      {
-        "name": "Alpha Chat",
-        "img": "1826cb5f-32a9-409a-9829-f6f47ea68239",
-        "how": "Watch 1 hour in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a creator in the Final Fantasy 14 category for 60 minutes during the Fan Fest 2026 - JP",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "dates_src": "manual"
-  },
-  {
-    "id": "ffxiv-quest-complete-chat",
-    "name": "Final Fantasy XIV Fan Festival 2026 JP (Quest Complete Chat)",
-    "category": "FINAL FANTASY XIV ONLINE",
-    "start": "2026-10-30T15:01:00Z",
-    "end": "2026-11-01T14:58:00Z",
-    "badges": [
-      {
-        "name": "Quest Complete Chat",
-        "img": "e7d696ad-4479-4e44-bceb-5643f80bef38",
-        "how": "Watch 1 hour on twitch.tv/finalfantasyxiv (FINAL FANTASY XIV ONLINE category).",
-        "cost": "free",
-        "desc": "This badge was earned by watching the Fan Fest 2026 for 60 minutes on /finalfantasyxiv",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "channels": [
-      "finalfantasyxiv"
-    ],
-    "dates_src": "manual"
-  },
-  {
-    "id": "elden-q3",
-    "name": "Questline 3: Path of the Elden Lord",
-    "category": "ELDEN RING",
-    "start": "2026-11-02T07:00:00Z",
-    "end": "2026-11-30T06:59:00Z",
-    "badges": [
-      {
-        "name": "Warrior Jar Alexander",
-        "img": "a080167b-6264-404b-b9b1-e5a68348299f",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category.",
-        "how_src": "manual"
-      }
-    ],
-    "dates_src": "manual"
-  },
-  {
-    "id": "elden-q4",
-    "name": "Questline 4: Path of Shadows",
-    "category": "ELDEN RING",
-    "start": "2026-12-04T08:00:00Z",
-    "end": "2027-01-01T07:59:00Z",
-    "badges": [
-      {
-        "name": "St. Trina",
-        "img": "b7fd4adc-12f3-4813-b65d-fb5c22f820a9",
-        "how": "Subscribe or gift a Tier 1 sub in the ELDEN RING category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category.",
-        "how_src": "manual"
-      }
-    ],
-    "dates_src": "manual",
-    "note": "The St. Trina badge is earned in the ELDEN RING category."
-  },
-  {
-    "id": "twitchcon-berlin",
-    "name": "TwitchCon 2027 Berlin",
-    "category": "TwitchCon",
-    "start": "2027-05-22T00:00:00Z",
-    "end": "2027-05-23T23:59:00Z",
-    "badges": [
-      {
-        "name": "TwitchCon Berlin badges",
-        "img": "",
-        "how": "TwitchCon always ships its own badges, expected again this year.",
-        "cost": "na"
-      }
-    ],
-    "time_tba": true,
-    "dates_src": "manual"
-  },
-  {
-    "id": "evo-pichu",
-    "name": "Evolution for Pichu",
-    "category": "20 eligible categories",
-    "start": "2026-10-16T17:00:00Z",
-    "end": "2027-01-30T22:59:00Z",
-    "badges": [
-      {
-        "name": "Pikachu",
-        "img": "b9dd6905-474f-45d1-a4ff-8ba138208afc",
-        "how": "Unlock Pichu, then watch 20 minutes a day for 3 days.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "about": "Evolutions of the Pokémon First Partners Collection badges, open since Oct 16. Pichu evolves if it was unlocked before October 1; Bulbasaur, Charmander and Squirtle if unlocked by November 1.",
-    "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The starter (Bulbasaur, Charmander, Squirtle) must be unlocked by Nov 1, Pichu had to be unlocked before Oct 1; Great Balls can no longer be bought but can still be unlocked until Nov 1.",
-    "dates_src": "manual",
-    "categories": [
-      "Just Chatting",
-      "DJs",
-      "Art",
-      "Special Events",
-      "Sports",
-      "Music",
-      "Talk Shows & Podcasts",
-      "Animals, Aquariums, and Zoos",
-      "Co-working & Studying",
-      "Makers & Crafting",
-      "Pokémon FireRed/LeafGreen",
-      "Pokémon Pokopia",
-      "Pokémon UNITE",
-      "Pokémon Champions",
-      "Pokémon GO",
-      "Pokémon Legends: Z-A",
-      "Pokémon Scarlet/Violet",
-      "Pokémon Trading Card Game",
-      "Pokémon Trading Card Game Pocket",
-      "Pokémon Trading Card Game Live"
-    ]
-  },
-  {
-    "id": "evo-charmander",
-    "name": "Evolution for Charmander",
-    "category": "20 eligible categories",
-    "start": "2026-10-16T17:00:00Z",
-    "end": "2027-01-30T22:59:00Z",
-    "badges": [
-      {
-        "name": "Charmeleon",
-        "img": "d9698627-aff7-434c-8002-1351b2c59984",
-        "how": "Unlock Charmander, then watch 20 minutes a day for 3 days.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Charizard",
-        "img": "ac097350-add0-44c4-b405-e70aa746389b",
-        "how": "Unlock Charmeleon, then watch 20 minutes a day for 3 days.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "about": "Evolutions of the Pokémon First Partners Collection badges, open since Oct 16. Pichu evolves if it was unlocked before October 1; Bulbasaur, Charmander and Squirtle if unlocked by November 1.",
-    "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The starter (Bulbasaur, Charmander, Squirtle) must be unlocked by Nov 1, Pichu had to be unlocked before Oct 1; Great Balls can no longer be bought but can still be unlocked until Nov 1.",
-    "dates_src": "manual",
-    "categories": [
-      "Just Chatting",
-      "DJs",
-      "Art",
-      "Special Events",
-      "Sports",
-      "Music",
-      "Talk Shows & Podcasts",
-      "Animals, Aquariums, and Zoos",
-      "Co-working & Studying",
-      "Makers & Crafting",
-      "Pokémon FireRed/LeafGreen",
-      "Pokémon Pokopia",
-      "Pokémon UNITE",
-      "Pokémon Champions",
-      "Pokémon GO",
-      "Pokémon Legends: Z-A",
-      "Pokémon Scarlet/Violet",
-      "Pokémon Trading Card Game",
-      "Pokémon Trading Card Game Pocket",
-      "Pokémon Trading Card Game Live"
-    ]
-  },
-  {
-    "id": "evo-bulbasaur",
-    "name": "Evolution for Bulbasaur",
-    "category": "20 eligible categories",
-    "start": "2026-10-16T17:00:00Z",
-    "end": "2027-01-30T22:59:00Z",
-    "badges": [
-      {
-        "name": "Ivysaur",
-        "img": "6de326e8-643f-4043-beb6-3ad135385708",
-        "how": "Unlock Bulbasaur, then watch 20 minutes a day for 3 days.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Venusaur",
-        "img": "ad14f7e4-1ca6-476b-acaf-250da22388ec",
-        "how": "Unlock Ivysaur, then watch 20 minutes a day for 3 days.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "about": "Evolutions of the Pokémon First Partners Collection badges, open since Oct 16. Pichu evolves if it was unlocked before October 1; Bulbasaur, Charmander and Squirtle if unlocked by November 1.",
-    "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The starter (Bulbasaur, Charmander, Squirtle) must be unlocked by Nov 1, Pichu had to be unlocked before Oct 1; Great Balls can no longer be bought but can still be unlocked until Nov 1.",
-    "dates_src": "manual",
-    "categories": [
-      "Just Chatting",
-      "DJs",
-      "Art",
-      "Special Events",
-      "Sports",
-      "Music",
-      "Talk Shows & Podcasts",
-      "Animals, Aquariums, and Zoos",
-      "Co-working & Studying",
-      "Makers & Crafting",
-      "Pokémon FireRed/LeafGreen",
-      "Pokémon Pokopia",
-      "Pokémon UNITE",
-      "Pokémon Champions",
-      "Pokémon GO",
-      "Pokémon Legends: Z-A",
-      "Pokémon Scarlet/Violet",
-      "Pokémon Trading Card Game",
-      "Pokémon Trading Card Game Pocket",
-      "Pokémon Trading Card Game Live"
-    ]
-  },
-  {
-    "id": "evo-squirtle",
-    "name": "Evolution for Squirtle",
-    "category": "20 eligible categories",
-    "start": "2026-10-16T17:00:00Z",
-    "end": "2027-01-30T22:59:00Z",
-    "badges": [
-      {
-        "name": "Wartortle",
-        "img": "15a0db5d-bef1-49bb-8594-e3925e1ec248",
-        "how": "Unlock Squirtle, then watch 20 minutes a day for 3 days.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
-        "how_src": "manual"
-      },
-      {
-        "name": "Blastoise",
-        "img": "2b975e12-fd49-4e54-85c4-6cc042453dbb",
-        "how": "Unlock Wartortle, then watch 20 minutes a day for 3 days.",
-        "cost": "free",
-        "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
-        "how_src": "manual"
-      }
-    ],
-    "name_src": "manual",
-    "about": "Evolutions of the Pokémon First Partners Collection badges, open since Oct 16. Pichu evolves if it was unlocked before October 1; Bulbasaur, Charmander and Squirtle if unlocked by November 1.",
-    "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The starter (Bulbasaur, Charmander, Squirtle) must be unlocked by Nov 1, Pichu had to be unlocked before Oct 1; Great Balls can no longer be bought but can still be unlocked until Nov 1.",
-    "dates_src": "manual",
-    "categories": [
-      "Just Chatting",
-      "DJs",
-      "Art",
-      "Special Events",
-      "Sports",
-      "Music",
-      "Talk Shows & Podcasts",
-      "Animals, Aquariums, and Zoos",
-      "Co-working & Studying",
-      "Makers & Crafting",
-      "Pokémon FireRed/LeafGreen",
-      "Pokémon Pokopia",
-      "Pokémon UNITE",
-      "Pokémon Champions",
-      "Pokémon GO",
-      "Pokémon Legends: Z-A",
-      "Pokémon Scarlet/Violet",
-      "Pokémon Trading Card Game",
-      "Pokémon Trading Card Game Pocket",
-      "Pokémon Trading Card Game Live"
-    ]
-  },
-  {
-    "id": "wasteland",
-    "name": "Wasteland Circuit",
-    "category": "Rainbow Six Siege",
-    "start": "2026-09-23T14:00:00Z",
-    "end": "2026-10-13T13:59:00Z",
-    "badges": [
-      {
-        "name": "DRON-E",
-        "img": "70e9e169-1fbf-4279-b23c-a714ccb0c9ef",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Rainbow Six Siege category during Wasteland Circuit."
-      }
-    ]
-  },
-  {
-    "id": "dragonwilds",
-    "name": "RuneScape: Dragonwilds",
-    "category": "RuneScape: Dragonwilds",
-    "start": "2026-09-15T12:00:00Z",
-    "end": "2026-10-04T16:59:00Z",
-    "badges": [
-      {
-        "name": "Dragonwilds Eye",
-        "img": "a5b43a31-4534-4f9e-875b-b9f0d1be8f73",
-        "how": "Watch 30 minutes in the category.",
-        "cost": "free",
-        "desc": "This badge was earned by watching 30 minutes of RuneScape: Dragonwilds category"
-      }
-    ]
-  },
-  {
-    "id": "payday3",
-    "name": "PAYDAY 3",
-    "category": "PAYDAY 3",
-    "start": "2026-09-24T12:00:00Z",
-    "end": "2026-10-10T12:00:00Z",
-    "badges": [
-      {
-        "name": "Chains",
-        "img": "909fa1c7-8f4c-41c4-9910-ee936f7236d7",
-        "how": "Watch 30 minutes.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the PAYDAY 3 category for 30 minutes"
-      },
-      {
-        "name": "Hoxton",
-        "img": "bce13ab6-e9ae-4d9a-bf52-8ea7ba3ce8c4",
-        "how": "Watch 60 minutes.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the PAYDAY 3 category for 60 minutes"
-      },
-      {
-        "name": "Wolf",
-        "img": "714081b8-aded-46d7-a6c3-14b2d79f19be",
-        "how": "Watch 90 minutes.",
-        "cost": "free",
-        "desc": "This badge was earned by watching a streamer in the PAYDAY 3 category for 90 minutes"
-      },
-      {
-        "name": "Dallas",
-        "img": "a5ba44a9-2ccd-4b69-b5b8-9e28f1c887e7",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
-        "cost": "paid",
-        "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the PAYDAY 3 category"
-      }
-    ]
-  },
-  {
-    "id": "wsci",
-    "name": "2026 World Star Challengers Invitational",
-    "category": "League of Legends",
-    "start": "2026-09-19T16:00:00Z",
-    "end": "2026-10-03T03:59:00Z",
-    "badges": [
-      {
-        "name": "WSCI 2026",
-        "img": "e61d79be-7d9d-4de2-8571-41f00bf2081a",
-        "how": "Subscribe (Tier 1) or gift a Tier 1 sub to a participating League of Legends co-streamer. Prime subs don't count.",
-        "cost": "paid",
-        "desc": "This badge was earned by supporting the 2026 World Star Challengers Invitational!",
-        "how_src": "manual"
-      }
-    ],
-    "channels": [
-      "Caedrel",
-      "ibai",
-      "Kamet0",
-      "Nisqyy",
-      "ElOjoNinja",
-      "getFlakked",
-      "Th3Antonio",
-      "Starky",
-      "MalzaharBerkut",
-      "Karni",
-      "champi14",
-      "Werlyb",
-      "gtroubleinc",
-      "Peaxy",
-      "Freezecz",
-      "Xnapycz",
-      "TL_Nero",
-      "KenRhen",
-      "Terenas",
-      "frajgo",
-      "Nervarien",
-      "TTobias_lol",
-      "Archarom",
-      "KamusLoL",
-      "skain"
-    ],
-    "channels_partial": true,
-    "channels_note": "About 95 League of Legends co-streamers take part; these are some of them."
-  }
+    "img": "55090800-82e4-4d31-8b3c-f9feb5e25557",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Marvel's Wolverine category during the game launch."
+   }
+  ]
+ },
+ {
+  "id": "elden-q2",
+  "name": "Questline 2: Path of the Cardinal Sin",
+  "category": "ELDEN RING",
+  "start": "2026-10-01T07:00:00Z",
+  "end": "2026-10-29T06:59:00Z",
+  "badges": [
+   {
+    "name": "Bloody Finger ELDEN RING",
+    "img": "12266c73-c6bc-433a-ab66-dc021bb8159f",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category."
+   }
+  ],
+  "dates_src": "twitch"
+ },
+ {
+  "id": "ffxiv",
+  "name": "Final Fantasy XIV Fan Festival 2026 JP (Alpha Chat)",
+  "category": "FINAL FANTASY XIV ONLINE",
+  "start": "2026-10-30T15:00:00Z",
+  "end": "2026-11-01T14:58:00Z",
+  "badges": [
+   {
+    "name": "Alpha Chat",
+    "img": "1826cb5f-32a9-409a-9829-f6f47ea68239",
+    "how": "Watch 1 hour in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a creator in the Final Fantasy 14 category for 60 minutes during the Fan Fest 2026 - JP",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "dates_src": "manual"
+ },
+ {
+  "id": "ffxiv-quest-complete-chat",
+  "name": "Final Fantasy XIV Fan Festival 2026 JP (Quest Complete Chat)",
+  "category": "FINAL FANTASY XIV ONLINE",
+  "start": "2026-10-30T15:01:00Z",
+  "end": "2026-11-01T14:58:00Z",
+  "badges": [
+   {
+    "name": "Quest Complete Chat",
+    "img": "e7d696ad-4479-4e44-bceb-5643f80bef38",
+    "how": "Watch 1 hour on twitch.tv/finalfantasyxiv (FINAL FANTASY XIV ONLINE category).",
+    "cost": "free",
+    "desc": "This badge was earned by watching the Fan Fest 2026 for 60 minutes on /finalfantasyxiv",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "channels": [
+   "finalfantasyxiv"
+  ],
+  "dates_src": "manual"
+ },
+ {
+  "id": "elden-q3",
+  "name": "Questline 3: Path of the Elden Lord",
+  "category": "ELDEN RING",
+  "start": "2026-11-02T07:00:00Z",
+  "end": "2026-11-30T06:59:00Z",
+  "badges": [
+   {
+    "name": "Warrior Jar Alexander",
+    "img": "a080167b-6264-404b-b9b1-e5a68348299f",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category.",
+    "how_src": "manual"
+   }
+  ],
+  "dates_src": "manual"
+ },
+ {
+  "id": "elden-q4",
+  "name": "Questline 4: Path of Shadows",
+  "category": "ELDEN RING",
+  "start": "2026-12-04T08:00:00Z",
+  "end": "2027-01-01T07:59:00Z",
+  "badges": [
+   {
+    "name": "St. Trina",
+    "img": "b7fd4adc-12f3-4813-b65d-fb5c22f820a9",
+    "how": "Subscribe or gift a Tier 1 sub in the ELDEN RING category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ELDEN RING category.",
+    "how_src": "manual"
+   }
+  ],
+  "dates_src": "manual",
+  "note": "The St. Trina badge is earned in the ELDEN RING category."
+ },
+ {
+  "id": "twitchcon-berlin",
+  "name": "TwitchCon 2027 Berlin",
+  "category": "TwitchCon",
+  "start": "2027-05-22T00:00:00Z",
+  "end": "2027-05-23T23:59:00Z",
+  "badges": [
+   {
+    "name": "TwitchCon Berlin badges",
+    "img": "",
+    "how": "TwitchCon always ships its own badges, expected again this year.",
+    "cost": "na"
+   }
+  ],
+  "time_tba": true,
+  "dates_src": "manual"
+ },
+ {
+  "id": "evo-pichu",
+  "name": "Evolution for Pichu",
+  "category": "20 eligible categories",
+  "start": "2026-10-16T17:00:00Z",
+  "end": "2027-01-30T22:59:00Z",
+  "badges": [
+   {
+    "name": "Pikachu",
+    "img": "b9dd6905-474f-45d1-a4ff-8ba138208afc",
+    "how": "Unlock Pichu, then watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "about": "Evolutions of the Pokémon First Partners Collection badges, open since Oct 16. Pichu evolves if it was unlocked before October 1; Bulbasaur, Charmander and Squirtle if unlocked by November 1.",
+  "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The starter (Bulbasaur, Charmander, Squirtle) must be unlocked by Nov 1, Pichu had to be unlocked before Oct 1; Great Balls can no longer be bought but can still be unlocked until Nov 1.",
+  "dates_src": "manual",
+  "categories": [
+   "Just Chatting",
+   "DJs",
+   "Art",
+   "Special Events",
+   "Sports",
+   "Music",
+   "Talk Shows & Podcasts",
+   "Animals, Aquariums, and Zoos",
+   "Co-working & Studying",
+   "Makers & Crafting",
+   "Pokémon FireRed/LeafGreen",
+   "Pokémon Pokopia",
+   "Pokémon UNITE",
+   "Pokémon Champions",
+   "Pokémon GO",
+   "Pokémon Legends: Z-A",
+   "Pokémon Scarlet/Violet",
+   "Pokémon Trading Card Game",
+   "Pokémon Trading Card Game Pocket",
+   "Pokémon Trading Card Game Live"
+  ]
+ },
+ {
+  "id": "evo-charmander",
+  "name": "Evolution for Charmander",
+  "category": "20 eligible categories",
+  "start": "2026-10-16T17:00:00Z",
+  "end": "2027-01-30T22:59:00Z",
+  "badges": [
+   {
+    "name": "Charmeleon",
+    "img": "d9698627-aff7-434c-8002-1351b2c59984",
+    "how": "Unlock Charmander, then watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Charizard",
+    "img": "ac097350-add0-44c4-b405-e70aa746389b",
+    "how": "Unlock Charmeleon, then watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "about": "Evolutions of the Pokémon First Partners Collection badges, open since Oct 16. Pichu evolves if it was unlocked before October 1; Bulbasaur, Charmander and Squirtle if unlocked by November 1.",
+  "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The starter (Bulbasaur, Charmander, Squirtle) must be unlocked by Nov 1, Pichu had to be unlocked before Oct 1; Great Balls can no longer be bought but can still be unlocked until Nov 1.",
+  "dates_src": "manual",
+  "categories": [
+   "Just Chatting",
+   "DJs",
+   "Art",
+   "Special Events",
+   "Sports",
+   "Music",
+   "Talk Shows & Podcasts",
+   "Animals, Aquariums, and Zoos",
+   "Co-working & Studying",
+   "Makers & Crafting",
+   "Pokémon FireRed/LeafGreen",
+   "Pokémon Pokopia",
+   "Pokémon UNITE",
+   "Pokémon Champions",
+   "Pokémon GO",
+   "Pokémon Legends: Z-A",
+   "Pokémon Scarlet/Violet",
+   "Pokémon Trading Card Game",
+   "Pokémon Trading Card Game Pocket",
+   "Pokémon Trading Card Game Live"
+  ]
+ },
+ {
+  "id": "evo-bulbasaur",
+  "name": "Evolution for Bulbasaur",
+  "category": "20 eligible categories",
+  "start": "2026-10-16T17:00:00Z",
+  "end": "2027-01-30T22:59:00Z",
+  "badges": [
+   {
+    "name": "Ivysaur",
+    "img": "6de326e8-643f-4043-beb6-3ad135385708",
+    "how": "Unlock Bulbasaur, then watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Venusaur",
+    "img": "ad14f7e4-1ca6-476b-acaf-250da22388ec",
+    "how": "Unlock Ivysaur, then watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "about": "Evolutions of the Pokémon First Partners Collection badges, open since Oct 16. Pichu evolves if it was unlocked before October 1; Bulbasaur, Charmander and Squirtle if unlocked by November 1.",
+  "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The starter (Bulbasaur, Charmander, Squirtle) must be unlocked by Nov 1, Pichu had to be unlocked before Oct 1; Great Balls can no longer be bought but can still be unlocked until Nov 1.",
+  "dates_src": "manual",
+  "categories": [
+   "Just Chatting",
+   "DJs",
+   "Art",
+   "Special Events",
+   "Sports",
+   "Music",
+   "Talk Shows & Podcasts",
+   "Animals, Aquariums, and Zoos",
+   "Co-working & Studying",
+   "Makers & Crafting",
+   "Pokémon FireRed/LeafGreen",
+   "Pokémon Pokopia",
+   "Pokémon UNITE",
+   "Pokémon Champions",
+   "Pokémon GO",
+   "Pokémon Legends: Z-A",
+   "Pokémon Scarlet/Violet",
+   "Pokémon Trading Card Game",
+   "Pokémon Trading Card Game Pocket",
+   "Pokémon Trading Card Game Live"
+  ]
+ },
+ {
+  "id": "evo-squirtle",
+  "name": "Evolution for Squirtle",
+  "category": "20 eligible categories",
+  "start": "2026-10-16T17:00:00Z",
+  "end": "2027-01-30T22:59:00Z",
+  "badges": [
+   {
+    "name": "Wartortle",
+    "img": "15a0db5d-bef1-49bb-8594-e3925e1ec248",
+    "how": "Unlock Squirtle, then watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
+    "how_src": "manual"
+   },
+   {
+    "name": "Blastoise",
+    "img": "2b975e12-fd49-4e54-85c4-6cc042453dbb",
+    "how": "Unlock Wartortle, then watch 20 minutes a day for 3 days.",
+    "cost": "free",
+    "desc": "This badge was earned by evolving a badge from the Pokémon First Partners Collection campaign.",
+    "how_src": "manual"
+   }
+  ],
+  "name_src": "manual",
+  "about": "Evolutions of the Pokémon First Partners Collection badges, open since Oct 16. Pichu evolves if it was unlocked before October 1; Bulbasaur, Charmander and Squirtle if unlocked by November 1.",
+  "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The starter (Bulbasaur, Charmander, Squirtle) must be unlocked by Nov 1, Pichu had to be unlocked before Oct 1; Great Balls can no longer be bought but can still be unlocked until Nov 1.",
+  "dates_src": "manual",
+  "categories": [
+   "Just Chatting",
+   "DJs",
+   "Art",
+   "Special Events",
+   "Sports",
+   "Music",
+   "Talk Shows & Podcasts",
+   "Animals, Aquariums, and Zoos",
+   "Co-working & Studying",
+   "Makers & Crafting",
+   "Pokémon FireRed/LeafGreen",
+   "Pokémon Pokopia",
+   "Pokémon UNITE",
+   "Pokémon Champions",
+   "Pokémon GO",
+   "Pokémon Legends: Z-A",
+   "Pokémon Scarlet/Violet",
+   "Pokémon Trading Card Game",
+   "Pokémon Trading Card Game Pocket",
+   "Pokémon Trading Card Game Live"
+  ]
+ },
+ {
+  "id": "wasteland",
+  "name": "Wasteland Circuit",
+  "category": "Rainbow Six Siege",
+  "start": "2026-09-23T14:00:00Z",
+  "end": "2026-10-13T13:59:00Z",
+  "badges": [
+   {
+    "name": "DRON-E",
+    "img": "70e9e169-1fbf-4279-b23c-a714ccb0c9ef",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Rainbow Six Siege category during Wasteland Circuit."
+   }
+  ]
+ },
+ {
+  "id": "dragonwilds",
+  "name": "RuneScape: Dragonwilds",
+  "category": "RuneScape: Dragonwilds",
+  "start": "2026-09-15T12:00:00Z",
+  "end": "2026-10-04T16:59:00Z",
+  "badges": [
+   {
+    "name": "Dragonwilds Eye",
+    "img": "a5b43a31-4534-4f9e-875b-b9f0d1be8f73",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching 30 minutes of RuneScape: Dragonwilds category"
+   }
+  ]
+ },
+ {
+  "id": "payday3",
+  "name": "PAYDAY 3",
+  "category": "PAYDAY 3",
+  "start": "2026-09-24T12:00:00Z",
+  "end": "2026-10-10T12:00:00Z",
+  "badges": [
+   {
+    "name": "Chains",
+    "img": "909fa1c7-8f4c-41c4-9910-ee936f7236d7",
+    "how": "Watch 30 minutes.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the PAYDAY 3 category for 30 minutes"
+   },
+   {
+    "name": "Hoxton",
+    "img": "bce13ab6-e9ae-4d9a-bf52-8ea7ba3ce8c4",
+    "how": "Watch 60 minutes.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the PAYDAY 3 category for 60 minutes"
+   },
+   {
+    "name": "Wolf",
+    "img": "714081b8-aded-46d7-a6c3-14b2d79f19be",
+    "how": "Watch 90 minutes.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in the PAYDAY 3 category for 90 minutes"
+   },
+   {
+    "name": "Dallas",
+    "img": "a5ba44a9-2ccd-4b69-b5b8-9e28f1c887e7",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the PAYDAY 3 category"
+   }
+  ]
+ },
+ {
+  "id": "wsci",
+  "name": "2026 World Star Challengers Invitational",
+  "category": "League of Legends",
+  "start": "2026-09-19T16:00:00Z",
+  "end": "2026-10-03T03:59:00Z",
+  "badges": [
+   {
+    "name": "WSCI 2026",
+    "img": "e61d79be-7d9d-4de2-8571-41f00bf2081a",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub to a participating League of Legends co-streamer. Prime subs don't count.",
+    "cost": "paid",
+    "desc": "This badge was earned by supporting the 2026 World Star Challengers Invitational!",
+    "how_src": "manual"
+   }
+  ],
+  "channels": [
+   "Caedrel",
+   "ibai",
+   "Kamet0",
+   "Nisqyy",
+   "ElOjoNinja",
+   "getFlakked",
+   "Th3Antonio",
+   "Starky",
+   "MalzaharBerkut",
+   "Karni",
+   "champi14",
+   "Werlyb",
+   "gtroubleinc",
+   "Peaxy",
+   "Freezecz",
+   "Xnapycz",
+   "TL_Nero",
+   "KenRhen",
+   "Terenas",
+   "frajgo",
+   "Nervarien",
+   "TTobias_lol",
+   "Archarom",
+   "KamusLoL",
+   "skain"
+  ],
+  "channels_partial": true,
+  "channels_note": "About 95 League of Legends co-streamers take part; these are some of them."
+ }
 ]
