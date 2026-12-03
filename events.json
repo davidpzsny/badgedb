@@ -1,5 +1,21 @@
 [
  {
+  "id": "merlies",
+  "name": "Merlies",
+  "category": "Merlies",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Merlies",
+    "img": "73fdb5b6-59dc-41ff-8557-8f09144415b2",
+    "how": "Watch 30 minutes in the category.",
+    "cost": "free",
+    "desc": "This badge was earned by watching a streamer in The Merlies category for 30min"
+   }
+  ]
+ },
+ {
   "id": "mega-man",
   "name": "Capcom",
   "category": "Unknown",
