@@ -211,6 +211,21 @@ def channels_html(ev, cat):
         return f'<div class="chans">{chips}</div>{note}'
     return f'Any channel in the category with Drops enabled. <a href="{drops}" target="_blank" rel="noopener">See live channels ↗</a>' if drops else "Any"
 
+ART = {}                                     # category name (lower case) -> box art URL template, from category-art.json and top-categories.json
+def cat_art(cat, w, h):
+    g = ART.get(str(cat or "").split(" · ")[0].strip().lower())
+    return g.replace("{width}", str(w)).replace("{height}", str(h)) if g else ""
+
+def ctx_art(cat, img, title):
+    real = bool(cat) and not re.search(r"any|unknown|twitch|special events|questline", cat, re.I)
+    box = cat_art(cat, 288, 384) if real else ""
+    if box:
+        url = f'https://www.twitch.tv/directory/category/{e(re.sub(r"[^a-z0-9]+", "-", cat.lower()).strip("-"))}'
+        return (f'<a class="ctx-art" href="{url}" target="_blank" rel="noopener"><span class="ctx-bg" style="background-image:url(\'{e(box)}\')"></span>'
+                f'<img class="cover" src="{e(box)}" alt="{e(cat)} box art" loading="lazy"><span class="ctx-t"><small>Twitch category</small><b>{e(cat)}</b><em>Browse live channels ↗</em></span></a>')
+    return (f'<div class="ctx-art badge"><span class="ctx-bg" style="background-image:url(\'{e(img)}\')"></span><img class="big" src="{e(img)}" alt="" loading="lazy">'
+            f'<span class="ctx-t"><small>{"Twitch category" if real else "Event"}</small><b>{e(cat if real else title)}</b></span></div>')
+
 def tile(img, alt=""):
     return f'<span class="tile"><img src="{CDN.format(img)}" alt="{e(alt)}" loading="lazy"></span>' if img else '<span class="tile"><span class="ph">?</span></span>'
 
@@ -252,7 +267,9 @@ def badge_page(s, ev, evb, related, now, stale=False):
     if rm: details.append(("Removed", day(rm["date"])))
     paid = "Paid (donation)" if re.search(r"donat", how or "", re.I) else "Paid (ticket)" if re.search(r"ticket", how or "", re.I) else "Paid (subscription / gift sub)"
     details.append(("Cost", "N/A" if rm else {"free": "Free", "paid": paid}.get(cost, "—")))
-    cat_link = f'<a href="https://www.twitch.tv/directory/category/{e(re.sub(r"[^a-z0-9]+", "-", cat.lower()).strip("-"))}?filter=drops" target="_blank" rel="noopener">{e(cat)}</a>' if real_cat(cat) else (e(cat) or "—")
+    ic = cat_art(cat, 52, 70) if real_cat(cat) else ""
+    cat_link = (f'<a class="cat-link" href="https://www.twitch.tv/directory/category/{e(re.sub(r"[^a-z0-9]+", "-", cat.lower()).strip("-"))}?filter=drops" target="_blank" rel="noopener">'
+                + (f'<img class="cat-ic" src="{e(ic)}" alt="" loading="lazy">' if ic else "") + f'{e(cat)}</a>') if real_cat(cat) else (e(cat) or "—")
     eventish = bool(info.get("objective") or info.get("category"))
     avail = [("Status", "Removed from Twitch" if rm else ("Ended (dates were never announced)" if stale else {"live": "Active", "soon": "Upcoming", "ended": "Ended", "tba": "Date not announced"}[st]) if ev
                         else ("Ended — exact dates weren't recorded" if eventish else "Not a timed event")),
@@ -271,7 +288,7 @@ def badge_page(s, ev, evb, related, now, stale=False):
   <div class="card2"><h3>Images</h3><div class="sizes" style="--bp-bg:#18181b">{sizes}</div>{vers}</div>
   <div class="card2"><h3>Details</h3>{dl(details)}</div>
   <div class="card2"><h3>Availability</h3>{dl(avail)}</div>
-  <div class="card2"><h3>Context</h3><p class="ctx">{e(rm["why"]) + f' <a href="/badges/{e(rm["see"])}/">See the {e(rm["see_name"])}</a>' if rm else e(context)}</p><h3 style="margin-top:18px">History</h3>{dl([("Added", day(s["added"]) or "Before tracking started")] + ([("Removed", day(rm["date"]))] if rm else []))}</div>
+  <div class="card2"><h3>Context</h3>{ctx_art(cat, CDN.format(s["img"]), ev["name"] if ev else s["name"])}<p class="ctx">{e(rm["why"]) + f' <a href="/badges/{e(rm["see"])}/">See the {e(rm["see_name"])}</a>' if rm else e(context)}</p><h3 style="margin-top:18px">History</h3>{dl([("Added", day(s["added"]) or "Before tracking started")] + ([("Removed", day(rm["date"]))] if rm else []))}</div>
 </div>{rel}"""
     ld_page = {"@context": "https://schema.org", "@type": "WebPage", "name": f"{s['name']} – Twitch Global Badge", "description": meta,
                "url": f"{SITE}/badges/{s['set']}/", "primaryImageOfPage": {"@type": "ImageObject", "url": CDN.format(s["img"])},
@@ -433,6 +450,10 @@ def faq_page():
 
 # ---------------------------------------------------------------- main
 def main():
+    for g in (load("top-categories.json", {}).get("games") or []):
+        if g.get("name") and g.get("box"): ART[g["name"].lower()] = g["box"]
+    for k, g in (load("category-art.json", {}).get("games") or {}).items():
+        if g.get("box"): ART[k] = g["box"]
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     sets = [s for s in build_sets() if slug_ok(s["set"])]
     pop = load("popularity.json", {})

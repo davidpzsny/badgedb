@@ -902,6 +902,14 @@ document.addEventListener('click', e => { if(e.target.closest('#nfSearch')){ qsO
 
 /* ---------- home: badge slider, top categories, most popular badges ---------- */
 let TOPCATS = null;
+let CATART = {};                                     // category-art.json: box art of every event category (filled by the bot)
+// box art of a Twitch category at a given size, from category-art.json or the top-categories list; "" when unknown
+function catArt(cat, w, h){
+  if(!cat) return "";
+  const k = String(cat).split(" · ")[0].trim().toLowerCase();
+  const g = (CATART.games || {})[k] || ((TOPCATS && TOPCATS.games) || []).find(x => (x.name || "").toLowerCase() === k);
+  return g && g.box ? g.box.replace("{width}", w).replace("{height}", h) : "";
+}
 /* short "added" text for the sliders: today, yesterday, 3 days ago, Oct 2 (English like the rest of the page, never wraps) */
 const fmtDay = d => new Date(d + "T12:00:00Z").toLocaleDateString("en-US", {month: "short", day: "numeric", year: "numeric", timeZone: "UTC"});   // "Oct 13, 2026"
 function addedAgo(d){
@@ -1350,6 +1358,14 @@ async function remToggle(btn){
 }
 document.addEventListener('click', e => { const rm = e.target.closest('[data-remind]'); if(rm){ e.preventDefault(); remToggle(rm); } });
 
+// the picture at the top of the Context card: the category's box art with its name, or the badge on a soft glow
+function ctxArt(cat, img, title){
+  const real = cat && !/any|unknown|twitch|special events|questline/i.test(cat), box = real ? catArt(cat, 288, 384) : "";
+  if(box) return `<a class="ctx-art" href="${catUrl(cat)}" target="_blank" rel="noopener"><span class="ctx-bg" style="background-image:url('${esc(box)}')"></span>
+      <img class="cover" src="${esc(box)}" alt="${esc(cat)} box art" loading="lazy"><span class="ctx-t"><small>Twitch category</small><b>${esc(cat)}</b><em>Browse live channels ↗</em></span></a>`;
+  return `<div class="ctx-art badge"><span class="ctx-bg" style="background-image:url('${esc(img)}')"></span><img class="big" src="${esc(img)}" alt="" loading="lazy">
+      <span class="ctx-t"><small>${real ? "Twitch category" : "Event"}</small><b>${esc(real ? cat : title)}</b></span></div>`;
+}
 function renderBadgePage(set){
   if(set !== bpLastSet){ bpVersion = 0; bpLastSet = set; }
   const box=$('#badgePage'); $('.back').setAttribute('href','/badges/'); $('.back').textContent='← All Twitch Global Badges';
@@ -1409,7 +1425,7 @@ function renderBadgePage(set){
           <dt>Status</dt><dd>${rm?"Removed from Twitch":st?(st==="tba"&&isStale(ev.ev)?"Ended (dates were never announced)":{live:"Active",soon:"Upcoming",ended:"Ended",tba:"Date not announced"}[st])
                                   :(info.objective||info.category)?"Ended — exact dates weren't recorded":"Not a timed event"}</dd>
           <dt>Objective</dt><dd>${ev&&ev.b.how&&!/^objective not/i.test(ev.b.how)?esc(ev.b.how):esc(info.objective||"—")}</dd>
-          <dt>Category</dt><dd>${cat && !/any|unknown|twitch/i.test(cat)?`<a href="${catUrl(cat)}?filter=drops" target="_blank" rel="noopener">${esc(cat)}</a>`:esc(cat||"—")}</dd>
+          <dt>Category</dt><dd>${cat && !/any|unknown|twitch/i.test(cat)?`<a class="cat-link" href="${catUrl(cat)}?filter=drops" target="_blank" rel="noopener">${catArt(cat,52,70)?`<img class="cat-ic" src="${esc(catArt(cat,52,70))}" alt="" loading="lazy">`:''}${esc(cat)}</a>`:esc(cat||"—")}</dd>
           <dt>Channels</dt><dd>${ev?channelsHtml(ev.ev, cat):"Any"}</dd>
           <dt>Started</dt><dd>${ev&&ev.ev.start?fmtWhen(ev.ev.start, ev.ev.time_tba):(info.objective||info.category)&&!ev?"Not recorded":"—"}</dd>
           <dt>Ends</dt><dd>${ev&&ev.ev.end?fmtWhen(ev.ev.end, ev.ev.time_tba || ev.ev.end_tba):(info.objective||info.category)&&!ev?"Not recorded":"—"}</dd>
@@ -1417,7 +1433,7 @@ function renderBadgePage(set){
         ${ev?`<div class="actions" style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-ev="${ev.ev.id}">Open event</button>${calendarMenu(ev.ev)}</div>`:''}
       </div>
       ${othersCard}
-      <div class="card2"><h3>Context</h3><p class="ctx">${context?esc(context):"No additional context yet. Follow twitch.tv/badge_db for updates."}${rm?` <a href="/badges/${esc(rm.see)}/">See the ${esc(rm.seeName)}</a>`:''}</p>
+      <div class="card2"><h3>Context</h3>${ctxArt(cat, v.img, ev ? ev.ev.name : b.name)}<p class="ctx">${context?esc(context):"No additional context yet. Follow twitch.tv/badge_db for updates."}${rm?` <a href="/badges/${esc(rm.see)}/">See the ${esc(rm.seeName)}</a>`:''}</p>
         <h3 style="margin-top:18px">History</h3><dl class="kv2"><dt>Added</dt><dd>${b.added?fmt(b.added):"Before tracking started"}</dd>${rm?`<dt>Removed</dt><dd>${fmt(rm.date)}</dd>`:''}</dl>
         <div class="actions" style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn ghost" href="${esc(v.img)}" target="_blank" rel="noopener">Open image</a><button class="btn ghost" data-copy="${esc(v.img)}">Copy image URL</button><button class="btn ghost" data-copy="${esc(location.origin+'/badges/'+encodeURIComponent(b.set)+'/')}">Copy page link</button><a class="report-link" href="/contact/?topic=fix&badge=${encodeURIComponent(b.name)}&link=${encodeURIComponent(location.origin+'/badges/'+encodeURIComponent(b.set)+'/')}" style="align-self:center;margin-left:auto">Report a mistake</a></div>
       </div>
@@ -1729,7 +1745,8 @@ Promise.allSettled([getJSON('/badges.json'), getJSON('/events.json'), getJSON('/
   if(remList().length) pushCheck();
   if(pathKey() === "/popularity/") maybeLivePopularity();
 });
-getJSON('/top-categories.json').then(j => { TOPCATS = j || {games: []}; renderTopCats(); renderCategories(); }).catch(() => { TOPCATS = {games: []}; renderTopCats(); renderCategories(); });
+getJSON('/category-art.json').then(j => { CATART = j || {}; if($('#badgePage') && bpLastSet) renderBadgePage(bpLastSet); }).catch(() => {});
+getJSON('/top-categories.json').then(j => { TOPCATS = j || {games: []}; renderTopCats(); renderCategories(); if($('#badgePage') && bpLastSet) renderBadgePage(bpLastSet); }).catch(() => { TOPCATS = {games: []}; renderTopCats(); renderCategories(); });
 loadLive();
 getJSON('/emotes.json').then(rows => { if(Array.isArray(rows)) EMOTES = rows; E_READY = true; renderEmotes(); renderStats(); }).catch(() => { E_READY = true; renderEmotes(); });
 if(/^\/channel\//.test(pathKey())) loadChannelBadges();

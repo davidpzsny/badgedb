@@ -257,6 +257,20 @@
   .bp-cd small{display:block;font-size:12px;color:var(--muted);font-weight:600;margin-top:6px;letter-spacing:0}
   .ctx{font-size:14.5px;color:var(--text);opacity:.9;line-height:1.6}
   @media (max-width:880px){.bp-grid{grid-template-columns:1fr}}
+  /* badge page: category box art next to the category, and a picture on top of the Context card */
+  .cat-link{display:inline-flex;align-items:center;gap:10px}
+  .cat-ic{width:26px;height:35px;border-radius:4px;object-fit:cover;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+  .ctx-art{position:relative;display:flex;align-items:center;gap:18px;padding:16px;margin:4px 0 14px;border-radius:14px;overflow:hidden;
+    background:#0e0e11;border:1px solid var(--line, #26262c);text-decoration:none;color:inherit;min-height:120px}
+  .ctx-art .ctx-bg{position:absolute;inset:-30px;background-size:cover;background-position:center;filter:blur(28px) saturate(1.2);opacity:.38}
+  .ctx-art .cover{position:relative;width:96px;height:128px;border-radius:8px;object-fit:cover;flex:none;box-shadow:0 10px 26px rgba(0,0,0,.45)}
+  .ctx-art .big{position:relative;width:88px;height:88px;image-rendering:auto;flex:none;filter:drop-shadow(0 8px 20px rgba(0,0,0,.5))}
+  .ctx-art .ctx-t{position:relative;display:flex;flex-direction:column;gap:4px;min-width:0}
+  .ctx-art .ctx-t small{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.65}
+  .ctx-art .ctx-t b{font-size:20px;line-height:1.2}
+  .ctx-art .ctx-t em{font-style:normal;font-size:13px;color:var(--accent, #a78bfa);font-weight:600}
+  a.ctx-art:hover .ctx-t em{text-decoration:underline}
+  :root[data-theme="light"] .ctx-art{background:#f4f4f6}
 
   /* ================= badge calendar (BadgeBase-style) ================= */
   .cal{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden;margin-top:26px}

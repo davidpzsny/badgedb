@@ -965,6 +965,37 @@ def update_top_categories(token, n=150):
     status("top_categories", f"{len(out)} categories, #1 {out[0]['name'] if out else '-'}")
     print(f"top categories: {len(out)} saved" + (f" (#1 {out[0]['name']}, ~{out[0]['viewers']:,} viewers)" if out else ""))
 
+# ---------- box art of every event category (badge pages show it next to the category and as the context picture) ----------
+CATART_DB = os.path.join(ROOT, "category-art.json")
+CATART_SKIP = re.compile(r"\b(any|unknown|various|multiple|eligible|special events)\b|twitchcon|questline", re.I)
+def update_category_art(token, events):
+    """{"games": {"<category name, lower case>": {"id", "name", "box"}}} for every event category, from the official Helix API.
+    Names already looked up are kept, so each category is fetched once; misses are retried a day later."""
+    db = load_json(CATART_DB, {"games": {}, "missing": {}})
+    games, missing = db.setdefault("games", {}), db.setdefault("missing", {})
+    now = datetime.datetime.now(datetime.timezone.utc)
+    names = []
+    for ev in events:
+        for c in str(ev.get("category") or "").split(" · "):
+            c = c.strip()
+            k = c.lower()
+            if not c or CATART_SKIP.search(c) or k in games or c in names: continue
+            tried = missing.get(k)
+            if tried and (now - datetime.datetime.fromisoformat(tried)).total_seconds() < 86400: continue
+            names.append(c)
+    for i in range(0, len(names), 100):
+        chunk = names[i:i + 100]
+        found = helix_get(token, "games", [("name", n) for n in chunk])
+        got = {g.get("name", "").lower(): g for g in found}
+        for n in chunk:
+            g = got.get(n.lower())
+            if g: games[n.lower()] = {"id": g["id"], "name": g.get("name", n), "box": g.get("box_art_url", "")}; missing.pop(n.lower(), None)
+            else: missing[n.lower()] = now.isoformat(timespec="seconds")
+    if names and not DRY_RUN:
+        json.dump(db, open(CATART_DB, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    status("category_art", f"{len(games)} categories with box art, {len(names)} looked up this run")
+    print(f"category art: {len(names)} looked up, {len(games)} known")
+
 # ---------- post image (1200x675 card) ----------
 def make_card(badge_png_bytes, title, subtitle="", header="NEW TWITCH GLOBAL BADGE", header_sub="Badge added on Twitch", accent=(167, 139, 250)):
     from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -1406,6 +1437,8 @@ def main():
     if tok:
         try: update_top_categories(tok)
         except Exception as e: print("top categories: skipped ->", e)
+        try: update_category_art(tok, load_events())
+        except Exception as e: print("category art: skipped ->", e)
         try: update_live_channels(tok, load_events())
         except Exception as e: print("live channels: skipped ->", e); status("live_channels", f"crashed: {e!r}")
         try: sync_emotes(tok)

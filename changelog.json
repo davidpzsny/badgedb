@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-03",
+  "title": "Badge pages with category pictures",
+  "items": [
+   {"type": "improved", "text": "Badge pages show the Twitch category with its box art, next to the category and as a picture in the Context card."},
+   {"type": "improved", "text": "Badges without a game category get a picture too: the badge itself on a soft glow."}
+  ]
+ },
+ {
+  "date": "2026-12-03",
   "title": "Aion 2, Nioh 3, Fast 53 and Mega Man badges",
   "items": [
    {"type": "improved", "text": "Questline 4: Path of Shadows (St. Trina) has exact times: December 4 08:00 UTC to January 1 07:59 UTC, in the ELDEN RING category."},
