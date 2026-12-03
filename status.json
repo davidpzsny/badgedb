@@ -1,18 +1,18 @@
 {
  "popularity_http": {
-  "at": "2026-12-03T10:20:40+00:00",
+  "at": "2026-12-03T10:25:31+00:00",
   "msg": "HTTP 403, 5389 bytes, starts with: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
  },
  "popularity": {
-  "at": "2026-12-03T10:20:40+00:00",
+  "at": "2026-12-03T10:25:31+00:00",
   "msg": "request failed: Expecting value: line 1 column 1 (char 0)"
  },
  "emotes": {
-  "at": "2026-12-03T10:20:45+00:00",
+  "at": "2026-12-03T10:25:35+00:00",
   "msg": "315 live, 0 new, 0 removed"
  },
  "top_categories": {
-  "at": "2026-12-03T10:20:43+00:00",
+  "at": "2026-12-03T10:25:34+00:00",
   "msg": "150 categories, #1 Counter-Strike"
  },
  "drop_campaigns": {
@@ -24,19 +24,19 @@
   "msg": "ACE COMBAT 8: WINGS OF THEVE at 2026-12-03T08:00:00Z -> tweet 2128399077167833088"
  },
  "discord_events": {
-  "at": "2026-12-03T10:20:40+00:00",
+  "at": "2026-12-03T10:25:31+00:00",
   "msg": "0 created, 0 started, 0 updated, 0 closed"
  },
  "live_channels": {
-  "at": "2026-12-03T10:20:45+00:00",
+  "at": "2026-12-03T10:25:35+00:00",
   "msg": "9 running events, 65 live streams, badge_db live"
  },
  "reward_campaigns": {
-  "at": "2026-12-03T10:20:39+00:00",
+  "at": "2026-12-03T10:25:30+00:00",
   "msg": "ok via BadgeDBRewardCampaigns: 2 campaigns: Fallout 76: World Pets (2026-12-01T17:00 -> 2026-12-28T16:59); Pokemon Evolutions (2026-10-16T17:00 -> 2027-01-30T22:59)"
  },
  "sdb_users": {
-  "at": "2026-12-03T09:55:35+00:00",
+  "at": "2026-12-03T10:25:36+00:00",
   "req": "2026-11-18T08:24:28Z",
   "msg": "422 badges with a user count (next); 11 of 39 from the last 14 days; not in the list: Mega Man, Aion 2, Chijiko, Fast53, Jeff-Pool, St Trina, Snorlax, Slowpoke, Slowbro, Psyduck, Prinplup, Piplup, Munchlax, Golduck, Empoleon, Piñata MVP 50, Piñata Breaker 50, Silver Recap, Purple Recap, Gold Recap, Predator Icon, Apex Sigil, Extraction_in, Festive Skull, Festive Gift, Rustmas 2026, Dragonwilds Prayer Icon, Support a Streamer 2027"
  },
