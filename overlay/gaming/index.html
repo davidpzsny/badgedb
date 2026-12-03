@@ -128,6 +128,11 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 .next h3 span::before{content:"";width:10px;height:10px;border-radius:50%;background:#FBBF24}
 .next .row{padding:9px 18px}
 .next .info small{color:#FBBF24}
+/* starting soon: one event at a time, they take turns */
+#nextList{display:grid}
+#nextList .row{grid-area:1/1;opacity:0;transform:translateY(8px);transition:opacity .5s ease,transform .5s ease;border-bottom:0}
+#nextList .row.on{opacity:1;transform:none}
+.next h3 em{font-style:normal;font-size:16px;letter-spacing:.12em;color:#6b6b73}
 .next[hidden]{display:none}
 
 /* ticker */
@@ -168,7 +173,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 <div class="side">
   <h2 class="bc"><span>Active now</span><em id="count"></em></h2>
   <div class="list" id="list"></div>
-  <div class="next" id="next" hidden><h3 class="bc"><span>Starting soon</span></h3><div id="nextList"></div></div>
+  <div class="next" id="next" hidden><h3 class="bc"><span>Starting soon</span><em id="nextCount"></em></h3><div id="nextList"></div></div>
   <div class="foot bc"><span>Full list</span><b>badgedatabase.com</b></div>
 </div>
 
@@ -178,8 +183,9 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 'use strict';
 const SOURCES = ['https://raw.githubusercontent.com/davidpzsny/badgedb/main/', 'https://badgedatabase.com/'];
 const CDN = id => `https://static-cdn.jtvnw.net/badges/v1/${id}/3`;
-const NEXT_MAX = 3, NEXT_WINDOW = 7 * 864e5, PAGE_MS = 10000, DATA_MS = 5 * 60e3, STEP_MS = 2800;
+const NEXT_MAX = 8, NEXT_MS = 5000, NEXT_WINDOW = 7 * 864e5, PAGE_MS = 10000, DATA_MS = 5 * 60e3, STEP_MS = 2800;
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let nextSig = '', nextIdx = 0;
 let events = [], feedSig = '', feedIdx = 0, feedPos = 0;
 
 /* ---------- clock (UTC) ---------- */
@@ -230,7 +236,10 @@ function nextHtml(ev, now){
 function render(){
   const now = Date.now(), soon = upcoming(now), nx = document.getElementById('next');
   nx.hidden = !soon.length;
-  document.getElementById('nextList').innerHTML = soon.map(ev => nextHtml(ev, now)).join('');
+  const nsig = soon.map(ev => ev.id).join('|');
+  if(nsig !== nextSig){ nextSig = nsig; nextIdx = 0;
+    document.getElementById('nextList').innerHTML = soon.map((ev, i) => nextHtml(ev, now).replace('class="row"', `class="row${i ? '' : ' on'}"`)).join('');
+    document.getElementById('nextCount').textContent = soon.length > 1 ? `1/${soon.length}` : ''; }
   const list = active(now);
   document.getElementById('count').textContent = list.length ? `${list.length} event${list.length > 1 ? 's' : ''}` : '';
   const sig = list.map(ev => ev.id + ev.end).join('|') + '#' + soon.map(ev => ev.id).join('|');
@@ -489,7 +498,12 @@ async function checkVersion(){
 clock(); setInterval(clock, 1000);
 ticker();
 load().then(() => { render(); loadCategory(); }); setInterval(loadCategory, 30000); setInterval(renderAvail, 1000); setInterval(() => load(), DATA_MS);
-setInterval(render, PAGE_MS); setInterval(stepFeed, STEP_MS); setInterval(tickCountdowns, 1000);
+setInterval(render, PAGE_MS); setInterval(stepFeed, STEP_MS);
+setInterval(() => {                                  // starting soon: next event every few seconds
+  const rows = document.querySelectorAll('#nextList .row'); if(rows.length < 2) return;
+  rows[nextIdx % rows.length].classList.remove('on'); nextIdx = (nextIdx + 1) % rows.length; rows[nextIdx].classList.add('on');
+  document.getElementById('nextCount').textContent = `${nextIdx + 1}/${rows.length}`;
+}, NEXT_MS); setInterval(tickCountdowns, 1000);
 checkVersion(); setInterval(checkVersion, 120e3);
 </script>
 </body>
