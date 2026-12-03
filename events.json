@@ -1,7 +1,7 @@
 [
  {
   "id": "mega-man",
-  "name": "Mega Man",
+  "name": "Capcom",
   "category": "Unknown",
   "start": "",
   "end": "",
@@ -9,27 +9,35 @@
    {
     "name": "Mega Man",
     "img": "a26e8324-4b69-47ae-9624-71c6e8d639ee",
-    "how": "Subscribe (Tier 1) or gift a Tier 1 sub.",
+    "how": "Subscribe or gift a Tier 1 sub in an eligible Capcom category.",
     "cost": "paid",
-    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in select Capcom categories during Winter Drops Fest 2026!"
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in select Capcom categories during Winter Drops Fest 2026!",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "note": "Dates and the 3 eligible Capcom categories are not announced yet."
  },
  {
   "id": "aion-2",
-  "name": "Aion 2",
-  "category": "Aion 2",
-  "start": "",
-  "end": "",
+  "name": "Aion 2 Season 2 Launch",
+  "category": "AION 2",
+  "start": "2026-12-04T08:00:00Z",
+  "end": "2026-12-19T07:58:00Z",
   "badges": [
    {
     "name": "Aion 2",
     "img": "e7e38c47-21b8-4d2f-ab02-43ca47fa43c8",
-    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "how": "Subscribe or gift a Tier 1 sub in the AION 2 category.",
     "cost": "paid",
-    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!"
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Aion 2 category during the Season 2 launch!",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "name_src": "manual",
+  "channel": "any",
+  "dates_src": "manual"
  },
  {
   "id": "nioh-3",
@@ -41,15 +49,19 @@
    {
     "name": "Chijiko",
     "img": "ec4cdf6c-b33a-4add-b3a5-3300793ea43f",
-    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "how": "Subscribe or gift a Tier 1 sub in the Nioh 3 category.",
     "cost": "paid",
-    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Nioh 3 category during the 10th anniversary of the Nioh franchise!"
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the Nioh 3 category during the 10th anniversary of the Nioh franchise!",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "channel": "any",
+  "note": "Dates not announced yet.",
+  "name_src": "manual"
  },
  {
   "id": "fast53",
-  "name": "Fast53",
+  "name": "Fast 53",
   "category": "Unknown",
   "start": "",
   "end": "",
@@ -57,18 +69,21 @@
    {
     "name": "Fast53",
     "img": "4a6680d9-aa36-4b90-ae9a-55a696bc4499",
-    "how": "Watch a stream.",
+    "how": "Watch during Ludwig's Fast53 event.",
     "cost": "free",
-    "desc": "This badge was earned by watching Ludwig's Fast53 event!"
+    "desc": "This badge was earned by watching Ludwig's Fast53 event!",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "name_src": "manual",
+  "note": "Ludwig's Fast53 event. Dates and channels not announced yet."
  },
  {
   "id": "marvel-rivals",
   "name": "Marvel Rivals",
   "category": "Marvel Rivals",
-  "start": "",
-  "end": "",
+  "start": "2026-12-04T08:00:00Z",
+  "end": "2026-12-19T07:58:00Z",
   "badges": [
    {
     "name": "Jeff-Pool",
@@ -80,8 +95,8 @@
    }
   ],
   "channel": "any",
-  "note": "Dates not announced yet.",
-  "name_src": "manual"
+  "name_src": "manual",
+  "dates_src": "manual"
  },
  {
   "id": "ace-combat-8-tasha",
@@ -2411,8 +2426,8 @@
   "id": "elden-q4",
   "name": "Questline 4: Path of Shadows",
   "category": "ELDEN RING",
-  "start": "2026-12-04T00:00:00Z",
-  "end": "2026-12-31T23:59:00Z",
+  "start": "2026-12-04T08:00:00Z",
+  "end": "2027-01-01T07:59:00Z",
   "badges": [
    {
     "name": "St. Trina",
@@ -2423,9 +2438,8 @@
     "how_src": "manual"
    }
   ],
-  "time_tba": true,
   "dates_src": "manual",
-  "note": "The St. Trina badge is earned in the ELDEN RING category. Exact times are not announced yet."
+  "note": "The St. Trina badge is earned in the ELDEN RING category."
  },
  {
   "id": "twitchcon-berlin",

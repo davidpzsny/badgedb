@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-03",
+  "title": "Aion 2, Nioh 3, Fast 53 and Mega Man badges",
+  "items": [
+   {"type": "improved", "text": "Questline 4: Path of Shadows (St. Trina) has exact times: December 4 08:00 UTC to January 1 07:59 UTC, in the ELDEN RING category."},
+   {"type": "improved", "text": "Marvel Rivals (Jeff-Pool) has dates: December 4 08:00 UTC to December 19 07:58 UTC."},
+   {"type": "new", "text": "Aion 2 Season 2 Launch: Aion 2 badge for a Tier 1 sub or gift sub in the AION 2 category, December 4 08:00 UTC to December 19 07:58 UTC."},
+   {"type": "new", "text": "Nioh 3: Chijiko for a Tier 1 sub or gift sub in the Nioh 3 category. Dates are not announced yet."},
+   {"type": "new", "text": "Fast 53: Fast53 for watching Ludwig's Fast53 event. Dates are not announced yet."},
+   {"type": "new", "text": "Capcom: Mega Man for a Tier 1 sub or gift sub in select Capcom categories. Dates are not announced yet."}
+  ]
+ },
+ {
   "date": "2026-12-02",
   "title": "Discord is back",
   "items": [
