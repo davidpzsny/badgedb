@@ -284,6 +284,16 @@
    "id": "460630",
    "name": "Rainbow Six Siege",
    "box": "https://static-cdn.jtvnw.net/ttv-boxart/460630-{width}x{height}.jpg"
+  },
+  "the merlies": {
+   "id": "591863216",
+   "name": "The Merlies",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/591863216_IGDB-{width}x{height}.jpg"
+  },
+  "fast53": {
+   "id": "617198044",
+   "name": "Fast53",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/617198044-{width}x{height}.jpg"
   }
  },
  "missing": {
