@@ -54,6 +54,11 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           DRY_RUN: ${{ vars.DRY_RUN }}
         run: python bot/check_badges.py
+      - name: Charity total (St. Jude)
+        continue-on-error: true
+        env:
+          TWITCH_CHARITY_TOKEN: ${{ secrets.TWITCH_CHARITY_TOKEN }}
+        run: python bot/charity.py
       - name: Build SEO pages (one page per badge, sitemap)
         env:
           SITE_URL: ${{ vars.SITE_URL }}
@@ -63,7 +68,7 @@ jobs:
         run: |
           git config user.name "badgedb-bot"
           git config user.email "bot@users.noreply.github.com"
-          for f in index.html badges.json events.json channel-badges.json channels-state.json emotes.json popularity.json posts.json status.json top-categories.json category-art.json discord-events.json live.json \
+          for f in index.html badges.json events.json channel-badges.json channels-state.json emotes.json popularity.json posts.json status.json top-categories.json category-art.json discord-events.json live.json charity.json \
                    badges timeline channel charity emotes popularity stats categories faq privacy terms legal contact changelog leaderboard assets sitemap.xml robots.txt 404.html; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
