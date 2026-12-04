@@ -57,7 +57,8 @@ def main():
             out["updated"] = now                       # when the total last changed
         else:
             out["updated"] = old["updated"]
-        if old.get("badges_until"): out["badges_until"] = old["badges_until"]
+        for k in ("badges_until", "ends"):           # set by hand in charity.json, kept here
+            if old.get(k): out[k] = old[k]
     days = int(me.get("expires_in") or 0) // 86400
     if me.get("expires_in") and days < 7:
         print(f"::warning::TWITCH_CHARITY_TOKEN expires in {days} days. Make a new one on /admin/.")

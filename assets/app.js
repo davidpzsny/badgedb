@@ -1774,8 +1774,8 @@ function chAgo(iso){
 const CH_HEART = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.1 0 3.6 1.2 4.5 2.6l1.5 2 1.5-2c.9-1.4 2.4-2.6 4.5-2.6 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg>';
 const CH_TIERS = [["$5", "Giving", "giving", "9c93e189-9078-42a4-8b76-a36fb964faa2"], ["$50", "Giving-er", "givinger", "c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e"], ["$100", "Giving-est", "givingest", "2707c6a5-51a4-4a9d-a726-8f53c964e76a"]];
 function renderCharity(){                          // every .charity[data-ch] box (home page + /charity/)
-  const c = CHARITY, on = !!(c && c.active && c.current);
-  const nav = document.getElementById('navCharity'); if(nav) nav.hidden = !(c && c.active);
+  const c = CHARITY, ended = !!(c && c.ends && Date.parse(c.ends) <= Date.now()), on = !!(c && c.active && c.current && !ended);
+  const nav = document.getElementById('navCharity'); if(nav) nav.hidden = !on;
   const els = [...document.querySelectorAll('.charity[data-ch]')];
   if(!on){ els.forEach(el => el.hidden = true); return; }
   const cur = c.current.value, goal = c.target && c.target.value, pct = goal ? Math.min(100, cur / goal * 100) : 0;
@@ -1794,6 +1794,7 @@ function renderCharity(){                          // every .charity[data-ch] bo
         <div class="ch-acts">${page ? "" : `<a class="btn ghost ch-more" href="/charity/">Learn more</a>`}<a class="btn ch-btn" href="${esc(url)}" target="_blank" rel="noopener">${CH_HEART.replace('<svg', '<svg width="16" height="16" style="margin-right:6px;vertical-align:-3px"')}Donate on Twitch ↗</a></div></div>
         <div class="ch-amt"><b class="ch-cur"></b><span class="ch-goal"></span><i class="ch-plus"></i><em class="ch-pct"></em></div>
         <div class="ch-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div style="width:0"></div></div>
+        ${c.ends ? `<div class="ch-end"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Fundraiser runs until <b>${fmtWhen(c.ends)}</b><span class="ch-left"></span></div>` : ""}
         <div class="ch-foot"><p class="ch-note">Every donation goes straight to ${nm}. Twitch doesn't take a cut.</p>${badges}</div>`;
       el.hidden = false;
     }
@@ -1809,6 +1810,7 @@ function renderCharity(){                          // every .charity[data-ch] bo
     el.querySelector('.ch-pct').textContent = goal ? (pct < 10 ? pct.toFixed(1) : Math.floor(pct)) + "%" : "";
     el.querySelector('.ch-bar div').style.width = pct + "%";
     el.querySelector('.ch-bar').setAttribute('aria-valuenow', Math.round(pct));
+    const left = el.querySelector('.ch-left'); if(left && c.ends){ const ms = Date.parse(c.ends) - Date.now(), d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5); left.textContent = ms > 0 ? ` · ${d ? d + (d === 1 ? ' day ' : ' days ') : ''}${h}h left` : ''; }
   });
   CH_SHOWN = cur;
   renderCharityPage();
