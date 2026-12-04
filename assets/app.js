@@ -1779,9 +1779,9 @@ function renderCharity(){
   const cur = c.current.value, goal = c.target && c.target.value, pct = goal ? Math.min(100, cur / goal * 100) : 0;
   const name = c.charity_name || "St. Jude Children's Research Hospital";
   const url = "https://www.twitch.tv/charity/" + (c.channel || "badge_db");
-  const gb = (n, set, img) => `<a class="ch-b" href="/badges/${set}/"><img src="${cdn(img)}" alt="">${n}</a>`;
+  const gb = (amt, n, set, img) => `<a class="ch-tier" href="/badges/${set}/" title="Open the ${n} badge"><img src="${cdn(img)}" alt=""><span><b>${amt}</b><small>${n}</small></span></a>`;
   const badges = c.badges_until && Date.now() < new Date(c.badges_until)
-    ? `<span class="ch-bs">Donating <b>$5</b>, <b>$50</b> or <b>$100</b> also earns ${gb("Giving", "giving", "9c93e189-9078-42a4-8b76-a36fb964faa2")} ${gb("Giving-er", "givinger", "c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e")} ${gb("Giving-est", "givingest", "2707c6a5-51a4-4a9d-a726-8f53c964e76a")}</span>` : "";
+    ? `<div class="ch-tiers"><span class="ch-tl">Donate &amp; earn a badge</span>${gb("$5", "Giving", "giving", "9c93e189-9078-42a4-8b76-a36fb964faa2")}${gb("$50", "Giving-er", "givinger", "c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e")}${gb("$100", "Giving-est", "givingest", "2707c6a5-51a4-4a9d-a726-8f53c964e76a")}</div>` : "";
   const site = c.charity_website || "https://www.stjude.org/";
   const nm = `<a class="ch-org" href="${esc(site)}" target="_blank" rel="noopener">${esc(name)}</a>`;
   const heart = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.1 0 3.6 1.2 4.5 2.6l1.5 2 1.5-2c.9-1.4 2.4-2.6 4.5-2.6 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg>';
@@ -1791,7 +1791,7 @@ function renderCharity(){
       <a class="btn ch-btn" href="${esc(url)}" target="_blank" rel="noopener">${heart.replace('<svg', '<svg width="16" height="16" style="margin-right:6px;vertical-align:-3px"')}Donate on Twitch ↗</a></div>
       <div class="ch-amt"><b id="chCur"></b><span id="chGoal"></span><i class="ch-plus" id="chPlus"></i><em id="chPct"></em></div>
       <div class="ch-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div id="chBar" style="width:0"></div></div>
-      <div class="ch-foot"><span>Every donation goes to ${nm} through Twitch's charity tool.</span>${badges}</div>`;
+      <div class="ch-foot"><p class="ch-note">Every donation goes straight to ${nm}. Twitch doesn't take a cut.</p>${badges}</div>`;
     el.hidden = false;
   }
   const from = CH_SHOWN == null ? cur : CH_SHOWN;
