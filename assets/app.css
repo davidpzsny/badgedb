@@ -1422,3 +1422,12 @@ h1 .pill.removed{vertical-align:middle;font-size:.32em;margin-left:10px}
 @media (prefers-reduced-motion:reduce){.nc-t i,.nav a.nav-charity svg,.nc-t{animation:none}}
 .charity + .hero2{padding-top:34px}
 @media (max-width:880px){.charity + .hero2{padding-top:18px}}
+
+/* top menu (desktop): room for CHARITY. "Global Badges" / "Global Emotes" show as "Badges" / "Emotes" there */
+@media (min-width:881px){
+  .side .nav a .tw-g{display:none}
+  .side .nav a{padding:8px 10px}
+  .side .nav[aria-label="Insights"] h6{padding:8px 10px}
+  .brand{margin-right:16px}
+  .side .nav a.nav-charity{margin-right:6px;padding:7px 12px}
+}
