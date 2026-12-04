@@ -4,7 +4,7 @@
  "charity_name": "St. Jude Children's Research Hospital",
  "current": {"value": 1102.11, "currency": "USD"},
  "target": {"value": 10000, "currency": "USD"},
- "donate_url": "https://www.twitch.tv/badge_db",
+ "donate_url": "https://www.twitch.tv/charity/badge_db",
  "badges_until": "2026-12-13T23:59:00Z",
  "updated": "2026-12-04T08:05:00+00:00",
  "source": "manual"

@@ -49,7 +49,7 @@ def main():
             "description": data.get("charity_description"),
             "current": money(data.get("current_amount")),
             "target": money(data.get("target_amount")),
-            "donate_url": "https://www.twitch.tv/" + (me.get("login") or "badge_db"),
+            "donate_url": "https://www.twitch.tv/charity/" + (me.get("login") or "badge_db"),
             "token_ok": True,
             "source": "twitch",
         }

@@ -1382,3 +1382,9 @@ h1 .pill.removed{vertical-align:middle;font-size:.32em;margin-left:10px}
 .charity.bump .ch-amt b{animation:chBump .7s}
 @keyframes chBump{40%{transform:scale(1.06);color:#3DDC97}}
 @media (max-width:640px){.charity{padding:18px}.btn.ch-btn{width:100%;justify-content:center}.ch-amt em{margin-left:0}}
+.ch-org{color:#FF79AE;text-decoration:none;border-bottom:1px solid rgba(255,121,174,.35);transition:color .15s,border-color .15s}
+.ch-org:hover{color:#FFA3C7;border-color:#FFA3C7}
+.ch-bs{display:inline;line-height:2}
+.ch-b{display:inline-flex;align-items:center;gap:5px;margin:0 2px;vertical-align:middle;padding:2px 9px 2px 3px;border-radius:999px;background:rgba(var(--ink),.06);border:1px solid var(--line-2);color:var(--text);font-weight:700;text-decoration:none;transition:background .15s,border-color .15s,transform .15s}
+.ch-b img{width:18px;height:18px}
+.ch-b:hover{background:rgba(255,77,148,.14);border-color:rgba(255,77,148,.5);transform:translateY(-1px)}

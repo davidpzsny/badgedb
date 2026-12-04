@@ -1777,17 +1777,20 @@ function renderCharity(){
   if(!c || !c.active || !c.current){ el.hidden = true; return; }
   const cur = c.current.value, goal = c.target && c.target.value, pct = goal ? Math.min(100, cur / goal * 100) : 0;
   const name = c.charity_name || "St. Jude Children's Research Hospital";
-  const url = c.donate_url || "https://www.twitch.tv/badge_db";
+  const url = "https://www.twitch.tv/charity/" + (c.channel || "badge_db");
+  const gb = (n, set, img) => `<a class="ch-b" href="/badges/${set}/"><img src="${cdn(img)}" alt="">${n}</a>`;
   const badges = c.badges_until && Date.now() < new Date(c.badges_until)
-    ? `<span>Donating <b>$5</b>, <b>$50</b> or <b>$100</b> also earns the <b>Giving</b>, <b>Giving-er</b> or <b>Giving-est</b> badge.</span>` : "";
+    ? `<span class="ch-bs">Donating <b>$5</b>, <b>$50</b> or <b>$100</b> also earns ${gb("Giving", "giving", "9c93e189-9078-42a4-8b76-a36fb964faa2")} ${gb("Giving-er", "givinger", "c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e")} ${gb("Giving-est", "givingest", "2707c6a5-51a4-4a9d-a726-8f53c964e76a")}</span>` : "";
+  const site = c.charity_website || "https://www.stjude.org/";
+  const nm = `<a class="ch-org" href="${esc(site)}" target="_blank" rel="noopener">${esc(name)}</a>`;
   const heart = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.1 0 3.6 1.2 4.5 2.6l1.5 2 1.5-2c.9-1.4 2.4-2.6 4.5-2.6 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg>';
   if(!el.firstChild || el.hidden){
     el.innerHTML = `<div class="ch-top"><div class="ch-logo">${c.charity_logo ? `<img src="${esc(c.charity_logo)}" alt="">` : heart}</div>
-      <div class="ch-t"><div class="ch-eb"><i></i>Live charity stream</div><h2>We're raising money for ${esc(name)} on our Twitch stream</h2></div>
+      <div class="ch-t"><div class="ch-eb"><i></i>Live charity stream</div><h2>We're raising money for ${nm} on our Twitch stream</h2></div>
       <a class="btn ch-btn" href="${esc(url)}" target="_blank" rel="noopener">${heart.replace('<svg', '<svg width="16" height="16" style="margin-right:6px;vertical-align:-3px"')}Donate on Twitch ↗</a></div>
       <div class="ch-amt"><b id="chCur"></b><span id="chGoal"></span><i class="ch-plus" id="chPlus"></i><em id="chPct"></em></div>
       <div class="ch-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div id="chBar" style="width:0"></div></div>
-      <div class="ch-foot"><span>Every donation goes to <b>${esc(name)}</b> through Twitch's charity tool.</span>${badges}<span id="chUpd"></span></div>`;
+      <div class="ch-foot"><span>Every donation goes to ${nm} through Twitch's charity tool.</span>${badges}</div>`;
     el.hidden = false;
   }
   const from = CH_SHOWN == null ? cur : CH_SHOWN;
@@ -1804,9 +1807,7 @@ function renderCharity(){
   document.getElementById('chPct').textContent = goal ? (pct < 10 ? pct.toFixed(1) : Math.floor(pct)) + "%" : "";
   document.getElementById('chBar').style.width = pct + "%";
   el.querySelector('.ch-bar').setAttribute('aria-valuenow', Math.round(pct));
-  document.getElementById('chUpd').textContent = c.updated ? "Last donation counted " + chAgo(c.updated) : "";
 }
-setInterval(() => { if(CHARITY && CHARITY.updated){ const u = document.getElementById('chUpd'); if(u) u.textContent = "Last donation counted " + chAgo(CHARITY.updated); } }, 30000);
 
 /* ---------- /admin/ -> Charity tracker: makes the token the bot needs (Helix GET /charity/campaigns) ---------- */
 function chConnect(){
