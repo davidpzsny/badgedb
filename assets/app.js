@@ -1783,7 +1783,7 @@ function renderCharity(){                          // every .charity[data-ch] bo
   const url = "https://www.twitch.tv/charity/" + (c.channel || "badge_db");
   const gb = ([amt, n, set, img]) => `<a class="ch-tier" href="/badges/${set}/" title="Open the ${n} badge"><img src="${cdn(img)}" alt=""><span><b>${amt}</b><small>${n}</small></span></a>`;
   const badges = c.badges_until && Date.now() < new Date(c.badges_until) ? `<div class="ch-tiers"><span class="ch-tl">Donate &amp; earn a badge</span>${CH_TIERS.map(gb).join('')}</div>` : "";
-  const site = c.charity_website || "https://www.stjude.org/";
+  const site = c.charity_website ? (/^https?:\/\//.test(c.charity_website) ? c.charity_website : "https://www." + c.charity_website.replace(/^www\./, "") + "/") : "https://www.stjude.org/";
   const nm = `<a class="ch-org" href="${esc(site)}" target="_blank" rel="noopener">${esc(name)}</a>`;
   const bumped = CH_SHOWN != null && cur > CH_SHOWN, from = CH_SHOWN == null ? cur : CH_SHOWN;
   els.forEach(el => {
