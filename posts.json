@@ -1913,5 +1913,33 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-04T16:42:49+00:00"
+ },
+ "brysko": {
+  "tweet": "2128946326100402249",
+  "title": "Brysko",
+  "set": "brysko",
+  "posted": "2026-12-04T20:15:34+00:00",
+  "replied": false
+ },
+ "dnd-mimic": {
+  "tweet": "2128946341040529775",
+  "title": "D&D Mimic",
+  "set": "dnd-mimic",
+  "posted": "2026-12-04T20:15:36+00:00",
+  "replied": false
+ },
+ "dnd-red-dragon": {
+  "tweet": "2128946347629822280",
+  "title": "D&D Red Dragon",
+  "set": "dnd-red-dragon",
+  "posted": "2026-12-04T20:15:39+00:00",
+  "replied": false
+ },
+ "xenoflora": {
+  "tweet": "2128946359508099137",
+  "title": "Xenoflora",
+  "set": "xenoflora",
+  "posted": "2026-12-04T20:15:41+00:00",
+  "replied": false
  }
 }

@@ -1,5 +1,69 @@
 [
  {
+  "id": "xenoflora",
+  "name": "Xenoflora",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Xenoflora",
+    "img": "e3e12ac0-d534-4f72-ac3c-b97bf10e075e",
+    "how": "Watch a stream.",
+    "cost": "free",
+    "desc": "This badge was earned by watching 30 minutes of a Warframe streamer during the launch of Warframe: Tau."
+   }
+  ]
+ },
+ {
+  "id": "dnd-red-dragon",
+  "name": "D&D Red Dragon",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "D&D Red Dragon",
+    "img": "8efc70c8-63d7-440a-924a-a0dd8324a0e0",
+    "how": "Watch a stream.",
+    "cost": "free",
+    "desc": "This badge was earned by watching 30 minutes on the /dnd channel during D&D Dungeon Masters: Heroes of Baldur's Gate!"
+   }
+  ]
+ },
+ {
+  "id": "dnd-mimic",
+  "name": "D&D Mimic",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "D&D Mimic",
+    "img": "f98071e7-39cd-40d0-9379-38af48edcb3b",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a Dungeons & Dragons creator during the launch of D&D Dungeon Masters: Heroes of Baldur's Gate!"
+   }
+  ]
+ },
+ {
+  "id": "brysko",
+  "name": "Brysko",
+  "category": "Unknown",
+  "start": "",
+  "end": "",
+  "badges": [
+   {
+    "name": "Brysko",
+    "img": "9d82910c-9391-42b5-b60b-de4f243e1c48",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub.",
+    "cost": "paid",
+    "desc": "This badge was earned by subscribing or gifting a sub to a Warframe streamer during the launch of Warframe: Tau."
+   }
+  ]
+ },
+ {
   "id": "merlies",
   "name": "The Merlies",
   "category": "The Merlies",
