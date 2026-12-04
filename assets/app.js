@@ -116,6 +116,7 @@ const CONFIG = {
   },
   pushApi: "https://api.badgedatabase.com",
   goatcounter: "badgedatabase",   // visitor statistics at https://badgedatabase.goatcounter.com (no cookies). "" = off.   // "Remind me" push server (push-server/ on the VM). "" = no Remind me buttons.
+  streamOffUntil: "2026-12-05T21:10:00Z",   // notice "Our 24/7 stream is offline until ...". Shows only until this time, then disappears on its own.
   discordDown: false,    // true = notice "Discord is temporarily unavailable" + Discord links paused. Set to false when it works again.
   clientId: "",
   repo: "davidpzsny/badgedb",        // used by the #admin page to save events.json
@@ -367,6 +368,17 @@ function discordNotice(){
   n.querySelector('button').addEventListener('click', () => { n.remove(); try{ sessionStorage.setItem('badgedb_dc_note', 'hidden'); }catch(_){} });
   $('#main').prepend(n);
 }
+function streamNotice(){
+  const until = CONFIG.streamOffUntil && Date.parse(CONFIG.streamOffUntil);
+  if(!until || until <= Date.now() || $('#stNote')) return;
+  try{ if(sessionStorage.getItem('badgedb_st_note') === CONFIG.streamOffUntil) return; }catch(_){}
+  const tw = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3 2.5 6.5V19h4v2.5h2.5L11.5 19H15l5-5V3H4Zm14 10-3 3h-3.5L9 18.5V16H6V5h12v8Zm-3-6h-2v5h2V7Zm-4 0H9v5h2V7Z"/></svg>';
+  const n = document.createElement('div'); n.id = 'stNote'; n.className = 'dc-note st-note'; n.setAttribute('role', 'status');
+  n.innerHTML = `<span class="ic">${tw}</span><p><b>Our 24/7 Twitch stream is offline until ${fmtWhen(CONFIG.streamOffUntil)}.</b> <span>The website, new badge posts on <a href="${esc(CONFIG.socials.x)}" target="_blank" rel="noopener">X</a> and <a href="${esc(CONFIG.socials.discord)}" target="_blank" rel="noopener">Discord</a> keep working, and you can still <a href="/charity/">donate to St. Jude</a>.</span></p><button type="button" aria-label="Hide this notice" title="Hide">×</button>`;
+  n.querySelector('button').addEventListener('click', () => { n.remove(); try{ sessionStorage.setItem('badgedb_st_note', CONFIG.streamOffUntil); }catch(_){} });
+  $('#main').prepend(n);
+  setTimeout(() => n.remove(), until - Date.now());
+}
 let dcToastT;
 document.addEventListener('click', e => {                 // paused Discord links: show a short message instead of a dead invite
   const a = CONFIG.discordDown && e.target.closest('a[href*="discord"]');
@@ -376,7 +388,7 @@ document.addEventListener('click', e => {                 // paused Discord link
   t.innerHTML = `${DC_ICON}<span>Discord is temporarily unavailable. It will be back soon!</span>`;
   requestAnimationFrame(() => t.classList.add('show')); clearTimeout(dcToastT); dcToastT = setTimeout(() => t.classList.remove('show'), 3500);
 }, true);
-discordNotice(); markDiscord();
+discordNotice(); streamNotice(); markDiscord();
 
 /* ---------- home ---------- */
 function renderHome(){
@@ -1790,7 +1802,7 @@ function renderCharity(){                          // every .charity[data-ch] bo
     if(!el.firstChild || el.hidden){
       const page = el.dataset.ch === "page";
       el.innerHTML = `<div class="ch-top"><div class="ch-logo">${c.charity_logo ? `<img src="${esc(c.charity_logo)}" alt="">` : CH_HEART}</div>
-        <div class="ch-t"><div class="ch-eb"><i></i>Live charity stream</div><h2>We're raising money for ${nm} on our Twitch stream</h2></div>
+        <div class="ch-t"><div class="ch-eb"><i></i>${CONFIG.streamOffUntil && Date.parse(CONFIG.streamOffUntil) > Date.now() ? "Charity fundraiser" : "Live charity stream"}</div><h2>We're raising money for ${nm} on our Twitch stream</h2></div>
         <div class="ch-acts">${page ? "" : `<a class="btn ghost ch-more" href="/charity/">Learn more</a>`}<a class="btn ch-btn" href="${esc(url)}" target="_blank" rel="noopener">${CH_HEART.replace('<svg', '<svg width="16" height="16" style="margin-right:6px;vertical-align:-3px"')}Donate on Twitch ↗</a></div></div>
         <div class="ch-amt"><b class="ch-cur"></b><span class="ch-goal"></span><i class="ch-plus"></i><em class="ch-pct"></em></div>
         <div class="ch-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div style="width:0"></div></div>
