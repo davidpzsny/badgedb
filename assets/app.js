@@ -7,6 +7,12 @@ try{ TW_USER = JSON.parse(localStorage.getItem("badgedb_tw_user") || "null"); }c
   if(!/access_token=/.test(location.hash)) return;
   const q = new URLSearchParams(location.hash.slice(1));
   const [back, nonce] = (q.get("state") || "/|").split("|");
+  if(/^charity-/.test(nonce || "")){                 // /admin/ -> Charity tracker: a token for the bot, not a site login
+    let ok = false; try{ ok = nonce === sessionStorage.getItem("badgedb_ch_nonce"); }catch(_){}
+    history.replaceState(null, "", "/admin/");
+    if(ok && q.get("access_token")){ try{ sessionStorage.setItem("badgedb_ch_tok", q.get("access_token")); }catch(_){} }
+    return;
+  }
   let ok = false; try{ ok = nonce && nonce === sessionStorage.getItem("badgedb_tw_nonce"); }catch(_){}
   history.replaceState(null, "", back && back.startsWith("/") ? back : "/");
   if(ok && q.get("access_token")){ try{ localStorage.setItem("badgedb_tw_token", q.get("access_token")); }catch(_){} twFetchUser(); }
@@ -1748,5 +1754,90 @@ Promise.allSettled([getJSON('/badges.json'), getJSON('/events.json'), getJSON('/
 getJSON('/category-art.json').then(j => { CATART = j || {}; if($('#badgePage') && bpLastSet) renderBadgePage(bpLastSet); }).catch(() => {});
 getJSON('/top-categories.json').then(j => { TOPCATS = j || {games: []}; renderTopCats(); renderCategories(); if($('#badgePage') && bpLastSet) renderBadgePage(bpLastSet); }).catch(() => { TOPCATS = {games: []}; renderTopCats(); renderCategories(); });
 loadLive();
+loadCharity(); setInterval(loadCharity, 60000);
+document.addEventListener('visibilitychange', () => { if(!document.hidden) loadCharity(); });
+renderCharityAdmin();
 getJSON('/emotes.json').then(rows => { if(Array.isArray(rows)) EMOTES = rows; E_READY = true; renderEmotes(); renderStats(); }).catch(() => { E_READY = true; renderEmotes(); });
 if(/^\/channel\//.test(pathKey())) loadChannelBadges();
+
+/* ---------- charity fundraiser on the home page: charity.json (the bot reads Twitch every 5 minutes) ---------- */
+let CHARITY = null, CH_SHOWN = null;
+const chMoney = (m, dec) => m ? new Intl.NumberFormat("en-US", {style: "currency", currency: m.currency || "USD", minimumFractionDigits: dec, maximumFractionDigits: dec}).format(m.value) : "";
+function loadCharity(){
+  fetch('/charity.json?t=' + Math.floor(Date.now() / 30000), {cache: 'no-store'}).then(r => r.ok ? r.json() : null)
+    .then(j => { if(j){ CHARITY = j; renderCharity(); } }).catch(() => {});
+}
+function chAgo(iso){
+  const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
+  return !iso || isNaN(m) ? "" : m < 1 ? "just now" : m < 60 ? m + " min ago" : m < 1440 ? Math.round(m / 60) + " h ago" : Math.round(m / 1440) + " days ago";
+}
+function renderCharity(){
+  const el = document.getElementById('charityCard'); if(!el) return;
+  const c = CHARITY;
+  if(!c || !c.active || !c.current){ el.hidden = true; return; }
+  const cur = c.current.value, goal = c.target && c.target.value, pct = goal ? Math.min(100, cur / goal * 100) : 0;
+  const name = c.charity_name || "St. Jude Children's Research Hospital";
+  const url = c.donate_url || "https://www.twitch.tv/badge_db";
+  const badges = c.badges_until && Date.now() < new Date(c.badges_until)
+    ? `<span>Donating <b>$5</b>, <b>$50</b> or <b>$100</b> also earns the <b>Giving</b>, <b>Giving-er</b> or <b>Giving-est</b> badge.</span>` : "";
+  const heart = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.1 0 3.6 1.2 4.5 2.6l1.5 2 1.5-2c.9-1.4 2.4-2.6 4.5-2.6 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg>';
+  if(!el.firstChild || el.hidden){
+    el.innerHTML = `<div class="ch-top"><div class="ch-logo">${c.charity_logo ? `<img src="${esc(c.charity_logo)}" alt="">` : heart}</div>
+      <div class="ch-t"><div class="ch-eb"><i></i>Live charity stream</div><h2>We're raising money for ${esc(name)} on our Twitch stream</h2></div>
+      <a class="btn ch-btn" href="${esc(url)}" target="_blank" rel="noopener">${heart.replace('<svg', '<svg width="16" height="16" style="margin-right:6px;vertical-align:-3px"')}Donate on Twitch ↗</a></div>
+      <div class="ch-amt"><b id="chCur"></b><span id="chGoal"></span><i class="ch-plus" id="chPlus"></i><em id="chPct"></em></div>
+      <div class="ch-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div id="chBar" style="width:0"></div></div>
+      <div class="ch-foot"><span>Every donation goes to <b>${esc(name)}</b> through Twitch's charity tool.</span>${badges}<span id="chUpd"></span></div>`;
+    el.hidden = false;
+  }
+  const from = CH_SHOWN == null ? cur : CH_SHOWN;
+  if(CH_SHOWN != null && cur > CH_SHOWN){
+    const p = document.getElementById('chPlus'); p.textContent = "+" + chMoney({value: cur - CH_SHOWN, currency: c.current.currency}, 2);
+    p.classList.remove('go'); void p.offsetWidth; p.classList.add('go');
+    el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
+  }
+  CH_SHOWN = cur;
+  const b = document.getElementById('chCur'), t0 = performance.now(), dur = from === cur ? 0 : 1200;
+  (function step(t){ const k = dur ? Math.min(1, (t - t0) / dur) : 1, e = 1 - Math.pow(1 - k, 3);
+    b.textContent = chMoney({value: from + (cur - from) * e, currency: c.current.currency}, 2); if(k < 1) requestAnimationFrame(step); })(t0);
+  document.getElementById('chGoal').textContent = goal ? "raised of " + chMoney(c.target, 0) + " goal" : "raised";
+  document.getElementById('chPct').textContent = goal ? (pct < 10 ? pct.toFixed(1) : Math.floor(pct)) + "%" : "";
+  document.getElementById('chBar').style.width = pct + "%";
+  el.querySelector('.ch-bar').setAttribute('aria-valuenow', Math.round(pct));
+  document.getElementById('chUpd').textContent = c.updated ? "Last donation counted " + chAgo(c.updated) : "";
+}
+setInterval(() => { if(CHARITY && CHARITY.updated){ const u = document.getElementById('chUpd'); if(u) u.textContent = "Last donation counted " + chAgo(CHARITY.updated); } }, 30000);
+
+/* ---------- /admin/ -> Charity tracker: makes the token the bot needs (Helix GET /charity/campaigns) ---------- */
+function chConnect(){
+  const nonce = "charity-" + Math.random().toString(36).slice(2);
+  try{ sessionStorage.setItem("badgedb_ch_nonce", nonce); }catch(_){}
+  location.href = "https://id.twitch.tv/oauth2/authorize?" + new URLSearchParams({ client_id: TW_CID, redirect_uri: location.origin + "/",
+    response_type: "token", scope: "channel:read:charity", state: "/admin/|" + nonce, force_verify: "true" });
+}
+async function renderCharityAdmin(){
+  const box = document.getElementById('admCharity'); if(!box) return;
+  let tok = ""; try{ tok = sessionStorage.getItem("badgedb_ch_tok") || ""; }catch(_){}
+  let check = "";
+  if(tok && TW_CID){
+    try{
+      const v = await (await fetch("https://id.twitch.tv/oauth2/validate", {headers: {Authorization: "OAuth " + tok}})).json();
+      const r = await (await fetch("https://api.twitch.tv/helix/charity/campaigns?broadcaster_id=" + v.user_id, {headers: {"Client-Id": TW_CID, Authorization: "Bearer " + tok}})).json();
+      const d = (r.data || [])[0];
+      check = v.login !== "badge_db" ? `<p class="adm-status err">This token belongs to <b>${esc(v.login)}</b>. Log in as <b>badge_db</b> and try again.</p>`
+        : d ? `<p class="adm-status ok">Works: ${esc(d.charity_name)}, ${chMoney({value: d.current_amount.value / 10 ** d.current_amount.decimal_places, currency: d.current_amount.currency}, 2)} raised. Valid for about ${Math.round((v.expires_in || 0) / 86400)} days.</p>`
+        : `<p class="adm-status">Token works, but there is no active charity campaign on badge_db right now.</p>`;
+    }catch(_){ check = `<p class="adm-status err">Could not check the token.</p>`; }
+  }
+  box.innerHTML = `<div class="card2 adm-login" style="margin-top:22px"><h3>Charity tracker</h3>
+    <p class="ctx">The home page shows the live total of the charity campaign on twitch.tv/badge_db. The bot reads it every 5 minutes with a token of the <b>badge_db</b> account (read-only, it can only see the charity campaign).</p>
+    ${tok ? `<ol><li>Copy the token below.</li><li>GitHub → <b>${esc(CONFIG.repo)}</b> → <b>Settings</b> → <b>Secrets and variables</b> → <b>Actions</b> → <b>New repository secret</b>.</li>
+      <li>Name: <b>TWITCH_CHARITY_TOKEN</b>, Secret: paste the token, <b>Add secret</b>.</li></ol>
+      <div class="adm-row"><label class="search" style="flex:1;min-width:260px"><input id="chTok" type="password" value="${esc(tok)}" readonly></label><button class="btn" id="chCopy">Copy token</button><button class="btn ghost" id="chForget">Forget</button></div>${check}`
+    : `<div class="adm-row"><button class="btn" id="chConnect">Connect badge_db charity</button></div>`}</div>`;
+}
+document.addEventListener('click', e => {
+  if(e.target.id === 'chConnect') chConnect();
+  if(e.target.id === 'chCopy'){ const i = document.getElementById('chTok'); navigator.clipboard.writeText(i.value).then(() => { e.target.textContent = "Copied"; }); }
+  if(e.target.id === 'chForget'){ try{ sessionStorage.removeItem("badgedb_ch_tok"); }catch(_){} renderCharityAdmin(); }
+});
