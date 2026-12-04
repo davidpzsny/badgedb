@@ -1774,6 +1774,7 @@ function chAgo(iso){
 function renderCharity(){
   const el = document.getElementById('charityCard'); if(!el) return;
   const c = CHARITY;
+  const nav = document.getElementById('navCharity'); if(nav) nav.hidden = !(c && c.active);
   if(!c || !c.active || !c.current){ el.hidden = true; return; }
   const cur = c.current.value, goal = c.target && c.target.value, pct = goal ? Math.min(100, cur / goal * 100) : 0;
   const name = c.charity_name || "St. Jude Children's Research Hospital";
@@ -1842,3 +1843,10 @@ document.addEventListener('click', e => {
   if(e.target.id === 'chCopy'){ const i = document.getElementById('chTok'); navigator.clipboard.writeText(i.value).then(() => { e.target.textContent = "Copied"; }); }
   if(e.target.id === 'chForget'){ try{ sessionStorage.removeItem("badgedb_ch_tok"); }catch(_){} renderCharityAdmin(); }
 });
+document.addEventListener('click', e => {                 // sidebar CHARITY: to the fundraiser card on the home page
+  const a = e.target.closest('#navCharity'); if(!a) return;
+  e.preventDefault(); e.stopPropagation();
+  const go = () => { const c = document.getElementById('charityCard'); if(c && !c.hidden) c.scrollIntoView({behavior: 'smooth', block: 'center'}); };
+  if(location.pathname !== '/' && typeof navigate === 'function') { navigate('/'); setTimeout(go, 350); } else if(location.pathname !== '/') location.href = '/#charity'; else go();
+}, true);
+if(location.hash === '#charity') setTimeout(() => { const c = document.getElementById('charityCard'); if(c && !c.hidden) c.scrollIntoView({block: 'center'}); }, 1200);
