@@ -219,7 +219,7 @@ const isFile = location.protocol === "file:";
 const redirectUri = () => location.origin + location.pathname;
 
 /* ---------- routing (real URLs, no #) ---------- */
-const PATHS = {"/":"home","/timeline/":"timeline","/badges/":"global","/channel/":"channel","/categories/":"categories","/stats/":"stats","/emotes/":"emotes","/popularity/":"popularity","/faq/":"faq","/legal/":"legal","/contact/":"contact","/changelog/":"changelog","/leaderboard/":"leaderboard","/privacy/":"privacy","/terms/":"terms","/admin/":"admin"};
+const PATHS = {"/":"home","/timeline/":"timeline","/badges/":"global","/channel/":"channel","/categories/":"categories","/stats/":"stats","/emotes/":"emotes","/popularity/":"popularity","/faq/":"faq","/legal/":"legal","/contact/":"contact","/changelog/":"changelog","/leaderboard/":"leaderboard","/privacy/":"privacy","/terms/":"terms","/admin/":"admin","/charity/":"charity"};
 const LEGACY = {home:"/",timeline:"/timeline/",global:"/badges/",channel:"/channel/",faq:"/faq/",privacy:"/privacy/",terms:"/terms/",admin:"/admin/"};
 function pathKey(){ let p = location.pathname.replace(/index\.html$/,''); if(!p.endsWith('/')) p += '/'; return p; }
 // old #links keep working: /#global -> /badges/, /#badge/x -> /badges/x/
@@ -1745,7 +1745,7 @@ Promise.allSettled([getJSON('/badges.json'), getJSON('/events.json'), getJSON('/
   if(b.status === 'fulfilled' && Array.isArray(b.value) && b.value.length) globalBadges = normalize(b.value);
   if(e.status === 'fulfilled' && Array.isArray(e.value) && e.value.length){ EVENTS = e.value; indexEvents(); }
   applyPopularity();
-  READY = true; renderAll(); route();
+  READY = true; renderAll(); route(); renderCharityPage();
   const evq = new URLSearchParams(location.search).get("event");          // /timeline/?event=<id> opens that event (links in notifications)
   if(evq && allEvents().some(e => e.id === evq)){ history.replaceState(null, "", location.pathname); openEvent(evq); }
   if(remList().length) pushCheck();
@@ -1771,45 +1771,58 @@ function chAgo(iso){
   const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
   return !iso || isNaN(m) ? "" : m < 1 ? "just now" : m < 60 ? m + " min ago" : m < 1440 ? Math.round(m / 60) + " h ago" : Math.round(m / 1440) + " days ago";
 }
-function renderCharity(){
-  const el = document.getElementById('charityCard'); if(!el) return;
-  const c = CHARITY;
+const CH_HEART = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.1 0 3.6 1.2 4.5 2.6l1.5 2 1.5-2c.9-1.4 2.4-2.6 4.5-2.6 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg>';
+const CH_TIERS = [["$5", "Giving", "giving", "9c93e189-9078-42a4-8b76-a36fb964faa2"], ["$50", "Giving-er", "givinger", "c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e"], ["$100", "Giving-est", "givingest", "2707c6a5-51a4-4a9d-a726-8f53c964e76a"]];
+function renderCharity(){                          // every .charity[data-ch] box (home page + /charity/)
+  const c = CHARITY, on = !!(c && c.active && c.current);
   const nav = document.getElementById('navCharity'); if(nav) nav.hidden = !(c && c.active);
-  if(!c || !c.active || !c.current){ el.hidden = true; return; }
+  const els = [...document.querySelectorAll('.charity[data-ch]')];
+  if(!on){ els.forEach(el => el.hidden = true); return; }
   const cur = c.current.value, goal = c.target && c.target.value, pct = goal ? Math.min(100, cur / goal * 100) : 0;
   const name = c.charity_name || "St. Jude Children's Research Hospital";
   const url = "https://www.twitch.tv/charity/" + (c.channel || "badge_db");
-  const gb = (amt, n, set, img) => `<a class="ch-tier" href="/badges/${set}/" title="Open the ${n} badge"><img src="${cdn(img)}" alt=""><span><b>${amt}</b><small>${n}</small></span></a>`;
-  const badges = c.badges_until && Date.now() < new Date(c.badges_until)
-    ? `<div class="ch-tiers"><span class="ch-tl">Donate &amp; earn a badge</span>${gb("$5", "Giving", "giving", "9c93e189-9078-42a4-8b76-a36fb964faa2")}${gb("$50", "Giving-er", "givinger", "c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e")}${gb("$100", "Giving-est", "givingest", "2707c6a5-51a4-4a9d-a726-8f53c964e76a")}</div>` : "";
+  const gb = ([amt, n, set, img]) => `<a class="ch-tier" href="/badges/${set}/" title="Open the ${n} badge"><img src="${cdn(img)}" alt=""><span><b>${amt}</b><small>${n}</small></span></a>`;
+  const badges = c.badges_until && Date.now() < new Date(c.badges_until) ? `<div class="ch-tiers"><span class="ch-tl">Donate &amp; earn a badge</span>${CH_TIERS.map(gb).join('')}</div>` : "";
   const site = c.charity_website || "https://www.stjude.org/";
   const nm = `<a class="ch-org" href="${esc(site)}" target="_blank" rel="noopener">${esc(name)}</a>`;
-  const heart = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.1 0 3.6 1.2 4.5 2.6l1.5 2 1.5-2c.9-1.4 2.4-2.6 4.5-2.6 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg>';
-  if(!el.firstChild || el.hidden){
-    el.innerHTML = `<div class="ch-top"><div class="ch-logo">${c.charity_logo ? `<img src="${esc(c.charity_logo)}" alt="">` : heart}</div>
-      <div class="ch-t"><div class="ch-eb"><i></i>Live charity stream</div><h2>We're raising money for ${nm} on our Twitch stream</h2></div>
-      <a class="btn ch-btn" href="${esc(url)}" target="_blank" rel="noopener">${heart.replace('<svg', '<svg width="16" height="16" style="margin-right:6px;vertical-align:-3px"')}Donate on Twitch ↗</a></div>
-      <div class="ch-amt"><b id="chCur"></b><span id="chGoal"></span><i class="ch-plus" id="chPlus"></i><em id="chPct"></em></div>
-      <div class="ch-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div id="chBar" style="width:0"></div></div>
-      <div class="ch-foot"><p class="ch-note">Every donation goes straight to ${nm}. Twitch doesn't take a cut.</p>${badges}</div>`;
-    el.hidden = false;
-  }
-  const from = CH_SHOWN == null ? cur : CH_SHOWN;
-  if(CH_SHOWN != null && cur > CH_SHOWN){
-    const p = document.getElementById('chPlus'); p.textContent = "+" + chMoney({value: cur - CH_SHOWN, currency: c.current.currency}, 2);
-    p.classList.remove('go'); void p.offsetWidth; p.classList.add('go');
-    el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
-  }
+  const bumped = CH_SHOWN != null && cur > CH_SHOWN, from = CH_SHOWN == null ? cur : CH_SHOWN;
+  els.forEach(el => {
+    if(!el.firstChild || el.hidden){
+      const page = el.dataset.ch === "page";
+      el.innerHTML = `<div class="ch-top"><div class="ch-logo">${c.charity_logo ? `<img src="${esc(c.charity_logo)}" alt="">` : CH_HEART}</div>
+        <div class="ch-t"><div class="ch-eb"><i></i>Live charity stream</div><h2>We're raising money for ${nm} on our Twitch stream</h2></div>
+        <div class="ch-acts">${page ? "" : `<a class="btn ghost ch-more" href="/charity/">Learn more</a>`}<a class="btn ch-btn" href="${esc(url)}" target="_blank" rel="noopener">${CH_HEART.replace('<svg', '<svg width="16" height="16" style="margin-right:6px;vertical-align:-3px"')}Donate on Twitch ↗</a></div></div>
+        <div class="ch-amt"><b class="ch-cur"></b><span class="ch-goal"></span><i class="ch-plus"></i><em class="ch-pct"></em></div>
+        <div class="ch-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div style="width:0"></div></div>
+        <div class="ch-foot"><p class="ch-note">Every donation goes straight to ${nm}. Twitch doesn't take a cut.</p>${badges}</div>`;
+      el.hidden = false;
+    }
+    if(bumped){
+      const p = el.querySelector('.ch-plus'); p.textContent = "+" + chMoney({value: cur - CH_SHOWN, currency: c.current.currency}, 2);
+      p.classList.remove('go'); void p.offsetWidth; p.classList.add('go');
+      el.classList.remove('bump'); void el.offsetWidth; el.classList.add('bump');
+    }
+    const b = el.querySelector('.ch-cur'), t0 = performance.now(), dur = from === cur ? 0 : 1200;
+    (function step(t){ const k = dur ? Math.min(1, (t - t0) / dur) : 1, e = 1 - Math.pow(1 - k, 3);
+      b.textContent = chMoney({value: from + (cur - from) * e, currency: c.current.currency}, 2); if(k < 1) requestAnimationFrame(step); })(t0);
+    el.querySelector('.ch-goal').textContent = goal ? "raised of " + chMoney(c.target, 0) + " goal" : "raised";
+    el.querySelector('.ch-pct').textContent = goal ? (pct < 10 ? pct.toFixed(1) : Math.floor(pct)) + "%" : "";
+    el.querySelector('.ch-bar div').style.width = pct + "%";
+    el.querySelector('.ch-bar').setAttribute('aria-valuenow', Math.round(pct));
+  });
   CH_SHOWN = cur;
-  const b = document.getElementById('chCur'), t0 = performance.now(), dur = from === cur ? 0 : 1200;
-  (function step(t){ const k = dur ? Math.min(1, (t - t0) / dur) : 1, e = 1 - Math.pow(1 - k, 3);
-    b.textContent = chMoney({value: from + (cur - from) * e, currency: c.current.currency}, 2); if(k < 1) requestAnimationFrame(step); })(t0);
-  document.getElementById('chGoal').textContent = goal ? "raised of " + chMoney(c.target, 0) + " goal" : "raised";
-  document.getElementById('chPct').textContent = goal ? (pct < 10 ? pct.toFixed(1) : Math.floor(pct)) + "%" : "";
-  document.getElementById('chBar').style.width = pct + "%";
-  el.querySelector('.ch-bar').setAttribute('aria-valuenow', Math.round(pct));
+  renderCharityPage();
 }
-
+function renderCharityPage(){                      // /charity/: the Together For Good badges, straight from events.json
+  const box = document.getElementById('chBadges'); if(!box) return;
+  const ev = (typeof EVENTS !== "undefined" ? EVENTS : []).find(e => /^together-for-good/.test(e.id));
+  if(!ev){ box.innerHTML = `<p class="ctx">The badge details load in a moment.</p>`; return; }
+  const live = ev.start && Date.parse(ev.start) <= Date.now() && (!ev.end || Date.parse(ev.end) > Date.now());
+  const dates = ev.start ? `${fmtWhen(ev.start)}${ev.end ? ` → ${fmtWhen(ev.end, ev.end_tba)}` : ""}` : "Dates not announced";
+  box.innerHTML = `<div class="chp-evhead"><span class="pill ${live ? "live" : "soon"}">${live ? "Active now" : "Upcoming"}</span><b>${esc(ev.name)}</b><small>${dates}</small></div>
+    <div class="chp-badges">${ev.badges.map((b, i) => { const t = CH_TIERS[i] || []; const set = (globalBadges.find(x => x.imgId === b.img) || {}).set || t[2] || "";
+      return `<a class="chp-badge" href="${set ? `/badges/${set}/` : "#"}"><img src="${cdn(b.img)}" alt=""><div><b>${esc(b.name)}</b>${t[0] ? `<span class="chp-amt">Donate ${t[0]}+</span>` : ""}<p>${esc(b.how || "")}</p></div></a>`; }).join("")}</div>`;
+}
 /* ---------- /admin/ -> Charity tracker: makes the token the bot needs (Helix GET /charity/campaigns) ---------- */
 function chConnect(){
   const nonce = "charity-" + Math.random().toString(36).slice(2);
@@ -1843,10 +1856,3 @@ document.addEventListener('click', e => {
   if(e.target.id === 'chCopy'){ const i = document.getElementById('chTok'); navigator.clipboard.writeText(i.value).then(() => { e.target.textContent = "Copied"; }); }
   if(e.target.id === 'chForget'){ try{ sessionStorage.removeItem("badgedb_ch_tok"); }catch(_){} renderCharityAdmin(); }
 });
-document.addEventListener('click', e => {                 // sidebar CHARITY: to the fundraiser card on the home page
-  const a = e.target.closest('#navCharity'); if(!a) return;
-  e.preventDefault(); e.stopPropagation();
-  const go = () => { const c = document.getElementById('charityCard'); if(c && !c.hidden) c.scrollIntoView({behavior: 'smooth', block: 'center'}); };
-  if(location.pathname !== '/' && typeof navigate === 'function') { navigate('/'); setTimeout(go, 350); } else if(location.pathname !== '/') location.href = '/#charity'; else go();
-}, true);
-if(location.hash === '#charity') setTimeout(() => { const c = document.getElementById('charityCard'); if(c && !c.hidden) c.scrollIntoView({block: 'center'}); }, 1200);

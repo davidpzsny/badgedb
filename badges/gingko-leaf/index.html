@@ -32,9 +32,9 @@
 <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://static-cdn.jtvnw.net">
 <script>/* theme before first paint: badgedb_theme = light | dark | system (default dark) */(function(){try{var t=localStorage.getItem("badgedb_theme")||"dark",l=t==="light"||(t==="system"&&matchMedia("(prefers-color-scheme: light)").matches);document.documentElement.setAttribute("data-theme",l?"light":"dark");if(l){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#F5F4F9");}}catch(e){}})();</script>
-<link rel="stylesheet" href="/assets/app.css?v=331950140d">
+<link rel="stylesheet" href="/assets/app.css?v=d3ea60fd6e">
 <meta name="twitch-client-id" content="nqfd84n7ko17trxgtfepmsw5ys3375">
-<meta name="changelog-latest" content="2026-12-04.0229">
+<meta name="changelog-latest" content="2026-12-04.0230">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://badgedatabase.com/"}, {"@type": "ListItem", "position": 2, "name": "Global Badges", "item": "https://badgedatabase.com/badges/"}, {"@type": "ListItem", "position": 3, "name": "Gingko Leaf"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Gingko Leaf – Twitch Global Badge", "description": "Gingko Leaf is a Twitch global badge. Watching 30 minutes of a Ghost of Yotei stream during the game's launch!", "url": "https://badgedatabase.com/badges/gingko-leaf/", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://static-cdn.jtvnw.net/badges/v1/394abbbd-cc1d-427f-bc00-bce294353448/3"}, "isPartOf": {"@type": "WebSite", "name": "Badge Database", "url": "https://badgedatabase.com/"}, "datePublished": "2025-09-30"}</script>
 </head>
@@ -49,7 +49,7 @@
     <div class="side-menu" id="sideMenu">
     <nav class="nav group" aria-label="Main">
       <a href="/" data-route="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg>Home</a>
-      <a href="/#charity" class="nav-charity" id="navCharity" title="We're raising money for St. Jude"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.1 0 3.6 1.2 4.5 2.6l1.5 2 1.5-2c.9-1.4 2.4-2.6 4.5-2.6 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg><span class="nc-t">CHARITY<i></i><i></i><i></i><i></i><i></i><i></i></span></a>
+      <a href="/charity/" data-route="charity" class="nav-charity" id="navCharity" title="We're raising money for St. Jude"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.1 0 3.6 1.2 4.5 2.6l1.5 2 1.5-2c.9-1.4 2.4-2.6 4.5-2.6 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg><span class="nc-t">CHARITY<i></i><i></i><i></i><i></i><i></i><i></i></span></a>
       <a href="/timeline/" data-route="timeline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>Timeline <span class="count" id="cEvents"></span></a>
     </nav>
     <nav class="nav group" aria-label="Twitch">
@@ -92,7 +92,7 @@
   <main id="main">
     <!-- HOME -->
     <section data-page="home" hidden>
-      <div class="charity" id="charityCard" hidden></div>
+      <div class="charity" id="charityCard" data-ch="home" hidden></div>
 
       <div class="hero2">
         <div class="hero2-l">
@@ -144,6 +144,61 @@
       <p class="sec-sub">New badges are announced here the moment they show up on Twitch.</p>
       <div class="cards" id="socials"></div>
 
+    </section>
+
+    <!-- CHARITY -->
+    <section data-page="charity" hidden>
+      <div class="crumbs"><a href="/">Home</a><span>/</span>Charity</div>
+      <div class="page-head"><div><p class="eyebrow chp-eye"><span class="live-dot"></span>Together For Good 2026</p><h1>Charity stream for St. Jude</h1>
+        <p class="lead">Our 24/7 stream on twitch.tv/badge_db is raising money for St. Jude Children's Research Hospital. Every dollar goes to the hospital through Twitch's own charity tool, and the total below updates on its own.</p></div></div>
+      <div class="charity" data-ch="page" hidden></div>
+
+      <div class="chp-grid">
+        <div class="card2 chp-card">
+          <h3>How to donate</h3>
+          <ol class="chp-steps">
+            <li><b>Open the donation page</b><span>Go to <a href="https://www.twitch.tv/charity/badge_db" target="_blank" rel="noopener">twitch.tv/charity/badge_db</a>, or press the <b>Donate</b> button under our stream on Twitch.</span></li>
+            <li><b>Choose an amount</b><span>Donations are made in US dollars. Pick any amount you like, every bit helps.</span></li>
+            <li><b>Pay and you're done</b><span>Your donation shows up on stream, and the total on this page goes up within a few minutes.</span></li>
+          </ol>
+          <a class="btn ch-btn chp-cta" href="https://www.twitch.tv/charity/badge_db" target="_blank" rel="noopener">Donate on Twitch ↗</a>
+        </div>
+        <div class="card2 chp-card">
+          <h3>Earn a badge while you give</h3>
+          <p class="ctx">During Twitch's Together For Good event, a donation through the Twitch charity tool also unlocks a global badge.</p>
+          <div id="chBadges"></div>
+        </div>
+      </div>
+
+      <div class="card2 chp-card chp-about">
+        <div class="chp-about-h"><div class="ch-logo"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.4 2.3 4.5 6 4.5c2.1 0 3.6 1.2 4.5 2.6l1.5 2 1.5-2c.9-1.4 2.4-2.6 4.5-2.6 3.7 0 5.6 3.9 4 7.2C19.5 16.4 12 21 12 21z"/></svg></div>
+          <div><h3>What does St. Jude do?</h3><small>St. Jude Children's Research Hospital, Memphis, Tennessee</small></div></div>
+        <div class="chp-about-b">
+          <div class="chp-text">
+            <p>St. Jude Children's Research Hospital treats and researches childhood cancer and other life-threatening diseases in children. Its mission is to advance cures, and means of prevention, for pediatric catastrophic diseases through research and treatment.</p>
+            <p>The hospital was founded in 1962 by the entertainer <b>Danny Thomas</b>, who wanted a place where no child is turned away. Children are treated regardless of race, religion or their family's ability to pay, and families never receive a bill from St. Jude for treatment, travel, housing or food, so they can focus on helping their child live.</p>
+            <p>St. Jude also shares its discoveries, data and resources with doctors around the world, so treatments found there help children in other countries too. Most of its funding comes from donations, which is why fundraisers like this one matter.</p>
+            <blockquote>"No child should die in the dawn of life."<cite>Danny Thomas, founder</cite></blockquote>
+          </div>
+          <div class="chp-stats">
+            <div><b>1962</b><span>Founded in Memphis by Danny Thomas</span></div>
+            <div><b>20% → 80%+</b><span>US childhood cancer survival rate since St. Jude opened</span></div>
+            <div><b>$0</b><span>Families never receive a bill for treatment, travel, housing or food</span></div>
+            <div><b>Worldwide</b><span>Discoveries and data shared freely with doctors everywhere</span></div>
+          </div>
+        </div>
+        <a class="btn ghost" href="https://www.stjude.org/" target="_blank" rel="noopener">Visit stjude.org ↗</a>
+      </div>
+
+      <div class="card2 chp-card">
+        <h3>Questions</h3>
+        <div class="chp-faq">
+          <details open><summary>Does Twitch or Badge Database keep any of the money?</summary><p>No. Donations made with the Twitch charity tool go to PayPal Giving Fund, which grants them to St. Jude. Twitch doesn't take a cut, and we never touch the money. Only payment processing fees may be deducted.</p></details>
+          <details><summary>Do I need to be subscribed or follow the channel?</summary><p>No. Anyone with a Twitch account can donate.</p></details>
+          <details><summary>When do I get the Giving badge?</summary><p>The badge is not given instantly. Twitch hands it out about a week after your donation, and it is only available for donations during the Together For Good event.</p></details>
+          <details><summary>How often does the total update?</summary><p>The total comes straight from Twitch and is checked every few minutes. You don't need to reload the page, it updates on its own.</p></details>
+        </div>
+      </div>
     </section>
 
     <!-- TIMELINE -->
@@ -598,6 +653,6 @@
   </div>
 </div>
 
-<script src="/assets/app.js?v=331950140d"></script>
+<script src="/assets/app.js?v=d3ea60fd6e"></script>
 </body>
 </html>

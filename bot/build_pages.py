@@ -490,6 +490,8 @@ def main():
     changed += write("privacy/index.html", page("/privacy/", "Privacy Policy | Badge Database", "How Badge Database handles personal data: no accounts, no tracking cookies, which third-party services are used, and your rights under the GDPR.", "privacy"))
     changed += write("terms/index.html", page("/terms/", "Terms of Service | Badge Database", "Terms of Service for Badge Database, an independent fan project not affiliated with Twitch: accuracy of badge information, acceptable use and liability.", "terms"))
     changed += write("404.html", page("/404.html", "Page not found | Badge Database", "This page does not exist on Badge Database.", "notfound", noindex=True))
+    changed += write("charity/index.html", page("/charity/", "Charity stream for St. Jude | Badge Database",
+                     "Badge Database is raising money for St. Jude Children's Research Hospital on its 24/7 Twitch stream. Live total, how to donate and the Together For Good badges.", "charity"))
     changed += write("contact/index.html", page("/contact/", "Contact | Badge Database",
                      "Contact Badge Database: report a wrong date or missing badge, suggest a feature or send a content removal request.", "contact"))
     changed += write("leaderboard/index.html", page("/leaderboard/", "Badge Leaderboard (Coming Soon) | Badge Database",
@@ -500,7 +502,7 @@ def main():
     changed += write("legal/index.html", page("/legal/", "Legal Notice | Badge Database",
                      "Operator, contact, hosting, trademark notice, content removal requests and data sources of Badge Database.", "legal"))
     urls = [("/", now[:10], "hourly", "1.0"), ("/timeline/", now[:10], "hourly", "0.9"), ("/badges/", now[:10], "daily", "0.9"),
-            ("/channel/", now[:10], "daily", "0.8"), ("/emotes/", now[:10], "daily", "0.8"), ("/popularity/", now[:10], "daily", "0.8"), ("/stats/", now[:10], "daily", "0.7"), ("/categories/", now[:10], "hourly", "0.7"), ("/faq/", None, "monthly", "0.5"), ("/legal/", None, "yearly", "0.2"), ("/contact/", None, "yearly", "0.3"),
+            ("/channel/", now[:10], "daily", "0.8"), ("/emotes/", now[:10], "daily", "0.8"), ("/popularity/", now[:10], "daily", "0.8"), ("/stats/", now[:10], "daily", "0.7"), ("/categories/", now[:10], "hourly", "0.7"), ("/faq/", None, "monthly", "0.5"), ("/charity/", now[:10], "daily", "0.6"), ("/legal/", None, "yearly", "0.2"), ("/contact/", None, "yearly", "0.3"),
             ("/leaderboard/", None, "weekly", "0.5"),
             ("/changelog/", max((r.get("date", "") for r in changelog if isinstance(r, dict)), default="") or None, "weekly", "0.4")]
     urls += [(f"/badges/{s['set']}/", s["added"] or None, "weekly", "0.7") for s in sets]
