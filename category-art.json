@@ -429,6 +429,16 @@
    "id": "16472",
    "name": "Ace Combat Zero: The Belkan War",
    "box": "https://static-cdn.jtvnw.net/ttv-boxart/16472_IGDB-{width}x{height}.jpg"
+  },
+  "dragon's dogma: dark arisen": {
+   "id": "110748",
+   "name": "Dragon's Dogma: Dark Arisen",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/110748_IGDB-{width}x{height}.jpg"
+  },
+  "mega man 11": {
+   "id": "500560",
+   "name": "Mega Man 11",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/500560_IGDB-{width}x{height}.jpg"
   }
  },
  "missing": {
