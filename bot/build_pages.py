@@ -475,7 +475,7 @@ def main():
         for b in ev.get("badges", []):
             if b.get("img"): ev_of[b["img"]] = (ev, b)
     changed = 0
-    recent = sets[:8]
+    recent = [x for x in sets if x["set"] not in ("pinata-mvp", "pinata-breaker")][:8]
     for s in sets:
         ev, evb = ev_of.get(s["img"], (None, None))
         if not ev:

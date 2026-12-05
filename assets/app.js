@@ -419,7 +419,7 @@ function renderHome(){
   homeStreamSync();
 
   // recently added badges from the archive
-  const recent = [...globalBadges].filter(b=>b.added).sort((a,b)=>b.added.localeCompare(a.added)||a.name.localeCompare(b.name)).slice(0,20);
+  const recent = [...globalBadges].filter(b=>b.added && !['pinata-mvp','pinata-breaker'].includes(b.set)).sort((a,b)=>b.added.localeCompare(a.added)||a.name.localeCompare(b.name)).slice(0,20);
   const newCut = new Date(Date.now() - 3*864e5).toISOString().slice(0,10);
   fillSlider($('#recent'), recent.map(b => `<a class="sl-it" href="/badges/${encodeURIComponent(b.set)}/" title="${esc(b.name)}">${tile(b)}<span class="sl-t"><b>${esc(b.name)}</b>
     <small>${b.added >= newCut ? '<i class="n">New</i>' : ''}<span>Added ${addedAgo(b.added)}</span></small></span></a>`), 3.6);
