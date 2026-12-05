@@ -350,34 +350,6 @@
   "note": "Dates and eligible categories are not announced yet."
  },
  {
-  "id": "hype-train-pinata",
-  "name": "Hype Train Piñata",
-  "category": "Any",
-  "start": "",
-  "end": "",
-  "badges": [
-   {
-    "name": "Piñata MVP 1",
-    "img": "8d86e708-cf99-4141-9d1f-46e68ab0504a",
-    "how": "Be the top contributor on a Hype Train Piñata in the channel.",
-    "cost": "paid",
-    "desc": "Top contributor on 1 or more Hype Train Piñatas in this channel",
-    "how_src": "manual"
-   },
-   {
-    "name": "Piñata Breaker 1",
-    "img": "d0ab8d1d-d0b1-409c-b937-7bab3a9ee35f",
-    "how": "Land the final hit on a Hype Train Piñata in the channel.",
-    "cost": "paid",
-    "desc": "Landed the final hit on 1 or more Hype Train Piñatas in this channel",
-    "how_src": "manual"
-   }
-  ],
-  "name_src": "manual",
-  "channel": "any",
-  "note": "Earned during a Hype Train Piñata in a channel. Not a time-limited event."
- },
- {
   "id": "twitch-recap-2026",
   "name": "Twitch Recap",
   "category": "Any",
