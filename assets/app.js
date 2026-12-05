@@ -1216,7 +1216,7 @@ function closeDrawer(){ $('#drawer').classList.remove('open'); $('#scrim').class
 function evChannels(ev){
   const list = Array.isArray(ev.channels) ? ev.channels : [];
   const one = ev.channel || (/channel:\s*(\S+)/i.exec(ev.category || "") || [])[1];
-  return [...new Set([...(one ? [one] : []), ...list].map(x => String(x).trim().replace(/^@/, "")).filter(Boolean))];
+  return [...new Set([...(one ? [one] : []), ...list].map(x => String(x).trim().replace(/^@/, "")).filter(x => x && !/^(any|unknown)$/i.test(x)))];
 }
 function channelsHtml(ev, cat){
   const ch = evChannels(ev), hasCat = cat && !/any|unknown|twitch/i.test(cat);
