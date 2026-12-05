@@ -89,6 +89,6 @@
  },
  "mega-man": {
   "id": "1578658541882048532",
-  "sig": "[{\"description\": \"\\u2022 Mega Man: Subscribe or gift a Tier 1 sub in an eligible Capcom category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/mega-man/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/mega-man/\"}, \"name\": \"Capcom\", \"scheduled_end_time\": \"2026-12-19T07:59:00Z\"}, \"2026-12-04T08:00:00Z\"]"
+  "sig": "[{\"description\": \"\\u2022 Mega Man: Subscribe (Tier 1) or gift a Tier 1 sub in one of the 8 eligible Capcom categories.\\n\\nDetails and all dates: https://badgedatabase.com/badges/mega-man/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/mega-man/\"}, \"name\": \"Capcom\", \"scheduled_end_time\": \"2026-12-19T07:59:00Z\"}, \"2026-12-04T08:00:00Z\"]"
  }
 }

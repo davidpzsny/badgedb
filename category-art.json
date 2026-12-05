@@ -304,6 +304,131 @@
    "id": "66170",
    "name": "Warframe",
    "box": "https://static-cdn.jtvnw.net/ttv-boxart/66170_IGDB-{width}x{height}.jpg"
+  },
+  "street fighter 6": {
+   "id": "55453844",
+   "name": "Street Fighter 6",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/55453844_IGDB-{width}x{height}.jpg"
+  },
+  "resident evil: requiem": {
+   "id": "1597660489",
+   "name": "RESIDENT EVIL: requiem",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/1597660489_IGDB-{width}x{height}.jpg"
+  },
+  "pragmata": {
+   "id": "518018",
+   "name": "PRAGMATA",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/518018_IGDB-{width}x{height}.jpg"
+  },
+  "mega man star force: legacy collection": {
+   "id": "425135421",
+   "name": "MEGA MAN STAR FORCE: Legacy Collection",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/425135421_IGDB-{width}x{height}.jpg"
+  },
+  "monster hunter wilds": {
+   "id": "1286077738",
+   "name": "Monster Hunter Wilds",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/1286077738_IGDB-{width}x{height}.jpg"
+  },
+  "monster hunter stories 3: twisted reflection": {
+   "id": "912920744",
+   "name": "MONSTER HUNTER STORIES 3: TWISTED REFLECTION",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/912920744_IGDB-{width}x{height}.jpg"
+  },
+  "just chatting": {
+   "id": "509658",
+   "name": "Just Chatting",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/509658-{width}x{height}.jpg"
+  },
+  "art": {
+   "id": "509660",
+   "name": "Art",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/509660-{width}x{height}.jpg"
+  },
+  "sports": {
+   "id": "518203",
+   "name": "Sports",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/518203-{width}x{height}.jpg"
+  },
+  "music": {
+   "id": "26936",
+   "name": "Music",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/26936-{width}x{height}.jpg"
+  },
+  "talk shows & podcasts": {
+   "id": "417752",
+   "name": "Talk Shows & Podcasts",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/417752-{width}x{height}.jpg"
+  },
+  "animals, aquariums, and zoos": {
+   "id": "272263131",
+   "name": "Animals, Aquariums, and Zoos",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/272263131-{width}x{height}.jpg"
+  },
+  "co-working & studying": {
+   "id": "1599346425",
+   "name": "Co-working & Studying",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/1599346425-{width}x{height}.jpg"
+  },
+  "makers & crafting": {
+   "id": "509673",
+   "name": "Makers & Crafting",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/509673-{width}x{height}.jpg"
+  },
+  "pokémon firered/leafgreen": {
+   "id": "13332",
+   "name": "Pokémon FireRed/LeafGreen",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/13332-{width}x{height}.jpg"
+  },
+  "pokémon pokopia": {
+   "id": "1329153872",
+   "name": "Pokémon Pokopia",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/1329153872_IGDB-{width}x{height}.jpg"
+  },
+  "pokémon unite": {
+   "id": "518379",
+   "name": "Pokémon UNITE",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/518379_IGDB-{width}x{height}.jpg"
+  },
+  "pokémon champions": {
+   "id": "1931693784",
+   "name": "Pokémon Champions",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/1931693784_IGDB-{width}x{height}.jpg"
+  },
+  "pokémon go": {
+   "id": "490655",
+   "name": "Pokémon GO",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/490655_IGDB-{width}x{height}.jpg"
+  },
+  "pokémon legends: z-a": {
+   "id": "997367275",
+   "name": "Pokémon Legends: Z-A",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/997367275_IGDB-{width}x{height}.jpg"
+  },
+  "pokémon scarlet/violet": {
+   "id": "670867987",
+   "name": "Pokémon Scarlet/Violet",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/670867987-{width}x{height}.jpg"
+  },
+  "pokémon trading card game": {
+   "id": "9618",
+   "name": "Pokémon Trading Card Game",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/9618_IGDB-{width}x{height}.jpg"
+  },
+  "pokémon trading card game pocket": {
+   "id": "375403621",
+   "name": "Pokémon Trading Card Game Pocket",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/375403621_IGDB-{width}x{height}.jpg"
+  },
+  "pokémon trading card game live": {
+   "id": "155409827",
+   "name": "Pokémon Trading Card Game Live",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/155409827_IGDB-{width}x{height}.jpg"
+  },
+  "ace combat zero: the belkan war": {
+   "id": "16472",
+   "name": "Ace Combat Zero: The Belkan War",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/16472_IGDB-{width}x{height}.jpg"
   }
  },
  "missing": {
