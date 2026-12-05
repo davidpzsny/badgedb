@@ -82,5 +82,13 @@
  "fast53": {
   "id": "1578107484164456598",
   "sig": "[{\"description\": \"\\u2022 Fast53: Watch 10 hours in the Fast53 category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/fast53/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/fast53/\"}, \"name\": \"Fast 53\", \"scheduled_end_time\": \"2026-12-07T07:59:00Z\"}, \"2026-12-04T08:00:00Z\"]"
+ },
+ "gran-turismo-7": {
+  "id": "1578658539755278366",
+  "sig": "[{\"description\": \"\\u2022 2026 GTWS Finals - Skyline: Subscribe (Tier 1) or gift a Tier 1 sub in the Gran Turismo 7 category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/2026-gtws-finals---skyline/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/2026-gtws-finals---skyline/\"}, \"name\": \"Gran Turismo\", \"scheduled_end_time\": \"2026-12-19T07:59:00Z\"}, \"2026-12-05T08:00:00Z\"]"
+ },
+ "mega-man": {
+  "id": "1578658541882048532",
+  "sig": "[{\"description\": \"\\u2022 Mega Man: Subscribe or gift a Tier 1 sub in an eligible Capcom category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/mega-man/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/mega-man/\"}, \"name\": \"Capcom\", \"scheduled_end_time\": \"2026-12-19T07:59:00Z\"}, \"2026-12-04T08:00:00Z\"]"
  }
 }

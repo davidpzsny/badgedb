@@ -299,6 +299,11 @@
    "id": "518014",
    "name": "Gran Turismo 7",
    "box": "https://static-cdn.jtvnw.net/ttv-boxart/518014_IGDB-{width}x{height}.jpg"
+  },
+  "warframe": {
+   "id": "66170",
+   "name": "Warframe",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/66170_IGDB-{width}x{height}.jpg"
   }
  },
  "missing": {
