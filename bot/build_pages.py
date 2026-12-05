@@ -217,7 +217,7 @@ def cat_art(cat, w, h):
     return g.replace("{width}", str(w)).replace("{height}", str(h)) if g else ""
 
 def ctx_art(cat, img, title):
-    real = bool(cat) and not re.search(r"any|unknown|twitch|special events|questline", cat, re.I)
+    real = bool(cat) and not re.search(r"any|unknown|twitch|special events|questline|eligible", cat, re.I)
     box = cat_art(cat, 288, 384) if real else ""
     if box:
         url = f'https://www.twitch.tv/directory/category/{e(re.sub(r"[^a-z0-9]+", "-", cat.lower()).strip("-"))}'
@@ -270,16 +270,23 @@ def badge_page(s, ev, evb, related, now, stale=False):
     ic = cat_art(cat, 52, 70) if real_cat(cat) else ""
     cat_link = (f'<a class="cat-link" href="https://www.twitch.tv/directory/category/{e(re.sub(r"[^a-z0-9]+", "-", cat.lower()).strip("-"))}?filter=drops" target="_blank" rel="noopener">'
                 + (f'<img class="cat-ic" src="{e(ic)}" alt="" loading="lazy">' if ic else "") + f'{e(cat)}</a>') if real_cat(cat) else (e(cat) or "—")
+    cats = [c for c in ((ev or {}).get("categories") or []) if c]
+    if cats:
+        def chip(c):
+            a = cat_art(c, 52, 70)
+            return (f'<a class="cat-link" href="https://www.twitch.tv/directory/category/{e(re.sub(r"\s+", "-", re.sub(r"[:'’]", "", c.lower())))}?filter=drops" target="_blank" rel="noopener">'
+                    + (f'<img class="cat-ic" src="{e(a)}" alt="" loading="lazy">' if a else "") + f'{e(c)}</a>')
+        cat_link = '<div class="cat-list">' + "".join(chip(c) for c in cats) + '</div>'
     eventish = bool(info.get("objective") or info.get("category"))
     avail = [("Status", "Removed from Twitch" if rm else ("Ended (dates were never announced)" if stale else {"live": "Active", "soon": "Upcoming", "ended": "Ended", "tba": "Date not announced"}[st]) if ev
                         else ("Ended — exact dates weren't recorded" if eventish else "Not a timed event")),
              ("Objective", e(how) if how else "—"), ("Category", cat_link),
-             ("Channels", channels_html(ev, cat) if ev else "Any"),
+             ("Channels", ("Any channel in these categories with Drops enabled." if cats and not ev_channels(ev) else channels_html(ev, cat)) if ev else "Any"),
              ("Started", ev_time(ev, "start") if ev and ev.get("start") else ("Not recorded" if not ev and eventish else "—")),
              ("Ends", ev_time(ev, "end") if ev and ev.get("end") else ("Not recorded" if not ev and eventish else "—"))]
     dl = lambda rows: '<dl class="kv2">' + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows) + "</dl>"
     context = (ev or {}).get("about") or (ev or {}).get("note") or (
-        f'This badge was added to promote {ev["name"]}{" in the " + cat + " category" if cat else ""} on Twitch.' if ev else "No additional context yet. Follow twitch.tv/badge_db for updates.")
+        f'This badge was added to promote {ev["name"]}{f" in {len(cats)} eligible categories" if cats else " in the " + cat + " category" if real_cat(cat) else ""} on Twitch.' if ev else "No additional context yet. Follow twitch.tv/badge_db for updates.")
     rel = ""
     if related:
         rel = f'<h2>{"More from this event" if ev and len(ev.get("badges", [])) > 1 else "Recently added badges"}</h2><div class="blist">' + "".join(brow(r) for r in related) + "</div>"

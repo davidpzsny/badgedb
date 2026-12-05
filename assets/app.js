@@ -1219,7 +1219,8 @@ function evChannels(ev){
   return [...new Set([...(one ? [one] : []), ...list].map(x => String(x).trim().replace(/^@/, "")).filter(x => x && !/^(any|unknown)$/i.test(x)))];
 }
 function channelsHtml(ev, cat){
-  const ch = evChannels(ev), hasCat = cat && !/any|unknown|twitch/i.test(cat);
+  const ch = evChannels(ev), hasCat = cat && !/any|unknown|twitch|eligible/i.test(cat);
+  if(!ch.length && evCats(ev).length) return "Any channel in these categories with Drops enabled.";
   const drops = hasCat ? `${catUrl(cat)}?filter=drops` : "";
   if(ch.length){
     const chips = ch.slice(0, 150).map(c => `<a class="chan" href="https://twitch.tv/${esc(c)}" target="_blank" rel="noopener">${esc(c)}</a>`).join("")
@@ -1377,8 +1378,18 @@ async function remToggle(btn){
 document.addEventListener('click', e => { const rm = e.target.closest('[data-remind]'); if(rm){ e.preventDefault(); remToggle(rm); } });
 
 // the picture at the top of the Context card: the category's box art with its name, or the badge on a soft glow
+const evCats = ev => Array.isArray(ev && ev.categories) ? ev.categories.filter(Boolean) : [];
+function catChip(c){                               // a Twitch category as a link with its box art
+  const art = catArt(c, 52, 70);
+  return `<a class="cat-link" href="${catUrl(c)}?filter=drops" target="_blank" rel="noopener">${art ? `<img class="cat-ic" src="${esc(art)}" alt="" loading="lazy">` : ''}${esc(c)}</a>`;
+}
+function catCell(cat, ev){
+  const list = evCats(ev);
+  if(list.length) return `<div class="cat-list">${list.map(catChip).join('')}</div>`;
+  return cat && !/any|unknown|twitch|eligible/i.test(cat) ? catChip(cat) : esc(cat || "—");
+}
 function ctxArt(cat, img, title){
-  const real = cat && !/any|unknown|twitch|special events|questline/i.test(cat), box = real ? catArt(cat, 288, 384) : "";
+  const real = cat && !/any|unknown|twitch|special events|questline|eligible/i.test(cat), box = real ? catArt(cat, 288, 384) : "";
   if(box) return `<a class="ctx-art" href="${catUrl(cat)}" target="_blank" rel="noopener"><span class="ctx-bg" style="background-image:url('${esc(box)}')"></span>
       <img class="cover" src="${esc(box)}" alt="${esc(cat)} box art" loading="lazy"><span class="ctx-t"><small>Twitch category</small><b>${esc(cat)}</b><em>Browse live channels ↗</em></span></a>`;
   return `<div class="ctx-art badge"><span class="ctx-bg" style="background-image:url('${esc(img)}')"></span><img class="big" src="${esc(img)}" alt="" loading="lazy">
@@ -1398,7 +1409,7 @@ function renderBadgePage(set){
   const twitchDesc = (b.how && b.how.toLowerCase()!==b.name.toLowerCase() ? b.how : "") || (ev && ev.b.desc) || "";
   const desc = twitchDesc || (ev ? `This badge is earned during the ${ev.ev.name} event: ${ev.b.how}` : "Twitch does not provide a description for this badge.");
   const rm = REMOVED[b.set];
-  const context = rm ? rm.why : ev ? (ev.ev.about || ev.ev.note || `This badge was added to promote ${ev.ev.name}${cat && !/any|unknown|twitch/i.test(cat) ? ` in the ${cat} category` : ""} on Twitch.`) : "";
+  const context = rm ? rm.why : ev ? (ev.ev.about || ev.ev.note || `This badge was added to promote ${ev.ev.name}${evCats(ev.ev).length ? ` in ${evCats(ev.ev).length} eligible categories` : cat && !/any|unknown|twitch|eligible/i.test(cat) ? ` in the ${cat} category` : ""} on Twitch.`) : "";
   const sp = ev && (ev.ev.time_tba || ev.ev.end_tba) ? " (speculated time)" : "", sps = ev && ev.ev.time_tba ? " (speculated time)" : "", p = ev ? cdp(ev.ev) : "";
   const cd = st==="live" ? `<div class="bp-cd" data-cd="${ev.ev.end}" data-cdp="${p}">${p}${countdown(ev.ev.end)}<small>until it ends${sp}</small></div>` : st==="soon" ? `<div class="bp-cd" data-cd="${ev.ev.start}" data-cdp="${p}">${p}${countdown(ev.ev.start)}<small>until it starts${sps}</small></div>` : "";
   const bg = bpTheme==="dark" ? "#18181b" : "#f7f7f8";
@@ -1443,7 +1454,7 @@ function renderBadgePage(set){
           <dt>Status</dt><dd>${rm?"Removed from Twitch":st?(st==="tba"&&isStale(ev.ev)?"Ended (dates were never announced)":{live:"Active",soon:"Upcoming",ended:"Ended",tba:"Date not announced"}[st])
                                   :(info.objective||info.category)?"Ended — exact dates weren't recorded":"Not a timed event"}</dd>
           <dt>Objective</dt><dd>${ev&&ev.b.how&&!/^objective not/i.test(ev.b.how)?esc(ev.b.how):esc(info.objective||"—")}</dd>
-          <dt>Category</dt><dd>${cat && !/any|unknown|twitch/i.test(cat)?`<a class="cat-link" href="${catUrl(cat)}?filter=drops" target="_blank" rel="noopener">${catArt(cat,52,70)?`<img class="cat-ic" src="${esc(catArt(cat,52,70))}" alt="" loading="lazy">`:''}${esc(cat)}</a>`:esc(cat||"—")}</dd>
+          <dt>Category</dt><dd>${catCell(cat, ev && ev.ev)}</dd>
           <dt>Channels</dt><dd>${ev?channelsHtml(ev.ev, cat):"Any"}</dd>
           <dt>Started</dt><dd>${ev&&ev.ev.start?fmtWhen(ev.ev.start, ev.ev.time_tba):(info.objective||info.category)&&!ev?"Not recorded":"—"}</dd>
           <dt>Ends</dt><dd>${ev&&ev.ev.end?fmtWhen(ev.ev.end, ev.ev.time_tba || ev.ev.end_tba):(info.objective||info.category)&&!ev?"Not recorded":"—"}</dd>

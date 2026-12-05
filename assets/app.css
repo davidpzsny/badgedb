@@ -1478,3 +1478,5 @@ h1 .pill.removed{vertical-align:middle;font-size:.32em;margin-left:10px}
 .st-note{border-color:rgba(145,70,255,.5);background:linear-gradient(90deg,rgba(145,70,255,.16),rgba(145,70,255,.04))}
 .st-note .ic{background:#9146FF;box-shadow:0 6px 18px -8px rgba(145,70,255,.9)}
 .st-note a{color:#B98CFF}
+.cat-list{display:grid;gap:8px}
+.cat-list .cat-link{white-space:nowrap}

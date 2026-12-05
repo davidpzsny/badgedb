@@ -976,7 +976,7 @@ def update_category_art(token, events):
     now = datetime.datetime.now(datetime.timezone.utc)
     names = []
     for ev in events:
-        for c in str(ev.get("category") or "").split(" · "):
+        for c in str(ev.get("category") or "").split(" · ") + [str(x) for x in (ev.get("categories") or [])]:
             c = c.strip()
             k = c.lower()
             if not c or CATART_SKIP.search(c) or k in games or c in names: continue
