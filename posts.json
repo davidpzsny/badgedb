@@ -1967,5 +1967,26 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-05T21:15:50+00:00"
+ },
+ "ending:fast53": {
+  "tweet": "",
+  "title": "Fast53",
+  "set": "fast53",
+  "replied": "discord only",
+  "posted": "2026-12-06T08:00:51+00:00"
+ },
+ "xending:fast53": {
+  "tweet": "2129486219494990246",
+  "title": "Fast53",
+  "set": "fast53",
+  "sets": [
+   "fast53"
+  ],
+  "titles": [
+   "Fast53"
+  ],
+  "posted": "2026-12-06T08:00:55+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
