@@ -1,26 +1,31 @@
 [
  {
   "id": "arc-raiders",
-  "name": "ARC Raiders",
+  "name": "Arc Raiders",
   "category": "ARC Raiders",
-  "start": "",
-  "end": "",
+  "start": "2026-12-08T11:00:00Z",
+  "end": "2027-01-05T10:59:00Z",
   "badges": [
    {
     "name": "ARC Duck",
     "img": "b8bfa57c-71ca-42d8-bad9-67f43285fb93",
-    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the category.",
+    "how": "Subscribe (Tier 1) or gift a Tier 1 sub in the ARC Raiders category.",
     "cost": "paid",
-    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ARC Raiders category "
+    "desc": "This badge was earned by subscribing or gifting a sub to a streamer in the ARC Raiders category ",
+    "how_src": "manual"
    },
    {
     "name": "ARC Logo",
     "img": "27ebe6aa-19bd-4d53-bf1e-3e3f12d50f3e",
-    "how": "Watch 30 minutes in the category.",
+    "how": "Watch 30 minutes in the ARC Raiders category.",
     "cost": "free",
-    "desc": "This badge was earned by watching a streamer in the ARC Raiders category for 30 minutes"
+    "desc": "This badge was earned by watching a streamer in the ARC Raiders category for 30 minutes",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "channel": "any",
+  "name_src": "manual",
+  "dates_src": "manual"
  },
  {
   "id": "gran-turismo-7",
