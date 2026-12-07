@@ -514,8 +514,8 @@
   "id": "dragonwilds-prayer-icon",
   "name": "RuneScape: Dragonwilds",
   "category": "RuneScape: Dragonwilds",
-  "start": "",
-  "end": "",
+  "start": "2026-12-08T12:00:00Z",
+  "end": "2026-12-19T23:59:00Z",
   "badges": [
    {
     "name": "Dragonwilds Prayer Icon",
@@ -527,7 +527,7 @@
    }
   ],
   "name_src": "manual",
-  "note": "Dates and channels are not announced yet."
+  "dates_src": "manual"
  },
  {
   "id": "witcher-3-wild-hunt-remastered",
