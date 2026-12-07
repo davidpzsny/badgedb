@@ -439,6 +439,11 @@
    "id": "500560",
    "name": "Mega Man 11",
    "box": "https://static-cdn.jtvnw.net/ttv-boxart/500560_IGDB-{width}x{height}.jpg"
+  },
+  "arc raiders": {
+   "id": "464339927",
+   "name": "ARC Raiders",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/464339927-{width}x{height}.jpg"
   }
  },
  "missing": {

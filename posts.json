@@ -1993,5 +1993,19 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-07T05:15:45+00:00"
+ },
+ "arc-duck": {
+  "tweet": "2129958050031440363",
+  "title": "ARC Duck",
+  "set": "arc-duck",
+  "posted": "2026-12-07T15:15:52+00:00",
+  "replied": false
+ },
+ "arc-logo": {
+  "tweet": "2129958078711992397",
+  "title": "ARC Logo",
+  "set": "arc-logo",
+  "posted": "2026-12-07T15:15:54+00:00",
+  "replied": false
  }
 }
