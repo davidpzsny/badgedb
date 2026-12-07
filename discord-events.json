@@ -90,5 +90,9 @@
  "dragonwilds-prayer-icon": {
   "id": "1579471462828474401",
   "sig": "[{\"description\": \"\\u2022 Dragonwilds Prayer Icon: Watch an eligible RuneScape: Dragonwilds stream celebrating the launch of Luminance (the Prayer skill).\\n\\nDetails and all dates: https://badgedatabase.com/badges/dragonwilds-prayer-icon/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/dragonwilds-prayer-icon/\"}, \"name\": \"RuneScape: Dragonwilds\", \"scheduled_end_time\": \"2026-12-19T23:59:00Z\"}, \"2026-12-08T12:00:00Z\"]"
+ },
+ "arc-raiders": {
+  "id": "1579531833148711027",
+  "sig": "[{\"description\": \"\\u2022 ARC Duck: Subscribe (Tier 1) or gift a Tier 1 sub in the ARC Raiders category.\\n\\u2022 ARC Logo: Watch 30 minutes in the ARC Raiders category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/arc-duck/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/arc-duck/\"}, \"name\": \"Arc Raiders\", \"scheduled_end_time\": \"2027-01-05T10:59:00Z\"}, \"2026-12-08T11:00:00Z\"]"
  }
 }
