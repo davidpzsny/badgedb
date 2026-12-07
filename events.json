@@ -439,8 +439,8 @@
   "id": "apex-legends",
   "name": "Apex Legends",
   "category": "Apex Legends",
-  "start": "",
-  "end": "",
+  "start": "2026-12-08T18:00:00Z",
+  "end": "2026-12-18T17:59:00Z",
   "badges": [
    {
     "name": "Apex Sigil",
@@ -460,7 +460,7 @@
    }
   ],
   "channel": "any",
-  "note": "Dates not announced yet."
+  "dates_src": "manual"
  },
  {
   "id": "clixmas",
