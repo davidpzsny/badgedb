@@ -94,5 +94,9 @@
  "arc-raiders": {
   "id": "1579531833148711027",
   "sig": "[{\"description\": \"\\u2022 ARC Duck: Subscribe (Tier 1) or gift a Tier 1 sub in the ARC Raiders category.\\n\\u2022 ARC Logo: Watch 30 minutes in the ARC Raiders category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/arc-duck/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/arc-duck/\"}, \"name\": \"Arc Raiders\", \"scheduled_end_time\": \"2027-01-05T10:59:00Z\"}, \"2026-12-08T11:00:00Z\"]"
+ },
+ "apex-legends": {
+  "id": "1579567058918838333",
+  "sig": "[{\"description\": \"\\u2022 Apex Sigil: Watch 30 minutes in the Apex Legends category.\\n\\u2022 Predator Icon: Subscribe or gift a Tier 1 sub in the Apex Legends category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/apex-sigil/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/apex-sigil/\"}, \"name\": \"Apex Legends\", \"scheduled_end_time\": \"2026-12-18T17:59:00Z\"}, \"2026-12-08T18:00:00Z\"]"
  }
 }
