@@ -1,19 +1,25 @@
 [
  {
   "id": "the-cube",
-  "name": "The CUBE",
-  "category": "Unknown",
+  "name": "The Game Awards",
+  "category": "Any",
   "start": "",
   "end": "",
   "badges": [
    {
     "name": "The CUBE",
     "img": "3e58ff41-b1e5-4019-b87d-10ddf220b9b1",
-    "how": "Watch a stream.",
+    "how": "Watch the thegameawards channel.",
     "cost": "free",
-    "desc": "This badge was earned by watching The Game Awards 2026!"
+    "desc": "This badge was earned by watching The Game Awards 2026!",
+    "how_src": "manual"
    }
-  ]
+  ],
+  "channels": [
+   "thegameawards"
+  ],
+  "note": "Dates not announced yet.",
+  "name_src": "manual"
  },
  {
   "id": "arc-raiders",
