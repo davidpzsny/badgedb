@@ -6,7 +6,7 @@
  "charity_website": "stjude.org",
  "description": "St. Jude Children's Research Hospital is leading the way the world understands, treats and defeats childhood cancer and other life-threatening diseases.  Our mission is clear: Finding cures. Saving children. Families never receive a bill from St. Jude for treatment, travel, housing or food - because all family should worry about is helping their child live. Please help St. Jude continue its mission by donating today.",
  "current": {
-  "value": 2510.11,
+  "value": 2615.11,
   "currency": "USD"
  },
  "target": {
@@ -16,7 +16,7 @@
  "donate_url": "https://www.twitch.tv/charity/badge_db",
  "token_ok": true,
  "source": "twitch",
- "updated": "2026-12-08T17:15:39+00:00",
+ "updated": "2026-12-08T17:31:05+00:00",
  "badges_until": "2026-12-13T23:59:00Z",
  "ends": "2026-12-13T23:59:00Z"
 }
