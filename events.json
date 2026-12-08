@@ -101,13 +101,12 @@
     "id": "dungeons-and-dragons",
     "name": "Dungeons & Dragons",
     "category": "Dungeons & Dragons",
-    "start": "",
-    "end": "",
+    "start": "2026-12-09T20:00:00Z",
+    "end": "2026-12-31T07:58:00Z",
     "channels": [
       "dnd"
     ],
     "name_src": "manual",
-    "note": "Dates not announced yet. D&D Red Dragon: dnd channel only. D&D Mimic: any channel.",
     "badges": [
       {
         "name": "D&D Red Dragon",
@@ -125,7 +124,8 @@
         "desc": "This badge was earned by subscribing or gifting a sub to a Dungeons & Dragons creator during the launch of D&D Dungeon Masters: Heroes of Baldur's Gate!",
         "how_src": "manual"
       }
-    ]
+    ],
+    "dates_src": "manual"
   },
   {
     "id": "merlies",
@@ -546,8 +546,8 @@
     "id": "rust",
     "name": "RUST",
     "category": "Rust",
-    "start": "",
-    "end": "",
+    "start": "2026-12-09T19:00:00Z",
+    "end": "2027-01-03T07:58:00Z",
     "badges": [
       {
         "name": "Rustmas 2026",
@@ -558,8 +558,8 @@
       }
     ],
     "name_src": "manual",
-    "note": "Dates not announced yet.",
-    "channel": "any"
+    "channel": "any",
+    "dates_src": "manual"
   },
   {
     "id": "dragonwilds-prayer-icon",
