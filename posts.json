@@ -2049,5 +2049,21 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-08T16:40:39+00:00"
+ },
+ "live:apex-legends": {
+  "tweet": "2130361999947341851",
+  "title": "Apex Sigil",
+  "set": "apex-sigil",
+  "sets": [
+   "apex-sigil",
+   "predator-icon"
+  ],
+  "titles": [
+   "Apex Sigil",
+   "Predator Icon"
+  ],
+  "posted": "2026-12-08T18:00:56+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
