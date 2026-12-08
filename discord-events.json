@@ -106,5 +106,13 @@
  "warframe-tau": {
   "id": "1579924417465688176",
   "sig": "[{\"description\": \"\\u2022 Brysko: Subscribe (Tier 1) or gift a Tier 1 sub in the Warframe category.\\n\\u2022 Xenoflora: Watch 30 minutes in the Warframe category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/brysko/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/brysko/\"}, \"name\": \"Warframe Tau\", \"scheduled_end_time\": \"2026-12-23T16:59:00Z\"}, \"2026-12-09T17:00:00Z\"]"
+ },
+ "dungeons-and-dragons": {
+  "id": "1579962177186697430",
+  "sig": "[{\"description\": \"\\u2022 D&D Red Dragon: Watch 30 minutes on the dnd channel.\\n\\u2022 D&D Mimic: Subscribe (Tier 1) or gift a Tier 1 sub in the Dungeons & Dragons category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/dnd-red-dragon/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/dnd-red-dragon/\"}, \"name\": \"Dungeons & Dragons\", \"scheduled_end_time\": \"2026-12-31T07:58:00Z\"}, \"2026-12-09T20:00:00Z\"]"
+ },
+ "rust": {
+  "id": "1579962180579885066",
+  "sig": "[{\"description\": \"\\u2022 Rustmas 2026: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/rustmas-2026/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/rustmas-2026/\"}, \"name\": \"RUST\", \"scheduled_end_time\": \"2027-01-03T07:58:00Z\"}, \"2026-12-09T19:00:00Z\"]"
  }
 }
