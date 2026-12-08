@@ -102,5 +102,9 @@
  "twitch-recap-2026": {
   "id": "1579887962047381625",
   "sig": "[{\"description\": \"\\u2022 Purple Recap: View your 2026 Twitch Recap. The exact objective is not announced yet.\\n\\u2022 Silver Recap: View your 2026 Twitch Recap. The exact objective is not announced yet.\\n\\u2022 Gold Recap: View your 2026 Twitch Recap. The exact objective is not announced yet.\\n\\nDetails and all dates: https://badgedatabase.com/badges/purple-recap/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/purple-recap/\"}, \"name\": \"Twitch Recap\", \"scheduled_end_time\": \"2027-01-08T14:00:00Z\"}, \"2026-12-08T14:00:00Z\"]"
+ },
+ "warframe-tau": {
+  "id": "1579924417465688176",
+  "sig": "[{\"description\": \"\\u2022 Brysko: Subscribe (Tier 1) or gift a Tier 1 sub in the Warframe category.\\n\\u2022 Xenoflora: Watch 30 minutes in the Warframe category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/brysko/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/brysko/\"}, \"name\": \"Warframe Tau\", \"scheduled_end_time\": \"2026-12-23T16:59:00Z\"}, \"2026-12-09T17:00:00Z\"]"
  }
 }
