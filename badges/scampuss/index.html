@@ -32,9 +32,9 @@
 <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://static-cdn.jtvnw.net">
 <script>/* theme before first paint: badgedb_theme = light | dark | system (default dark) */(function(){try{var t=localStorage.getItem("badgedb_theme")||"dark",l=t==="light"||(t==="system"&&matchMedia("(prefers-color-scheme: light)").matches);document.documentElement.setAttribute("data-theme",l?"light":"dark");if(l){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#F5F4F9");}}catch(e){}})();</script>
-<link rel="stylesheet" href="/assets/app.css?v=9cc5b678e7">
+<link rel="stylesheet" href="/assets/app.css?v=9216c9571a">
 <meta name="twitch-client-id" content="nqfd84n7ko17trxgtfepmsw5ys3375">
-<meta name="changelog-latest" content="2026-12-07.0245">
+<meta name="changelog-latest" content="2026-12-08.0246">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://badgedatabase.com/"}, {"@type": "ListItem", "position": 2, "name": "Global Badges", "item": "https://badgedatabase.com/badges/"}, {"@type": "ListItem", "position": 3, "name": "Scampuss"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Scampuss – Twitch Global Badge", "description": "Scampuss is a Twitch global badge. Subscribing or gifting a sub to a streamer in the Nioh 3 category during the game launch.", "url": "https://badgedatabase.com/badges/scampuss/", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://static-cdn.jtvnw.net/badges/v1/1ae8da3f-04ba-4cf1-93e8-a1f90e09aa45/3"}, "isPartOf": {"@type": "WebSite", "name": "Badge Database", "url": "https://badgedatabase.com/"}, "datePublished": "2026-02-04"}</script>
 </head>
@@ -104,7 +104,9 @@
         <div class="hero2-r">
           <div class="stream-card">
             <div class="sc-head"><span class="live-dot"></span><b>24/7 stream</b><span class="ch">twitch.tv/badge_db</span><a href="https://twitch.tv/badge_db" target="_blank" rel="noopener">Open ↗</a></div>
-            <div class="sc-body" id="homeStream"></div>
+            <div class="sc-body"><a class="sc-play" href="https://www.twitch.tv/badge_db" target="_blank" rel="noopener" style="background-image:url('https://static-cdn.jtvnw.net/previews-ttv/live_user_badge_db-640x360.jpg')">
+              <span class="sc-play-btn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+              <span class="sc-play-t"><b>Watch on Twitch ↗</b><small>Opens twitch.tv/badge_db in a new tab</small></span></a></div>
             <div class="sc-foot"><span>Live countdowns for every active badge, 24/7.</span><a class="btn ghost" href="https://www.twitch.tv/subs/badge_db" target="_blank" rel="noopener">Subscribe</a></div>
           </div>
         </div>
@@ -475,7 +477,7 @@
           <li>We do <b>not</b> use advertising or tracking cookies, and we do not sell or share personal data. Visits are counted with <b>GoatCounter</b>, a privacy-friendly statistics service that uses no cookies and does not store IP addresses (see <a href="#p4">section 4</a>).</li>
           <li>“Remind me” notifications are optional. If you turn one on, our reminder server stores your browser's push address and the event you chose, only until the event ends or you turn the reminder off. See <a href="#p5">section 5</a>.</li>
           <li>Like any website, your browser necessarily sends technical data (such as your IP address) to the services that deliver the page and its content (see <a href="#p3">sections 3</a> and <a href="#p4">4</a>).</li>
-          <li>The Twitch player of our 24/7 stream only starts by itself if you click <b>Accept</b> in the cookie banner. It then plays muted and keeps playing as a small player while you browse the site (until you close it), and Twitch sets its own cookies. If you decline, the player only loads when you click play. You can change your choice at any time with <b>Cookie settings</b> at the bottom of every page (see <a href="#p4">section 4</a> and <a href="#p5">section 5</a>).</li>
+          <li>Our 24/7 stream is <b>not</b> embedded on the website: links to it open twitch.tv in a new tab, so no Twitch player or cookies load on our pages.</li>
         </ul>
 
         <h2 id="p3">3. Data processed when you visit</h2>
@@ -489,15 +491,14 @@
           <li><b>Badge Database reminder server</b> (api.badgedatabase.com, a virtual server we rent from Oracle Cloud Infrastructure, Oracle Corporation) handles the optional “Remind me” notifications. On pages with a Remind me button your browser asks it once per visit whether reminders are available. The server keeps <b>no access logs</b> and does not store IP addresses. <a href="https://www.oracle.com/legal/privacy/" target="_blank" rel="noopener">Oracle Privacy Policy</a>.</li>
           <li><b>GoatCounter</b> (goatcounter.com, operated by Martin Tournoij in Ireland, servers in Finland and Germany) counts page views so we can see which pages are used and where visitors come from. For each page view your browser sends the page address and title, the referring page, your screen size and standard request data (IP address, browser). GoatCounter derives the country, browser and system from it and keeps only aggregated numbers: it does not store IP addresses, the full browser identification or any tracker ID, sets no cookies and stores nothing in your browser. To tell repeat page views apart, it keeps a random ID for up to 8 hours in memory only. Nothing is counted on the event editor (/admin/). <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener">GoatCounter Privacy Policy</a>.</li>
           <li><b>Your browser's push service</b> delivers reminders you turn on: Google for Chrome, Edge, Opera, Brave and most Android browsers, Mozilla for Firefox, Apple for Safari. The notification text is encrypted so that only your browser can read it.</li>
-          <li><b>Twitch</b> (Twitch Interactive, Inc., USA): badge and emote images, game box art and the homepage stream preview image are loaded from Twitch's image servers. The <b>Twitch video player</b> of our 24/7 stream is embedded automatically only after you click <b>Accept</b> in the cookie banner: it then plays muted, in the stream card on the home page and as a small player on the other pages, until you close it (after closing, it does not start by itself again during that visit, and never on connections with data saver turned on). Without your consent the player is only embedded when you click play on the home page; the player with chat only after you click “Load stream &amp; chat”. Twitch sets cookies and may collect usage data in these embeds. <a href="https://www.twitch.tv/p/legal/privacy-notice/" target="_blank" rel="noopener">Twitch Privacy Notice</a>.</li>
+          <li><b>Twitch</b> (Twitch Interactive, Inc., USA): badge and emote images, game box art and the homepage stream preview image are loaded from Twitch's image servers. Our 24/7 stream is <b>not</b> embedded on the site; links to it (e.g. “Watch live on Twitch”) open twitch.tv in a new tab, so no Twitch player or cookies load on our pages. <a href="https://www.twitch.tv/p/legal/privacy-notice/" target="_blank" rel="noopener">Twitch Privacy Notice</a>.</li>
           </ul>
         <p>The site's typeface (Manrope) is served from badgedatabase.com itself, so no font service receives your data.</p>
         <p>Links to external websites such as X (Twitter), Discord and Twitch only transfer data to those services when you click them. Their own privacy policies apply once you are on their sites.</p>
         <p><b>Discord bot.</b> In our Discord server, a bot answers the commands /active, /soon and /badge with public badge information. It does not read messages and stores nothing about the people who use it. Discord's own privacy policy applies to the server.</p>
 
         <h2 id="p5">5. Cookies and local storage</h2>
-        <p>Badge Database itself does <b>not</b> set cookies, and the visitor statistics (GoatCounter) store nothing in your browser. Third-party embeds described in section 4 (in particular the Twitch player) may set their own cookies. You can block or delete cookies in your browser settings at any time.</p>
-        <p><b>Cookie banner.</b> On your first visit a banner asks whether the Twitch player of our 24/7 stream may start by itself. Your choice (accepted or declined) and the date are saved in your browser's local storage for 12 months; after that we ask again. You can change your choice at any time with <a href="#cookie-settings" data-cookieset>Cookie settings</a> at the bottom of every page. Withdrawing consent stops the automatic player from then on; cookies Twitch has already set can be deleted in your browser settings.</p>
+        <p>Badge Database itself does <b>not</b> set cookies, and the visitor statistics (GoatCounter) store nothing in your browser. We do not embed the Twitch player, so no cookie banner is needed for it. You can block or delete cookies in your browser settings at any time.</p>
         <p><b>Optional “Log in with Twitch”.</b> With the button in the top right corner you can log in with Twitch to preview badges next to your own name. This uses Twitch's own login page and requests no permissions: the resulting token can only read your public profile. The site uses it to read your <b>display name, profile picture and chat color</b> from Twitch. The token and these details are stored only in your browser's local storage and are sent only to Twitch. Badge Database never receives them. “Log out” deletes them and revokes the token; you can also revoke access any time under Twitch → Settings → Connections.</p>
         <p><b>Optional “Remind me” notifications.</b> When you click Remind me on a badge or event and allow notifications, your browser creates a push address for badgedatabase.com and sends it to our reminder server together with the event's id. The server stores only this push address (a long random web address of your browser's push service, with its two encryption keys), the event id and the time you set the reminder. It does not store your IP address, name or any account. It then sends you a notification when the event's dates are announced (if they were not known yet), when it starts, and before it ends. The reminder is deleted automatically when the event is over, when you click the button again (“Reminder on”), or when your browser's push service reports that the address is no longer valid, for example after you block notifications for the site. You can block notifications at any time in your browser's site settings. Which reminders you have turned on is also saved in your browser's local storage, so the buttons show the right state.</p>
         <p>Your theme choice (light, dark or system) and the date of the latest changelog entry you have seen are saved in your browser's local storage too. They never leave your browser.</p>
@@ -512,7 +513,6 @@
           <li>Delivering and securing the website (sections 3–4): our <b>legitimate interest</b> in operating a functioning, secure website (Art. 6(1)(f) GDPR).</li>
           <li>Visitor statistics with GoatCounter (section 4): our <b>legitimate interest</b> in knowing which pages are used and how visitors find the website, based on aggregated numbers only (Art. 6(1)(f) GDPR).</li>
           <li>Publishing public Twitch channel information (section 6): our <b>legitimate interest</b> in providing an informational database about Twitch badges, balanced against the fact that the data is already public and limited to channel identifiers.</li>
-          <li>Starting the Twitch player of our 24/7 stream by itself (sections 4 and 5): your <b>consent</b> (Art. 6(1)(a) GDPR), given with “Accept” in the cookie banner. You can withdraw it at any time with “Cookie settings”.</li>
           <li>“Remind me” notifications (section 5): your <b>consent</b> (Art. 6(1)(a) GDPR), given by turning on a reminder and allowing notifications. You can withdraw it at any time by turning the reminder off or blocking notifications; this does not affect notifications already sent.</li>
           <li>Replying to your messages (section 13): our <b>legitimate interest</b> in answering enquiries, or steps taken at your request.</li>
         </ul>
@@ -621,7 +621,7 @@
         </nav>
         <nav class="sf-col" aria-label="Legal"><h6>Legal</h6>
           <a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a>
-        <a href="/legal/">Legal Notice</a><a href="#cookie-settings" data-cookieset>Cookie settings</a></nav>
+        <a href="/legal/">Legal Notice</a></nav>
       </div>
       <div class="sf-bottom">
         <span>© 2026 Badge Database · Not affiliated with Twitch Interactive, Inc. Badge images © their respective owners.</span>
@@ -631,15 +631,14 @@
   </main>
 </div>
 
-<nav class="bnav" aria-label="Quick navigation"><a href="/" data-route="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a><a href="/timeline/" data-route="timeline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Timeline</span></a><a href="/badges/" data-route="global"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7l8-4z"/></svg><span>Badges</span></a><button type="button" data-qsopen><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span></button><button type="button" data-bnplay><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9l5 3-5 3z"/></svg><span>Live</span><i></i></button></nav>
+<nav class="bnav" aria-label="Quick navigation"><a href="/" data-route="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a><a href="/timeline/" data-route="timeline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Timeline</span></a><a href="/badges/" data-route="global"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7l8-4z"/></svg><span>Badges</span></a><button type="button" data-qsopen><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span></button><a data-bnplay href="https://www.twitch.tv/badge_db" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9l5 3-5 3z"/></svg><span>Live</span><i></i></a></nav>
 <div class="streambar">
   <span class="live-dot"></span><b>24/7 Stream</b><span class="sb-sub">Live badge countdowns</span>
   <a class="btn ghost sb-follow" href="https://www.twitch.tv/badge_db" target="_blank" rel="noopener" title="Follow badge_db on Twitch"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 2 2 6v14h5v3h3l3-3h4l5-5V2H4zm16 12-3 3h-5l-3 3v-3H6V4h14v10zm-4-7h-2v5h2V7zm-5 0H9v5h2V7z"/></svg>Follow</a>
   <span class="sp"></span>
   <span class="sb-alerts">New badge alerts on <a href="https://x.com/BadgeDatabase" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3l-7 8 8 10h-6l-4.7-6.2L5.5 21h-3l7.5-8.6L2.5 3h6l4.3 5.7z"/></svg> @BadgeDatabase</a> and right here on the site</span>
-  <button class="btn" id="btnPlayer"><span class="lg">Load stream &amp; chat</span><span class="sm">Watch live</span></button>
+  <a class="btn" id="btnPlayer" href="https://www.twitch.tv/badge_db" target="_blank" rel="noopener"><span class="lg">Watch live on Twitch ↗</span><span class="sm">Watch live</span></a>
 </div>
-<div class="player" id="player" hidden><button class="x" id="btnPlayerX" aria-label="Close">×</button><div id="playerBody"></div></div>
 
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer" aria-hidden="true" role="dialog"><button class="close" id="closeDrawer" aria-label="Close">×</button><div id="drawerBody"></div></aside>
@@ -653,6 +652,6 @@
   </div>
 </div>
 
-<script src="/assets/app.js?v=9cc5b678e7"></script>
+<script src="/assets/app.js?v=9216c9571a"></script>
 </body>
 </html>
