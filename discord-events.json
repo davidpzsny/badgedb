@@ -98,5 +98,9 @@
  "apex-legends": {
   "id": "1579567058918838333",
   "sig": "[{\"description\": \"\\u2022 Apex Sigil: Watch 30 minutes in the Apex Legends category.\\n\\u2022 Predator Icon: Subscribe or gift a Tier 1 sub in the Apex Legends category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/apex-sigil/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/apex-sigil/\"}, \"name\": \"Apex Legends\", \"scheduled_end_time\": \"2026-12-18T17:59:00Z\"}, \"2026-12-08T18:00:00Z\"]"
+ },
+ "twitch-recap-2026": {
+  "id": "1579887962047381625",
+  "sig": "[{\"description\": \"\\u2022 Purple Recap: View your 2026 Twitch Recap. The exact objective is not announced yet.\\n\\u2022 Silver Recap: View your 2026 Twitch Recap. The exact objective is not announced yet.\\n\\u2022 Gold Recap: View your 2026 Twitch Recap. The exact objective is not announced yet.\\n\\nDetails and all dates: https://badgedatabase.com/badges/purple-recap/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/purple-recap/\"}, \"name\": \"Twitch Recap\", \"scheduled_end_time\": \"2027-01-08T14:00:00Z\"}, \"2026-12-08T14:00:00Z\"]"
  }
 }
