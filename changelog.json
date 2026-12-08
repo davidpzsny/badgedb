@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-08",
+    "title": "Twitch Recap dates",
+    "items": [
+      {
+        "type": "improved",
+        "text": "Twitch Recap: Silver, Purple and Gold Recap badges run from Dec 8 14:00 UTC to Jan 8 14:00 UTC, with the watch-time steps for Purple and Gold."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
     "title": "Stream now links out instead of embedding",
     "items": [
       {
