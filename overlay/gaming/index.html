@@ -144,6 +144,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 .tick .it.live::before{content:"";width:12px;height:12px;border-radius:50%;background:#EF4444;box-shadow:0 0 0 0 rgba(239,68,68,.6);animation:lp 2s infinite}
 @keyframes lp{70%{box-shadow:0 0 0 10px rgba(239,68,68,0)}100%{box-shadow:0 0 0 0 rgba(239,68,68,0)}}
 .tick .it.vod{color:#8b8b93}
+.tick .it.dim{color:rgba(239,239,241,.3)}
 .tick .it.soc{position:relative;display:inline-grid;padding:0 30px}
 .tick .sw{grid-area:1/1;display:inline-flex;align-items:center;gap:12px;transition:opacity .6s ease,transform .6s ease}
 .tick .sw.off{opacity:0;transform:translateY(8px)}
@@ -280,7 +281,7 @@ function ticker(){
     `<div class="ts"><span class="it soc" style="padding:0"><span class="sw" id="socX"><span class="xi">${x}</span><i class="xh">@BADGEDATABASE</i></span>`
   + `<span class="sw off" id="socDc"><span class="xi dc">${dc}</span><i class="xh">/BADGEDATABASE</i></span></span></div>`
   + `<div class="lv l">THIS IS LIVE</div>`
-  + `<div class="mid"><span class="it">Active badges <i>!badges</i></span><span class="sep"></span><span class="it">Upcoming <i>!soon</i></span></div>`
+  + `<div class="mid"><span class="it">Active badges <i>!badges</i></span><span class="sep"></span><span class="it">Upcoming <i>!soon</i></span><span class="sep"></span><span class="it dim">CURRENT STREAMER: LEPA</span></div>`
   + `<div class="lv">NOT A VOD</div>`
   + `<div class="ts r"><span class="site"><img src="../../logo-192.png" alt="">BADGEDATABASE.COM</span></div>`;
 }
