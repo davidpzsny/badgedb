@@ -2014,5 +2014,21 @@
   "set": "the-cube",
   "posted": "2026-12-07T18:00:57+00:00",
   "replied": true
+ },
+ "live:arc-raiders": {
+  "tweet": "2130256345953624075",
+  "title": "ARC Duck",
+  "set": "arc-duck",
+  "sets": [
+   "arc-duck",
+   "arc-logo"
+  ],
+  "titles": [
+   "ARC Duck",
+   "ARC Logo"
+  ],
+  "posted": "2026-12-08T11:01:10+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
