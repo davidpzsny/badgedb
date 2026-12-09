@@ -2105,5 +2105,21 @@
   "posted": "2026-12-09T19:01:02+00:00",
   "replied": "no tweet",
   "reply": "Objective, channels and exact dates: {url}"
+ },
+ "live:dungeons-and-dragons": {
+  "tweet": "",
+  "title": "D&D Red Dragon",
+  "set": "dnd-red-dragon",
+  "sets": [
+   "dnd-red-dragon",
+   "dnd-mimic"
+  ],
+  "titles": [
+   "D&D Red Dragon",
+   "D&D Mimic"
+  ],
+  "posted": "2026-12-09T20:00:56+00:00",
+  "replied": "no tweet",
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
