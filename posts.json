@@ -2070,5 +2070,21 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-09T14:35:34+00:00"
+ },
+ "live:warframe-tau": {
+  "tweet": "2130709341845991640",
+  "title": "Brysko",
+  "set": "brysko",
+  "sets": [
+   "brysko",
+   "xenoflora"
+  ],
+  "titles": [
+   "Brysko",
+   "Xenoflora"
+  ],
+  "posted": "2026-12-09T17:01:11+00:00",
+  "replied": false,
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
