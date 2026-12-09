@@ -114,5 +114,9 @@
  "rust": {
   "id": "1579962180579885066",
   "sig": "[{\"description\": \"\\u2022 Rustmas 2026: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/rustmas-2026/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/rustmas-2026/\"}, \"name\": \"RUST\", \"scheduled_end_time\": \"2027-01-03T07:58:00Z\"}, \"2026-12-09T19:00:00Z\"]"
+ },
+ "unity-guilds": {
+  "id": "1580140812891717685",
+  "sig": "[{\"description\": \"\\u2022 Unity Guilds: For streamers only: be a Partner or Affiliate, complete the Streamer Survey in your dashboard, apply to a Unity Guild (Asian, Black, Disability, Indigenous, Latin, Pride or Women's) before January 8, 2027, get accepted and join the Discord server.\\n\\nDetails and all dates: https://badgedatabase.com/timeline/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/timeline/\"}, \"name\": \"Unity Guilds\", \"scheduled_end_time\": \"2027-01-07T23:59:00Z\"}, \"2026-11-13T00:00:00Z\"]"
  }
 }
