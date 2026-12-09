@@ -2093,7 +2093,7 @@
   "posted": "2026-12-09T17:35:45+00:00"
  },
  "live:rust": {
-  "tweet": "",
+  "tweet": "2130801611987419408",
   "title": "Rustmas 2026",
   "set": "rustmas-2026",
   "sets": [
@@ -2102,12 +2102,12 @@
   "titles": [
    "Rustmas 2026"
   ],
-  "posted": "2026-12-09T19:01:02+00:00",
-  "replied": "no tweet",
+  "posted": "2026-12-09T23:10:10+00:00",
+  "replied": false,
   "reply": "Objective, channels and exact dates: {url}"
  },
  "live:dungeons-and-dragons": {
-  "tweet": "",
+  "tweet": "2130801804195799486",
   "title": "D&D Red Dragon",
   "set": "dnd-red-dragon",
   "sets": [
@@ -2118,8 +2118,8 @@
    "D&D Red Dragon",
    "D&D Mimic"
   ],
-  "posted": "2026-12-09T20:00:56+00:00",
-  "replied": "no tweet",
+  "posted": "2026-12-09T23:10:10+00:00",
+  "replied": false,
   "reply": "Objective, channels and exact dates: {url}"
  },
  "stream:319682113765": {
