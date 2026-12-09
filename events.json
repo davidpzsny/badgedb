@@ -25,8 +25,8 @@
     "id": "the-cube",
     "name": "The Game Awards",
     "category": "Any",
-    "start": "",
-    "end": "",
+    "start": "2026-12-11T01:00:00Z",
+    "end": "2026-12-11T05:00:00Z",
     "badges": [
       {
         "name": "The CUBE",
@@ -40,8 +40,8 @@
     "channels": [
       "thegameawards"
     ],
-    "note": "Dates not announced yet.",
-    "name_src": "manual"
+    "name_src": "manual",
+    "dates_src": "manual"
   },
   {
     "id": "arc-raiders",
