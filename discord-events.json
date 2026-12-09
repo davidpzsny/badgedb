@@ -118,5 +118,9 @@
  "unity-guilds": {
   "id": "1580140812891717685",
   "sig": "[{\"description\": \"\\u2022 Unity Guilds: For streamers only: be a Partner or Affiliate, complete the Streamer Survey in your dashboard, apply to a Unity Guild (Asian, Black, Disability, Indigenous, Latin, Pride or Women's) before January 8, 2027, get accepted and join the Discord server.\\n\\nDetails and all dates: https://badgedatabase.com/timeline/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/timeline/\"}, \"name\": \"Unity Guilds\", \"scheduled_end_time\": \"2027-01-07T23:59:00Z\"}, \"2026-11-13T00:00:00Z\"]"
+ },
+ "the-cube": {
+  "id": "1580300677077532772",
+  "sig": "[{\"description\": \"\\u2022 The CUBE: Watch the thegameawards channel.\\n\\nDetails and all dates: https://badgedatabase.com/badges/the-cube/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/the-cube/\"}, \"name\": \"The Game Awards\", \"scheduled_end_time\": \"2026-12-11T05:00:00Z\"}, \"2026-12-11T01:00:00Z\"]"
  }
 }
