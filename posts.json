@@ -2091,5 +2091,19 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-09T17:35:45+00:00"
+ },
+ "live:rust": {
+  "tweet": "",
+  "title": "Rustmas 2026",
+  "set": "rustmas-2026",
+  "sets": [
+   "rustmas-2026"
+  ],
+  "titles": [
+   "Rustmas 2026"
+  ],
+  "posted": "2026-12-09T19:01:02+00:00",
+  "replied": "no tweet",
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
