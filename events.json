@@ -1,5 +1,28 @@
 [
   {
+    "id": "unity-guilds",
+    "name": "Unity Guilds",
+    "category": "Any",
+    "start": "2026-11-13T00:00:00Z",
+    "end": "2027-01-07T23:59:00Z",
+    "time_tba": true,
+    "end_tba": true,
+    "badges": [
+      {
+        "name": "Unity Guilds",
+        "img": "",
+        "how": "For streamers only: be a Partner or Affiliate, complete the Streamer Survey in your dashboard, apply to a Unity Guild (Asian, Black, Disability, Indigenous, Latin, Pride or Women's) before January 8, 2027, get accepted and join the Discord server.",
+        "cost": "free",
+        "desc": "A badge is available for joining a Unity Guild.",
+        "how_src": "manual"
+      }
+    ],
+    "channel": "any",
+    "note": "Streamers only. Must be in good standing with Twitch within the last 30 days, active in the last 90 days, proficient in English (the Latin guild also accepts Spanish-speaking Latin Americans), 18+, and identify with the community you apply for.",
+    "name_src": "manual",
+    "dates_src": "manual"
+  },
+  {
     "id": "the-cube",
     "name": "The Game Awards",
     "category": "Any",

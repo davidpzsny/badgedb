@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Unity Guilds",
+    "items": [
+      {
+        "type": "new",
+        "text": "Unity Guilds: streamer badge for joining a Unity Guild. Runs from Nov 13 to Jan 7, with the application steps and eligibility notes."
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "title": "RUST and D&D dates",
     "items": [
