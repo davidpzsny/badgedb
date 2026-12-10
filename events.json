@@ -537,8 +537,8 @@
     "id": "sea-of-thieves",
     "name": "Sea of Thieves",
     "category": "Sea of Thieves",
-    "start": "",
-    "end": "",
+    "start": "2026-12-11T10:00:00Z",
+    "end": "2026-12-30T09:59:00Z",
     "badges": [
       {
         "name": "Festive Gift",
@@ -559,7 +559,7 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "note": "Dates not announced yet."
+    "dates_src": "manual"
   },
   {
     "id": "rust",
