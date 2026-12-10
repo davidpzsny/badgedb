@@ -5,15 +5,11 @@
     "items": [
       {
         "type": "improved",
-        "text": "Psyduck, Slowpoke and Munchlax: the campaign runs from Dec 10 18:00 UTC to Jan 1 06:00 UTC. A Tier 1 sub or gift gives a blue Great Ball, then 20 minutes a day on 3 different days unlocks one of the three."
+        "text": "The Pokemon campaign runs from Dec 10 18:00 UTC to Jan 1 06:00 UTC. Watching 20 minutes a day on 3 different days gives a Poke Ball that unlocks Piplup. Three Tier 1 subs or gifts on top of that give a blue Great Ball, which unlocks one of Psyduck, Slowpoke or Munchlax."
       },
       {
         "type": "improved",
-        "text": "Golduck, Slowbro and Snorlax are unlocked by using the matching badge for Evolution."
-      },
-      {
-        "type": "improved",
-        "text": "Piplup, Prinplup and Empoleon: same campaign dates, the exact objective for Piplup is still unannounced."
+        "text": "Prinplup, Empoleon, Golduck, Slowbro and Snorlax are unlocked by using the previous badge for Evolution."
       }
     ]
   },

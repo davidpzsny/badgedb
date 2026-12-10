@@ -308,7 +308,7 @@
       {
         "name": "Psyduck",
         "img": "062343f5-b042-4347-b4e0-c488050eeecd",
-        "how": "Subscribe or gift a Tier 1 sub during the campaign to get a blue Great Ball, then watch participating channels for 20 minutes a day on 3 different days. The days do not have to be in a row and the watch time can be spread over several channels. The ball then unlocks one of Psyduck, Slowpoke or Munchlax.",
+        "how": "Buy or gift 3 Tier 1 subs and watch 20 minutes a day on 3 different days to get a blue Great Ball. The days do not have to be in a row and the watch time can be spread over several channels. The Great Ball unlocks one of Psyduck, Slowpoke or Munchlax.",
         "cost": "paid",
         "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -336,7 +336,7 @@
       {
         "name": "Piplup",
         "img": "6e915083-f23b-4cd3-ab99-516e47b7229a",
-        "how": "Watch a stream in an eligible category.",
+        "how": "Watch 20 minutes a day on 3 different days to get a Poke Ball, which unlocks Piplup. The days do not have to be in a row and the watch time can be spread over several channels.",
         "cost": "free",
         "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -344,7 +344,7 @@
       {
         "name": "Prinplup",
         "img": "0624b98c-a99c-41fa-8335-0d91e73ad104",
-        "how": "Unlock Piplup, then keep watching.",
+        "how": "Unlock Piplup, then use it for Evolution.",
         "cost": "free",
         "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -352,7 +352,7 @@
       {
         "name": "Empoleon",
         "img": "fd111d6c-715a-4b52-8d83-28a438a7d3d1",
-        "how": "Unlock Prinplup, then keep watching.",
+        "how": "Unlock Prinplup, then use it for Evolution.",
         "cost": "free",
         "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -360,7 +360,6 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "note": "Part of the same campaign as Psyduck, Slowpoke and Munchlax. The exact objective for Piplup is not announced yet.",
     "dates_src": "manual"
   },
   {
@@ -373,7 +372,7 @@
       {
         "name": "Munchlax",
         "img": "4163706b-00b8-44ac-8421-e398a5f66f2a",
-        "how": "Subscribe or gift a Tier 1 sub during the campaign to get a blue Great Ball, then watch participating channels for 20 minutes a day on 3 different days. The days do not have to be in a row and the watch time can be spread over several channels. The ball then unlocks one of Psyduck, Slowpoke or Munchlax.",
+        "how": "Buy or gift 3 Tier 1 subs and watch 20 minutes a day on 3 different days to get a blue Great Ball. The days do not have to be in a row and the watch time can be spread over several channels. The Great Ball unlocks one of Psyduck, Slowpoke or Munchlax.",
         "cost": "paid",
         "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -401,7 +400,7 @@
       {
         "name": "Slowpoke",
         "img": "5290dd39-b20b-466f-8bbf-3c5bf5f9e362",
-        "how": "Subscribe or gift a Tier 1 sub during the campaign to get a blue Great Ball, then watch participating channels for 20 minutes a day on 3 different days. The days do not have to be in a row and the watch time can be spread over several channels. The ball then unlocks one of Psyduck, Slowpoke or Munchlax.",
+        "how": "Buy or gift 3 Tier 1 subs and watch 20 minutes a day on 3 different days to get a blue Great Ball. The days do not have to be in a row and the watch time can be spread over several channels. The Great Ball unlocks one of Psyduck, Slowpoke or Munchlax.",
         "cost": "paid",
         "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
