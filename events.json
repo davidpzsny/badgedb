@@ -24,21 +24,18 @@
   {
     "id": "the-cube",
     "name": "The Game Awards",
-    "category": "Any",
-    "start": "2026-12-11T01:00:00Z",
-    "end": "2026-12-11T05:00:00Z",
+    "category": "The Game Awards",
+    "start": "2026-12-11T00:30:00Z",
+    "end": "2026-12-11T04:29:00Z",
     "badges": [
       {
         "name": "The CUBE",
         "img": "3e58ff41-b1e5-4019-b87d-10ddf220b9b1",
-        "how": "Watch the thegameawards channel.",
+        "how": "Watch 45 minutes in the The Game Awards category.",
         "cost": "free",
         "desc": "This badge was earned by watching The Game Awards 2026!",
         "how_src": "manual"
       }
-    ],
-    "channels": [
-      "thegameawards"
     ],
     "name_src": "manual",
     "dates_src": "manual"
@@ -431,7 +428,7 @@
       {
         "name": "Purple Recap",
         "img": "dd99dfc1-45c1-4c38-a327-8e2986476b44",
-        "how": "View your 2026 Twitch Recap. The exact objective is not announced yet.",
+        "how": "Unlock Silver Recap, then watch 20 minutes a day for 2 days.",
         "cost": "free",
         "desc": "This badge was earned by viewing your 2026 Twitch Recap and watching streams.",
         "how_src": "manual"
@@ -439,7 +436,7 @@
       {
         "name": "Silver Recap",
         "img": "1e7369dc-890d-4ca2-9462-5124c81ff1b3",
-        "how": "View your 2026 Twitch Recap. The exact objective is not announced yet.",
+        "how": "View your 2026 Twitch Recap.",
         "cost": "free",
         "desc": "This badge was earned by checking out your 2026 Twitch Recap.",
         "how_src": "manual"
@@ -447,7 +444,7 @@
       {
         "name": "Gold Recap",
         "img": "0256bae9-c609-46e6-ae1e-3ff95e98b63d",
-        "how": "View your 2026 Twitch Recap. The exact objective is not announced yet.",
+        "how": "Unlock Purple Recap, then watch 20 minutes a day for 2 days.",
         "cost": "free",
         "desc": "This badge was earned by viewing your 2026 Twitch Recap and watching even more streams. Legendary!",
         "how_src": "manual"
@@ -455,7 +452,7 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "note": "Silver: view your 2026 Twitch Recap. Purple: Silver plus 20 minutes a day for 2 days. Gold: Purple plus 20 minutes a day for 4 days.",
+    "note": "Silver: view your 2026 Twitch Recap. Purple: Silver plus 20 minutes a day for 2 days. Gold: Purple plus 20 minutes a day for 2 days.",
     "dates_src": "manual"
   },
   {

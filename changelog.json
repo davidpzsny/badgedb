@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "The Game Awards and Twitch Recap",
+    "items": [
+      {
+        "type": "improved",
+        "text": "The Game Awards: The CUBE now runs from Dec 11 00:30 UTC to 04:29 UTC, and is earned by watching 45 minutes in the The Game Awards category."
+      },
+      {
+        "type": "improved",
+        "text": "Twitch Recap: the exact objectives are known now. Silver for viewing your Recap, Purple for Silver plus 20 minutes a day for 2 days, Gold for Purple plus another 2 days."
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "title": "The Game Awards dates",
     "items": [
