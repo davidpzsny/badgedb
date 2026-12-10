@@ -20,6 +20,8 @@ KW = dict(consumer_key=os.environ["X_API_KEY"], consumer_secret=os.environ["X_AP
 text = (os.environ.get("POST_TEXT") or "").replace("\r\n", "\n").strip()
 event_id = (os.environ.get("POST_EVENT") or "").strip()
 delete_ids = [i for i in (os.environ.get("POST_DELETE") or "").replace(",", " ").split() if i.strip()]
+per_badge = bool((os.environ.get("POST_BADGES") or "").strip()) or \
+            (os.environ.get("POST_PER_BADGE") or "").strip().lower() in ("1", "true", "yes", "on")
 
 client = tweepy.Client(**KW)
 summary = []
@@ -30,6 +32,34 @@ for tid in delete_ids:                      # replace a post: the old one goes f
         print(f"Deleted: {tid}"); summary.append(f"Deleted: {tid}")
     except Exception as e:
         print(f"Delete failed for {tid}:", e); summary.append(f"Delete failed for {tid}: {e}")
+
+if per_badge:                               # one post per badge, exactly like the automatic ones
+    import requests
+    spec = importlib.util.spec_from_file_location("cb", os.path.join(ROOT, "bot", "check_badges.py"))
+    cb = importlib.util.module_from_spec(spec); spec.loader.exec_module(cb)
+    with open(os.path.join(ROOT, "badges.json"), encoding="utf-8") as f:
+        by_set = {r[5]: r for r in json.load(f)}
+    sets = [s for s in (os.environ.get("POST_BADGES") or "").replace(",", " ").split() if s.strip()]
+    if event_id:
+        by_img = {r[1]: r[5] for r in by_set.values()}
+        with open(os.path.join(ROOT, "events.json"), encoding="utf-8") as f:
+            ev = next((e for e in json.load(f) if e["id"] == event_id), None)
+        if not ev: sys.exit(f"event not found in events.json: {event_id}")
+        sets += [by_img[b["img"]] for b in ev["badges"] if b.get("img") in by_img]
+    for s in dict.fromkeys(sets):
+        row = by_set.get(s)
+        if not row:
+            print(f"not in badges.json, skipped: {s}"); summary.append(f"skipped: {s}"); continue
+        badge = {"title": row[0], "img": row[1], "set": row[5]}
+        png = requests.get(f"https://static-cdn.jtvnw.net/badges/v1/{row[1]}/3", timeout=30).content
+        tid = cb.post_to_x(badge, png)
+        cb.remember_post(badge, tid)
+        line = f"Posted: https://x.com/BadgeDatabase/status/{tid}  ({row[0]})"
+        print(line); summary.append(line)
+    cb.reply_with_links(max_per_run=10)     # the link reply under each post, once its page is online
+    with open(os.environ.get("GITHUB_STEP_SUMMARY", os.devnull), "a") as f:
+        f.write("\n".join(summary) + "\n")
+    sys.exit(0)
 
 media_ids = None
 if event_id:

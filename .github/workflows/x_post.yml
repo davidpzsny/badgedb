@@ -12,9 +12,15 @@ on:
       delete:
         description: "Post ids to delete first, space separated (to replace a post)"
         required: false
+      badges:
+        description: "Badge set ids: one post per badge with its link reply, like the automatic ones"
+        required: false
+      per_badge:
+        description: "With an event id: one post per badge instead of one post for the event"
+        required: false
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   post:
@@ -30,8 +36,19 @@ jobs:
           POST_TEXT: ${{ inputs.text }}
           POST_EVENT: ${{ inputs.event }}
           POST_DELETE: ${{ inputs.delete }}
+          POST_BADGES: ${{ inputs.badges }}
+          POST_PER_BADGE: ${{ inputs.per_badge }}
+          SITE_URL: https://badgedatabase.com
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
           X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
         run: python bot/x_post.py
+      - name: Save posts.json
+        if: always()
+        run: |
+          git config user.name "badgedb-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add posts.json
+          git commit -q -m "X posts $(date -u +%F)" || exit 0
+          git pull -q --rebase && git push -q && echo "Saved."
