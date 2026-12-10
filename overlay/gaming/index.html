@@ -7,7 +7,7 @@
   Overlay for gameplay scenes on the 24/7 stream (OBS Browser Source, 1920x1080, transparent).
   The game goes in the frame on the left (x 24, y 130, 1440 x 810); this page draws everything around it:
   date and UTC clock, logo, the badges that are active right now with countdowns, the ones starting soon,
-  and a bottom bar with THIS IS LIVE / NOT A VOD, the chat commands and the site.
+  and a bottom bar with the socials, the chat commands and the site.
   Data: events.json of badgedatabase.com (the same file the site uses), refreshed every few minutes.
 -->
 <style>
@@ -136,7 +136,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 .next[hidden]{display:none}
 
 /* ticker */
-.tick{position:absolute;left:0;right:0;bottom:0;height:92px;display:grid;grid-template-columns:auto 1fr auto 1fr auto;align-items:center;padding:0 24px;background:linear-gradient(0deg,rgba(9,9,11,.94),rgba(9,9,11,.8))}
+.tick{position:absolute;left:0;right:0;bottom:0;height:92px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 24px;background:linear-gradient(0deg,rgba(9,9,11,.94),rgba(9,9,11,.8))}
 .tick .it{display:inline-flex;align-items:center;gap:12px;padding:0 30px;font-size:30px;font-weight:800;color:#D4D4D8;white-space:nowrap}
 .tick .it i{font-style:normal;color:#A78BFA}
 .tick .it em{font-style:normal;color:#6b6b73}
@@ -279,9 +279,7 @@ function ticker(){
   document.getElementById('tick').innerHTML =
     `<div class="ts"><span class="it soc" style="padding:0"><span class="sw" id="socX"><span class="xi">${x}</span><i class="xh">@BADGEDATABASE</i></span>`
   + `<span class="sw off" id="socDc"><span class="xi dc">${dc}</span><i class="xh">/BADGEDATABASE</i></span></span></div>`
-  + `<div class="lv l">THIS IS LIVE</div>`
   + `<div class="mid"><span class="it">Active badges <i>!badges</i></span><span class="sep"></span><span class="it">Upcoming <i>!soon</i></span></div>`
-  + `<div class="lv">NOT A VOD</div>`
   + `<div class="ts r"><span class="site"><img src="../../logo-192.png" alt="">BADGEDATABASE.COM</span></div>`;
 }
 
