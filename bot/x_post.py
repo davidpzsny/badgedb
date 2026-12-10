@@ -64,7 +64,14 @@ if event_id:
 if not text:
     sys.exit("POST_TEXT is empty (and no POST_EVENT to build it from)")
 
-r = client.create_tweet(text=text, media_ids=media_ids)
+try:
+    r = client.create_tweet(text=text, media_ids=media_ids)
+except Exception as e:                      # X's own words, so the reason is in the run log
+    detail = getattr(getattr(e, "response", None), "text", "") or str(e)
+    print("X refused the post:", detail[:800])
+    with open(os.environ.get("GITHUB_STEP_SUMMARY", os.devnull), "a") as f:
+        f.write("X refused the post: " + detail[:800] + "\n")
+    raise
 tid = r.data["id"]
 line = f"Posted{' with image' if media_ids else ' (text only)'}: https://x.com/BadgeDatabase/status/{tid}"
 print(line); summary.append(line)
