@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Pokemon campaign runs to March, Tarkov dates",
+    "items": [
+      {
+        "type": "improved",
+        "text": "The Pokemon campaign ends on Mar 2, 2027 08:00 UTC, not on Jan 1. The sub and the first 20 minutes still have to be done before Jan 1, 07:59 UTC, after that only the evolutions are left."
+      },
+      {
+        "type": "improved",
+        "text": "Every evolution now says what it takes: unlock the previous badge, then watch 20 minutes a day for 3 days."
+      },
+      {
+        "type": "improved",
+        "text": "Escape From Tarkov: Extraction_in runs from Dec 11 15:00 UTC to Dec 25 14:59 UTC, earned by watching 15 minutes in the category."
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "title": "Free and paid labels",
     "items": [
