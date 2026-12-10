@@ -2225,5 +2225,26 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-10T19:27:34+00:00"
+ },
+ "epic-gifter-2026": {
+  "tweet": "2131111687755596143",
+  "title": "Epic Gifter 2026",
+  "set": "epic-gifter-2026",
+  "posted": "2026-12-10T19:39:55+00:00",
+  "replied": true
+ },
+ "ultimate-gifter-2026": {
+  "tweet": "2131111691379511335",
+  "title": "Ultimate Gifter 2026",
+  "set": "ultimate-gifter-2026",
+  "posted": "2026-12-10T19:39:56+00:00",
+  "replied": true
+ },
+ "ultra-gifter-2026": {
+  "tweet": "2131111695192129964",
+  "title": "Ultra Gifter 2026",
+  "set": "ultra-gifter-2026",
+  "posted": "2026-12-10T19:39:57+00:00",
+  "replied": true
  }
 }
