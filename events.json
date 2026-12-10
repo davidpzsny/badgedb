@@ -301,14 +301,14 @@
   {
     "id": "psyduck-golduck",
     "name": "Psyduck & Golduck",
-    "category": "Unknown",
-    "start": "",
-    "end": "",
+    "category": "Any",
+    "start": "2026-12-10T18:00:00Z",
+    "end": "2027-01-01T06:00:00Z",
     "badges": [
       {
         "name": "Psyduck",
         "img": "062343f5-b042-4347-b4e0-c488050eeecd",
-        "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Psyduck.",
+        "how": "Subscribe or gift a Tier 1 sub during the campaign to get a blue Great Ball, then watch participating channels for 20 minutes a day on 3 different days. The days do not have to be in a row and the watch time can be spread over several channels. The ball then unlocks one of Psyduck, Slowpoke or Munchlax.",
         "cost": "paid",
         "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -316,7 +316,7 @@
       {
         "name": "Golduck",
         "img": "31e58b42-5431-4244-bc64-a0b0669576d3",
-        "how": "Unlock Psyduck, then keep watching.",
+        "how": "Unlock Psyduck, then use it for Evolution.",
         "cost": "free",
         "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -324,14 +324,14 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "note": "Dates and eligible categories are not announced yet."
+    "dates_src": "manual"
   },
   {
     "id": "piplup-evolutions",
     "name": "Piplup & evolutions",
-    "category": "Unknown",
-    "start": "",
-    "end": "",
+    "category": "Any",
+    "start": "2026-12-10T18:00:00Z",
+    "end": "2027-01-01T06:00:00Z",
     "badges": [
       {
         "name": "Piplup",
@@ -360,19 +360,20 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "note": "Dates and eligible categories are not announced yet."
+    "note": "Part of the same campaign as Psyduck, Slowpoke and Munchlax. The exact objective for Piplup is not announced yet.",
+    "dates_src": "manual"
   },
   {
     "id": "munchlax-snorlax",
     "name": "Munchlax & Snorlax",
-    "category": "Unknown",
-    "start": "",
-    "end": "",
+    "category": "Any",
+    "start": "2026-12-10T18:00:00Z",
+    "end": "2027-01-01T06:00:00Z",
     "badges": [
       {
         "name": "Munchlax",
         "img": "4163706b-00b8-44ac-8421-e398a5f66f2a",
-        "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Munchlax.",
+        "how": "Subscribe or gift a Tier 1 sub during the campaign to get a blue Great Ball, then watch participating channels for 20 minutes a day on 3 different days. The days do not have to be in a row and the watch time can be spread over several channels. The ball then unlocks one of Psyduck, Slowpoke or Munchlax.",
         "cost": "paid",
         "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -380,7 +381,7 @@
       {
         "name": "Snorlax",
         "img": "482e3561-7121-4392-be67-c49d496ae670",
-        "how": "Unlock Munchlax, then keep watching.",
+        "how": "Unlock Munchlax, then use it for Evolution.",
         "cost": "free",
         "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -388,19 +389,19 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "note": "Dates and eligible categories are not announced yet."
+    "dates_src": "manual"
   },
   {
     "id": "slowpoke-slowbro",
     "name": "Slowpoke & Slowbro",
-    "category": "Unknown",
-    "start": "",
-    "end": "",
+    "category": "Any",
+    "start": "2026-12-10T18:00:00Z",
+    "end": "2027-01-01T06:00:00Z",
     "badges": [
       {
         "name": "Slowpoke",
         "img": "5290dd39-b20b-466f-8bbf-3c5bf5f9e362",
-        "how": "Subscribe or gift a Tier 1 sub: 1 in 3 chance to unlock Slowpoke.",
+        "how": "Subscribe or gift a Tier 1 sub during the campaign to get a blue Great Ball, then watch participating channels for 20 minutes a day on 3 different days. The days do not have to be in a row and the watch time can be spread over several channels. The ball then unlocks one of Psyduck, Slowpoke or Munchlax.",
         "cost": "paid",
         "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -408,7 +409,7 @@
       {
         "name": "Slowbro",
         "img": "8fbead8b-3535-47b3-a938-8e49eb738a12",
-        "how": "Unlock Slowpoke, then keep watching.",
+        "how": "Unlock Slowpoke, then use it for Evolution.",
         "cost": "free",
         "desc": "This badge was earned by evolving a badge from the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -416,7 +417,7 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "note": "Dates and eligible categories are not announced yet."
+    "dates_src": "manual"
   },
   {
     "id": "twitch-recap-2026",

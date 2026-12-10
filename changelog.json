@@ -1,6 +1,24 @@
 [
   {
     "date": "2026-12-10",
+    "title": "Winter Drops Fest Pokemon badges",
+    "items": [
+      {
+        "type": "improved",
+        "text": "Psyduck, Slowpoke and Munchlax: the campaign runs from Dec 10 18:00 UTC to Jan 1 06:00 UTC. A Tier 1 sub or gift gives a blue Great Ball, then 20 minutes a day on 3 different days unlocks one of the three."
+      },
+      {
+        "type": "improved",
+        "text": "Golduck, Slowbro and Snorlax are unlocked by using the matching badge for Evolution."
+      },
+      {
+        "type": "improved",
+        "text": "Piplup, Prinplup and Empoleon: same campaign dates, the exact objective for Piplup is still unannounced."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
     "title": "Sea of Thieves dates",
     "items": [
       {
