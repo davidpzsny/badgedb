@@ -207,7 +207,7 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 </div>
 
 <script>
-const OVERLAY_V = "2026-12-05.1";
+const OVERLAY_V = "2026-12-10.1";
 // footer: the X handle and the Discord invite take turns every 8 seconds
 setInterval(() => { document.getElementById('socX').classList.toggle('off'); document.getElementById('socDc').classList.toggle('off'); }, 8000);   // bump together with version.json after every change
 
@@ -285,6 +285,7 @@ const HIDE_AVAILABLE_IN = ['Always On'];
    Events that list their eligible categories on the site (e.g. Pokémon Night Out: Just Chatting, Art, Pokémon GO, ...)
    show up by themselves in those categories. Only badges you can earn right now; not those that need another channel. */
 const ANY_CATEGORY_BADGES_IN = ['Just Chatting'];
+const NOT_FOR_VIEWERS = new Set(['unity-guilds']);   // streamers only, nothing a viewer in chat can earn
 const CHANNEL = 'badge_db';
 
 /* Footer counters: read live from badgedatabase.com every 5 minutes; these are only the fallback.
@@ -534,7 +535,7 @@ function autoAvailable(now){
   if(!streamCat || !site.events) return charityChips(now);
   const chips = [], withAny = ANY_CATEGORY_BADGES_IN.some(c => normCat(c) === normCat(streamCat));
   site.events.forEach(ev => {
-    if(!ev.start || !ev.end || ev.id === CHARITY.id) return;
+    if(!ev.start || !ev.end || ev.id === CHARITY.id || NOT_FOR_VIEWERS.has(ev.id)) return;
     const start = Date.parse(ev.start), end = Date.parse(ev.end), any = (withAny && anyCategory(ev)) || inCategoryList(ev);
     if(!(now < end) || !(any || inStreamCategory(ev))) return;
     if(any && now < start) return;                     // any-category badges: only once they can be earned

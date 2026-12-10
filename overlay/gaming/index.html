@@ -286,6 +286,7 @@ function ticker(){
 /* ---------- "Available here": badge_db's current category and the badges you can earn in it (same rules as the main overlay) ---------- */
 const HIDE_AVAILABLE_IN = ['Always On'];
 const ANY_CATEGORY_BADGES_IN = ['Just Chatting'];
+const NOT_FOR_VIEWERS = new Set(['unity-guilds']);   // streamers only, nothing a viewer in chat can earn
 const CHANNEL = 'badge_db';
 const EVENT_TITLES = {
   'twitchcon-sd': 'TwitchCon 2026 San Diego', 'elden-q2': 'Elden Ring · Path of the Cardinal Sin', 'ffxiv': 'FFXIV Fan Festival 2026 JP', 'ffxiv-quest-complete-chat': 'FFXIV Fan Festival 2026 JP · Quest Complete Chat',
@@ -397,7 +398,7 @@ function autoAvailable(now){
   if(!streamCat || !site.events) return charityChips(now);
   const chips = [], withAny = ANY_CATEGORY_BADGES_IN.some(c => normCat(c) === normCat(streamCat));
   site.events.forEach(ev => {
-    if(!ev.start || !ev.end || ev.id === CHARITY.id) return;
+    if(!ev.start || !ev.end || ev.id === CHARITY.id || NOT_FOR_VIEWERS.has(ev.id)) return;
     const start = Date.parse(ev.start), end = Date.parse(ev.end), any = (withAny && anyCategory(ev)) || inCategoryList(ev);
     if(!(now < end) || !(any || inStreamCategory(ev))) return;
     if(any && now < start) return;                     // any-category badges: only once they can be earned
