@@ -745,6 +745,8 @@ def announce_live(events, live):
                                      **badge_list(meta),
                                      "posted": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
                                      "replied": False if tweet_id else "no tweet",
+                                     **({} if tweet_id else {"x_text": text, "x_imgs": [m["url"] for m in meta[:6]],
+                                                             "x_title": live_title(meta, ev), "x_kind": "live"}),
                                      "reply": "Objective, channels and exact dates: {url}"}
         json.dump(posts, open(POSTS_DB, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         status("now_available", f"{ev['name']} at {ev['start']} -> tweet {tweet_id}")
@@ -1335,6 +1337,8 @@ def announce_last_chance_x(events, live, max_per_run=2):
                                         **badge_list(meta),
                                         "posted": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
                                         "replied": False if tweet_id else "no tweet",
+                                        **({} if tweet_id else {"x_text": text, "x_imgs": [m["url"] for m in meta[:6]],
+                                                                "x_title": live_title(meta, ev), "x_kind": "ending"}),
                                         "reply": "Objective, channels and the exact end time: {url}"}
         json.dump(posts, open(POSTS_DB, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         status("last_chance", f"{ev['name']} ends {ev['end']} -> tweet {tweet_id}")
@@ -1425,6 +1429,8 @@ def main():
         sync_discord_events(load_events(), live, site_url(), make_card=make_card, status=status, root=ROOT)
     except Exception as e: print("discord events: skipped ->", e); status("discord_events", f"crashed: {e!r}")
 
+    try: retry_x_posts()
+    except Exception as e: print("retry_x_posts failed:", e)
     try: reply_with_links()
     except Exception as e: print("x link reply: skipped ->", e)
 
@@ -1458,6 +1464,46 @@ def main():
                                "req": load_json(os.path.join(ROOT, "sdb-request.json"), {}).get("at"), "msg": f"crashed: {e!r}"[:600]}
 
     write_status()
+
+
+def retry_x_posts(max_per_run=4, max_age_hours=24):
+    """X sometimes refuses a post (a 403 when the account is out of credit, a hiccup). The post was written
+    and Discord already had it, so only the X half is missing: send it on a later run, Discord untouched."""
+    if DRY_RUN: return
+    posts = load_json(POSTS_DB, {})
+    now = datetime.datetime.now(datetime.timezone.utc)
+    todo = [(k, v) for k, v in posts.items()
+            if v.get("replied") == "no tweet" and v.get("x_text") and not v.get("tweet")
+            and (now - _dt(v["posted"])).total_seconds() < max_age_hours * 3600]
+    if not todo: return
+    import tweepy
+    kw = dict(consumer_key=os.environ["X_API_KEY"], consumer_secret=os.environ["X_API_SECRET"],
+              access_token=os.environ["X_ACCESS_TOKEN"], access_token_secret=os.environ["X_ACCESS_SECRET"])
+    changed = False
+    for key, v in todo[:max_per_run]:
+        media_ids = None
+        try:
+            pngs = [requests.get(u, timeout=30).content for u in v.get("x_imgs") or []]
+            if pngs:
+                head = "NOW AVAILABLE ON TWITCH" if v.get("x_kind") == "live" else "ENDING SOON"
+                card = make_card(pngs, v.get("x_title") or v.get("title") or "", header=head, header_sub="",
+                                 accent=(52, 211, 153) if v.get("x_kind") == "live" else (251, 191, 36))
+                api = tweepy.API(tweepy.OAuth1UserHandler(*kw.values()))
+                media_ids = [api.media_upload(filename=f"{key.replace(':', '-')}-retry.png", file=io.BytesIO(card)).media_id]
+        except Exception as e:
+            print(f"retry: image failed for {key}, posting text only ->", e)
+        try:
+            resp = tweepy.Client(**kw).create_tweet(text=v["x_text"], media_ids=media_ids)
+            tid = (resp.data or {}).get("id")
+            print(f"retry: posted {key} -> {tid}")
+            discord_x(tid)
+            v["tweet"] = str(tid); v["replied"] = False
+            for f in ("x_text", "x_imgs", "x_title", "x_kind"): v.pop(f, None)
+            changed = True
+        except Exception as e:
+            print(f"retry: X still refuses {key} ->", e)      # kept for the next run, until it is a day old
+    if changed:
+        json.dump(posts, open(POSTS_DB, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 if __name__ == "__main__":
     main()

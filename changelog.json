@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-10",
+    "title": "Free and paid labels",
+    "items": [
+      {
+        "type": "fixed",
+        "text": "An evolution badge now carries the cost of the badge it grows from: Golduck, Slowbro, Snorlax and the Kanto starter evolutions are marked as sub or paid, while the Piplup line and Pikachu stay free."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
     "title": "Bonus Round 2026",
     "items": [
       {
