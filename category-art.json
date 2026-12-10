@@ -444,12 +444,17 @@
    "id": "464339927",
    "name": "ARC Raiders",
    "box": "https://static-cdn.jtvnw.net/ttv-boxart/464339927-{width}x{height}.jpg"
+  },
+  "the game awards": {
+   "id": "1879354110",
+   "name": "The Game Awards",
+   "box": "https://static-cdn.jtvnw.net/ttv-boxart/1879354110-{width}x{height}.jpg"
   }
  },
  "missing": {
-  "charity streams": "2026-12-09T11:20:47+00:00",
-  "persona 3 reload": "2026-12-09T11:20:47+00:00",
-  "channel: ironmouse": "2026-12-09T11:20:47+00:00",
+  "charity streams": "2026-12-10T19:27:31+00:00",
+  "persona 3 reload": "2026-12-10T19:27:31+00:00",
+  "channel: ironmouse": "2026-12-10T19:27:31+00:00",
   "merlies": "2026-12-03T16:15:49+00:00"
  }
 }

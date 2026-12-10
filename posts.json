@@ -2126,5 +2126,104 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-09T21:55:31+00:00"
+ },
+ "live:psyduck-golduck": {
+  "tweet": "",
+  "title": "Psyduck",
+  "set": "psyduck",
+  "sets": [
+   "psyduck",
+   "golduck"
+  ],
+  "titles": [
+   "Psyduck",
+   "Golduck"
+  ],
+  "posted": "2026-12-10T19:27:16+00:00",
+  "replied": "no tweet",
+  "reply": "Objective, channels and exact dates: {url}"
+ },
+ "live:piplup-evolutions": {
+  "tweet": "",
+  "title": "Piplup",
+  "set": "piplup",
+  "sets": [
+   "piplup",
+   "prinplup",
+   "empoleon"
+  ],
+  "titles": [
+   "Piplup",
+   "Prinplup",
+   "Empoleon"
+  ],
+  "posted": "2026-12-10T19:27:17+00:00",
+  "replied": "no tweet",
+  "reply": "Objective, channels and exact dates: {url}"
+ },
+ "live:munchlax-snorlax": {
+  "tweet": "",
+  "title": "Munchlax",
+  "set": "munchlax",
+  "sets": [
+   "munchlax",
+   "snorlax"
+  ],
+  "titles": [
+   "Munchlax",
+   "Snorlax"
+  ],
+  "posted": "2026-12-10T19:27:18+00:00",
+  "replied": "no tweet",
+  "reply": "Objective, channels and exact dates: {url}"
+ },
+ "live:slowpoke-slowbro": {
+  "tweet": "",
+  "title": "Slowpoke",
+  "set": "slowpoke",
+  "sets": [
+   "slowpoke",
+   "slowbro"
+  ],
+  "titles": [
+   "Slowpoke",
+   "Slowbro"
+  ],
+  "posted": "2026-12-10T19:27:19+00:00",
+  "replied": "no tweet",
+  "reply": "Objective, channels and exact dates: {url}"
+ },
+ "ending:the-cube": {
+  "tweet": "",
+  "title": "The CUBE",
+  "set": "the-cube",
+  "replied": "discord only",
+  "posted": "2026-12-10T19:27:19+00:00"
+ },
+ "ending:doom-the-dark-ages": {
+  "tweet": "",
+  "title": "DOOM: The Dark Ages",
+  "set": "doom-the-dark-ages",
+  "replied": "discord only",
+  "posted": "2026-12-10T19:27:19+00:00"
+ },
+ "xending:doom-the-dark-ages": {
+  "tweet": "",
+  "title": "DOOM: The Dark Ages",
+  "set": "doom-the-dark-ages",
+  "sets": [
+   "doom-the-dark-ages"
+  ],
+  "titles": [
+   "DOOM: The Dark Ages"
+  ],
+  "posted": "2026-12-10T19:27:21+00:00",
+  "replied": "no tweet",
+  "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "stream:319688085605": {
+  "login": "badge_db",
+  "event": "",
+  "posted": "2026-12-10T19:27:34+00:00"
  }
 }
