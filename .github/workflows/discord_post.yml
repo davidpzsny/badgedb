@@ -1,0 +1,31 @@
+name: Post to Discord
+
+# Run by hand only (Actions -> Post to Discord -> Run workflow), for badges the automatic run never saw,
+# e.g. ones Twitch published and pulled again the same day.
+on:
+  workflow_dispatch:
+    inputs:
+      event:
+        description: "Event id from events.json (posts all of its badges)"
+        required: false
+      sets:
+        description: "Badge set ids, space separated (instead of an event id)"
+        required: false
+
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r bot/requirements.txt
+      - name: Post
+        env:
+          POST_EVENT: ${{ inputs.event }}
+          POST_SETS: ${{ inputs.sets }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          DISCORD_WEBHOOK_BADGES: ${{ secrets.DISCORD_WEBHOOK_BADGES }}
+          DISCORD_ROLE_BADGE_ADDED: ${{ vars.DISCORD_ROLE_BADGE_ADDED }}
+        run: python bot/discord_post.py

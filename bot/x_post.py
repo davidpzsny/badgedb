@@ -47,10 +47,14 @@ if event_id:
     try:                                    # same card the bot builds for a "now available" post
         pngs = [requests.get(m["url"], timeout=30).content for m in meta[:6]]
         if len(meta) > 6: pngs += [b""] * (len(meta) - 6)
-        end = cb._dt(ev["end"])
-        card = cb.make_card(pngs, cb.live_title(meta, ev), header="NOW AVAILABLE ON TWITCH",
-                            header_sub=("Get it before the end of " + end.strftime("%b %-d")) if ev.get("end_tba")
-                                       else "Get it before " + end.strftime("%b %-d, %H:%M UTC"),
+        if ev.get("end"):                   # an event with no dates yet still gets a card
+            end = cb._dt(ev["end"])
+            header, sub = "NOW AVAILABLE ON TWITCH", (
+                ("Get it before the end of " + end.strftime("%b %-d")) if ev.get("end_tba")
+                else "Get it before " + end.strftime("%b %-d, %H:%M UTC"))
+        else:
+            header, sub = "NEW ON TWITCH", "Dates are not announced yet"
+        card = cb.make_card(pngs, cb.live_title(meta, ev), header=header, header_sub=sub,
                             accent=(52, 211, 153))
         api = tweepy.API(tweepy.OAuth1UserHandler(*KW.values()))
         media_ids = [api.media_upload(filename=f"{meta[0]['img']}-live.png", file=io.BytesIO(card)).media_id]
