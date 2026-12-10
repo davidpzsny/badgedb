@@ -1,5 +1,41 @@
 [
   {
+    "id": "bonus-round-2026",
+    "name": "Bonus Round 2026",
+    "category": "Any",
+    "start": "",
+    "end": "",
+    "badges": [
+      {
+        "name": "Epic Gifter 2026",
+        "img": "de5627e4-3d89-4b46-99c0-3109374027be",
+        "how": "Reach Level 1 on a streamer's Gifting Counter during Bonus Round 2026.",
+        "cost": "paid",
+        "desc": "This badge was earned by reaching Level 1 on a streamer's Gifting Counter during Bonus Round 2026.",
+        "how_src": "manual"
+      },
+      {
+        "name": "Ultimate Gifter 2026",
+        "img": "d56e765a-9c0c-47ef-a8aa-fc375fbc1da0",
+        "how": "Reach Level 4 on a streamer's Gifting Counter during Bonus Round 2026.",
+        "cost": "paid",
+        "desc": "This badge was earned by reaching Level 4 on a streamer's Gifting Counter during Bonus Round 2026.",
+        "how_src": "manual"
+      },
+      {
+        "name": "Ultra Gifter 2026",
+        "img": "dab312e2-783a-4683-831b-59eb15cfe491",
+        "how": "Reach Level 9 on a streamer's Gifting Counter during Bonus Round 2026.",
+        "cost": "paid",
+        "desc": "This badge was earned by reaching Level 9 on a streamer's Gifting Counter during Bonus Round 2026.",
+        "how_src": "manual"
+      }
+    ],
+    "channel": "any",
+    "name_src": "manual",
+    "note": "The badges showed up in Twitch's data on December 10 and were pulled again the same day. Dates are not announced yet."
+  },
+  {
     "id": "unity-guilds",
     "name": "Unity Guilds",
     "category": "Any",
