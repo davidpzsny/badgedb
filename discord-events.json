@@ -1,7 +1,7 @@
 {
  "elden-q4": {
   "id": "1559111259771764798",
-  "sig": "[{\"description\": \"\\u2022 St. Trina: Subscribe or gift a Tier 1 sub in the ELDEN RING category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/st-trina/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/st-trina/\"}, \"name\": \"Questline 4: Path of Shadows\", \"scheduled_end_time\": \"2027-01-01T07:59:00Z\"}, \"2026-12-04T08:00:00Z\"]"
+  "sig": "[{\"description\": \"\\u2022 St. Trina: Subscribe or gift a Tier 1 sub in the ELDEN RING category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/st-trina/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/st-trina/\"}, \"name\": \"Elden Ring\", \"scheduled_end_time\": \"2027-01-01T07:59:00Z\"}, \"2026-12-04T08:00:00Z\"]"
  },
  "gastly": {
   "id": "1560699105381064957",
@@ -41,7 +41,7 @@
  },
  "runescape-december": {
   "id": "1577382652757938329",
-  "sig": "[{\"description\": \"\\u2022 RuneScape Quest Icon: Watch 60 minutes in the RuneScape category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/runescape-quest-icon/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/runescape-quest-icon/\"}, \"name\": \"Runescape\", \"scheduled_end_time\": \"2026-12-17T23:59:00Z\"}, \"2026-12-02T11:00:00Z\"]"
+  "sig": "[{\"description\": \"\\u2022 RuneScape Quest Icon: Watch 60 minutes in the RuneScape category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/runescape-quest-icon/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/runescape-quest-icon/\"}, \"name\": \"RuneScape\", \"scheduled_end_time\": \"2026-12-17T23:59:00Z\"}, \"2026-12-02T11:00:00Z\"]"
  },
  "elden-ring-st-trina": {
   "id": "1577566409930580102",
@@ -101,7 +101,7 @@
  },
  "twitch-recap-2026": {
   "id": "1579887962047381625",
-  "sig": "[{\"description\": \"\\u2022 Purple Recap: Unlock Silver Recap, then watch 20 minutes a day for 2 days.\\n\\u2022 Silver Recap: View your 2026 Twitch Recap.\\n\\u2022 Gold Recap: Unlock Purple Recap, then watch 20 minutes a day for 2 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/purple-recap/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/purple-recap/\"}, \"name\": \"Twitch Recap\", \"scheduled_end_time\": \"2027-01-08T14:00:00Z\"}, \"2026-12-08T14:00:00Z\"]"
+  "sig": "[{\"description\": \"\\u2022 Purple Recap: Unlock Silver Recap, then watch 20 minutes a day for 2 days.\\n\\u2022 Silver Recap: View your 2026 Twitch Recap at twitch.tv/annual-recap.\\n\\u2022 Gold Recap: Unlock Purple Recap, then watch 20 minutes a day for 2 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/purple-recap/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/purple-recap/\"}, \"name\": \"Twitch Recap\", \"scheduled_end_time\": \"2027-01-08T14:00:00Z\"}, \"2026-12-08T14:00:00Z\"]"
  },
  "warframe-tau": {
   "id": "1579924417465688176",
@@ -121,19 +121,19 @@
  },
  "psyduck-golduck": {
   "id": "1580667265706229911",
-  "sig": "[{\"description\": \"\\u2022 Psyduck: Buy or gift 3 Tier 1 subs and watch 20 minutes before Jan 1, 07:59 UTC, then watch 20 minutes a day for 2 more days, to open a blue Great Ball. It unlocks one of Psyduck, Slowpoke or Munchlax.\\n\\u2022 Golduck: Unlock Psyduck, then watch 20 minutes a day for 3 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/psyduck/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/psyduck/\"}, \"name\": \"Psyduck & Golduck\", \"scheduled_end_time\": \"2027-03-02T08:00:00Z\"}, \"2026-12-10T18:00:00Z\"]"
+  "sig": "[{\"description\": \"\\u2022 Psyduck: Subscribe or gift a Tier 1 sub, watch 20 minutes before Jan 1, 06:00 UTC, then watch 20 minutes a day for 2 more days, to open a blue Great Ball. It unlocks one of Psyduck, Slowpoke or Munchlax, a 1 in 3 chance for each.\\n\\u2022 Golduck: Unlock Psyduck, then watch 20 minutes a day for 3 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/psyduck/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/psyduck/\"}, \"name\": \"Psyduck & Golduck\", \"scheduled_end_time\": \"2027-03-02T08:00:00Z\"}, \"2026-12-10T18:00:00Z\"]"
  },
  "piplup-evolutions": {
   "id": "1580667267354726421",
-  "sig": "[{\"description\": \"\\u2022 Piplup: Watch 20 minutes before Jan 1, 07:59 UTC, then watch 20 minutes a day for 2 more days, to open a Poke Ball, which unlocks Piplup.\\n\\u2022 Prinplup: Unlock Piplup, then watch 20 minutes a day for 3 days.\\n\\u2022 Empoleon: Unlock Prinplup, then watch 20 minutes a day for 3 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/piplup/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/piplup/\"}, \"name\": \"Piplup & evolutions\", \"scheduled_end_time\": \"2027-03-02T08:00:00Z\"}, \"2026-12-10T18:00:00Z\"]"
+  "sig": "[{\"description\": \"\\u2022 Piplup: Watch 20 minutes before Jan 1, 06:00 UTC, then watch 20 minutes a day for 2 more days, to open a Poke Ball, which unlocks Piplup.\\n\\u2022 Prinplup: Unlock Piplup, then watch 20 minutes a day for 3 days.\\n\\u2022 Empoleon: Unlock Prinplup, then watch 20 minutes a day for 3 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/piplup/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/piplup/\"}, \"name\": \"Piplup & evolutions\", \"scheduled_end_time\": \"2027-03-02T08:00:00Z\"}, \"2026-12-10T18:00:00Z\"]"
  },
  "munchlax-snorlax": {
   "id": "1580667269724377137",
-  "sig": "[{\"description\": \"\\u2022 Munchlax: Buy or gift 3 Tier 1 subs and watch 20 minutes before Jan 1, 07:59 UTC, then watch 20 minutes a day for 2 more days, to open a blue Great Ball. It unlocks one of Psyduck, Slowpoke or Munchlax.\\n\\u2022 Snorlax: Unlock Munchlax, then watch 20 minutes a day for 3 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/munchlax/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/munchlax/\"}, \"name\": \"Munchlax & Snorlax\", \"scheduled_end_time\": \"2027-03-02T08:00:00Z\"}, \"2026-12-10T18:00:00Z\"]"
+  "sig": "[{\"description\": \"\\u2022 Munchlax: Subscribe or gift a Tier 1 sub, watch 20 minutes before Jan 1, 06:00 UTC, then watch 20 minutes a day for 2 more days, to open a blue Great Ball. It unlocks one of Psyduck, Slowpoke or Munchlax, a 1 in 3 chance for each.\\n\\u2022 Snorlax: Unlock Munchlax, then watch 20 minutes a day for 3 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/munchlax/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/munchlax/\"}, \"name\": \"Munchlax & Snorlax\", \"scheduled_end_time\": \"2027-03-02T08:00:00Z\"}, \"2026-12-10T18:00:00Z\"]"
  },
  "slowpoke-slowbro": {
   "id": "1580667271695695959",
-  "sig": "[{\"description\": \"\\u2022 Slowpoke: Buy or gift 3 Tier 1 subs and watch 20 minutes before Jan 1, 07:59 UTC, then watch 20 minutes a day for 2 more days, to open a blue Great Ball. It unlocks one of Psyduck, Slowpoke or Munchlax.\\n\\u2022 Slowbro: Unlock Slowpoke, then watch 20 minutes a day for 3 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/slowpoke/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/slowpoke/\"}, \"name\": \"Slowpoke & Slowbro\", \"scheduled_end_time\": \"2027-03-02T08:00:00Z\"}, \"2026-12-10T18:00:00Z\"]"
+  "sig": "[{\"description\": \"\\u2022 Slowpoke: Subscribe or gift a Tier 1 sub, watch 20 minutes before Jan 1, 06:00 UTC, then watch 20 minutes a day for 2 more days, to open a blue Great Ball. It unlocks one of Psyduck, Slowpoke or Munchlax, a 1 in 3 chance for each.\\n\\u2022 Slowbro: Unlock Slowpoke, then watch 20 minutes a day for 3 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/slowpoke/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/slowpoke/\"}, \"name\": \"Slowpoke & Slowbro\", \"scheduled_end_time\": \"2027-03-02T08:00:00Z\"}, \"2026-12-10T18:00:00Z\"]"
  },
  "sea-of-thieves": {
   "id": "1580667280906395648",
