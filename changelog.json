@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-11",
+    "title": "Clearer schedule on phones",
+    "items": [
+      {
+        "type": "improved",
+        "text": "Every row of the schedule now says Running, Not started or Ended, and spells out the dates it runs between, so it is clear at a glance on a phone which events are on and from when."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
     "title": "Gifter badges",
     "items": [
       {

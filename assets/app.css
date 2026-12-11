@@ -579,6 +579,18 @@
     .cal-mtop .nm{font-weight:700;font-size:13.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1;min-width:0}
     .cal-mtop .lft{font-size:11.5px;font-weight:700;color:var(--muted);white-space:nowrap}
     .cal-mtop .lft.urgent{color:var(--amber)}
+    .cal-st{flex:none;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
+            padding:3px 7px;border-radius:999px;white-space:nowrap}
+    .cal-st.live{color:#0b3d2c;background:var(--mint)}
+    .cal-st.soon{color:#3d2a07;background:var(--amber)}
+    .cal-st.done{color:var(--muted);background:rgba(var(--ink),.08)}
+    .cal-mwhen{display:flex;align-items:baseline;gap:8px;padding:3px 12px 0 49px}
+    .cal-mwhen .dt{font-size:11px;font-weight:600;color:var(--muted);flex:1;min-width:0;
+                   overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .cal-mwhen .lft{font-size:11px;font-weight:700;color:var(--text);white-space:nowrap;flex:none}
+    .cal-mwhen .lft.urgent{color:var(--amber)}
+    .cal-m.soon .cal-mwhen .lft{color:var(--amber)}
+    .cal-m.ended .cal-mwhen .lft{color:var(--muted)}
     .cal-mtrack{position:relative;display:block;height:6px;margin-top:7px;background:rgba(var(--ink),.05)}
     .cal-mtrack i{position:absolute;top:0;bottom:0;border-radius:3px}
     .cal-m.free .cal-mtrack i{background:var(--mint)}.cal-m.paid .cal-mtrack i{background:var(--purple)}.cal-m.na .cal-mtrack i{background:var(--muted)}

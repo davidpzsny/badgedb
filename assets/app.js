@@ -461,6 +461,13 @@ function leftText(r){
   if(r.st==="live") return p+fmtD(r.e-now)+" left";
   return "ended";
 }
+// phones: the schedule has no date columns, so every row says in words when it runs, from when to when
+function calWhen(r){
+  const ev = r.ev, day = t => new Date(t).toLocaleDateString(undefined, {month:'short', day:'numeric', timeZone:'UTC'});
+  const hm = t => new Date(t).toLocaleTimeString(undefined, {hour:'2-digit', minute:'2-digit', hourCycle:'h23', timeZone:'UTC'});
+  const from = ev.time_tba ? day(r.s) : day(r.s) + ' ' + hm(r.s), to = ev.end_tba ? day(r.e) : day(r.e) + ' ' + hm(r.e);
+  return `${from} to ${to} UTC`;
+}
 // width of a text in the site's bold font, for placing labels next to short calendar bars
 const textW = (() => { let c; return (t, px) => { if(!c){ c = document.createElement('canvas').getContext('2d'); }
   c.font = `700 ${px}px ${getComputedStyle(document.body).fontFamily}`; return c.measureText(String(t)).width; }; })();
@@ -508,8 +515,11 @@ function renderCalendar(id){
     }
     const pctL=(s-a0)/(a1-a0)*100, pctW=Math.max((e-s)/(a1-a0)*100,1.5), urgent=r.st==="live" && r.e-now<48*36e5;
     const nowTick = now>=a0 && now<a1 ? `<span class="nowt" style="left:${(now-a0)/(a1-a0)*100}%"></span>` : '';
+    const state = r.st==='soon' ? `<span class="cal-st soon">Not started</span>`
+                : r.st==='ended' ? `<span class="cal-st done">Ended</span>` : `<span class="cal-st live">Running</span>`;
     const mrow = `<button class="cal-m ${r.cost} ${spec?'spec':''} ${r.st==='soon'?'soon':''} ${r.st==='ended'?'ended':''}" data-k="${k}" ${set?`data-set="${esc(set)}"`:`data-ev="${esc(r.ev.id)}"`}>
-      <span class="cal-mtop">${icon}<span class="nm">${esc(nm)}</span>${tag}<span class="lft ${urgent?'urgent':''}">${leftText(r)}</span></span>
+      <span class="cal-mtop">${icon}<span class="nm">${esc(nm)}</span>${tag}${state}</span>
+      <span class="cal-mwhen"><span class="dt">${calWhen(r)}</span><span class="lft ${urgent?'urgent':''}">${leftText(r)}</span></span>
       <span class="cal-mtrack"><i style="left:${pctL}%;width:${Math.min(pctW,100-pctL)}%"></i>${nowTick}</span></button>`;
     return compact ? mrow : `<div class="cal-row">${bar}${out}</div>`;
   }).join('') + (cut ? `<div class="cal-more"><button class="btn ghost" data-calall="${id}">${st.all?'Show less':`Show ${more} more event${more===1?'':'s'}`}</button></div>` : '');
