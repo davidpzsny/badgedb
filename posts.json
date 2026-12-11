@@ -2260,5 +2260,21 @@
   "posted": "2026-12-11T00:30:52+00:00",
   "replied": true,
   "reply": "Objective, channels and exact dates: {url}"
+ },
+ "live:sea-of-thieves": {
+  "tweet": "2131328380662390973",
+  "title": "Festive Gift",
+  "set": "festive-gift",
+  "sets": [
+   "festive-gift",
+   "festive-skull"
+  ],
+  "titles": [
+   "Festive Gift",
+   "Festive Skull"
+  ],
+  "posted": "2026-12-11T10:01:01+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
