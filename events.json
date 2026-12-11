@@ -344,7 +344,7 @@
       {
         "name": "Psyduck",
         "img": "062343f5-b042-4347-b4e0-c488050eeecd",
-        "how": "Buy or gift 3 Tier 1 subs and watch 20 minutes before Jan 1, 07:59 UTC, then watch 20 minutes a day for 2 more days, to open a blue Great Ball. It unlocks one of Psyduck, Slowpoke or Munchlax.",
+        "how": "Subscribe or gift a Tier 1 sub, watch 20 minutes before Jan 1, 06:00 UTC, then watch 20 minutes a day for 2 more days, to open a blue Great Ball. It unlocks one of Psyduck, Slowpoke or Munchlax, a 1 in 3 chance for each.",
         "cost": "paid",
         "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -361,7 +361,7 @@
     "name_src": "manual",
     "channel": "any",
     "dates_src": "manual",
-    "note": "The sub and the first 20 minutes have to be done before Jan 1, 07:59 UTC. After that only the evolutions are left."
+    "note": "The sub and the first 20 minutes have to be done before Jan 1, 06:00 UTC. After that only the evolutions are left."
   },
   {
     "id": "piplup-evolutions",
@@ -373,7 +373,7 @@
       {
         "name": "Piplup",
         "img": "6e915083-f23b-4cd3-ab99-516e47b7229a",
-        "how": "Watch 20 minutes before Jan 1, 07:59 UTC, then watch 20 minutes a day for 2 more days, to open a Poke Ball, which unlocks Piplup.",
+        "how": "Watch 20 minutes before Jan 1, 06:00 UTC, then watch 20 minutes a day for 2 more days, to open a Poke Ball, which unlocks Piplup.",
         "cost": "free",
         "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -400,7 +400,7 @@
     "dates_src": "manual",
     "twitch_campaign": "668eb1c7-2ad8-4727-83c7-31103733ed55",
     "about": "Go to a participating live channel in the following Categories: Pokémon FireRed/LeafGreen, Pokémon Pokopia, Pokémon UNITE, Pokémon Champions, Pokémon GO, Pokémon Legends: Z-A, Pokémon Scarlet/Violet, Pokémon Trading Card Game Pocket, Pokémon Trading Card Game, Pokémon Trading Card Game Live, Pokémon: Diamond/Pearl Twitch, Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums and Zoos, Co-working & Studying, Makers & Craftingm Trading Cards and Collectibles\nBuy a sub to earn a Great Ball\nProgress Poké Balls and Great Balls to unlock Pokémon badges\nWatch 20 minutes over 3 days to open a Great Ball\nWatch 20 minutes over 3 days to open a Poké Ball\nDisclaimer: Great Balls and Poke Balls must be opened within 30 days of the campaign ending. Holiday Pokemon evolutions must be completed by March 1, 2027.",
-    "note": "The sub and the first 20 minutes have to be done before Jan 1, 07:59 UTC. After that only the evolutions are left."
+    "note": "The first 20 minutes have to be watched before Jan 1, 06:00 UTC. After that only the evolutions are left."
   },
   {
     "id": "munchlax-snorlax",
@@ -412,7 +412,7 @@
       {
         "name": "Munchlax",
         "img": "4163706b-00b8-44ac-8421-e398a5f66f2a",
-        "how": "Buy or gift 3 Tier 1 subs and watch 20 minutes before Jan 1, 07:59 UTC, then watch 20 minutes a day for 2 more days, to open a blue Great Ball. It unlocks one of Psyduck, Slowpoke or Munchlax.",
+        "how": "Subscribe or gift a Tier 1 sub, watch 20 minutes before Jan 1, 06:00 UTC, then watch 20 minutes a day for 2 more days, to open a blue Great Ball. It unlocks one of Psyduck, Slowpoke or Munchlax, a 1 in 3 chance for each.",
         "cost": "paid",
         "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -429,7 +429,7 @@
     "name_src": "manual",
     "channel": "any",
     "dates_src": "manual",
-    "note": "The sub and the first 20 minutes have to be done before Jan 1, 07:59 UTC. After that only the evolutions are left."
+    "note": "The sub and the first 20 minutes have to be done before Jan 1, 06:00 UTC. After that only the evolutions are left."
   },
   {
     "id": "slowpoke-slowbro",
@@ -441,7 +441,7 @@
       {
         "name": "Slowpoke",
         "img": "5290dd39-b20b-466f-8bbf-3c5bf5f9e362",
-        "how": "Buy or gift 3 Tier 1 subs and watch 20 minutes before Jan 1, 07:59 UTC, then watch 20 minutes a day for 2 more days, to open a blue Great Ball. It unlocks one of Psyduck, Slowpoke or Munchlax.",
+        "how": "Subscribe or gift a Tier 1 sub, watch 20 minutes before Jan 1, 06:00 UTC, then watch 20 minutes a day for 2 more days, to open a blue Great Ball. It unlocks one of Psyduck, Slowpoke or Munchlax, a 1 in 3 chance for each.",
         "cost": "paid",
         "desc": "This badge was earned during the 2026 Twitch Winter Drops Fest Pokémon Chat Badge Campaign.",
         "how_src": "manual"
@@ -458,7 +458,7 @@
     "name_src": "manual",
     "channel": "any",
     "dates_src": "manual",
-    "note": "The sub and the first 20 minutes have to be done before Jan 1, 07:59 UTC. After that only the evolutions are left."
+    "note": "The sub and the first 20 minutes have to be done before Jan 1, 06:00 UTC. After that only the evolutions are left."
   },
   {
     "id": "twitch-recap-2026",
@@ -478,7 +478,7 @@
       {
         "name": "Silver Recap",
         "img": "1e7369dc-890d-4ca2-9462-5124c81ff1b3",
-        "how": "View your 2026 Twitch Recap.",
+        "how": "View your 2026 Twitch Recap at twitch.tv/annual-recap.",
         "cost": "free",
         "desc": "This badge was earned by checking out your 2026 Twitch Recap.",
         "how_src": "manual"
@@ -819,7 +819,7 @@
   },
   {
     "id": "runescape-december",
-    "name": "Runescape",
+    "name": "RuneScape",
     "category": "RuneScape",
     "start": "2026-12-02T11:00:00Z",
     "end": "2026-12-17T23:59:00Z",
@@ -2619,7 +2619,7 @@
   },
   {
     "id": "elden-q4",
-    "name": "Questline 4: Path of Shadows",
+    "name": "Elden Ring",
     "category": "ELDEN RING",
     "start": "2026-12-04T08:00:00Z",
     "end": "2027-01-01T07:59:00Z",
@@ -2634,7 +2634,8 @@
       }
     ],
     "dates_src": "manual",
-    "note": "The St. Trina badge is earned in the ELDEN RING category."
+    "note": "The St. Trina badge is earned in the ELDEN RING category.",
+    "name_src": "manual"
   },
   {
     "id": "twitchcon-berlin",

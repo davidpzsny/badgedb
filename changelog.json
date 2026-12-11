@@ -1,6 +1,24 @@
 [
   {
     "date": "2026-12-11",
+    "title": "Pokemon steps and event names",
+    "items": [
+      {
+        "type": "fixed",
+        "text": "Psyduck, Slowpoke and Munchlax need one Tier 1 sub or gift, not three, and the deadline for the sub and the first 20 minutes is Jan 1, 06:00 UTC. The Great Ball gives one of the three, a 1 in 3 chance for each."
+      },
+      {
+        "type": "fixed",
+        "text": "Piplup: the first 20 minutes also have to be watched before Jan 1, 06:00 UTC."
+      },
+      {
+        "type": "improved",
+        "text": "Silver Recap says where to view your Recap, and the Elden Ring and RuneScape events now carry their usual names."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
     "title": "Pokemon campaign runs to March, Tarkov dates",
     "items": [
       {
