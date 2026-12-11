@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-11",
+    "title": "Gifter badges",
+    "items": [
+      {
+        "type": "fixed",
+        "text": "Epic, Ultimate and Ultra Gifter 2026 are no longer listed as an upcoming event, because no dates are announced. They stay in the recently added badges with their own pages."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
     "title": "Pokemon steps and event names",
     "items": [
       {
