@@ -2246,5 +2246,19 @@
   "set": "ultra-gifter-2026",
   "posted": "2026-12-10T19:39:57+00:00",
   "replied": true
+ },
+ "live:the-cube": {
+  "tweet": "2131184890402001392",
+  "title": "The CUBE",
+  "set": "the-cube",
+  "sets": [
+   "the-cube"
+  ],
+  "titles": [
+   "The CUBE"
+  ],
+  "posted": "2026-12-11T00:30:52+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
