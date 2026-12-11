@@ -2290,5 +2290,26 @@
   "posted": "2026-12-11T15:01:05+00:00",
   "replied": true,
   "reply": "Objective, channels and exact dates: {url}"
+ },
+ "ending:metaphor-refantazio": {
+  "tweet": "",
+  "title": "Gallica",
+  "set": "gallica",
+  "replied": "discord only",
+  "posted": "2026-12-11T18:00:56+00:00"
+ },
+ "xending:metaphor-refantazio": {
+  "tweet": "2131449181885645072",
+  "title": "Gallica",
+  "set": "gallica",
+  "sets": [
+   "gallica"
+  ],
+  "titles": [
+   "Gallica"
+  ],
+  "posted": "2026-12-11T18:01:00+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
