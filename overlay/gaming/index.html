@@ -116,7 +116,10 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 .info small i.mix b{display:inline;font-size:14px;font-weight:700;padding:1px 6px;line-height:inherit}
 .info small i.mix b:first-child{background:#123920;color:#4ADE80}
 .info small i.mix b:last-child{background:#2d1a4d;color:#C4A1FF}
-.info small.hot{color:#F87171}
+.info small.hot,.row.hot .info small{color:#F87171}
+/* ends within a day: a red bar and a red wash down the row, so it stands out from across the room */
+.row.hot{box-shadow:inset 4px 0 0 #F87171;background:linear-gradient(90deg,rgba(248,113,113,.16),rgba(248,113,113,0) 72%)}
+.row.hot .info b{color:#FCA5A5}
 .empty{padding:22px 18px;font-size:20px;color:#8b8b93;line-height:1.4}
 .side .foot{padding:12px 18px;border-top:1px solid rgba(255,255,255,.08);font-size:18px;font-weight:700;color:#8b8b93;display:flex;justify-content:space-between}
 .side .foot b{color:#efeff1}
@@ -225,7 +228,7 @@ function costPill(ev){
 }
 function rowHtml(ev, now){
   const imgs = ev.badges.filter(b => b.img), ms = Date.parse(ev.end) - now;
-  return `<div class="row"><span class="imgs">${imgs.slice(0, 3).map(b => `<img src="${esc(CDN(b.img))}" alt="">`).join('')}${imgs.length > 3 ? `<span class="more">+${imgs.length - 3}</span>` : ''}</span>
+  return `<div class="row${ms < 864e5 ? ' hot' : ''}"><span class="imgs">${imgs.slice(0, 3).map(b => `<img src="${esc(CDN(b.img))}" alt="">`).join('')}${imgs.length > 3 ? `<span class="more">+${imgs.length - 3}</span>` : ''}</span>
     <span class="info"><b class="bc">${esc(ev.name)}</b><small class="${ms < 864e5 ? 'hot' : ''}">${costPill(ev)}<span data-end="${Date.parse(ev.end)}" data-approx="${ev.time_tba || ev.end_tba ? 1 : ''}">${left(ms, ev.time_tba || ev.end_tba)}</span> left</small></span></div>`;
 }
 function nextHtml(ev, now){
@@ -265,7 +268,9 @@ function stepFeed(){
 }
 function tickCountdowns(){
   const now = Date.now();
-  document.querySelectorAll('[data-end]').forEach(s => { const ms = +s.dataset.end - now; s.textContent = ms > 0 ? left(ms, !!s.dataset.approx) : 'ended'; });
+  document.querySelectorAll('[data-end]').forEach(s => { const ms = +s.dataset.end - now; s.textContent = ms > 0 ? left(ms, !!s.dataset.approx) : 'ended';
+    const row = s.closest('.row'); if(row) row.classList.toggle('hot', ms < 864e5);     // turns red as it crosses a day, without a reload
+  });
   document.querySelectorAll('[data-start]').forEach(s => { const ms = +s.dataset.start - now; s.textContent = ms > 0 ? left(ms) : 'now'; });
 }
 
