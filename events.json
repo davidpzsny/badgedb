@@ -150,8 +150,8 @@
     "id": "merlies",
     "name": "The Merlies",
     "category": "The Merlies",
-    "start": "",
-    "end": "",
+    "start": "2026-12-14T01:00:00Z",
+    "end": "2027-01-10T22:59:00Z",
     "badges": [
       {
         "name": "Merlies",
@@ -163,8 +163,8 @@
       }
     ],
     "channel": "any",
-    "note": "Dates not announced yet.",
-    "name_src": "manual"
+    "name_src": "manual",
+    "dates_src": "manual"
   },
   {
     "id": "mega-man",
