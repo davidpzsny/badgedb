@@ -2364,5 +2364,28 @@
   "posted": "2026-12-13T00:00:56+00:00",
   "replied": true,
   "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "ending:witcher-3-wild-hunt-remastered": {
+  "tweet": "",
+  "title": "Witcher Holidays Ciri",
+  "set": "witcher-holidays-ciri",
+  "replied": "discord only",
+  "posted": "2026-12-13T11:00:52+00:00"
+ },
+ "xending:witcher-3-wild-hunt-remastered": {
+  "tweet": "2132068254407389530",
+  "title": "Witcher Holidays Ciri",
+  "set": "witcher-holidays-ciri",
+  "sets": [
+   "witcher-holidays-ciri",
+   "witcher-holidays-geralt"
+  ],
+  "titles": [
+   "Witcher Holidays Ciri",
+   "Witcher Holidays Geralt"
+  ],
+  "posted": "2026-12-13T11:00:59+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
