@@ -138,5 +138,9 @@
  "merlies": {
   "id": "1581582817588944916",
   "sig": "[{\"description\": \"\\u2022 Merlies: Watch 30 minutes in The Merlies category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/merlies/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/merlies/\"}, \"name\": \"The Merlies\", \"scheduled_end_time\": \"2027-01-10T22:59:00Z\"}, \"2026-12-14T01:00:00Z\"]"
+ },
+ "world-of-tanks": {
+  "id": "1581728828437299321",
+  "sig": "[{\"description\": \"\\u2022 Support a Streamer 2027: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/support-a-streamer-2027/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/support-a-streamer-2027/\"}, \"name\": \"World of Tanks\", \"scheduled_end_time\": \"2026-12-21T15:59:00Z\"}, \"2026-12-14T16:00:00Z\"]"
  }
 }
