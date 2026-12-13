@@ -660,8 +660,8 @@
     "id": "world-of-tanks",
     "name": "World of Tanks",
     "category": "World of Tanks",
-    "start": "",
-    "end": "",
+    "start": "2026-12-14T16:00:00Z",
+    "end": "2026-12-21T15:59:00Z",
     "badges": [
       {
         "name": "Support a Streamer 2027",
@@ -673,8 +673,8 @@
       }
     ],
     "name_src": "manual",
-    "note": "Dates not announced yet.",
-    "channel": "any"
+    "channel": "any",
+    "dates_src": "manual"
   },
   {
     "id": "fallout-76-world-pets",
