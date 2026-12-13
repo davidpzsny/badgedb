@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-13",
+    "title": "Together For Good runs longer",
+    "items": [
+      {
+        "type": "fixed",
+        "text": "Together For Good 2026 runs from Dec 1 08:00 UTC to Dec 14 08:00 UTC. It was listed as ending tonight, so the Giving badges can still be earned until tomorrow morning."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
     "title": "The Merlies dates",
     "items": [
       {
