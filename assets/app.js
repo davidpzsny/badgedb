@@ -383,9 +383,11 @@ function isStale(ev){ if(ev.start) return false; if(ev.tba_until) return Date.no
 // (the same list is in bot/build_pages.py and the stream overlay)
 const REMOVED = {'runescape-sant-hat': {date: '2026-11-23', see: 'runescape-santa-hat', seeName: 'RuneScape Santa Hat', why: "A duplicate of the RuneScape Santa Hat that Twitch removed again. The real badge is the RuneScape Santa Hat."}};
 const ARCHIVE_ONLY = new Set(Object.keys(REMOVED));
+// badge sets that are channel counters, not timed events: they never belong on the timeline
+const NOT_EVENT = new Set(['pinata-mvp','pinata-breaker','epic-gifter-2026','ultra-gifter-2026','ultimate-gifter-2026','sub-gift-leader','sub-gifter']);
 function orphanEvents(){
   const seen = new Set(Object.keys(EV_BY_IMG));
-  return globalBadges.filter(b => !seen.has(b.imgId) && !ARCHIVE_ONLY.has(b.set) && b.added && (Date.now() - Date.parse(b.added)) < STALE_DAYS*864e5)
+  return globalBadges.filter(b => !seen.has(b.imgId) && !ARCHIVE_ONLY.has(b.set) && !NOT_EVENT.has(b.set) && b.added && (Date.now() - Date.parse(b.added)) < STALE_DAYS*864e5)
     .map(b => ({ id:"orphan-"+b.set, name:b.name, category:"Unknown", start:"", end:"",
                  badges:[{ name:b.name, img:b.imgId, how:b.how || "Objective not confirmed yet.", cost: b.free ? "free" : "na" }] }));
 }

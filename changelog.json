@@ -6,6 +6,10 @@
       {
         "type": "improved",
         "text": "World of Tanks: Support a Streamer 2027 runs from Dec 14 16:00 UTC to Dec 21 15:59 UTC, earned with a Tier 1 sub or gift in the category."
+      },
+      {
+        "type": "fixed",
+        "text": "Gifter and Pinata counter badges no longer show up under Date not announced on the timeline. They are channel counters, not timed events, so they stay in the badge list only."
       }
     ]
   },
