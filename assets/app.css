@@ -1374,6 +1374,8 @@ h1 .pill.removed{vertical-align:middle;font-size:.32em;margin-left:10px}
 .ch-t{flex:1;min-width:220px}
 .ch-eb{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#FF79AE}
 .ch-eb i{width:8px;height:8px;border-radius:50%;background:#FF4D94;animation:chPulse 1.8s infinite}
+.ch-eb.done{color:var(--muted)}
+.ch-eb.done i{background:#71717a;animation:none}
 @keyframes chPulse{0%{box-shadow:0 0 0 0 rgba(255,77,148,.6)}70%{box-shadow:0 0 0 8px rgba(255,77,148,0)}100%{box-shadow:0 0 0 0 rgba(255,77,148,0)}}
 .ch-t h2{margin:4px 0 0;font-size:20px;line-height:1.25}
 .btn.ch-btn{background:linear-gradient(135deg,#FF4D94,#9146FF);color:#fff;border:0;box-shadow:0 10px 30px -10px rgba(255,77,148,.7);white-space:nowrap}

@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Charity fundraiser finished",
+    "items": [
+      {
+        "type": "new",
+        "text": "The Together For Good 2026 fundraiser ended on Dec 14 at 08:00 UTC with $3,252.12 raised for St. Jude Children's Research Hospital. The home page and the charity page now keep the final total instead of hiding the box."
+      },
+      {
+        "type": "improved",
+        "text": "The charity page shows the badge event as Ended and drops the donation steps once a fundraiser is over."
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "title": "World of Tanks dates",
     "items": [

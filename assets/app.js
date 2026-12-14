@@ -1717,9 +1717,10 @@ const CH_HEART = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-
 const CH_TIERS = [["$5", "Giving", "giving", "9c93e189-9078-42a4-8b76-a36fb964faa2"], ["$50", "Giving-er", "givinger", "c7be81e7-dea7-4bb1-ab75-1a12e3fd2c7e"], ["$100", "Giving-est", "givingest", "2707c6a5-51a4-4a9d-a726-8f53c964e76a"]];
 function renderCharity(){                          // every .charity[data-ch] box (home page + /charity/)
   const c = CHARITY, ended = !!(c && c.ends && Date.parse(c.ends) <= Date.now()), on = !!(c && c.active && c.current && !ended);
-  const nav = document.getElementById('navCharity'); if(nav) nav.hidden = !on;
+  const done = !!(ended && c && c.current);
+  const nav = document.getElementById('navCharity'); if(nav) nav.hidden = !on && !done;
   const els = [...document.querySelectorAll('.charity[data-ch]')];
-  if(!on){ els.forEach(el => el.hidden = true); return; }
+  if(!on){ if(done) charityDone(els, c); else els.forEach(el => el.hidden = true); renderCharityPage(); return; }
   const cur = c.current.value, goal = c.target && c.target.value, pct = goal ? Math.min(100, cur / goal * 100) : 0;
   const name = c.charity_name || "St. Jude Children's Research Hospital";
   const url = "https://www.twitch.tv/charity/" + (c.channel || "badge_db");
@@ -1757,13 +1758,36 @@ function renderCharity(){                          // every .charity[data-ch] bo
   CH_SHOWN = cur;
   renderCharityPage();
 }
+// the fundraiser is over: the box keeps the final total instead of disappearing
+function charityDone(els, c){
+  const cur = c.current.value, goal = c.target && c.target.value, pct = goal ? Math.min(100, cur / goal * 100) : 0;
+  const name = c.charity_name || "St. Jude Children's Research Hospital";
+  const site = c.charity_website ? (/^https?:\/\//.test(c.charity_website) ? c.charity_website : "https://www." + c.charity_website.replace(/^www\./, "") + "/") : "https://www.stjude.org/";
+  const nm = `<a class="ch-org" href="${esc(site)}" target="_blank" rel="noopener">${esc(name)}</a>`;
+  els.forEach(el => {
+    const page = el.dataset.ch === "page";
+    el.innerHTML = `<div class="ch-top"><div class="ch-logo">${c.charity_logo ? `<img src="${esc(c.charity_logo)}" alt="">` : CH_HEART}</div>
+      <div class="ch-t"><div class="ch-eb done"><i></i>Fundraiser finished</div><h2>Together we raised money for ${nm}</h2></div>
+      ${page ? "" : `<div class="ch-acts"><a class="btn ghost ch-more" href="/charity/">Learn more</a></div>`}</div>
+      <div class="ch-amt"><b>${chMoney(c.current, 2)}</b><span>${goal ? "raised of " + chMoney(c.target, 0) + " goal" : "raised"}</span>${goal ? `<em>${pct < 10 ? pct.toFixed(1) : Math.floor(pct)}%</em>` : ""}</div>
+      <div class="ch-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><div style="width:${pct}%"></div></div>
+      ${c.ends ? `<div class="ch-end"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>The fundraiser ended on <b>${fmtWhen(c.ends)}</b></div>` : ""}
+      <div class="ch-foot"><p class="ch-note">Thank you to everyone who donated. Every donation went straight to ${nm}, with no cut taken by Twitch.</p></div>`;
+    el.hidden = false;
+  });
+}
 function renderCharityPage(){                      // /charity/: the Together For Good badges, straight from events.json
   const box = document.getElementById('chBadges'); if(!box) return;
   const ev = (typeof EVENTS !== "undefined" ? EVENTS : []).find(e => /^together-for-good/.test(e.id));
   if(!ev){ box.innerHTML = `<p class="ctx">The badge details load in a moment.</p>`; return; }
-  const live = ev.start && Date.parse(ev.start) <= Date.now() && (!ev.end || Date.parse(ev.end) > Date.now());
+  const over = !!(ev.end && Date.parse(ev.end) <= Date.now());
+  const fin = CHARITY && CHARITY.ends && Date.parse(CHARITY.ends) <= Date.now();
+  const how = document.getElementById('chpHow'), lead = document.getElementById('chpLead');
+  if(how) how.hidden = !!fin;
+  if(lead && fin && CHARITY.current) lead.innerHTML = `Our 24/7 stream on <a class="ch-org" href="https://www.twitch.tv/badge_db" target="_blank" rel="noopener">Twitch</a> raised <b>${chMoney(CHARITY.current, 2)}</b> for <a class="ch-org" href="https://www.stjude.org/" target="_blank" rel="noopener">St. Jude Children's Research Hospital</a> during Together For Good 2026. Every dollar went to the hospital through Twitch's own charity tool. Thank you to everyone who gave.`;
+  const live = ev.start && Date.parse(ev.start) <= Date.now() && !over;
   const dates = ev.start ? `${fmtWhen(ev.start)}${ev.end ? ` → ${fmtWhen(ev.end, ev.end_tba)}` : ""}` : "Dates not announced";
-  box.innerHTML = `<div class="chp-evhead"><span class="pill ${live ? "live" : "soon"}">${live ? "Active now" : "Upcoming"}</span><b>${esc(ev.name)}</b><small>${dates}</small></div>
+  box.innerHTML = `<div class="chp-evhead"><span class="pill ${over ? "ended" : live ? "live" : "soon"}">${over ? "Ended" : live ? "Active now" : "Upcoming"}</span><b>${esc(ev.name)}</b><small>${dates}</small></div>
     <div class="chp-badges">${ev.badges.map((b, i) => { const t = CH_TIERS[i] || []; const set = (globalBadges.find(x => x.imgId === b.img) || {}).set || t[2] || "";
       return `<a class="chp-badge" href="${set ? `/badges/${set}/` : "#"}"><img src="${cdn(b.img)}" alt=""><div><b>${esc(b.name)}</b>${t[0] ? `<span class="chp-amt">Donate ${t[0]}+</span>` : ""}<p>${esc(b.how || "")}</p></div></a>`; }).join("")}</div>`;
 }
