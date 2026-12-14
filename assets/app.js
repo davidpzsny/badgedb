@@ -1760,7 +1760,6 @@ function renderCharity(){                          // every .charity[data-ch] bo
 }
 // the fundraiser is over: the box keeps the final total instead of disappearing
 function charityDone(els, c){
-  const cur = c.current.value, goal = c.target && c.target.value, pct = goal ? Math.min(100, cur / goal * 100) : 0;
   const name = c.charity_name || "St. Jude Children's Research Hospital";
   const site = c.charity_website ? (/^https?:\/\//.test(c.charity_website) ? c.charity_website : "https://www." + c.charity_website.replace(/^www\./, "") + "/") : "https://www.stjude.org/";
   const nm = `<a class="ch-org" href="${esc(site)}" target="_blank" rel="noopener">${esc(name)}</a>`;
@@ -1769,8 +1768,7 @@ function charityDone(els, c){
     el.innerHTML = `<div class="ch-top"><div class="ch-logo">${c.charity_logo ? `<img src="${esc(c.charity_logo)}" alt="">` : CH_HEART}</div>
       <div class="ch-t"><div class="ch-eb done"><i></i>Fundraiser finished</div><h2>Together we raised money for ${nm}</h2></div>
       ${page ? "" : `<div class="ch-acts"><a class="btn ghost ch-more" href="/charity/">Learn more</a></div>`}</div>
-      <div class="ch-amt"><b>${chMoney(c.current, 2)}</b><span>${goal ? "raised of " + chMoney(c.target, 0) + " goal" : "raised"}</span>${goal ? `<em>${pct < 10 ? pct.toFixed(1) : Math.floor(pct)}%</em>` : ""}</div>
-      <div class="ch-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}"><div style="width:${pct}%"></div></div>
+      <div class="ch-amt"><b>${chMoney(c.current, 2)}</b><span>raised in total</span></div>
       ${c.ends ? `<div class="ch-end"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>The fundraiser ended on <b>${fmtWhen(c.ends)}</b></div>` : ""}
       <div class="ch-foot"><p class="ch-note">Thank you to everyone who donated. Every donation went straight to ${nm}, with no cut taken by Twitch.</p></div>`;
     el.hidden = false;
