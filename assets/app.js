@@ -167,6 +167,7 @@ const evCost = ev => ev.badges.some(b=>b.cost==="free")?"free":ev.badges.some(b=
 // events with only the days known (time_tba): the times are a guess, so they are marked "Speculated" and countdowns get a "~"
 const SPEC_TIP = "Speculated time: only the days are known so far, the exact time is not confirmed yet.";
 // end_tba: the start is confirmed, only the day of the end is known (only the end is speculated)
+const TIME_TBA_TIP = "Twitch has announced the days, but not the exact start and end times yet.";
 const SPEC_END_TIP = "Speculated end: the start time is confirmed, only the day it ends is known.";
 const specTag = ev => ev && (ev.time_tba || ev.end_tba) ? `<span class="spec-tag" title="${ev.time_tba ? SPEC_TIP : SPEC_END_TIP}">Speculated</span>` : "";
 const cdp = ev => ev && (ev.time_tba || (ev.end_tba && status(ev) === "live")) ? "~" : "";
@@ -365,7 +366,7 @@ function eventCard(ev, st){
   const target = st==="live"?ev.end:ev.start, hoursLeft = st==="live"?(Date.parse(ev.end)-Date.now())/36e5:99, urgent = hoursLeft<48, cost = evCost(ev);
   const imgs = ev.badges.length>1 ? `<span class="tile multi">${ev.badges.slice(0,3).map(b=>tile({...b,img:cdn(b.img)})).join('')}</span>` : tile({...ev.badges[0],img:cdn(ev.badges[0].img)});
   const foot = st==="live"?`<span class="st live"></span><span class="lbl">Ends in</span><span class="${urgent?'urgent':''}" data-cd="${target}" data-cdp="${cdp(ev)}">${cdp(ev)}${countdown(target)}</span>${specTag(ev)}`
-    : st==="soon"&&awaiting(ev)?`<span class="st soon"></span><span class="lbl">Starts ${esc(startsDay(ev))}</span>`
+    : st==="soon"&&(ev.time_tba||awaiting(ev))?`<span class="st soon"></span><span class="lbl">Starts ${esc(startsDay(ev))}</span><span class="spec-tag" title="${TIME_TBA_TIP}">Time not announced</span>`
     : st==="soon"?`<span class="st soon"></span><span class="lbl">Starts in</span><span data-cd="${target}" data-cdp="${cdp(ev)}">${cdp(ev)}${countdown(target)}</span>${specTag(ev)}`
     : st==="ended"?`<span class="st ended"></span><span class="lbl">Ended ${fmt(ev.end)}</span>`:`<span class="st tba"></span><span class="lbl">Dates not announced</span>`;
   return `<button class="ev ${st}" data-ev="${ev.id}"><span class="top">${imgs}<span><span class="title">${esc(ev.name)}</span><span class="cat">${esc(ev.category)}${ev.badges.length>1?` · ${ev.badges.length} badges`:''}</span></span></span><span class="obj">${esc(ev.badges[0].how)}${ev.badges.length>1?' …':''}</span>${st==="live"?`<span class="bar ${urgent?'urgent':''}"><i style="width:${progress(ev).toFixed(1)}%"></i></span>`:''}<span class="foot">${foot}<span class="pill ${cost}">${{free:"Free",paid:"Sub / paid",na:"TBA"}[cost]}</span></span></button>`;
@@ -458,7 +459,7 @@ const fmtSpecDay = t => new Date(t).toLocaleDateString(undefined,{weekday:'short
 function leftText(r){
   const now=Date.now(), fmtD = ms => { const d=Math.floor(ms/DAY), hh=Math.floor(ms%DAY/36e5); return d ? `${d}d ${hh}h` : `${hh}h ${Math.floor(ms%36e5/6e4)}m`; };
   const p = cdp(r.ev);
-  if(r.st==="soon" && awaiting(r.ev)) return "starts "+startsDay(r.ev);
+  if(r.st==="soon" && (r.ev.time_tba || awaiting(r.ev))) return "starts "+startsDay(r.ev);
   if(r.st==="soon") return "starts in "+p+fmtD(r.s-now);
   if(r.st==="live") return p+fmtD(r.e-now)+" left";
   return "ended";
