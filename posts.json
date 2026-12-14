@@ -2408,7 +2408,7 @@
   "posted": "2026-12-14T14:20:40+00:00"
  },
  "live:world-of-tanks": {
-  "tweet": "",
+  "tweet": "2132507272202867022",
   "title": "Support a Streamer 2027",
   "set": "support-a-streamer-2027",
   "sets": [
@@ -2418,13 +2418,7 @@
    "Support a Streamer 2027"
   ],
   "posted": "2026-12-14T16:01:10+00:00",
-  "replied": "no tweet",
-  "x_text": "🟢 Now available on Twitch: Support a Streamer 2027\n\nSubscribe (Tier 1) or gift a Tier 1 sub in the World of Tanks category.\n\n⏳ Until Dec 21, 15:59 UTC\n#Twitch #TwitchBadges",
-  "x_imgs": [
-   "https://static-cdn.jtvnw.net/badges/v1/c36a1cee-b233-4e3a-8850-de5c5b87fd6b/3"
-  ],
-  "x_title": "Support a Streamer 2027",
-  "x_kind": "live",
+  "replied": true,
   "reply": "Objective, channels and exact dates: {url}"
  }
 }
