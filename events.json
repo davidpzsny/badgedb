@@ -2928,5 +2928,39 @@
     ],
     "channels_partial": true,
     "channels_note": "About 95 League of Legends co-streamers take part; these are some of them."
+  },
+  {
+    "id": "bonus-round-2026",
+    "name": "Bonus Round Gifter Badges",
+    "category": "Any",
+    "start": "2026-12-18T00:00:00Z",
+    "end": "2026-12-31T23:59:00Z",
+    "time_tba": true,
+    "badges": [
+      {
+        "name": "Epic Gifter 2026",
+        "img": "de5627e4-3d89-4b46-99c0-3109374027be",
+        "how": "Reach Level 1 on a streamer's Gifting Counter by subscribing, gifting Tier 1 subs or using Bits.",
+        "cost": "paid",
+        "how_src": "manual"
+      },
+      {
+        "name": "Ultra Gifter 2026",
+        "img": "dab312e2-783a-4683-831b-59eb15cfe491",
+        "how": "Reach Level 6 on a streamer's Gifting Counter by subscribing, gifting Tier 1 subs or using Bits.",
+        "cost": "paid",
+        "how_src": "manual"
+      },
+      {
+        "name": "Ultimate Gifter 2026",
+        "img": "d56e765a-9c0c-47ef-a8aa-fc375fbc1da0",
+        "how": "Reach Level 9 on a streamer's Gifting Counter by subscribing, gifting Tier 1 subs or using Bits.",
+        "cost": "paid",
+        "how_src": "manual"
+      }
+    ],
+    "name_src": "manual",
+    "dates_src": "manual",
+    "channel": "any"
   }
 ]
