@@ -10,6 +10,10 @@
       {
         "type": "improved",
         "text": "The charity page shows the badge event as Ended and drops the donation steps once a fundraiser is over."
+      },
+      {
+        "type": "improved",
+        "text": "The final total stays on the home page for one day after a fundraiser ends. The charity page keeps it after that and is still reachable by its link."
       }
     ]
   },

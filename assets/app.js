@@ -1718,9 +1718,16 @@ const CH_TIERS = [["$5", "Giving", "giving", "9c93e189-9078-42a4-8b76-a36fb964fa
 function renderCharity(){                          // every .charity[data-ch] box (home page + /charity/)
   const c = CHARITY, ended = !!(c && c.ends && Date.parse(c.ends) <= Date.now()), on = !!(c && c.active && c.current && !ended);
   const done = !!(ended && c && c.current);
-  const nav = document.getElementById('navCharity'); if(nav) nav.hidden = !on && !done;
+  // after a fundraiser ends the result stays on the home page for one day; the /charity/ page keeps it for good
+  const fresh = done && Date.now() < Date.parse(c.ends) + 864e5;
+  const nav = document.getElementById('navCharity'); if(nav) nav.hidden = !on && !fresh;
   const els = [...document.querySelectorAll('.charity[data-ch]')];
-  if(!on){ if(done) charityDone(els, c); else els.forEach(el => el.hidden = true); renderCharityPage(); return; }
+  if(!on){
+    const show = els.filter(el => done && (fresh || el.dataset.ch === "page"));
+    els.filter(el => !show.includes(el)).forEach(el => el.hidden = true);
+    if(show.length) charityDone(show, c);
+    renderCharityPage(); return;
+  }
   const cur = c.current.value, goal = c.target && c.target.value, pct = goal ? Math.min(100, cur / goal * 100) : 0;
   const name = c.charity_name || "St. Jude Children's Research Hospital";
   const url = "https://www.twitch.tv/charity/" + (c.channel || "badge_db");
