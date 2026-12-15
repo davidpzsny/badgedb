@@ -313,6 +313,45 @@ def global_page(sets, ev_of, by_img, now):
                                  '<div class="blist" id="gridGlobal"></div>': f'<div class="blist" id="gridGlobal">{rows}</div>'},
                 jsonld=[crumbs_ld(("Home", "/"), ("Global Badges", None))])
 
+def ics_feed(events, by_img, now):
+    """A calendar feed people can subscribe to: /events.ics. Deterministic, so a rebuild with no data
+    change leaves the file untouched. Subscribed calendars re-read it, so edits and new events follow."""
+    def esc(t):
+        return str(t or "").replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+    def fold(line):                              # iCalendar lines are at most 75 octets
+        out, cur = [], line
+        while len(cur.encode()) > 73:
+            cut = 73
+            while len(cur[:cut].encode()) > 73: cut -= 1
+            out.append(cur[:cut]); cur = " " + cur[cut:]
+        out.append(cur); return out
+    def stamp(iso, all_day):
+        d = datetime.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+        return d.strftime("%Y%m%d") if all_day else d.strftime("%Y%m%dT%H%M%SZ")
+    rows = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Badge Database//Twitch badge events//EN", "CALSCALE:GREGORIAN",
+            "METHOD:PUBLISH", "X-WR-CALNAME:Twitch Badge Events", "X-WR-TIMEZONE:UTC",
+            "X-WR-CALDESC:Every Twitch global badge event with its start and end time\\, from badgedatabase.com",
+            "REFRESH-INTERVAL;VALUE=DURATION:PT3H", "X-PUBLISHED-TTL:PT3H"]
+    keep_from = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=90)).isoformat()
+    for ev in sorted([e for e in events if e.get("start") and e.get("end")], key=lambda e: e["start"]):
+        if is_stale(ev, by_img, now) or ev["end"].replace("Z", "+00:00") < keep_from: continue   # the last 90 days and everything ahead
+        all_day = bool(ev.get("time_tba"))
+        names = [b.get("name", "") for b in ev.get("badges", [])]
+        sets = [(by_img.get(b.get("img")) or {}).get("set") for b in ev.get("badges", [])]
+        url = f"{SITE}/badges/{sets[0]}/" if len(sets) == 1 and sets[0] else f"{SITE}/timeline/"
+        lines = [f"{b.get('name','')}: {b.get('how','')}" for b in ev.get("badges", [])]
+        desc = "\n".join(lines + ["", f"All badge events: {SITE}/timeline/"])
+        if ev.get("time_tba"): desc = "Twitch has not announced the exact times yet.\n\n" + desc
+        body = ["BEGIN:VEVENT", f"UID:{ev['id']}@badgedatabase.com", f"DTSTAMP:{stamp(ev['start'], False)}",
+                f"DTSTART;VALUE=DATE:{stamp(ev['start'], True)}" if all_day else f"DTSTART:{stamp(ev['start'], False)}",
+                f"DTEND;VALUE=DATE:{stamp(ev['end'], True)}" if all_day else f"DTEND:{stamp(ev['end'], False)}",
+                f"SUMMARY:{esc(ev.get('name'))} ({esc(', '.join(names))})" if names else f"SUMMARY:{esc(ev.get('name'))}",
+                f"DESCRIPTION:{esc(desc)}", f"URL:{url}", "TRANSP:TRANSPARENT"]
+        if real_cat(ev.get("category")): body.insert(-1, f"CATEGORIES:{esc(ev['category'])}")
+        rows += body + ["END:VEVENT"]
+    rows.append("END:VCALENDAR")
+    return "\r\n".join(x for line in rows for x in fold(line)) + "\r\n"
+
 def timeline_page(events, by_img, now):
     def card(ev, b, st):
         s = by_img.get(b.get("img"))
@@ -488,6 +527,7 @@ def main():
         changed += write(f"badges/{s['set']}/index.html", badge_page(s, ev, evb, related, now, stale=is_stale(ev, by_img, now)))
     changed += write("badges/index.html", global_page(sets, ev_of, by_img, now))
     changed += write("timeline/index.html", timeline_page(events, by_img, now))
+    changed += write("events.ics", ics_feed(events, by_img, now))
     changed += write("channel/index.html", channel_page(load("channel-badges.json", [])))
     changed += write("emotes/index.html", emotes_page(load("emotes.json", [])))
     changed += write("popularity/index.html", popularity_page(sets, pop))

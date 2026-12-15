@@ -1,0 +1,1404 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Badge Database//Twitch badge events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Twitch Badge Events
+X-WR-TIMEZONE:UTC
+X-WR-CALDESC:Every Twitch global badge event with its start and end time\
+ , from badgedatabase.com
+REFRESH-INTERVAL;VALUE=DURATION:PT3H
+X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:twitchcon-sd@badgedatabase.com
+DTSTAMP:20260722T170000Z
+DTSTART:20260722T170000Z
+DTEND:20261115T235900Z
+SUMMARY:TwitchCon 2026 San Diego (BeachBall\, Taco)
+DESCRIPTION:BeachBall: Buy a 1-day TwitchCon ticket.\nTaco: Buy a 3-day T
+ witchCon ticket.\n\nAll badge events: https://badgedatabase.com/timeline
+ /
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pokemon@badgedatabase.com
+DTSTAMP:20260824T170000Z
+DTSTART:20260824T170000Z
+DTEND:20261001T070000Z
+SUMMARY:Pokémon First Partners Collection (Pichu\, Bulbasaur\, Charmande
+ r\, Squirtle)
+DESCRIPTION:Pichu: Watch 20 minutes a day for 3 days.\nBulbasaur: Sub / g
+ ift sub\, or watch 20 min a day for 3 days (1 in 3 chance).\nCharmander:
+  Sub / gift sub\, or watch 20 min a day for 3 days (1 in 3 chance).\nSqu
+ irtle: Sub / gift sub\, or watch 20 min a day for 3 days (1 in 3 chance)
+ .\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:resonance@badgedatabase.com
+DTSTAMP:20260826T160000Z
+DTSTART:20260826T160000Z
+DTEND:20260923T155900Z
+SUMMARY:Resonance: A Plague Tale Legacy (Resonance Minotaur)
+DESCRIPTION:Resonance Minotaur: Watch 60 minutes in the category.\n\nAll 
+ badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/resonance-minotaur/
+CATEGORIES:Resonance: A Plague Tale Legacy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:subtember@badgedatabase.com
+DTSTAMP:20260828T170000Z
+DTSTART:20260828T170000Z
+DTEND:20261001T170000Z
+SUMMARY:SUBtember 2026 (SUBtember 2026)
+DESCRIPTION:SUBtember 2026: Subscribe\, gift a sub\, or cheer a single Bi
+ t anywhere.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/subtember-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lego-harley@badgedatabase.com
+DTSTAMP:20260901T070000Z
+DTSTART:20260901T070000Z
+DTEND:20260920T065900Z
+SUMMARY:LEGO Batman: Harley (Harley Mayhem)
+DESCRIPTION:Harley Mayhem: Subscribe (Tier 1) or gift a Tier 1 sub in the
+  category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/harley-mayhem/
+CATEGORIES:LEGO Batman: Legacy of the Dark Knight
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elden-q1@badgedatabase.com
+DTSTAMP:20260901T070000Z
+DTSTART:20260901T070000Z
+DTEND:20260929T065900Z
+SUMMARY:Questline 1: Path of the Tarnished (Sorcerer Rogier)
+DESCRIPTION:Sorcerer Rogier: Subscribe (Tier 1) or gift a Tier 1 sub in t
+ he category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/sorcerer-rogier-elden-ring/
+CATEGORIES:ELDEN RING
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mouseathon@badgedatabase.com
+DTSTAMP:20260901T080000Z
+DTSTART:20260901T080000Z
+DTEND:20261001T070000Z
+SUMMARY:Mouseathon (Mouseathon)
+DESCRIPTION:Mouseathon: Watch ironmouse for 15 minutes.\n\nAll badge even
+ ts: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/mouseathon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dawnwalker@badgedatabase.com
+DTSTAMP:20260903T000000Z
+DTSTART:20260903T000000Z
+DTEND:20260930T235800Z
+SUMMARY:The Blood of Dawnwalker Launch (Launch\, Supporter)
+DESCRIPTION:Launch: Watch 60 minutes in the category.\nSupporter: Subscri
+ be (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge events: h
+ ttps://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:The Blood of Dawnwalker
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wardogs@badgedatabase.com
+DTSTAMP:20260903T180000Z
+DTSTART:20260903T180000Z
+DTEND:20260930T175900Z
+SUMMARY:WARDOGS (WARDOG\, WARLORD)
+DESCRIPTION:WARDOG: Watch 30 minutes in the category.\nWARLORD: Subscribe
+  (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge events: htt
+ ps://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:WARDOGS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:onimusha@badgedatabase.com
+DTSTAMP:20260904T040000Z
+DTSTART:20260904T040000Z
+DTEND:20260918T035900Z
+SUMMARY:Onimusha: Way of the Sword (Onimusha Armament)
+DESCRIPTION:Onimusha Armament: Subscribe (Tier 1) or gift a Tier 1 sub in
+  the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/onimusha-armament/
+CATEGORIES:Onimusha: Way of the Sword
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nopixel@badgedatabase.com
+DTSTAMP:20260908T040000Z
+DTSTART:20260908T040000Z
+DTEND:20260930T035900Z
+SUMMARY:nopixel V (nopixel V Launch)
+DESCRIPTION:nopixel V Launch: Subscribe (Tier 1) or gift a Tier 1 sub in 
+ the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/nopixel-v-launch/
+CATEGORIES:Grand Theft Auto V
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:solasta@badgedatabase.com
+DTSTAMP:20260908T103000Z
+DTSTART:20260908T103000Z
+DTEND:20260929T065900Z
+SUMMARY:Solasta II (Solasta II Multiplayer)
+DESCRIPTION:Solasta II Multiplayer: Watch 30 minutes in the category.\n\n
+ All badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/solasta-2-multiplayer/
+CATEGORIES:Solasta II
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blizzcon@badgedatabase.com
+DTSTAMP:20260911T170000Z
+DTSTART:20260911T170000Z
+DTEND:20260926T165900Z
+SUMMARY:BlizzCon 2026 (Diablo)
+DESCRIPTION:Diablo: Subscribe (Tier 1) or gift a Tier 1 sub in the catego
+ ry.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/diablo/
+CATEGORIES:Diablo IV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lego-joker@badgedatabase.com
+DTSTAMP:20260912T070000Z
+DTSTART:20260912T070000Z
+DTEND:20260928T065900Z
+SUMMARY:LEGO Batman: Joker (Joker Mayhem)
+DESCRIPTION:Joker Mayhem: Subscribe (Tier 1) or gift a Tier 1 sub in the 
+ category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/joker-mayhem/
+CATEGORIES:LEGO Batman: Legacy of the Dark Knight
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wolverine@badgedatabase.com
+DTSTAMP:20260914T140000Z
+DTSTART:20260914T140000Z
+DTEND:20260928T135900Z
+SUMMARY:Marvel's Wolverine (Marvel's Wolverine)
+DESCRIPTION:Marvel's Wolverine: Subscribe (Tier 1) or gift a Tier 1 sub i
+ n the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/marvels-wolverine/
+CATEGORIES:Marvel's Wolverine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dragonwilds@badgedatabase.com
+DTSTAMP:20260915T120000Z
+DTSTART:20260915T120000Z
+DTEND:20261004T165900Z
+SUMMARY:RuneScape: Dragonwilds (Dragonwilds Eye)
+DESCRIPTION:Dragonwilds Eye: Watch 30 minutes in the category.\n\nAll bad
+ ge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/runescape-dragonwilds-eye/
+CATEGORIES:RuneScape: Dragonwilds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-creeper-boss@badgedatabase.com
+DTSTAMP:20260917T180000Z
+DTSTART:20260917T180000Z
+DTEND:20260922T065800Z
+SUMMARY:TGS 2026: Blue Creeper Boss (Blue Creeper Boss)
+DESCRIPTION:Blue Creeper Boss: Subscribe (Tier 1) or gift a Tier 1 sub to
+  a streamer live in the Minecraft category.\n\nAll badge events: https:/
+ /badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/blue-creeper-boss/
+CATEGORIES:Minecraft
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsci@badgedatabase.com
+DTSTAMP:20260919T160000Z
+DTSTART:20260919T160000Z
+DTEND:20261003T035900Z
+SUMMARY:2026 World Star Challengers Invitational (WSCI 2026)
+DESCRIPTION:WSCI 2026: Subscribe (Tier 1) or gift a Tier 1 sub to a parti
+ cipating League of Legends co-streamer. Prime subs don't count.\n\nAll b
+ adge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/wsci-2026/
+CATEGORIES:League of Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:control-resonant@badgedatabase.com
+DTSTAMP:20260922T140000Z
+DTSTART:20260922T140000Z
+DTEND:20261013T135900Z
+SUMMARY:CONTROL Resonant Launch (Don't Eat The Mold\, The Inverted Man)
+DESCRIPTION:Don't Eat The Mold: Watch 60 minutes in the category.\nThe In
+ verted Man: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\n
+ All badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:CONTROL Resonant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wasteland@badgedatabase.com
+DTSTAMP:20260923T140000Z
+DTSTART:20260923T140000Z
+DTEND:20261013T135900Z
+SUMMARY:Wasteland Circuit (DRON-E)
+DESCRIPTION:DRON-E: Subscribe (Tier 1) or gift a Tier 1 sub in the catego
+ ry.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/dron-e/
+CATEGORIES:Rainbow Six Siege
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rematch-blue-lock@badgedatabase.com
+DTSTAMP:20260923T230100Z
+DTSTART:20260923T230100Z
+DTEND:20261021T225800Z
+SUMMARY:Rematch Blue Lock (Rematch Blue Lock)
+DESCRIPTION:Rematch Blue Lock: Watch 30 minutes in the category.\n\nAll b
+ adge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/rematch-blue-lock/
+CATEGORIES:REMATCH
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dnd-dungeon-masters-d20@badgedatabase.com
+DTSTAMP:20260924T011500Z
+DTSTART:20260924T011500Z
+DTEND:20261021T065800Z
+SUMMARY:D&D: World of Warcraft (d20) (d20)
+DESCRIPTION:d20: Watch twitch.tv/dnd for 30 minutes.\n\nAll badge events:
+  https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/d20/
+CATEGORIES:Dungeons & Dragons
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dnd-dungeon-masters@badgedatabase.com
+DTSTAMP:20260924T011500Z
+DTSTART:20260924T011500Z
+DTEND:20261021T065800Z
+SUMMARY:D&D: World of Warcraft (Dungeon Masters) (Ampersand)
+DESCRIPTION:Ampersand: Subscribe (Tier 1) or gift a Tier 1 sub in the cat
+ egory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/ampersand/
+CATEGORIES:Dungeons & Dragons
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:payday3@badgedatabase.com
+DTSTAMP:20260924T120000Z
+DTSTART:20260924T120000Z
+DTEND:20261010T120000Z
+SUMMARY:PAYDAY 3 (Chains\, Hoxton\, Wolf\, Dallas)
+DESCRIPTION:Chains: Watch 30 minutes.\nHoxton: Watch 60 minutes.\nWolf: W
+ atch 90 minutes.\nDallas: Subscribe (Tier 1) or gift a Tier 1 sub in the
+  category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:PAYDAY 3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atlus-2026@badgedatabase.com
+DTSTAMP:20260924T160000Z
+DTSTART:20260924T160000Z
+DTEND:20261011T065800Z
+SUMMARY:ATLUS 2026 Celebration (Koromaru\, Teddie\, Morgana\, Nahobiho)
+DESCRIPTION:Koromaru: Subscribe (Tier 1) or gift a Tier 1 sub in the Pers
+ ona 3 Reload category.\nTeddie: Subscribe (Tier 1) or gift a Tier 1 sub 
+ in the category.\nMorgana: Subscribe (Tier 1) or gift a Tier 1 sub in th
+ e category.\nNahobiho: Subscribe (Tier 1) or gift a Tier 1 sub in the ca
+ tegory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Persona 3 Reload
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:homo-tenta@badgedatabase.com
+DTSTAMP:20260924T160000Z
+DTSTART:20260924T160000Z
+DTEND:20261011T065800Z
+SUMMARY:Homo Tenta (Homo Tenta)
+DESCRIPTION:Homo Tenta: Subscribe (Tier 1) or gift a Tier 1 sub in the ca
+ tegory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/homo-tenta/
+CATEGORIES:Metaphor: ReFantazio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:big-walk@badgedatabase.com
+DTSTAMP:20260925T070000Z
+DTSTART:20260925T070000Z
+DTEND:20261004T065800Z
+SUMMARY:Big Walk (Big Walk)
+DESCRIPTION:Big Walk: Subscribe (Tier 1) or gift a Tier 1 sub in the cate
+ gory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/big-walk/
+CATEGORIES:Big Walk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ace-combat-8-nugget@badgedatabase.com
+DTSTAMP:20260928T220000Z
+DTSTART:20260928T220000Z
+DTEND:20261026T065900Z
+SUMMARY:ACE COMBAT 8 Nugget (ACE COMBAT 8 Nugget)
+DESCRIPTION:ACE COMBAT 8 Nugget: Subscribe (Tier 1) or gift a Tier 1 sub 
+ in the category.\n\nAll badge events: https://badgedatabase.com/timeline
+ /
+URL:https://badgedatabase.com/badges/ace-combat-8-nugget/
+CATEGORIES:ACE COMBAT 8: WINGS OF THEVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:witcher-3@badgedatabase.com
+DTSTAMP:20260929T100000Z
+DTSTART:20260929T100000Z
+DTEND:20261027T095900Z
+SUMMARY:Witcher 3 (Wolf Medallion)
+DESCRIPTION:Wolf Medallion: Subscribe (Tier 1) or gift a Tier 1 sub in th
+ e category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/wolf-medallion/
+CATEGORIES:The Witcher 3: Wild Hunt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elden-q2@badgedatabase.com
+DTSTAMP:20261001T070000Z
+DTSTART:20261001T070000Z
+DTEND:20261029T065900Z
+SUMMARY:Questline 2: Path of the Cardinal Sin (Bloody Finger ELDEN RING)
+DESCRIPTION:Bloody Finger ELDEN RING: Subscribe (Tier 1) or gift a Tier 1
+  sub in the category.\n\nAll badge events: https://badgedatabase.com/tim
+ eline/
+URL:https://badgedatabase.com/badges/bloody-finger-elden-ring/
+CATEGORIES:ELDEN RING
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ultramarine@badgedatabase.com
+DTSTAMP:20261001T080000Z
+DTSTART:20261001T080000Z
+DTEND:20261029T065900Z
+SUMMARY:Space Marine II 2nd Anniversary (Ultramarine)
+DESCRIPTION:Ultramarine: Subscribe (Tier 1) or gift a Tier 1 sub in the c
+ ategory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/ultramarine/
+CATEGORIES:Warhammer 40\,000: Space Marine II
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alien-isolation@badgedatabase.com
+DTSTAMP:20261001T090000Z
+DTSTART:20261001T090000Z
+DTEND:20261029T085800Z
+SUMMARY:Alien: Isolation (SEEGSON Synthetics\, Sevastopol Station)
+DESCRIPTION:SEEGSON Synthetics: Watch 30 minutes in the category.\nSevast
+ opol Station: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n
+ \nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Alien: Isolation
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yellow-party-hat@badgedatabase.com
+DTSTAMP:20261003T130000Z
+DTSTART:20261003T130000Z
+DTEND:20261004T225900Z
+SUMMARY:RuneFest 2026: official livestream (Yellow Party Hat)
+DESCRIPTION:Yellow Party Hat: Watch the official RuneFest 2026 livestream
+  for 1 hour.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/yellow-party-hat/
+CATEGORIES:Old School RuneScape
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:runescape-shrimp@badgedatabase.com
+DTSTAMP:20261003T130000Z
+DTSTART:20261003T130000Z
+DTEND:20261004T225900Z
+SUMMARY:RuneFest 2026: co-streams (RuneScape Shrimp)
+DESCRIPTION:RuneScape Shrimp: Watch 1 hour of an eligible channel co-stre
+ aming RuneFest 2026 in the Old School RuneScape category.\n\nAll badge e
+ vents: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/runescape-shrimp/
+CATEGORIES:Old School RuneScape
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dayz@badgedatabase.com
+DTSTAMP:20261008T110000Z
+DTSTART:20261008T110000Z
+DTEND:20261019T085900Z
+SUMMARY:DayZ Badlands launch (DayZ Yellow King)
+DESCRIPTION:DayZ Yellow King: Subscribe (Tier 1) or gift a Tier 1 sub in 
+ the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/dayz-yellow-king/
+CATEGORIES:DayZ
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-s-dogma-ii@badgedatabase.com
+DTSTAMP:20261008T120000Z
+DTSTART:20261008T120000Z
+DTEND:20261031T225800Z
+SUMMARY:Dragon's Dogma 2: Dark Arisen (TheDragonsDogma\, FrekiFriend)
+DESCRIPTION:TheDragonsDogma: Watch 60 minutes in the category.\nFrekiFrie
+ nd: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badg
+ e events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Dragon's Dogma II
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vaultbreakers@badgedatabase.com
+DTSTAMP:20261008T170000Z
+DTSTART:20261008T170000Z
+DTEND:20261105T165900Z
+SUMMARY:Vaultbreakers release (Vaultbreakers\, Vaultbreakers Golden)
+DESCRIPTION:Vaultbreakers: Watch 60 minutes in the category.\nVaultbreake
+ rs Golden: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nA
+ ll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Vaultbreakers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sonic-racing-crossworlds@badgedatabase.com
+DTSTAMP:20261009T160000Z
+DTSTART:20261009T160000Z
+DTEND:20261011T035800Z
+SUMMARY:CrossWorlds World Championship 2026 (CrossWorlds World Championsh
+ ip 2026)
+DESCRIPTION:CrossWorlds World Championship 2026: Subscribe (Tier 1) or gi
+ ft a Tier 1 sub in the category.\n\nAll badge events: https://badgedatab
+ ase.com/timeline/
+URL:https://badgedatabase.com/badges/crossworlds-world-championship-2026/
+CATEGORIES:Sonic Racing: CrossWorlds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lol-worlds-2026-heartsteel@badgedatabase.com
+DTSTAMP:20261014T160000Z
+DTSTART:20261014T160000Z
+DTEND:20261027T155900Z
+SUMMARY:Worlds 2026: Heartsteel Fan (Heartsteel Fan)
+DESCRIPTION:Heartsteel Fan: Watch 30 minutes in the category.\n\nAll badg
+ e events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/heartsteel-fan/
+CATEGORIES:League of Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lol-worlds-2026@badgedatabase.com
+DTSTAMP:20261014T190000Z
+DTSTART:20261014T190000Z
+DTEND:20261115T185900Z
+SUMMARY:LoL 2026 World Championship (Worlds 2026 Supporter)
+DESCRIPTION:Worlds 2026 Supporter: Subscribe (Tier 1) or gift a Tier 1 su
+ b on one of the 105 eligible League of Legends channels.\n\nAll badge ev
+ ents: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/worlds-2026-supporter/
+CATEGORIES:League of Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castlevania-belmont-s-curse@badgedatabase.com
+DTSTAMP:20261015T040000Z
+DTSTART:20261015T040000Z
+DTEND:20261102T035900Z
+SUMMARY:Castlevania: Belmont's Curse (Castlevania Belmont's Curse)
+DESCRIPTION:Castlevania Belmont's Curse: Subscribe (Tier 1) or gift a Tie
+ r 1 sub in the category.\n\nAll badge events: https://badgedatabase.com/
+ timeline/
+URL:https://badgedatabase.com/badges/castlevania-belmonts-curse/
+CATEGORIES:Castlevania: Belmont's Curse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:enshrouded@badgedatabase.com
+DTSTAMP:20261015T080000Z
+DTSTART:20261015T080000Z
+DTEND:20261029T225800Z
+SUMMARY:Enshrouded 1.0 launch (Flameborn Sigil)
+DESCRIPTION:Flameborn Sigil: Watch 15 minutes in the category.\n\nAll bad
+ ge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/flameborn-sigil/
+CATEGORIES:Enshrouded
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:streamer-awards-2026-vote@badgedatabase.com
+DTSTAMP:20261016T170000Z
+DTSTART:20261016T170000Z
+DTEND:20261017T045900Z
+SUMMARY:The Streamer Awards 2026 (Streamer Awards 2026 Vote)
+DESCRIPTION:Streamer Awards 2026 Vote: Watch 20 minutes in the category.\
+ n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/streamer-awards-2026-vote/
+CATEGORIES:The Streamer Awards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gastly@badgedatabase.com
+DTSTAMP:20261016T170000Z
+DTSTART:20261016T170000Z
+DTEND:20270130T225900Z
+SUMMARY:Pokemon Night Out 2026 (Gastly\, Haunter\, Gengar)
+DESCRIPTION:Gastly: Earn the Night Out Ball (subscribe Tier 1 or gift a T
+ ier 1 sub until Oct 25\, or watch 20 minutes until Oct 24\, 23:59 UTC)\,
+  then watch 20 minutes a day for 2 days by Nov 23\, 22:59 UTC to open it
+ .\nHaunter: Unlock Gastly\, then watch 20 minutes a day for 3 days.\nGen
+ gar: Unlock Haunter\, then watch 20 minutes a day for 3 days.\n\nAll bad
+ ge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evo-pichu@badgedatabase.com
+DTSTAMP:20261016T170000Z
+DTSTART:20261016T170000Z
+DTEND:20270130T225900Z
+SUMMARY:Evolution for Pichu (Pikachu)
+DESCRIPTION:Pikachu: Unlock Pichu\, then watch 20 minutes a day for 3 day
+ s.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/pikachu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evo-charmander@badgedatabase.com
+DTSTAMP:20261016T170000Z
+DTSTART:20261016T170000Z
+DTEND:20270130T225900Z
+SUMMARY:Evolution for Charmander (Charmeleon\, Charizard)
+DESCRIPTION:Charmeleon: Unlock Charmander\, then watch 20 minutes a day f
+ or 3 days.\nCharizard: Unlock Charmeleon\, then watch 20 minutes a day f
+ or 3 days.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evo-bulbasaur@badgedatabase.com
+DTSTAMP:20261016T170000Z
+DTSTART:20261016T170000Z
+DTEND:20270130T225900Z
+SUMMARY:Evolution for Bulbasaur (Ivysaur\, Venusaur)
+DESCRIPTION:Ivysaur: Unlock Bulbasaur\, then watch 20 minutes a day for 3
+  days.\nVenusaur: Unlock Ivysaur\, then watch 20 minutes a day for 3 day
+ s.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evo-squirtle@badgedatabase.com
+DTSTAMP:20261016T170000Z
+DTSTART:20261016T170000Z
+DTEND:20270130T225900Z
+SUMMARY:Evolution for Squirtle (Wartortle\, Blastoise)
+DESCRIPTION:Wartortle: Unlock Squirtle\, then watch 20 minutes a day for 
+ 3 days.\nBlastoise: Unlock Wartortle\, then watch 20 minutes a day for 3
+  days.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyberpunk-2077@badgedatabase.com
+DTSTAMP:20261019T220100Z
+DTSTART:20261019T220100Z
+DTEND:20261020T220000Z
+SUMMARY:Cyberpunk: Edgerunners 2 (Edgerunners D\, Edgerunners Talia\, Edg
+ erunners Weak)
+DESCRIPTION:Edgerunners D: Watch 15 minutes on twitch.tv/cdprojektred or 
+ twitch.tv/cdprojektredjapan.\nEdgerunners Talia: Watch 15 minutes on twi
+ tch.tv/cdprojektred or twitch.tv/cdprojektredjapan.\nEdgerunners Weak: W
+ atch 15 minutes on twitch.tv/cdprojektred or twitch.tv/cdprojektredjapan
+ .\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Cyberpunk 2077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beagoldfish@badgedatabase.com
+DTSTAMP:20261020T190000Z
+DTSTART:20261020T190000Z
+DTEND:20261103T195959Z
+SUMMARY:Apple TV (BeAGoldfish\, BelieveInRichmond)
+DESCRIPTION:BeAGoldfish: Subscribe (Tier 1) or gift a Tier 1 sub on any c
+ hannel.\nBelieveInRichmond: Subscribe (Tier 1) or gift a Tier 1 sub on a
+ ny channel.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:qsmp-2-season-2@badgedatabase.com
+DTSTAMP:20261021T130000Z
+DTSTART:20261021T130000Z
+DTEND:20261118T125900Z
+SUMMARY:QSMP 2 Season 2 (QSMP2)
+DESCRIPTION:QSMP2: Watch 1 hour on twitch.tv/qsmp\, twitch.tv/quackity or
+  twitch.tv/quackitytoo (QSMP category).\n\nAll badge events: https://bad
+ gedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/qsmp2/
+CATEGORIES:QSMP
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:witchspire@badgedatabase.com
+DTSTAMP:20261021T160000Z
+DTSTART:20261021T160000Z
+DTEND:20261031T075900Z
+SUMMARY:Witchspire (Gold Stamp\, Witchspire Logo\, Witch Hat)
+DESCRIPTION:Gold Stamp: Watch 240 minutes in the category.\nWitchspire Lo
+ go: Watch 60 minutes in the category.\nWitch Hat: Subscribe (Tier 1) or 
+ gift a Tier 1 sub in the category.\n\nAll badge events: https://badgedat
+ abase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Witchspire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyberpunk-2077-the-mox@badgedatabase.com
+DTSTAMP:20261022T100000Z
+DTSTART:20261022T100000Z
+DTEND:20261119T095900Z
+SUMMARY:Cyberpunk 2077: The Mox (The Mox)
+DESCRIPTION:The Mox: Subscribe (Tier 1) or gift a Tier 1 sub in the categ
+ ory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/the-mox/
+CATEGORIES:Cyberpunk 2077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gray-zone-warfare-gold@badgedatabase.com
+DTSTAMP:20261022T160000Z
+DTSTART:20261022T160000Z
+DTEND:20261106T125800Z
+SUMMARY:Gray Zone Warfare (Gray Zone Warfare (Gold))
+DESCRIPTION:Gray Zone Warfare (Gold): Subscribe (Tier 1) or gift a Tier 1
+  sub on one of the 38 participating Gray Zone Warfare channels.\n\nAll b
+ adge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/gray-zone-warfare-gold/
+CATEGORIES:Gray Zone Warfare
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:call-of-duty-modern-warfare-4@badgedatabase.com
+DTSTAMP:20261023T170000Z
+DTSTART:20261023T170000Z
+DTEND:20261113T175900Z
+SUMMARY:Call of Duty: Modern Warfare 4 (Modern Warfare 4)
+DESCRIPTION:Modern Warfare 4: Subscribe (Tier 1) or gift a Tier 1 sub in 
+ the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/modern-warfare-4/
+CATEGORIES:Call of Duty: Modern Warfare 4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hunt-showdown-1896@badgedatabase.com
+DTSTAMP:20261026T145400Z
+DTSTART:20261026T145400Z
+DTEND:20261109T135900Z
+SUMMARY:Hunt: Showdown 1896 (Hunt Red\, Hunt White)
+DESCRIPTION:Hunt Red: Subscribe (Tier 1) or gift a Tier 1 sub in the cate
+ gory.\nHunt White: Watch 15 minutes in the category.\n\nAll badge events
+ : https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Hunt: Showdown 1896
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lol-worlds-2026-fans@badgedatabase.com
+DTSTAMP:20261027T160000Z
+DTSTART:20261027T160000Z
+DTEND:20261107T155900Z
+SUMMARY:Worlds 2026: True Damage Fan (True Damage Fan)
+DESCRIPTION:True Damage Fan: Watch 30 minutes in the category.\n\nAll bad
+ ge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/true-damage-fan/
+CATEGORIES:League of Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ffxiv@badgedatabase.com
+DTSTAMP:20261030T150000Z
+DTSTART:20261030T150000Z
+DTEND:20261101T145800Z
+SUMMARY:Final Fantasy XIV Fan Festival 2026 JP (Alpha Chat) (Alpha Chat)
+DESCRIPTION:Alpha Chat: Watch 1 hour in the category.\n\nAll badge events
+ : https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/final-fantasy-xiv-fan-festival-2026-
+ jp---alpha-chat/
+CATEGORIES:FINAL FANTASY XIV ONLINE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ffxiv-quest-complete-chat@badgedatabase.com
+DTSTAMP:20261030T150100Z
+DTSTART:20261030T150100Z
+DTEND:20261101T145800Z
+SUMMARY:Final Fantasy XIV Fan Festival 2026 JP (Quest Complete Chat) (Que
+ st Complete Chat)
+DESCRIPTION:Quest Complete Chat: Watch 1 hour on twitch.tv/finalfantasyxi
+ v (FINAL FANTASY XIV ONLINE category).\n\nAll badge events: https://badg
+ edatabase.com/timeline/
+URL:https://badgedatabase.com/badges/final-fantasy-xiv-fan-festival-2026-
+ jp---quest-complete-chat/
+CATEGORIES:FINAL FANTASY XIV ONLINE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbd-halloween-2026@badgedatabase.com
+DTSTAMP:20261030T210000Z
+DTSTART:20261030T210000Z
+DTEND:20261109T075800Z
+SUMMARY:Dead by Daylight (DbD Halloween 2026)
+DESCRIPTION:DbD Halloween 2026: Subscribe (Tier 1) or gift a Tier 1 sub i
+ n the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/dbd-halloween-2026/
+CATEGORIES:Dead by Daylight
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elden-q3@badgedatabase.com
+DTSTAMP:20261102T070000Z
+DTSTART:20261102T070000Z
+DTEND:20261130T065900Z
+SUMMARY:Questline 3: Path of the Elden Lord (Warrior Jar Alexander)
+DESCRIPTION:Warrior Jar Alexander: Subscribe (Tier 1) or gift a Tier 1 su
+ b in the category.\n\nAll badge events: https://badgedatabase.com/timeli
+ ne/
+URL:https://badgedatabase.com/badges/warrior-jar-alexander/
+CATEGORIES:ELDEN RING
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wow-forever@badgedatabase.com
+DTSTAMP:20261104T160000Z
+DTSTART:20261104T160000Z
+DTEND:20261201T075800Z
+SUMMARY:World of Warcraft: Forever (Horde\, Alliance)
+DESCRIPTION:Horde: Subscribe (Tier 1) or gift a Tier 1 sub in the categor
+ y.\nAlliance: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n
+ \nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:World of Warcraft
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:payday-3@badgedatabase.com
+DTSTAMP:20261106T120000Z
+DTSTART:20261106T120000Z
+DTEND:20261127T115900Z
+SUMMARY:PAYDAY 3 (Joy\, Clover\, KawaiiDozer\, Pearl)
+DESCRIPTION:Joy: Watch 90 minutes in the category.\nClover: Watch 30 minu
+ tes in the category.\nKawaiiDozer: Subscribe (Tier 1) or gift a Tier 1 s
+ ub in the category.\nPearl: Watch 60 minutes in the category.\n\nAll bad
+ ge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:PAYDAY 3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lol-worlds-2026-pentakill@badgedatabase.com
+DTSTAMP:20261107T160000Z
+DTSTART:20261107T160000Z
+DTEND:20261113T155900Z
+SUMMARY:Worlds 2026: Pentakill Fan (Pentakill Fan)
+DESCRIPTION:Pentakill Fan: Watch 30 minutes in the category.\n\nAll badge
+  events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/pentakill-fan/
+CATEGORIES:League of Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:streamer-awards-2026-vote-nov@badgedatabase.com
+DTSTAMP:20261112T170000Z
+DTSTART:20261112T170000Z
+DTEND:20261113T075900Z
+SUMMARY:The Streamer Awards 2026 (November) (Streamer Awards 2026 Vote)
+DESCRIPTION:Streamer Awards 2026 Vote: Watch 15 minutes on twitch.tv/qtci
+ nderella in The Streamer Awards category.\n\nAll badge events: https://b
+ adgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/streamer-awards-2026-vote/
+CATEGORIES:The Streamer Awards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-guilds@badgedatabase.com
+DTSTAMP:20261113T000000Z
+DTSTART:20261113T000000Z
+DTEND:20270107T235900Z
+SUMMARY:Unity Guilds (Unity Guilds)
+DESCRIPTION:Unity Guilds: For streamers only: be a Partner or Affiliate\,
+  complete the Streamer Survey in your dashboard\, apply to a Unity Guild
+  (Asian\, Black\, Disability\, Indigenous\, Latin\, Pride or Women's) be
+ fore January 8\, 2027\, get accepted and join the Discord server.\n\nAll
+  badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:minecraft-golden-frog@badgedatabase.com
+DTSTAMP:20261113T030000Z
+DTSTART:20261113T030000Z
+DTEND:20261113T055900Z
+SUMMARY:The Streamer Awards 2026: Minecraft Golden Frog (Minecraft Golden
+  Frog)
+DESCRIPTION:Minecraft Golden Frog: Watch 15 minutes on twitch.tv/qtcinder
+ ella in The Streamer Awards category.\n\nAll badge events: https://badge
+ database.com/timeline/
+URL:https://badgedatabase.com/badges/minecraft-golden-frog/
+CATEGORIES:The Streamer Awards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lol-worlds-2026-kda@badgedatabase.com
+DTSTAMP:20261113T160000Z
+DTSTART:20261113T160000Z
+DTEND:20261115T155900Z
+SUMMARY:Worlds 2026: K/DA Fan (K/DA Fan)
+DESCRIPTION:K/DA Fan: Watch 30 minutes in the category.\n\nAll badge even
+ ts: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/kda-fan/
+CATEGORIES:League of Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jordan-x-space-jam-nov13@badgedatabase.com
+DTSTAMP:20261113T202500Z
+DTSTART:20261113T202500Z
+DTEND:20261114T075900Z
+SUMMARY:Space Jam's 30th Anniversary (Nov 13) (Jordan x Space Jam)
+DESCRIPTION:Jordan x Space Jam: Watch 15 minutes on twitch.tv/samham.\n\n
+ All badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/jordan-x-space-jam/
+CATEGORIES:IRL
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:metaphor-refantazio@badgedatabase.com
+DTSTAMP:20261114T180000Z
+DTSTART:20261114T180000Z
+DTEND:20261212T175900Z
+SUMMARY:Metaphor: ReFantazio (Gallica)
+DESCRIPTION:Gallica: Subscribe (Tier 1) or gift a Tier 1 sub in the categ
+ ory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/gallica/
+CATEGORIES:Metaphor: ReFantazio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jordan-x-space-jam-nov14@badgedatabase.com
+DTSTAMP:20261114T181500Z
+DTSTART:20261114T181500Z
+DTEND:20261114T192900Z
+SUMMARY:Space Jam's 30th Anniversary (Nov 14) (Jordan x Space Jam)
+DESCRIPTION:Jordan x Space Jam: Watch 15 minutes on twitch.tv/realkatieb\
+ , twitch.tv/itspikaaa or twitch.tv/samham.\n\nAll badge events: https://
+ badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/jordan-x-space-jam/
+CATEGORIES:IRL
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jordan-x-space-jam@badgedatabase.com
+DTSTAMP:20261115T220000Z
+DTSTART:20261115T220000Z
+DTEND:20261115T224500Z
+SUMMARY:Space Jam's 30th Anniversary (Jordan x Space Jam)
+DESCRIPTION:Jordan x Space Jam: Watch 15 minutes on one of the two eligib
+ le channels (not named yet).\n\nAll badge events: https://badgedatabase.
+ com/timeline/
+URL:https://badgedatabase.com/badges/jordan-x-space-jam/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:doom-the-dark-ages@badgedatabase.com
+DTSTAMP:20261116T170000Z
+DTSTART:20261116T170000Z
+DTEND:20261211T165900Z
+SUMMARY:DOOM: The Dark Ages (DOOM: The Dark Ages)
+DESCRIPTION:DOOM: The Dark Ages: Subscribe (Tier 1) or gift a Tier 1 sub 
+ in the category.\n\nAll badge events: https://badgedatabase.com/timeline
+ /
+URL:https://badgedatabase.com/badges/doom-the-dark-ages/
+CATEGORIES:DOOM: The Dark Ages
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gta-6@badgedatabase.com
+DTSTAMP:20261118T110000Z
+DTSTART:20261118T110000Z
+DTEND:20261201T075900Z
+SUMMARY:Grand Theft Auto VI (Welcome 2 Miami\, Scored Big\, Bleed Miami\,
+  Purple Chain\, Bronze Chain\, Silver Chain\, Gold Chain\, Diamond Chain
+ \, Miami Chain\, Golden Iguana)
+DESCRIPTION:Welcome 2 Miami: Each Tier 1 sub (or gift) in the category gi
+ ves one random Heist badge + emote\; 3 subs give all.\nScored Big: Each 
+ Tier 1 sub (or gift) in the category gives one random Heist badge + emot
+ e\; 3 subs give all.\nBleed Miami: Each Tier 1 sub (or gift) in the cate
+ gory gives one random Heist badge + emote\; 3 subs give all.\nPurple Cha
+ in: Watch 1 hour a day in the category for 1 day.\nBronze Chain: Watch 1
+  hour a day in the category for 2 days.\nSilver Chain: Watch 1 hour a da
+ y in the category for 3 days.\nGold Chain: Watch 1 hour a day in the cat
+ egory for 4 days.\nDiamond Chain: Watch 1 hour a day in the category for
+  5 days.\nMiami Chain: Watch 1 hour a day in the category for 6 days.\nG
+ olden Iguana: Collect every GTAVI badge and emote.\n\nAll badge events: 
+ https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Grand Theft Auto VI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:osrs-hardcore-worlds@badgedatabase.com
+DTSTAMP:20261118T130400Z
+DTSTART:20261118T130400Z
+DTEND:20261130T235900Z
+SUMMARY:Old School RuneScape Hardcore Worlds (RuneScape Bones\, RuneScape
+  Gnome Plush)
+DESCRIPTION:RuneScape Bones: Watch 60 minutes in the category.\nRuneScape
+  Gnome Plush: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n
+ \nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Old School RuneScape
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jordan-x-space-jam-nov19@badgedatabase.com
+DTSTAMP:20261119T200000Z
+DTSTART:20261119T200000Z
+DTEND:20261120T205900Z
+SUMMARY:Space Jam's 30th Anniversary (Nov 19) (Jordan x Space Jam)
+DESCRIPTION:Jordan x Space Jam: Watch 15 minutes on twitch.tv/samham in t
+ he Grand Theft Auto VI category.\n\nAll badge events: https://badgedatab
+ ase.com/timeline/
+URL:https://badgedatabase.com/badges/jordan-x-space-jam/
+CATEGORIES:Grand Theft Auto VI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:osrs-santa-hat@badgedatabase.com
+DTSTAMP:20261201T000000Z
+DTSTART:20261201T000000Z
+DTEND:20261227T235900Z
+SUMMARY:Old School RuneScape (RuneScape Santa Hat)
+DESCRIPTION:RuneScape Santa Hat: Watch 60 minutes in the category.\n\nAll
+  badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/runescape-santa-hat/
+CATEGORIES:Old School RuneScape
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-for-good-2026@badgedatabase.com
+DTSTAMP:20261201T080000Z
+DTSTART:20261201T080000Z
+DTEND:20261214T080000Z
+SUMMARY:Together For Good 2026 (Giving\, Giving-er\, Giving-est)
+DESCRIPTION:Giving: Donate $5 or more to an eligible charity during Toget
+ her for Good 2026. You will get your badge after a week.\nGiving-er: Don
+ ate $50 or more to an eligible charity during Together for Good 2026. Yo
+ u will get your badge after a week.\nGiving-est: Donate $100 or more to 
+ an eligible charity during Together for Good 2026. You will get your bad
+ ge after a week.\n\nAll badge events: https://badgedatabase.com/timeline
+ /
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Charity streams
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:witcher-3-wild-hunt-remastered@badgedatabase.com
+DTSTAMP:20261201T110400Z
+DTSTART:20261201T110400Z
+DTEND:20261214T105900Z
+SUMMARY:The Witcher 3: Wild Hunt – Remastered (Witcher Holidays Ciri\, 
+ Witcher Holidays Geralt)
+DESCRIPTION:Witcher Holidays Ciri: Subscribe (Tier 1) or gift a Tier 1 su
+ b in the category.\nWitcher Holidays Geralt: Watch 30 minutes in the cat
+ egory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:The Witcher 3: Wild Hunt Remastered
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:two-point-museum@badgedatabase.com
+DTSTAMP:20261201T150000Z
+DTSTART:20261201T150000Z
+DTEND:20261229T145800Z
+SUMMARY:Two Point Museum (Two Point Dino\, Two Point Pet Rock)
+DESCRIPTION:Two Point Dino: Subscribe (Tier 1) or gift a Tier 1 sub in th
+ e category.\nTwo Point Pet Rock: Watch 30 minutes in the category.\n\nAl
+ l badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Two Point Museum
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fallout-76-world-pets@badgedatabase.com
+DTSTAMP:20261201T170000Z
+DTSTART:20261201T170000Z
+DTEND:20261228T165900Z
+SUMMARY:Fallout 76 (Fallout 76: World Pets)
+DESCRIPTION:Fallout 76: World Pets: Subscribe (Tier 1) or gift a Tier 1 s
+ ub in the category.\n\nAll badge events: https://badgedatabase.com/timel
+ ine/
+URL:https://badgedatabase.com/badges/fallout-76-world-pets/
+CATEGORIES:Fallout 76
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:clixmas@badgedatabase.com
+DTSTAMP:20261202T080000Z
+DTSTART:20261202T080000Z
+DTEND:20261213T232900Z
+SUMMARY:Clixmas (Clixmas\, Santa Clix)
+DESCRIPTION:Clixmas: Watch Clix's channel for 3 hours during Clixmas.\nSa
+ nta Clix: Gift 3 Tier 1 subs in Clix's channel during Clixmas.\n\nAll ba
+ dge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Special Events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:runescape-december@badgedatabase.com
+DTSTAMP:20261202T110000Z
+DTSTART:20261202T110000Z
+DTEND:20261217T235900Z
+SUMMARY:RuneScape (RuneScape Quest Icon)
+DESCRIPTION:RuneScape Quest Icon: Watch 60 minutes in the RuneScape categ
+ ory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/runescape-quest-icon/
+CATEGORIES:RuneScape
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ace-combat-8-tasha@badgedatabase.com
+DTSTAMP:20261203T080000Z
+DTSTART:20261203T080000Z
+DTEND:20261231T075900Z
+SUMMARY:ACE COMBAT 8: WINGS OF THEVE (ACE COMBAT 8 Tasha)
+DESCRIPTION:ACE COMBAT 8 Tasha: Subscribe or gift a Tier 1 sub in the ACE
+  COMBAT 8: WINGS OF THEVE category.\n\nAll badge events: https://badgeda
+ tabase.com/timeline/
+URL:https://badgedatabase.com/badges/ace-combat-8-tasha/
+CATEGORIES:ACE COMBAT 8: WINGS OF THEVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-man@badgedatabase.com
+DTSTAMP:20261204T080000Z
+DTSTART:20261204T080000Z
+DTEND:20261219T075900Z
+SUMMARY:Capcom (Mega Man)
+DESCRIPTION:Mega Man: Subscribe (Tier 1) or gift a Tier 1 sub in one of t
+ he 10 eligible Capcom categories.\n\nAll badge events: https://badgedata
+ base.com/timeline/
+URL:https://badgedatabase.com/badges/mega-man/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aion-2@badgedatabase.com
+DTSTAMP:20261204T080000Z
+DTSTART:20261204T080000Z
+DTEND:20261219T075800Z
+SUMMARY:Aion 2 Season 2 Launch (Aion 2)
+DESCRIPTION:Aion 2: Subscribe or gift a Tier 1 sub in the AION 2 category
+ .\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/aion-2/
+CATEGORIES:AION 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast53@badgedatabase.com
+DTSTAMP:20261204T080000Z
+DTSTART:20261204T080000Z
+DTEND:20261207T075900Z
+SUMMARY:Fast 53 (Fast53)
+DESCRIPTION:Fast53: Watch 10 hours in the Fast53 category.\n\nAll badge e
+ vents: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/fast53/
+CATEGORIES:Fast53
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marvel-rivals@badgedatabase.com
+DTSTAMP:20261204T080000Z
+DTSTART:20261204T080000Z
+DTEND:20261219T075800Z
+SUMMARY:Marvel Rivals (Jeff-Pool)
+DESCRIPTION:Jeff-Pool: Subscribe or gift a Tier 1 sub in the Marvel Rival
+ s category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/jeff-pool/
+CATEGORIES:Marvel Rivals
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elden-q4@badgedatabase.com
+DTSTAMP:20261204T080000Z
+DTSTART:20261204T080000Z
+DTEND:20270101T075900Z
+SUMMARY:Elden Ring (St. Trina)
+DESCRIPTION:St. Trina: Subscribe or gift a Tier 1 sub in the ELDEN RING c
+ ategory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/st-trina/
+CATEGORIES:ELDEN RING
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gran-turismo-7@badgedatabase.com
+DTSTAMP:20261205T080000Z
+DTSTART:20261205T080000Z
+DTEND:20261219T075900Z
+SUMMARY:Gran Turismo (2026 GTWS Finals - Skyline)
+DESCRIPTION:2026 GTWS Finals - Skyline: Subscribe (Tier 1) or gift a Tier
+  1 sub in the Gran Turismo 7 category.\n\nAll badge events: https://badg
+ edatabase.com/timeline/
+URL:https://badgedatabase.com/badges/2026-gtws-finals---skyline/
+CATEGORIES:Gran Turismo 7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arc-raiders@badgedatabase.com
+DTSTAMP:20261208T110000Z
+DTSTART:20261208T110000Z
+DTEND:20270105T105900Z
+SUMMARY:Arc Raiders (ARC Duck\, ARC Logo)
+DESCRIPTION:ARC Duck: Subscribe (Tier 1) or gift a Tier 1 sub in the ARC 
+ Raiders category.\nARC Logo: Watch 30 minutes in the ARC Raiders categor
+ y.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:ARC Raiders
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dragonwilds-prayer-icon@badgedatabase.com
+DTSTAMP:20261208T120000Z
+DTSTART:20261208T120000Z
+DTEND:20261219T235900Z
+SUMMARY:RuneScape: Dragonwilds (Dragonwilds Prayer Icon)
+DESCRIPTION:Dragonwilds Prayer Icon: Watch an eligible RuneScape: Dragonw
+ ilds stream celebrating the launch of Luminance (the Prayer skill).\n\nA
+ ll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/dragonwilds-prayer-icon/
+CATEGORIES:RuneScape: Dragonwilds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:twitch-recap-2026@badgedatabase.com
+DTSTAMP:20261208T140000Z
+DTSTART:20261208T140000Z
+DTEND:20270108T140000Z
+SUMMARY:Twitch Recap (Purple Recap\, Silver Recap\, Gold Recap)
+DESCRIPTION:Purple Recap: Unlock Silver Recap\, then watch 20 minutes a d
+ ay for 2 days.\nSilver Recap: View your 2026 Twitch Recap at twitch.tv/a
+ nnual-recap.\nGold Recap: Unlock Purple Recap\, then watch 20 minutes a 
+ day for 2 days.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-legends@badgedatabase.com
+DTSTAMP:20261208T180000Z
+DTSTART:20261208T180000Z
+DTEND:20261218T175900Z
+SUMMARY:Apex Legends (Apex Sigil\, Predator Icon)
+DESCRIPTION:Apex Sigil: Watch 30 minutes in the Apex Legends category.\nP
+ redator Icon: Subscribe or gift a Tier 1 sub in the Apex Legends categor
+ y.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Apex Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:warframe-tau@badgedatabase.com
+DTSTAMP:20261209T170000Z
+DTSTART:20261209T170000Z
+DTEND:20261223T165900Z
+SUMMARY:Warframe Tau (Brysko\, Xenoflora)
+DESCRIPTION:Brysko: Subscribe (Tier 1) or gift a Tier 1 sub in the Warfra
+ me category.\nXenoflora: Watch 30 minutes in the Warframe category.\n\nA
+ ll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Warframe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rust@badgedatabase.com
+DTSTAMP:20261209T190000Z
+DTSTART:20261209T190000Z
+DTEND:20270103T075800Z
+SUMMARY:RUST (Rustmas 2026)
+DESCRIPTION:Rustmas 2026: Subscribe (Tier 1) or gift a Tier 1 sub in the 
+ category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/rustmas-2026/
+CATEGORIES:Rust
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dungeons-and-dragons@badgedatabase.com
+DTSTAMP:20261209T200000Z
+DTSTART:20261209T200000Z
+DTEND:20261231T075800Z
+SUMMARY:Dungeons & Dragons (D&D Red Dragon\, D&D Mimic)
+DESCRIPTION:D&D Red Dragon: Watch 30 minutes on the dnd channel.\nD&D Mim
+ ic: Subscribe (Tier 1) or gift a Tier 1 sub in the Dungeons & Dragons ca
+ tegory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Dungeons & Dragons
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:psyduck-golduck@badgedatabase.com
+DTSTAMP:20261210T180000Z
+DTSTART:20261210T180000Z
+DTEND:20270302T080000Z
+SUMMARY:Psyduck & Golduck (Psyduck\, Golduck)
+DESCRIPTION:Psyduck: Subscribe or gift a Tier 1 sub\, watch 20 minutes be
+ fore Jan 1\, 06:00 UTC\, then watch 20 minutes a day for 2 more days\, t
+ o open a blue Great Ball. It unlocks one of Psyduck\, Slowpoke or Munchl
+ ax\, a 1 in 3 chance for each.\nGolduck: Unlock Psyduck\, then watch 20 
+ minutes a day for 3 days.\n\nAll badge events: https://badgedatabase.com
+ /timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:piplup-evolutions@badgedatabase.com
+DTSTAMP:20261210T180000Z
+DTSTART:20261210T180000Z
+DTEND:20270302T080000Z
+SUMMARY:Piplup & evolutions (Piplup\, Prinplup\, Empoleon)
+DESCRIPTION:Piplup: Watch 20 minutes before Jan 1\, 06:00 UTC\, then watc
+ h 20 minutes a day for 2 more days\, to open a Poke Ball\, which unlocks
+  Piplup.\nPrinplup: Unlock Piplup\, then watch 20 minutes a day for 3 da
+ ys.\nEmpoleon: Unlock Prinplup\, then watch 20 minutes a day for 3 days.
+ \n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:munchlax-snorlax@badgedatabase.com
+DTSTAMP:20261210T180000Z
+DTSTART:20261210T180000Z
+DTEND:20270302T080000Z
+SUMMARY:Munchlax & Snorlax (Munchlax\, Snorlax)
+DESCRIPTION:Munchlax: Subscribe or gift a Tier 1 sub\, watch 20 minutes b
+ efore Jan 1\, 06:00 UTC\, then watch 20 minutes a day for 2 more days\, 
+ to open a blue Great Ball. It unlocks one of Psyduck\, Slowpoke or Munch
+ lax\, a 1 in 3 chance for each.\nSnorlax: Unlock Munchlax\, then watch 2
+ 0 minutes a day for 3 days.\n\nAll badge events: https://badgedatabase.c
+ om/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:slowpoke-slowbro@badgedatabase.com
+DTSTAMP:20261210T180000Z
+DTSTART:20261210T180000Z
+DTEND:20270302T080000Z
+SUMMARY:Slowpoke & Slowbro (Slowpoke\, Slowbro)
+DESCRIPTION:Slowpoke: Subscribe or gift a Tier 1 sub\, watch 20 minutes b
+ efore Jan 1\, 06:00 UTC\, then watch 20 minutes a day for 2 more days\, 
+ to open a blue Great Ball. It unlocks one of Psyduck\, Slowpoke or Munch
+ lax\, a 1 in 3 chance for each.\nSlowbro: Unlock Slowpoke\, then watch 2
+ 0 minutes a day for 3 days.\n\nAll badge events: https://badgedatabase.c
+ om/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:the-cube@badgedatabase.com
+DTSTAMP:20261211T003000Z
+DTSTART:20261211T003000Z
+DTEND:20261211T042900Z
+SUMMARY:The Game Awards (The CUBE)
+DESCRIPTION:The CUBE: Watch 45 minutes in the The Game Awards category.\n
+ \nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/the-cube/
+CATEGORIES:The Game Awards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sea-of-thieves@badgedatabase.com
+DTSTAMP:20261211T100000Z
+DTSTART:20261211T100000Z
+DTEND:20261230T095900Z
+SUMMARY:Sea of Thieves (Festive Gift\, Festive Skull)
+DESCRIPTION:Festive Gift: Subscribe or gift 2 Tier 1 subs in the Sea of T
+ hieves category.\nFestive Skull: Subscribe or gift 3 Tier 1 subs in the 
+ Sea of Thieves category.\n\nAll badge events: https://badgedatabase.com/
+ timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Sea of Thieves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eft@badgedatabase.com
+DTSTAMP:20261211T150000Z
+DTSTART:20261211T150000Z
+DTEND:20261225T145900Z
+SUMMARY:Escape From Tarkov (Extraction_in)
+DESCRIPTION:Extraction_in: Watch 15 minutes in the category.\n\nAll badge
+  events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/extractionin/
+CATEGORIES:Escape from Tarkov
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:merlies@badgedatabase.com
+DTSTAMP:20261214T010000Z
+DTSTART:20261214T010000Z
+DTEND:20270110T225900Z
+SUMMARY:The Merlies (Merlies)
+DESCRIPTION:Merlies: Watch 30 minutes in The Merlies category.\n\nAll bad
+ ge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/merlies/
+CATEGORIES:The Merlies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-tanks@badgedatabase.com
+DTSTAMP:20261214T160000Z
+DTSTART:20261214T160000Z
+DTEND:20261221T155900Z
+SUMMARY:World of Tanks (Support a Streamer 2027)
+DESCRIPTION:Support a Streamer 2027: Subscribe (Tier 1) or gift a Tier 1 
+ sub in the category.\n\nAll badge events: https://badgedatabase.com/time
+ line/
+URL:https://badgedatabase.com/badges/support-a-streamer-2027/
+CATEGORIES:World of Tanks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bonus-round-2026@badgedatabase.com
+DTSTAMP:20261218T180000Z
+DTSTART:20261218T180000Z
+DTEND:20270101T075900Z
+SUMMARY:Bonus Round Gifter Badges (Epic Gifter 2026\, Ultra Gifter 2026\,
+  Ultimate Gifter 2026)
+DESCRIPTION:Epic Gifter 2026: Reach Level 1 on a streamer's Gifting Count
+ er by gifting Tier 1 subs.\nUltra Gifter 2026: Reach Level 6 on a stream
+ er's Gifting Counter by gifting Tier 1 subs.\nUltimate Gifter 2026: Reac
+ h Level 9 on a streamer's Gifting Counter by gifting Tier 1 subs.\n\nAll
+  badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:twitchcon-berlin@badgedatabase.com
+DTSTAMP:20270522T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:TwitchCon 2027 Berlin (TwitchCon Berlin badges)
+DESCRIPTION:Twitch has not announced the exact times yet.\n\nTwitchCon Be
+ rlin badges: TwitchCon always ships its own badges\, expected again this
+  year.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

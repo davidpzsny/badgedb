@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-15",
+    "title": "Calendar feed",
+    "items": [
+      {
+        "type": "new",
+        "text": "You can subscribe to the badge events in your own calendar. Add to calendar on the Timeline page gives you a feed for Apple Calendar, Google Calendar or Outlook that updates itself: new events appear and changed dates move on their own."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
     "title": "Bonus Round times",
     "items": [
       {
