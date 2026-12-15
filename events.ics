@@ -10,1364 +10,3022 @@ X-WR-CALDESC:Every Twitch global badge event with its start and end time\
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:twitchcon-sd@badgedatabase.com
+UID:twitchcon-sd-start@badgedatabase.com
 DTSTAMP:20260722T170000Z
-DTSTART:20260722T170000Z
-DTEND:20261115T235900Z
-SUMMARY:TwitchCon 2026 San Diego (BeachBall\, Taco)
-DESCRIPTION:BeachBall: Buy a 1-day TwitchCon ticket.\nTaco: Buy a 3-day T
- witchCon ticket.\n\nAll badge events: https://badgedatabase.com/timeline
- /
+DTSTART;VALUE=DATE:20260721
+DTEND;VALUE=DATE:20260722
+SUMMARY:TwitchCon 2026 San Diego (BeachBall\, Taco) starts tomorrow
+DESCRIPTION:TwitchCon 2026 San Diego (BeachBall\, Taco) starts on Jul 22\
+ , 17:00 UTC.\n\nBeachBall: Buy a 1-day TwitchCon ticket.\nTaco: Buy a 3-
+ day TwitchCon ticket.\n\nAll badge events: https://badgedatabase.com/tim
+ eline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:pokemon@badgedatabase.com
+UID:twitchcon-sd-end@badgedatabase.com
+DTSTAMP:20261115T235900Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:TwitchCon 2026 San Diego (BeachBall\, Taco) ends tomorrow
+DESCRIPTION:TwitchCon 2026 San Diego (BeachBall\, Taco) ends on Nov 15\, 
+ 23:59 UTC.\n\nBeachBall: Buy a 1-day TwitchCon ticket.\nTaco: Buy a 3-da
+ y TwitchCon ticket.\n\nAll badge events: https://badgedatabase.com/timel
+ ine/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pokemon-start@badgedatabase.com
 DTSTAMP:20260824T170000Z
-DTSTART:20260824T170000Z
-DTEND:20261001T070000Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
 SUMMARY:Pokémon First Partners Collection (Pichu\, Bulbasaur\, Charmande
- r\, Squirtle)
-DESCRIPTION:Pichu: Watch 20 minutes a day for 3 days.\nBulbasaur: Sub / g
- ift sub\, or watch 20 min a day for 3 days (1 in 3 chance).\nCharmander:
-  Sub / gift sub\, or watch 20 min a day for 3 days (1 in 3 chance).\nSqu
- irtle: Sub / gift sub\, or watch 20 min a day for 3 days (1 in 3 chance)
- .\n\nAll badge events: https://badgedatabase.com/timeline/
+ r\, Squirtle) starts tomorrow
+DESCRIPTION:Pokémon First Partners Collection (Pichu\, Bulbasaur\, Charm
+ ander\, Squirtle) starts on Aug 24\, 17:00 UTC.\n\nPichu: Watch 20 minut
+ es a day for 3 days.\nBulbasaur: Sub / gift sub\, or watch 20 min a day 
+ for 3 days (1 in 3 chance).\nCharmander: Sub / gift sub\, or watch 20 mi
+ n a day for 3 days (1 in 3 chance).\nSquirtle: Sub / gift sub\, or watch
+  20 min a day for 3 days (1 in 3 chance).\n\nAll badge events: https://b
+ adgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:resonance@badgedatabase.com
+UID:pokemon-end@badgedatabase.com
+DTSTAMP:20261001T070000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Pokémon First Partners Collection (Pichu\, Bulbasaur\, Charmande
+ r\, Squirtle) ends tomorrow
+DESCRIPTION:Pokémon First Partners Collection (Pichu\, Bulbasaur\, Charm
+ ander\, Squirtle) ends on Oct 1\, 07:00 UTC.\n\nPichu: Watch 20 minutes 
+ a day for 3 days.\nBulbasaur: Sub / gift sub\, or watch 20 min a day for
+  3 days (1 in 3 chance).\nCharmander: Sub / gift sub\, or watch 20 min a
+  day for 3 days (1 in 3 chance).\nSquirtle: Sub / gift sub\, or watch 20
+  min a day for 3 days (1 in 3 chance).\n\nAll badge events: https://badg
+ edatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:resonance-start@badgedatabase.com
 DTSTAMP:20260826T160000Z
-DTSTART:20260826T160000Z
-DTEND:20260923T155900Z
-SUMMARY:Resonance: A Plague Tale Legacy (Resonance Minotaur)
-DESCRIPTION:Resonance Minotaur: Watch 60 minutes in the category.\n\nAll 
- badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260825
+DTEND;VALUE=DATE:20260826
+SUMMARY:Resonance: A Plague Tale Legacy (Resonance Minotaur) starts tomor
+ row
+DESCRIPTION:Resonance: A Plague Tale Legacy (Resonance Minotaur) starts o
+ n Aug 26\, 16:00 UTC.\n\nResonance Minotaur: Watch 60 minutes in the cat
+ egory.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/resonance-minotaur/
 CATEGORIES:Resonance: A Plague Tale Legacy
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:subtember@badgedatabase.com
+UID:resonance-end@badgedatabase.com
+DTSTAMP:20260923T155900Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Resonance: A Plague Tale Legacy (Resonance Minotaur) ends tomorro
+ w
+DESCRIPTION:Resonance: A Plague Tale Legacy (Resonance Minotaur) ends on 
+ Sep 23\, 15:59 UTC.\n\nResonance Minotaur: Watch 60 minutes in the categ
+ ory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/resonance-minotaur/
+CATEGORIES:Resonance: A Plague Tale Legacy
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:subtember-start@badgedatabase.com
 DTSTAMP:20260828T170000Z
-DTSTART:20260828T170000Z
-DTEND:20261001T170000Z
-SUMMARY:SUBtember 2026 (SUBtember 2026)
-DESCRIPTION:SUBtember 2026: Subscribe\, gift a sub\, or cheer a single Bi
- t anywhere.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:SUBtember 2026 (SUBtember 2026) starts tomorrow
+DESCRIPTION:SUBtember 2026 (SUBtember 2026) starts on Aug 28\, 17:00 UTC.
+ \n\nSUBtember 2026: Subscribe\, gift a sub\, or cheer a single Bit anywh
+ ere.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/subtember-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lego-harley@badgedatabase.com
+UID:subtember-end@badgedatabase.com
+DTSTAMP:20261001T170000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:SUBtember 2026 (SUBtember 2026) ends tomorrow
+DESCRIPTION:SUBtember 2026 (SUBtember 2026) ends on Oct 1\, 17:00 UTC.\n\
+ nSUBtember 2026: Subscribe\, gift a sub\, or cheer a single Bit anywhere
+ .\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/subtember-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lego-harley-start@badgedatabase.com
 DTSTAMP:20260901T070000Z
-DTSTART:20260901T070000Z
-DTEND:20260920T065900Z
-SUMMARY:LEGO Batman: Harley (Harley Mayhem)
-DESCRIPTION:Harley Mayhem: Subscribe (Tier 1) or gift a Tier 1 sub in the
-  category.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:LEGO Batman: Harley (Harley Mayhem) starts tomorrow
+DESCRIPTION:LEGO Batman: Harley (Harley Mayhem) starts on Sep 1\, 07:00 U
+ TC.\n\nHarley Mayhem: Subscribe (Tier 1) or gift a Tier 1 sub in the cat
+ egory.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/harley-mayhem/
 CATEGORIES:LEGO Batman: Legacy of the Dark Knight
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:elden-q1@badgedatabase.com
+UID:lego-harley-end@badgedatabase.com
+DTSTAMP:20260920T065900Z
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+SUMMARY:LEGO Batman: Harley (Harley Mayhem) ends tomorrow
+DESCRIPTION:LEGO Batman: Harley (Harley Mayhem) ends on Sep 20\, 06:59 UT
+ C.\n\nHarley Mayhem: Subscribe (Tier 1) or gift a Tier 1 sub in the cate
+ gory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/harley-mayhem/
+CATEGORIES:LEGO Batman: Legacy of the Dark Knight
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elden-q1-start@badgedatabase.com
 DTSTAMP:20260901T070000Z
-DTSTART:20260901T070000Z
-DTEND:20260929T065900Z
-SUMMARY:Questline 1: Path of the Tarnished (Sorcerer Rogier)
-DESCRIPTION:Sorcerer Rogier: Subscribe (Tier 1) or gift a Tier 1 sub in t
- he category.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Questline 1: Path of the Tarnished (Sorcerer Rogier) starts tomor
+ row
+DESCRIPTION:Questline 1: Path of the Tarnished (Sorcerer Rogier) starts o
+ n Sep 1\, 07:00 UTC.\n\nSorcerer Rogier: Subscribe (Tier 1) or gift a Ti
+ er 1 sub in the category.\n\nAll badge events: https://badgedatabase.com
+ /timeline/
 URL:https://badgedatabase.com/badges/sorcerer-rogier-elden-ring/
 CATEGORIES:ELDEN RING
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mouseathon@badgedatabase.com
+UID:elden-q1-end@badgedatabase.com
+DTSTAMP:20260929T065900Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Questline 1: Path of the Tarnished (Sorcerer Rogier) ends tomorro
+ w
+DESCRIPTION:Questline 1: Path of the Tarnished (Sorcerer Rogier) ends on 
+ Sep 29\, 06:59 UTC.\n\nSorcerer Rogier: Subscribe (Tier 1) or gift a Tie
+ r 1 sub in the category.\n\nAll badge events: https://badgedatabase.com/
+ timeline/
+URL:https://badgedatabase.com/badges/sorcerer-rogier-elden-ring/
+CATEGORIES:ELDEN RING
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mouseathon-start@badgedatabase.com
 DTSTAMP:20260901T080000Z
-DTSTART:20260901T080000Z
-DTEND:20261001T070000Z
-SUMMARY:Mouseathon (Mouseathon)
-DESCRIPTION:Mouseathon: Watch ironmouse for 15 minutes.\n\nAll badge even
- ts: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:Mouseathon (Mouseathon) starts tomorrow
+DESCRIPTION:Mouseathon (Mouseathon) starts on Sep 1\, 08:00 UTC.\n\nMouse
+ athon: Watch ironmouse for 15 minutes.\n\nAll badge events: https://badg
+ edatabase.com/timeline/
 URL:https://badgedatabase.com/badges/mouseathon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dawnwalker@badgedatabase.com
+UID:mouseathon-end@badgedatabase.com
+DTSTAMP:20261001T070000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Mouseathon (Mouseathon) ends tomorrow
+DESCRIPTION:Mouseathon (Mouseathon) ends on Oct 1\, 07:00 UTC.\n\nMouseat
+ hon: Watch ironmouse for 15 minutes.\n\nAll badge events: https://badged
+ atabase.com/timeline/
+URL:https://badgedatabase.com/badges/mouseathon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dawnwalker-start@badgedatabase.com
 DTSTAMP:20260903T000000Z
-DTSTART:20260903T000000Z
-DTEND:20260930T235800Z
-SUMMARY:The Blood of Dawnwalker Launch (Launch\, Supporter)
-DESCRIPTION:Launch: Watch 60 minutes in the category.\nSupporter: Subscri
- be (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge events: h
- ttps://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:The Blood of Dawnwalker Launch (Launch\, Supporter) starts tomorr
+ ow
+DESCRIPTION:The Blood of Dawnwalker Launch (Launch\, Supporter) starts on
+  Sep 3\, 00:00 UTC.\n\nLaunch: Watch 60 minutes in the category.\nSuppor
+ ter: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll bad
+ ge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:The Blood of Dawnwalker
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wardogs@badgedatabase.com
+UID:dawnwalker-end@badgedatabase.com
+DTSTAMP:20260930T235800Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:The Blood of Dawnwalker Launch (Launch\, Supporter) ends tomorrow
+DESCRIPTION:The Blood of Dawnwalker Launch (Launch\, Supporter) ends on S
+ ep 30\, 23:58 UTC.\n\nLaunch: Watch 60 minutes in the category.\nSupport
+ er: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badg
+ e events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:The Blood of Dawnwalker
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wardogs-start@badgedatabase.com
 DTSTAMP:20260903T180000Z
-DTSTART:20260903T180000Z
-DTEND:20260930T175900Z
-SUMMARY:WARDOGS (WARDOG\, WARLORD)
-DESCRIPTION:WARDOG: Watch 30 minutes in the category.\nWARLORD: Subscribe
-  (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge events: htt
- ps://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:WARDOGS (WARDOG\, WARLORD) starts tomorrow
+DESCRIPTION:WARDOGS (WARDOG\, WARLORD) starts on Sep 3\, 18:00 UTC.\n\nWA
+ RDOG: Watch 30 minutes in the category.\nWARLORD: Subscribe (Tier 1) or 
+ gift a Tier 1 sub in the category.\n\nAll badge events: https://badgedat
+ abase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:WARDOGS
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:onimusha@badgedatabase.com
+UID:wardogs-end@badgedatabase.com
+DTSTAMP:20260930T175900Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:WARDOGS (WARDOG\, WARLORD) ends tomorrow
+DESCRIPTION:WARDOGS (WARDOG\, WARLORD) ends on Sep 30\, 17:59 UTC.\n\nWAR
+ DOG: Watch 30 minutes in the category.\nWARLORD: Subscribe (Tier 1) or g
+ ift a Tier 1 sub in the category.\n\nAll badge events: https://badgedata
+ base.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:WARDOGS
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:onimusha-start@badgedatabase.com
 DTSTAMP:20260904T040000Z
-DTSTART:20260904T040000Z
-DTEND:20260918T035900Z
-SUMMARY:Onimusha: Way of the Sword (Onimusha Armament)
-DESCRIPTION:Onimusha Armament: Subscribe (Tier 1) or gift a Tier 1 sub in
-  the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260903
+DTEND;VALUE=DATE:20260904
+SUMMARY:Onimusha: Way of the Sword (Onimusha Armament) starts tomorrow
+DESCRIPTION:Onimusha: Way of the Sword (Onimusha Armament) starts on Sep 
+ 4\, 04:00 UTC.\n\nOnimusha Armament: Subscribe (Tier 1) or gift a Tier 1
+  sub in the category.\n\nAll badge events: https://badgedatabase.com/tim
+ eline/
 URL:https://badgedatabase.com/badges/onimusha-armament/
 CATEGORIES:Onimusha: Way of the Sword
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nopixel@badgedatabase.com
+UID:onimusha-end@badgedatabase.com
+DTSTAMP:20260918T035900Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:Onimusha: Way of the Sword (Onimusha Armament) ends tomorrow
+DESCRIPTION:Onimusha: Way of the Sword (Onimusha Armament) ends on Sep 18
+ \, 03:59 UTC.\n\nOnimusha Armament: Subscribe (Tier 1) or gift a Tier 1 
+ sub in the category.\n\nAll badge events: https://badgedatabase.com/time
+ line/
+URL:https://badgedatabase.com/badges/onimusha-armament/
+CATEGORIES:Onimusha: Way of the Sword
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nopixel-start@badgedatabase.com
 DTSTAMP:20260908T040000Z
-DTSTART:20260908T040000Z
-DTEND:20260930T035900Z
-SUMMARY:nopixel V (nopixel V Launch)
-DESCRIPTION:nopixel V Launch: Subscribe (Tier 1) or gift a Tier 1 sub in 
- the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:nopixel V (nopixel V Launch) starts tomorrow
+DESCRIPTION:nopixel V (nopixel V Launch) starts on Sep 8\, 04:00 UTC.\n\n
+ nopixel V Launch: Subscribe (Tier 1) or gift a Tier 1 sub in the categor
+ y.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/nopixel-v-launch/
 CATEGORIES:Grand Theft Auto V
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:solasta@badgedatabase.com
+UID:nopixel-end@badgedatabase.com
+DTSTAMP:20260930T035900Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:nopixel V (nopixel V Launch) ends tomorrow
+DESCRIPTION:nopixel V (nopixel V Launch) ends on Sep 30\, 03:59 UTC.\n\nn
+ opixel V Launch: Subscribe (Tier 1) or gift a Tier 1 sub in the category
+ .\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/nopixel-v-launch/
+CATEGORIES:Grand Theft Auto V
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:solasta-start@badgedatabase.com
 DTSTAMP:20260908T103000Z
-DTSTART:20260908T103000Z
-DTEND:20260929T065900Z
-SUMMARY:Solasta II (Solasta II Multiplayer)
-DESCRIPTION:Solasta II Multiplayer: Watch 30 minutes in the category.\n\n
- All badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Solasta II (Solasta II Multiplayer) starts tomorrow
+DESCRIPTION:Solasta II (Solasta II Multiplayer) starts on Sep 8\, 10:30 U
+ TC.\n\nSolasta II Multiplayer: Watch 30 minutes in the category.\n\nAll 
+ badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/solasta-2-multiplayer/
 CATEGORIES:Solasta II
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blizzcon@badgedatabase.com
+UID:solasta-end@badgedatabase.com
+DTSTAMP:20260929T065900Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Solasta II (Solasta II Multiplayer) ends tomorrow
+DESCRIPTION:Solasta II (Solasta II Multiplayer) ends on Sep 29\, 06:59 UT
+ C.\n\nSolasta II Multiplayer: Watch 30 minutes in the category.\n\nAll b
+ adge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/solasta-2-multiplayer/
+CATEGORIES:Solasta II
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blizzcon-start@badgedatabase.com
 DTSTAMP:20260911T170000Z
-DTSTART:20260911T170000Z
-DTEND:20260926T165900Z
-SUMMARY:BlizzCon 2026 (Diablo)
-DESCRIPTION:Diablo: Subscribe (Tier 1) or gift a Tier 1 sub in the catego
- ry.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260910
+DTEND;VALUE=DATE:20260911
+SUMMARY:BlizzCon 2026 (Diablo) starts tomorrow
+DESCRIPTION:BlizzCon 2026 (Diablo) starts on Sep 11\, 17:00 UTC.\n\nDiabl
+ o: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge
+  events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/diablo/
 CATEGORIES:Diablo IV
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lego-joker@badgedatabase.com
+UID:blizzcon-end@badgedatabase.com
+DTSTAMP:20260926T165900Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:BlizzCon 2026 (Diablo) ends tomorrow
+DESCRIPTION:BlizzCon 2026 (Diablo) ends on Sep 26\, 16:59 UTC.\n\nDiablo:
+  Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge e
+ vents: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/diablo/
+CATEGORIES:Diablo IV
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lego-joker-start@badgedatabase.com
 DTSTAMP:20260912T070000Z
-DTSTART:20260912T070000Z
-DTEND:20260928T065900Z
-SUMMARY:LEGO Batman: Joker (Joker Mayhem)
-DESCRIPTION:Joker Mayhem: Subscribe (Tier 1) or gift a Tier 1 sub in the 
- category.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:LEGO Batman: Joker (Joker Mayhem) starts tomorrow
+DESCRIPTION:LEGO Batman: Joker (Joker Mayhem) starts on Sep 12\, 07:00 UT
+ C.\n\nJoker Mayhem: Subscribe (Tier 1) or gift a Tier 1 sub in the categ
+ ory.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/joker-mayhem/
 CATEGORIES:LEGO Batman: Legacy of the Dark Knight
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wolverine@badgedatabase.com
+UID:lego-joker-end@badgedatabase.com
+DTSTAMP:20260928T065900Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:LEGO Batman: Joker (Joker Mayhem) ends tomorrow
+DESCRIPTION:LEGO Batman: Joker (Joker Mayhem) ends on Sep 28\, 06:59 UTC.
+ \n\nJoker Mayhem: Subscribe (Tier 1) or gift a Tier 1 sub in the categor
+ y.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/joker-mayhem/
+CATEGORIES:LEGO Batman: Legacy of the Dark Knight
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wolverine-start@badgedatabase.com
 DTSTAMP:20260914T140000Z
-DTSTART:20260914T140000Z
-DTEND:20260928T135900Z
-SUMMARY:Marvel's Wolverine (Marvel's Wolverine)
-DESCRIPTION:Marvel's Wolverine: Subscribe (Tier 1) or gift a Tier 1 sub i
- n the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+SUMMARY:Marvel's Wolverine (Marvel's Wolverine) starts tomorrow
+DESCRIPTION:Marvel's Wolverine (Marvel's Wolverine) starts on Sep 14\, 14
+ :00 UTC.\n\nMarvel's Wolverine: Subscribe (Tier 1) or gift a Tier 1 sub 
+ in the category.\n\nAll badge events: https://badgedatabase.com/timeline
+ /
 URL:https://badgedatabase.com/badges/marvels-wolverine/
 CATEGORIES:Marvel's Wolverine
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dragonwilds@badgedatabase.com
+UID:wolverine-end@badgedatabase.com
+DTSTAMP:20260928T135900Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:Marvel's Wolverine (Marvel's Wolverine) ends tomorrow
+DESCRIPTION:Marvel's Wolverine (Marvel's Wolverine) ends on Sep 28\, 13:5
+ 9 UTC.\n\nMarvel's Wolverine: Subscribe (Tier 1) or gift a Tier 1 sub in
+  the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/marvels-wolverine/
+CATEGORIES:Marvel's Wolverine
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dragonwilds-start@badgedatabase.com
 DTSTAMP:20260915T120000Z
-DTSTART:20260915T120000Z
-DTEND:20261004T165900Z
-SUMMARY:RuneScape: Dragonwilds (Dragonwilds Eye)
-DESCRIPTION:Dragonwilds Eye: Watch 30 minutes in the category.\n\nAll bad
- ge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:RuneScape: Dragonwilds (Dragonwilds Eye) starts tomorrow
+DESCRIPTION:RuneScape: Dragonwilds (Dragonwilds Eye) starts on Sep 15\, 1
+ 2:00 UTC.\n\nDragonwilds Eye: Watch 30 minutes in the category.\n\nAll b
+ adge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/runescape-dragonwilds-eye/
 CATEGORIES:RuneScape: Dragonwilds
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blue-creeper-boss@badgedatabase.com
+UID:dragonwilds-end@badgedatabase.com
+DTSTAMP:20261004T165900Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:RuneScape: Dragonwilds (Dragonwilds Eye) ends tomorrow
+DESCRIPTION:RuneScape: Dragonwilds (Dragonwilds Eye) ends on Oct 4\, 16:5
+ 9 UTC.\n\nDragonwilds Eye: Watch 30 minutes in the category.\n\nAll badg
+ e events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/runescape-dragonwilds-eye/
+CATEGORIES:RuneScape: Dragonwilds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-creeper-boss-start@badgedatabase.com
 DTSTAMP:20260917T180000Z
-DTSTART:20260917T180000Z
-DTEND:20260922T065800Z
-SUMMARY:TGS 2026: Blue Creeper Boss (Blue Creeper Boss)
-DESCRIPTION:Blue Creeper Boss: Subscribe (Tier 1) or gift a Tier 1 sub to
-  a streamer live in the Minecraft category.\n\nAll badge events: https:/
- /badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:TGS 2026: Blue Creeper Boss (Blue Creeper Boss) starts tomorrow
+DESCRIPTION:TGS 2026: Blue Creeper Boss (Blue Creeper Boss) starts on Sep
+  17\, 18:00 UTC.\n\nBlue Creeper Boss: Subscribe (Tier 1) or gift a Tier
+  1 sub to a streamer live in the Minecraft category.\n\nAll badge events
+ : https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/blue-creeper-boss/
 CATEGORIES:Minecraft
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wsci@badgedatabase.com
+UID:blue-creeper-boss-end@badgedatabase.com
+DTSTAMP:20260922T065800Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:TGS 2026: Blue Creeper Boss (Blue Creeper Boss) ends tomorrow
+DESCRIPTION:TGS 2026: Blue Creeper Boss (Blue Creeper Boss) ends on Sep 2
+ 2\, 06:58 UTC.\n\nBlue Creeper Boss: Subscribe (Tier 1) or gift a Tier 1
+  sub to a streamer live in the Minecraft category.\n\nAll badge events: 
+ https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/blue-creeper-boss/
+CATEGORIES:Minecraft
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wsci-start@badgedatabase.com
 DTSTAMP:20260919T160000Z
-DTSTART:20260919T160000Z
-DTEND:20261003T035900Z
-SUMMARY:2026 World Star Challengers Invitational (WSCI 2026)
-DESCRIPTION:WSCI 2026: Subscribe (Tier 1) or gift a Tier 1 sub to a parti
- cipating League of Legends co-streamer. Prime subs don't count.\n\nAll b
- adge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:2026 World Star Challengers Invitational (WSCI 2026) starts tomor
+ row
+DESCRIPTION:2026 World Star Challengers Invitational (WSCI 2026) starts o
+ n Sep 19\, 16:00 UTC.\n\nWSCI 2026: Subscribe (Tier 1) or gift a Tier 1 
+ sub to a participating League of Legends co-streamer. Prime subs don't c
+ ount.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/wsci-2026/
 CATEGORIES:League of Legends
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:control-resonant@badgedatabase.com
+UID:wsci-end@badgedatabase.com
+DTSTAMP:20261003T035900Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:2026 World Star Challengers Invitational (WSCI 2026) ends tomorro
+ w
+DESCRIPTION:2026 World Star Challengers Invitational (WSCI 2026) ends on 
+ Oct 3\, 03:59 UTC.\n\nWSCI 2026: Subscribe (Tier 1) or gift a Tier 1 sub
+  to a participating League of Legends co-streamer. Prime subs don't coun
+ t.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/wsci-2026/
+CATEGORIES:League of Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:control-resonant-start@badgedatabase.com
 DTSTAMP:20260922T140000Z
-DTSTART:20260922T140000Z
-DTEND:20261013T135900Z
-SUMMARY:CONTROL Resonant Launch (Don't Eat The Mold\, The Inverted Man)
-DESCRIPTION:Don't Eat The Mold: Watch 60 minutes in the category.\nThe In
- verted Man: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\n
- All badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:CONTROL Resonant Launch (Don't Eat The Mold\, The Inverted Man) s
+ tarts tomorrow
+DESCRIPTION:CONTROL Resonant Launch (Don't Eat The Mold\, The Inverted Ma
+ n) starts on Sep 22\, 14:00 UTC.\n\nDon't Eat The Mold: Watch 60 minutes
+  in the category.\nThe Inverted Man: Subscribe (Tier 1) or gift a Tier 1
+  sub in the category.\n\nAll badge events: https://badgedatabase.com/tim
+ eline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:CONTROL Resonant
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wasteland@badgedatabase.com
+UID:control-resonant-end@badgedatabase.com
+DTSTAMP:20261013T135900Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:CONTROL Resonant Launch (Don't Eat The Mold\, The Inverted Man) e
+ nds tomorrow
+DESCRIPTION:CONTROL Resonant Launch (Don't Eat The Mold\, The Inverted Ma
+ n) ends on Oct 13\, 13:59 UTC.\n\nDon't Eat The Mold: Watch 60 minutes i
+ n the category.\nThe Inverted Man: Subscribe (Tier 1) or gift a Tier 1 s
+ ub in the category.\n\nAll badge events: https://badgedatabase.com/timel
+ ine/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:CONTROL Resonant
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wasteland-start@badgedatabase.com
 DTSTAMP:20260923T140000Z
-DTSTART:20260923T140000Z
-DTEND:20261013T135900Z
-SUMMARY:Wasteland Circuit (DRON-E)
-DESCRIPTION:DRON-E: Subscribe (Tier 1) or gift a Tier 1 sub in the catego
- ry.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Wasteland Circuit (DRON-E) starts tomorrow
+DESCRIPTION:Wasteland Circuit (DRON-E) starts on Sep 23\, 14:00 UTC.\n\nD
+ RON-E: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll b
+ adge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/dron-e/
 CATEGORIES:Rainbow Six Siege
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:rematch-blue-lock@badgedatabase.com
+UID:wasteland-end@badgedatabase.com
+DTSTAMP:20261013T135900Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Wasteland Circuit (DRON-E) ends tomorrow
+DESCRIPTION:Wasteland Circuit (DRON-E) ends on Oct 13\, 13:59 UTC.\n\nDRO
+ N-E: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll bad
+ ge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/dron-e/
+CATEGORIES:Rainbow Six Siege
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rematch-blue-lock-start@badgedatabase.com
 DTSTAMP:20260923T230100Z
-DTSTART:20260923T230100Z
-DTEND:20261021T225800Z
-SUMMARY:Rematch Blue Lock (Rematch Blue Lock)
-DESCRIPTION:Rematch Blue Lock: Watch 30 minutes in the category.\n\nAll b
- adge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Rematch Blue Lock (Rematch Blue Lock) starts tomorrow
+DESCRIPTION:Rematch Blue Lock (Rematch Blue Lock) starts on Sep 23\, 23:0
+ 1 UTC.\n\nRematch Blue Lock: Watch 30 minutes in the category.\n\nAll ba
+ dge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/rematch-blue-lock/
 CATEGORIES:REMATCH
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dnd-dungeon-masters-d20@badgedatabase.com
+UID:rematch-blue-lock-end@badgedatabase.com
+DTSTAMP:20261021T225800Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Rematch Blue Lock (Rematch Blue Lock) ends tomorrow
+DESCRIPTION:Rematch Blue Lock (Rematch Blue Lock) ends on Oct 21\, 22:58 
+ UTC.\n\nRematch Blue Lock: Watch 30 minutes in the category.\n\nAll badg
+ e events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/rematch-blue-lock/
+CATEGORIES:REMATCH
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dnd-dungeon-masters-d20-start@badgedatabase.com
 DTSTAMP:20260924T011500Z
-DTSTART:20260924T011500Z
-DTEND:20261021T065800Z
-SUMMARY:D&D: World of Warcraft (d20) (d20)
-DESCRIPTION:d20: Watch twitch.tv/dnd for 30 minutes.\n\nAll badge events:
-  https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:D&D: World of Warcraft (d20) (d20) starts tomorrow
+DESCRIPTION:D&D: World of Warcraft (d20) (d20) starts on Sep 24\, 01:15 U
+ TC.\n\nd20: Watch twitch.tv/dnd for 30 minutes.\n\nAll badge events: htt
+ ps://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/d20/
 CATEGORIES:Dungeons & Dragons
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dnd-dungeon-masters@badgedatabase.com
+UID:dnd-dungeon-masters-d20-end@badgedatabase.com
+DTSTAMP:20261021T065800Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:D&D: World of Warcraft (d20) (d20) ends tomorrow
+DESCRIPTION:D&D: World of Warcraft (d20) (d20) ends on Oct 21\, 06:58 UTC
+ .\n\nd20: Watch twitch.tv/dnd for 30 minutes.\n\nAll badge events: https
+ ://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/d20/
+CATEGORIES:Dungeons & Dragons
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dnd-dungeon-masters-start@badgedatabase.com
 DTSTAMP:20260924T011500Z
-DTSTART:20260924T011500Z
-DTEND:20261021T065800Z
-SUMMARY:D&D: World of Warcraft (Dungeon Masters) (Ampersand)
-DESCRIPTION:Ampersand: Subscribe (Tier 1) or gift a Tier 1 sub in the cat
- egory.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:D&D: World of Warcraft (Dungeon Masters) (Ampersand) starts tomor
+ row
+DESCRIPTION:D&D: World of Warcraft (Dungeon Masters) (Ampersand) starts o
+ n Sep 24\, 01:15 UTC.\n\nAmpersand: Subscribe (Tier 1) or gift a Tier 1 
+ sub in the category.\n\nAll badge events: https://badgedatabase.com/time
+ line/
 URL:https://badgedatabase.com/badges/ampersand/
 CATEGORIES:Dungeons & Dragons
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:payday3@badgedatabase.com
+UID:dnd-dungeon-masters-end@badgedatabase.com
+DTSTAMP:20261021T065800Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:D&D: World of Warcraft (Dungeon Masters) (Ampersand) ends tomorro
+ w
+DESCRIPTION:D&D: World of Warcraft (Dungeon Masters) (Ampersand) ends on 
+ Oct 21\, 06:58 UTC.\n\nAmpersand: Subscribe (Tier 1) or gift a Tier 1 su
+ b in the category.\n\nAll badge events: https://badgedatabase.com/timeli
+ ne/
+URL:https://badgedatabase.com/badges/ampersand/
+CATEGORIES:Dungeons & Dragons
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:payday3-start@badgedatabase.com
 DTSTAMP:20260924T120000Z
-DTSTART:20260924T120000Z
-DTEND:20261010T120000Z
-SUMMARY:PAYDAY 3 (Chains\, Hoxton\, Wolf\, Dallas)
-DESCRIPTION:Chains: Watch 30 minutes.\nHoxton: Watch 60 minutes.\nWolf: W
- atch 90 minutes.\nDallas: Subscribe (Tier 1) or gift a Tier 1 sub in the
-  category.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:PAYDAY 3 (Chains\, Hoxton\, Wolf\, Dallas) starts tomorrow
+DESCRIPTION:PAYDAY 3 (Chains\, Hoxton\, Wolf\, Dallas) starts on Sep 24\,
+  12:00 UTC.\n\nChains: Watch 30 minutes.\nHoxton: Watch 60 minutes.\nWol
+ f: Watch 90 minutes.\nDallas: Subscribe (Tier 1) or gift a Tier 1 sub in
+  the category.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:PAYDAY 3
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:atlus-2026@badgedatabase.com
+UID:payday3-end@badgedatabase.com
+DTSTAMP:20261010T120000Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:PAYDAY 3 (Chains\, Hoxton\, Wolf\, Dallas) ends tomorrow
+DESCRIPTION:PAYDAY 3 (Chains\, Hoxton\, Wolf\, Dallas) ends on Oct 10\, 1
+ 2:00 UTC.\n\nChains: Watch 30 minutes.\nHoxton: Watch 60 minutes.\nWolf:
+  Watch 90 minutes.\nDallas: Subscribe (Tier 1) or gift a Tier 1 sub in t
+ he category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:PAYDAY 3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:atlus-2026-start@badgedatabase.com
 DTSTAMP:20260924T160000Z
-DTSTART:20260924T160000Z
-DTEND:20261011T065800Z
-SUMMARY:ATLUS 2026 Celebration (Koromaru\, Teddie\, Morgana\, Nahobiho)
-DESCRIPTION:Koromaru: Subscribe (Tier 1) or gift a Tier 1 sub in the Pers
- ona 3 Reload category.\nTeddie: Subscribe (Tier 1) or gift a Tier 1 sub 
- in the category.\nMorgana: Subscribe (Tier 1) or gift a Tier 1 sub in th
- e category.\nNahobiho: Subscribe (Tier 1) or gift a Tier 1 sub in the ca
- tegory.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:ATLUS 2026 Celebration (Koromaru\, Teddie\, Morgana\, Nahobiho) s
+ tarts tomorrow
+DESCRIPTION:ATLUS 2026 Celebration (Koromaru\, Teddie\, Morgana\, Nahobih
+ o) starts on Sep 24\, 16:00 UTC.\n\nKoromaru: Subscribe (Tier 1) or gift
+  a Tier 1 sub in the Persona 3 Reload category.\nTeddie: Subscribe (Tier
+  1) or gift a Tier 1 sub in the category.\nMorgana: Subscribe (Tier 1) o
+ r gift a Tier 1 sub in the category.\nNahobiho: Subscribe (Tier 1) or gi
+ ft a Tier 1 sub in the category.\n\nAll badge events: https://badgedatab
+ ase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Persona 3 Reload
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:homo-tenta@badgedatabase.com
+UID:atlus-2026-end@badgedatabase.com
+DTSTAMP:20261011T065800Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:ATLUS 2026 Celebration (Koromaru\, Teddie\, Morgana\, Nahobiho) e
+ nds tomorrow
+DESCRIPTION:ATLUS 2026 Celebration (Koromaru\, Teddie\, Morgana\, Nahobih
+ o) ends on Oct 11\, 06:58 UTC.\n\nKoromaru: Subscribe (Tier 1) or gift a
+  Tier 1 sub in the Persona 3 Reload category.\nTeddie: Subscribe (Tier 1
+ ) or gift a Tier 1 sub in the category.\nMorgana: Subscribe (Tier 1) or 
+ gift a Tier 1 sub in the category.\nNahobiho: Subscribe (Tier 1) or gift
+  a Tier 1 sub in the category.\n\nAll badge events: https://badgedatabas
+ e.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Persona 3 Reload
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:homo-tenta-start@badgedatabase.com
 DTSTAMP:20260924T160000Z
-DTSTART:20260924T160000Z
-DTEND:20261011T065800Z
-SUMMARY:Homo Tenta (Homo Tenta)
-DESCRIPTION:Homo Tenta: Subscribe (Tier 1) or gift a Tier 1 sub in the ca
- tegory.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:Homo Tenta (Homo Tenta) starts tomorrow
+DESCRIPTION:Homo Tenta (Homo Tenta) starts on Sep 24\, 16:00 UTC.\n\nHomo
+  Tenta: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll 
+ badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/homo-tenta/
 CATEGORIES:Metaphor: ReFantazio
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:big-walk@badgedatabase.com
+UID:homo-tenta-end@badgedatabase.com
+DTSTAMP:20261011T065800Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Homo Tenta (Homo Tenta) ends tomorrow
+DESCRIPTION:Homo Tenta (Homo Tenta) ends on Oct 11\, 06:58 UTC.\n\nHomo T
+ enta: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll ba
+ dge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/homo-tenta/
+CATEGORIES:Metaphor: ReFantazio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:big-walk-start@badgedatabase.com
 DTSTAMP:20260925T070000Z
-DTSTART:20260925T070000Z
-DTEND:20261004T065800Z
-SUMMARY:Big Walk (Big Walk)
-DESCRIPTION:Big Walk: Subscribe (Tier 1) or gift a Tier 1 sub in the cate
- gory.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:Big Walk (Big Walk) starts tomorrow
+DESCRIPTION:Big Walk (Big Walk) starts on Sep 25\, 07:00 UTC.\n\nBig Walk
+ : Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge 
+ events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/big-walk/
 CATEGORIES:Big Walk
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ace-combat-8-nugget@badgedatabase.com
+UID:big-walk-end@badgedatabase.com
+DTSTAMP:20261004T065800Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:Big Walk (Big Walk) ends tomorrow
+DESCRIPTION:Big Walk (Big Walk) ends on Oct 4\, 06:58 UTC.\n\nBig Walk: S
+ ubscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge eve
+ nts: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/big-walk/
+CATEGORIES:Big Walk
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ace-combat-8-nugget-start@badgedatabase.com
 DTSTAMP:20260928T220000Z
-DTSTART:20260928T220000Z
-DTEND:20261026T065900Z
-SUMMARY:ACE COMBAT 8 Nugget (ACE COMBAT 8 Nugget)
-DESCRIPTION:ACE COMBAT 8 Nugget: Subscribe (Tier 1) or gift a Tier 1 sub 
- in the category.\n\nAll badge events: https://badgedatabase.com/timeline
- /
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:ACE COMBAT 8 Nugget (ACE COMBAT 8 Nugget) starts tomorrow
+DESCRIPTION:ACE COMBAT 8 Nugget (ACE COMBAT 8 Nugget) starts on Sep 28\, 
+ 22:00 UTC.\n\nACE COMBAT 8 Nugget: Subscribe (Tier 1) or gift a Tier 1 s
+ ub in the category.\n\nAll badge events: https://badgedatabase.com/timel
+ ine/
 URL:https://badgedatabase.com/badges/ace-combat-8-nugget/
 CATEGORIES:ACE COMBAT 8: WINGS OF THEVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:witcher-3@badgedatabase.com
+UID:ace-combat-8-nugget-end@badgedatabase.com
+DTSTAMP:20261026T065900Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:ACE COMBAT 8 Nugget (ACE COMBAT 8 Nugget) ends tomorrow
+DESCRIPTION:ACE COMBAT 8 Nugget (ACE COMBAT 8 Nugget) ends on Oct 26\, 06
+ :59 UTC.\n\nACE COMBAT 8 Nugget: Subscribe (Tier 1) or gift a Tier 1 sub
+  in the category.\n\nAll badge events: https://badgedatabase.com/timelin
+ e/
+URL:https://badgedatabase.com/badges/ace-combat-8-nugget/
+CATEGORIES:ACE COMBAT 8: WINGS OF THEVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:witcher-3-start@badgedatabase.com
 DTSTAMP:20260929T100000Z
-DTSTART:20260929T100000Z
-DTEND:20261027T095900Z
-SUMMARY:Witcher 3 (Wolf Medallion)
-DESCRIPTION:Wolf Medallion: Subscribe (Tier 1) or gift a Tier 1 sub in th
- e category.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Witcher 3 (Wolf Medallion) starts tomorrow
+DESCRIPTION:Witcher 3 (Wolf Medallion) starts on Sep 29\, 10:00 UTC.\n\nW
+ olf Medallion: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\
+ n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/wolf-medallion/
 CATEGORIES:The Witcher 3: Wild Hunt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:elden-q2@badgedatabase.com
+UID:witcher-3-end@badgedatabase.com
+DTSTAMP:20261027T095900Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Witcher 3 (Wolf Medallion) ends tomorrow
+DESCRIPTION:Witcher 3 (Wolf Medallion) ends on Oct 27\, 09:59 UTC.\n\nWol
+ f Medallion: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\
+ nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/wolf-medallion/
+CATEGORIES:The Witcher 3: Wild Hunt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elden-q2-start@badgedatabase.com
 DTSTAMP:20261001T070000Z
-DTSTART:20261001T070000Z
-DTEND:20261029T065900Z
-SUMMARY:Questline 2: Path of the Cardinal Sin (Bloody Finger ELDEN RING)
-DESCRIPTION:Bloody Finger ELDEN RING: Subscribe (Tier 1) or gift a Tier 1
-  sub in the category.\n\nAll badge events: https://badgedatabase.com/tim
- eline/
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Questline 2: Path of the Cardinal Sin (Bloody Finger ELDEN RING) 
+ starts tomorrow
+DESCRIPTION:Questline 2: Path of the Cardinal Sin (Bloody Finger ELDEN RI
+ NG) starts on Oct 1\, 07:00 UTC.\n\nBloody Finger ELDEN RING: Subscribe 
+ (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge events: http
+ s://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/bloody-finger-elden-ring/
 CATEGORIES:ELDEN RING
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ultramarine@badgedatabase.com
+UID:elden-q2-end@badgedatabase.com
+DTSTAMP:20261029T065900Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Questline 2: Path of the Cardinal Sin (Bloody Finger ELDEN RING) 
+ ends tomorrow
+DESCRIPTION:Questline 2: Path of the Cardinal Sin (Bloody Finger ELDEN RI
+ NG) ends on Oct 29\, 06:59 UTC.\n\nBloody Finger ELDEN RING: Subscribe (
+ Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge events: https
+ ://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/bloody-finger-elden-ring/
+CATEGORIES:ELDEN RING
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ultramarine-start@badgedatabase.com
 DTSTAMP:20261001T080000Z
-DTSTART:20261001T080000Z
-DTEND:20261029T065900Z
-SUMMARY:Space Marine II 2nd Anniversary (Ultramarine)
-DESCRIPTION:Ultramarine: Subscribe (Tier 1) or gift a Tier 1 sub in the c
- ategory.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Space Marine II 2nd Anniversary (Ultramarine) starts tomorrow
+DESCRIPTION:Space Marine II 2nd Anniversary (Ultramarine) starts on Oct 1
+ \, 08:00 UTC.\n\nUltramarine: Subscribe (Tier 1) or gift a Tier 1 sub in
+  the category.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/ultramarine/
 CATEGORIES:Warhammer 40\,000: Space Marine II
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:alien-isolation@badgedatabase.com
+UID:ultramarine-end@badgedatabase.com
+DTSTAMP:20261029T065900Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Space Marine II 2nd Anniversary (Ultramarine) ends tomorrow
+DESCRIPTION:Space Marine II 2nd Anniversary (Ultramarine) ends on Oct 29\
+ , 06:59 UTC.\n\nUltramarine: Subscribe (Tier 1) or gift a Tier 1 sub in 
+ the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/ultramarine/
+CATEGORIES:Warhammer 40\,000: Space Marine II
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alien-isolation-start@badgedatabase.com
 DTSTAMP:20261001T090000Z
-DTSTART:20261001T090000Z
-DTEND:20261029T085800Z
-SUMMARY:Alien: Isolation (SEEGSON Synthetics\, Sevastopol Station)
-DESCRIPTION:SEEGSON Synthetics: Watch 30 minutes in the category.\nSevast
- opol Station: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n
- \nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Alien: Isolation (SEEGSON Synthetics\, Sevastopol Station) starts
+  tomorrow
+DESCRIPTION:Alien: Isolation (SEEGSON Synthetics\, Sevastopol Station) st
+ arts on Oct 1\, 09:00 UTC.\n\nSEEGSON Synthetics: Watch 30 minutes in th
+ e category.\nSevastopol Station: Subscribe (Tier 1) or gift a Tier 1 sub
+  in the category.\n\nAll badge events: https://badgedatabase.com/timelin
+ e/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Alien: Isolation
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:yellow-party-hat@badgedatabase.com
+UID:alien-isolation-end@badgedatabase.com
+DTSTAMP:20261029T085800Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Alien: Isolation (SEEGSON Synthetics\, Sevastopol Station) ends t
+ omorrow
+DESCRIPTION:Alien: Isolation (SEEGSON Synthetics\, Sevastopol Station) en
+ ds on Oct 29\, 08:58 UTC.\n\nSEEGSON Synthetics: Watch 30 minutes in the
+  category.\nSevastopol Station: Subscribe (Tier 1) or gift a Tier 1 sub 
+ in the category.\n\nAll badge events: https://badgedatabase.com/timeline
+ /
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Alien: Isolation
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yellow-party-hat-start@badgedatabase.com
 DTSTAMP:20261003T130000Z
-DTSTART:20261003T130000Z
-DTEND:20261004T225900Z
-SUMMARY:RuneFest 2026: official livestream (Yellow Party Hat)
-DESCRIPTION:Yellow Party Hat: Watch the official RuneFest 2026 livestream
-  for 1 hour.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:RuneFest 2026: official livestream (Yellow Party Hat) starts tomo
+ rrow
+DESCRIPTION:RuneFest 2026: official livestream (Yellow Party Hat) starts 
+ on Oct 3\, 13:00 UTC.\n\nYellow Party Hat: Watch the official RuneFest 2
+ 026 livestream for 1 hour.\n\nAll badge events: https://badgedatabase.co
+ m/timeline/
 URL:https://badgedatabase.com/badges/yellow-party-hat/
 CATEGORIES:Old School RuneScape
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:runescape-shrimp@badgedatabase.com
+UID:yellow-party-hat-end@badgedatabase.com
+DTSTAMP:20261004T225900Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:RuneFest 2026: official livestream (Yellow Party Hat) ends tomorr
+ ow
+DESCRIPTION:RuneFest 2026: official livestream (Yellow Party Hat) ends on
+  Oct 4\, 22:59 UTC.\n\nYellow Party Hat: Watch the official RuneFest 202
+ 6 livestream for 1 hour.\n\nAll badge events: https://badgedatabase.com/
+ timeline/
+URL:https://badgedatabase.com/badges/yellow-party-hat/
+CATEGORIES:Old School RuneScape
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:runescape-shrimp-start@badgedatabase.com
 DTSTAMP:20261003T130000Z
-DTSTART:20261003T130000Z
-DTEND:20261004T225900Z
-SUMMARY:RuneFest 2026: co-streams (RuneScape Shrimp)
-DESCRIPTION:RuneScape Shrimp: Watch 1 hour of an eligible channel co-stre
- aming RuneFest 2026 in the Old School RuneScape category.\n\nAll badge e
- vents: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:RuneFest 2026: co-streams (RuneScape Shrimp) starts tomorrow
+DESCRIPTION:RuneFest 2026: co-streams (RuneScape Shrimp) starts on Oct 3\
+ , 13:00 UTC.\n\nRuneScape Shrimp: Watch 1 hour of an eligible channel co
+ -streaming RuneFest 2026 in the Old School RuneScape category.\n\nAll ba
+ dge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/runescape-shrimp/
 CATEGORIES:Old School RuneScape
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dayz@badgedatabase.com
+UID:runescape-shrimp-end@badgedatabase.com
+DTSTAMP:20261004T225900Z
+DTSTART;VALUE=DATE:20261003
+DTEND;VALUE=DATE:20261004
+SUMMARY:RuneFest 2026: co-streams (RuneScape Shrimp) ends tomorrow
+DESCRIPTION:RuneFest 2026: co-streams (RuneScape Shrimp) ends on Oct 4\, 
+ 22:59 UTC.\n\nRuneScape Shrimp: Watch 1 hour of an eligible channel co-s
+ treaming RuneFest 2026 in the Old School RuneScape category.\n\nAll badg
+ e events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/runescape-shrimp/
+CATEGORIES:Old School RuneScape
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dayz-start@badgedatabase.com
 DTSTAMP:20261008T110000Z
-DTSTART:20261008T110000Z
-DTEND:20261019T085900Z
-SUMMARY:DayZ Badlands launch (DayZ Yellow King)
-DESCRIPTION:DayZ Yellow King: Subscribe (Tier 1) or gift a Tier 1 sub in 
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:DayZ Badlands launch (DayZ Yellow King) starts tomorrow
+DESCRIPTION:DayZ Badlands launch (DayZ Yellow King) starts on Oct 8\, 11:
+ 00 UTC.\n\nDayZ Yellow King: Subscribe (Tier 1) or gift a Tier 1 sub in 
  the category.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/dayz-yellow-king/
 CATEGORIES:DayZ
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dragon-s-dogma-ii@badgedatabase.com
+UID:dayz-end@badgedatabase.com
+DTSTAMP:20261019T085900Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:DayZ Badlands launch (DayZ Yellow King) ends tomorrow
+DESCRIPTION:DayZ Badlands launch (DayZ Yellow King) ends on Oct 19\, 08:5
+ 9 UTC.\n\nDayZ Yellow King: Subscribe (Tier 1) or gift a Tier 1 sub in t
+ he category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/dayz-yellow-king/
+CATEGORIES:DayZ
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dragon-s-dogma-ii-start@badgedatabase.com
 DTSTAMP:20261008T120000Z
-DTSTART:20261008T120000Z
-DTEND:20261031T225800Z
-SUMMARY:Dragon's Dogma 2: Dark Arisen (TheDragonsDogma\, FrekiFriend)
-DESCRIPTION:TheDragonsDogma: Watch 60 minutes in the category.\nFrekiFrie
- nd: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badg
- e events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Dragon's Dogma 2: Dark Arisen (TheDragonsDogma\, FrekiFriend) sta
+ rts tomorrow
+DESCRIPTION:Dragon's Dogma 2: Dark Arisen (TheDragonsDogma\, FrekiFriend)
+  starts on Oct 8\, 12:00 UTC.\n\nTheDragonsDogma: Watch 60 minutes in th
+ e category.\nFrekiFriend: Subscribe (Tier 1) or gift a Tier 1 sub in the
+  category.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Dragon's Dogma II
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:vaultbreakers@badgedatabase.com
+UID:dragon-s-dogma-ii-end@badgedatabase.com
+DTSTAMP:20261031T225800Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Dragon's Dogma 2: Dark Arisen (TheDragonsDogma\, FrekiFriend) end
+ s tomorrow
+DESCRIPTION:Dragon's Dogma 2: Dark Arisen (TheDragonsDogma\, FrekiFriend)
+  ends on Oct 31\, 22:58 UTC.\n\nTheDragonsDogma: Watch 60 minutes in the
+  category.\nFrekiFriend: Subscribe (Tier 1) or gift a Tier 1 sub in the 
+ category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Dragon's Dogma II
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vaultbreakers-start@badgedatabase.com
 DTSTAMP:20261008T170000Z
-DTSTART:20261008T170000Z
-DTEND:20261105T165900Z
-SUMMARY:Vaultbreakers release (Vaultbreakers\, Vaultbreakers Golden)
-DESCRIPTION:Vaultbreakers: Watch 60 minutes in the category.\nVaultbreake
- rs Golden: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nA
- ll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:Vaultbreakers release (Vaultbreakers\, Vaultbreakers Golden) star
+ ts tomorrow
+DESCRIPTION:Vaultbreakers release (Vaultbreakers\, Vaultbreakers Golden) 
+ starts on Oct 8\, 17:00 UTC.\n\nVaultbreakers: Watch 60 minutes in the c
+ ategory.\nVaultbreakers Golden: Subscribe (Tier 1) or gift a Tier 1 sub 
+ in the category.\n\nAll badge events: https://badgedatabase.com/timeline
+ /
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Vaultbreakers
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:sonic-racing-crossworlds@badgedatabase.com
+UID:vaultbreakers-end@badgedatabase.com
+DTSTAMP:20261105T165900Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Vaultbreakers release (Vaultbreakers\, Vaultbreakers Golden) ends
+  tomorrow
+DESCRIPTION:Vaultbreakers release (Vaultbreakers\, Vaultbreakers Golden) 
+ ends on Nov 5\, 16:59 UTC.\n\nVaultbreakers: Watch 60 minutes in the cat
+ egory.\nVaultbreakers Golden: Subscribe (Tier 1) or gift a Tier 1 sub in
+  the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Vaultbreakers
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sonic-racing-crossworlds-start@badgedatabase.com
 DTSTAMP:20261009T160000Z
-DTSTART:20261009T160000Z
-DTEND:20261011T035800Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
 SUMMARY:CrossWorlds World Championship 2026 (CrossWorlds World Championsh
- ip 2026)
-DESCRIPTION:CrossWorlds World Championship 2026: Subscribe (Tier 1) or gi
- ft a Tier 1 sub in the category.\n\nAll badge events: https://badgedatab
- ase.com/timeline/
+ ip 2026) starts tomorrow
+DESCRIPTION:CrossWorlds World Championship 2026 (CrossWorlds World Champi
+ onship 2026) starts on Oct 9\, 16:00 UTC.\n\nCrossWorlds World Champions
+ hip 2026: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAl
+ l badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/crossworlds-world-championship-2026/
 CATEGORIES:Sonic Racing: CrossWorlds
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lol-worlds-2026-heartsteel@badgedatabase.com
+UID:sonic-racing-crossworlds-end@badgedatabase.com
+DTSTAMP:20261011T035800Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:CrossWorlds World Championship 2026 (CrossWorlds World Championsh
+ ip 2026) ends tomorrow
+DESCRIPTION:CrossWorlds World Championship 2026 (CrossWorlds World Champi
+ onship 2026) ends on Oct 11\, 03:58 UTC.\n\nCrossWorlds World Championsh
+ ip 2026: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll
+  badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/crossworlds-world-championship-2026/
+CATEGORIES:Sonic Racing: CrossWorlds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lol-worlds-2026-heartsteel-start@badgedatabase.com
 DTSTAMP:20261014T160000Z
-DTSTART:20261014T160000Z
-DTEND:20261027T155900Z
-SUMMARY:Worlds 2026: Heartsteel Fan (Heartsteel Fan)
-DESCRIPTION:Heartsteel Fan: Watch 30 minutes in the category.\n\nAll badg
- e events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Worlds 2026: Heartsteel Fan (Heartsteel Fan) starts tomorrow
+DESCRIPTION:Worlds 2026: Heartsteel Fan (Heartsteel Fan) starts on Oct 14
+ \, 16:00 UTC.\n\nHeartsteel Fan: Watch 30 minutes in the category.\n\nAl
+ l badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/heartsteel-fan/
 CATEGORIES:League of Legends
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lol-worlds-2026@badgedatabase.com
+UID:lol-worlds-2026-heartsteel-end@badgedatabase.com
+DTSTAMP:20261027T155900Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Worlds 2026: Heartsteel Fan (Heartsteel Fan) ends tomorrow
+DESCRIPTION:Worlds 2026: Heartsteel Fan (Heartsteel Fan) ends on Oct 27\,
+  15:59 UTC.\n\nHeartsteel Fan: Watch 30 minutes in the category.\n\nAll 
+ badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/heartsteel-fan/
+CATEGORIES:League of Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lol-worlds-2026-start@badgedatabase.com
 DTSTAMP:20261014T190000Z
-DTSTART:20261014T190000Z
-DTEND:20261115T185900Z
-SUMMARY:LoL 2026 World Championship (Worlds 2026 Supporter)
-DESCRIPTION:Worlds 2026 Supporter: Subscribe (Tier 1) or gift a Tier 1 su
- b on one of the 105 eligible League of Legends channels.\n\nAll badge ev
- ents: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:LoL 2026 World Championship (Worlds 2026 Supporter) starts tomorr
+ ow
+DESCRIPTION:LoL 2026 World Championship (Worlds 2026 Supporter) starts on
+  Oct 14\, 19:00 UTC.\n\nWorlds 2026 Supporter: Subscribe (Tier 1) or gif
+ t a Tier 1 sub on one of the 105 eligible League of Legends channels.\n\
+ nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/worlds-2026-supporter/
 CATEGORIES:League of Legends
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:castlevania-belmont-s-curse@badgedatabase.com
+UID:lol-worlds-2026-end@badgedatabase.com
+DTSTAMP:20261115T185900Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:LoL 2026 World Championship (Worlds 2026 Supporter) ends tomorrow
+DESCRIPTION:LoL 2026 World Championship (Worlds 2026 Supporter) ends on N
+ ov 15\, 18:59 UTC.\n\nWorlds 2026 Supporter: Subscribe (Tier 1) or gift 
+ a Tier 1 sub on one of the 105 eligible League of Legends channels.\n\nA
+ ll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/worlds-2026-supporter/
+CATEGORIES:League of Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:castlevania-belmont-s-curse-start@badgedatabase.com
 DTSTAMP:20261015T040000Z
-DTSTART:20261015T040000Z
-DTEND:20261102T035900Z
-SUMMARY:Castlevania: Belmont's Curse (Castlevania Belmont's Curse)
-DESCRIPTION:Castlevania Belmont's Curse: Subscribe (Tier 1) or gift a Tie
- r 1 sub in the category.\n\nAll badge events: https://badgedatabase.com/
- timeline/
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Castlevania: Belmont's Curse (Castlevania Belmont's Curse) starts
+  tomorrow
+DESCRIPTION:Castlevania: Belmont's Curse (Castlevania Belmont's Curse) st
+ arts on Oct 15\, 04:00 UTC.\n\nCastlevania Belmont's Curse: Subscribe (T
+ ier 1) or gift a Tier 1 sub in the category.\n\nAll badge events: https:
+ //badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/castlevania-belmonts-curse/
 CATEGORIES:Castlevania: Belmont's Curse
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:enshrouded@badgedatabase.com
+UID:castlevania-belmont-s-curse-end@badgedatabase.com
+DTSTAMP:20261102T035900Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Castlevania: Belmont's Curse (Castlevania Belmont's Curse) ends t
+ omorrow
+DESCRIPTION:Castlevania: Belmont's Curse (Castlevania Belmont's Curse) en
+ ds on Nov 2\, 03:59 UTC.\n\nCastlevania Belmont's Curse: Subscribe (Tier
+  1) or gift a Tier 1 sub in the category.\n\nAll badge events: https://b
+ adgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/castlevania-belmonts-curse/
+CATEGORIES:Castlevania: Belmont's Curse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:enshrouded-start@badgedatabase.com
 DTSTAMP:20261015T080000Z
-DTSTART:20261015T080000Z
-DTEND:20261029T225800Z
-SUMMARY:Enshrouded 1.0 launch (Flameborn Sigil)
-DESCRIPTION:Flameborn Sigil: Watch 15 minutes in the category.\n\nAll bad
- ge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Enshrouded 1.0 launch (Flameborn Sigil) starts tomorrow
+DESCRIPTION:Enshrouded 1.0 launch (Flameborn Sigil) starts on Oct 15\, 08
+ :00 UTC.\n\nFlameborn Sigil: Watch 15 minutes in the category.\n\nAll ba
+ dge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/flameborn-sigil/
 CATEGORIES:Enshrouded
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:streamer-awards-2026-vote@badgedatabase.com
+UID:enshrouded-end@badgedatabase.com
+DTSTAMP:20261029T225800Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Enshrouded 1.0 launch (Flameborn Sigil) ends tomorrow
+DESCRIPTION:Enshrouded 1.0 launch (Flameborn Sigil) ends on Oct 29\, 22:5
+ 8 UTC.\n\nFlameborn Sigil: Watch 15 minutes in the category.\n\nAll badg
+ e events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/flameborn-sigil/
+CATEGORIES:Enshrouded
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:streamer-awards-2026-vote-start@badgedatabase.com
 DTSTAMP:20261016T170000Z
-DTSTART:20261016T170000Z
-DTEND:20261017T045900Z
-SUMMARY:The Streamer Awards 2026 (Streamer Awards 2026 Vote)
-DESCRIPTION:Streamer Awards 2026 Vote: Watch 20 minutes in the category.\
- n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:The Streamer Awards 2026 (Streamer Awards 2026 Vote) starts tomor
+ row
+DESCRIPTION:The Streamer Awards 2026 (Streamer Awards 2026 Vote) starts o
+ n Oct 16\, 17:00 UTC.\n\nStreamer Awards 2026 Vote: Watch 20 minutes in 
+ the category.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/streamer-awards-2026-vote/
 CATEGORIES:The Streamer Awards
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gastly@badgedatabase.com
+UID:streamer-awards-2026-vote-end@badgedatabase.com
+DTSTAMP:20261017T045900Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:The Streamer Awards 2026 (Streamer Awards 2026 Vote) ends tomorro
+ w
+DESCRIPTION:The Streamer Awards 2026 (Streamer Awards 2026 Vote) ends on 
+ Oct 17\, 04:59 UTC.\n\nStreamer Awards 2026 Vote: Watch 20 minutes in th
+ e category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/streamer-awards-2026-vote/
+CATEGORIES:The Streamer Awards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gastly-start@badgedatabase.com
 DTSTAMP:20261016T170000Z
-DTSTART:20261016T170000Z
-DTEND:20270130T225900Z
-SUMMARY:Pokemon Night Out 2026 (Gastly\, Haunter\, Gengar)
-DESCRIPTION:Gastly: Earn the Night Out Ball (subscribe Tier 1 or gift a T
- ier 1 sub until Oct 25\, or watch 20 minutes until Oct 24\, 23:59 UTC)\,
-  then watch 20 minutes a day for 2 days by Nov 23\, 22:59 UTC to open it
- .\nHaunter: Unlock Gastly\, then watch 20 minutes a day for 3 days.\nGen
- gar: Unlock Haunter\, then watch 20 minutes a day for 3 days.\n\nAll bad
- ge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Pokemon Night Out 2026 (Gastly\, Haunter\, Gengar) starts tomorro
+ w
+DESCRIPTION:Pokemon Night Out 2026 (Gastly\, Haunter\, Gengar) starts on 
+ Oct 16\, 17:00 UTC.\n\nGastly: Earn the Night Out Ball (subscribe Tier 1
+  or gift a Tier 1 sub until Oct 25\, or watch 20 minutes until Oct 24\, 
+ 23:59 UTC)\, then watch 20 minutes a day for 2 days by Nov 23\, 22:59 UT
+ C to open it.\nHaunter: Unlock Gastly\, then watch 20 minutes a day for 
+ 3 days.\nGengar: Unlock Haunter\, then watch 20 minutes a day for 3 days
+ .\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evo-pichu@badgedatabase.com
+UID:gastly-end@badgedatabase.com
+DTSTAMP:20270130T225900Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Pokemon Night Out 2026 (Gastly\, Haunter\, Gengar) ends tomorrow
+DESCRIPTION:Pokemon Night Out 2026 (Gastly\, Haunter\, Gengar) ends on Ja
+ n 30\, 22:59 UTC.\n\nGastly: Earn the Night Out Ball (subscribe Tier 1 o
+ r gift a Tier 1 sub until Oct 25\, or watch 20 minutes until Oct 24\, 23
+ :59 UTC)\, then watch 20 minutes a day for 2 days by Nov 23\, 22:59 UTC 
+ to open it.\nHaunter: Unlock Gastly\, then watch 20 minutes a day for 3 
+ days.\nGengar: Unlock Haunter\, then watch 20 minutes a day for 3 days.\
+ n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evo-pichu-start@badgedatabase.com
 DTSTAMP:20261016T170000Z
-DTSTART:20261016T170000Z
-DTEND:20270130T225900Z
-SUMMARY:Evolution for Pichu (Pikachu)
-DESCRIPTION:Pikachu: Unlock Pichu\, then watch 20 minutes a day for 3 day
- s.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Evolution for Pichu (Pikachu) starts tomorrow
+DESCRIPTION:Evolution for Pichu (Pikachu) starts on Oct 16\, 17:00 UTC.\n
+ \nPikachu: Unlock Pichu\, then watch 20 minutes a day for 3 days.\n\nAll
+  badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/pikachu/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evo-charmander@badgedatabase.com
+UID:evo-pichu-end@badgedatabase.com
+DTSTAMP:20270130T225900Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Evolution for Pichu (Pikachu) ends tomorrow
+DESCRIPTION:Evolution for Pichu (Pikachu) ends on Jan 30\, 22:59 UTC.\n\n
+ Pikachu: Unlock Pichu\, then watch 20 minutes a day for 3 days.\n\nAll b
+ adge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/pikachu/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evo-charmander-start@badgedatabase.com
 DTSTAMP:20261016T170000Z
-DTSTART:20261016T170000Z
-DTEND:20270130T225900Z
-SUMMARY:Evolution for Charmander (Charmeleon\, Charizard)
-DESCRIPTION:Charmeleon: Unlock Charmander\, then watch 20 minutes a day f
- or 3 days.\nCharizard: Unlock Charmeleon\, then watch 20 minutes a day f
- or 3 days.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Evolution for Charmander (Charmeleon\, Charizard) starts tomorrow
+DESCRIPTION:Evolution for Charmander (Charmeleon\, Charizard) starts on O
+ ct 16\, 17:00 UTC.\n\nCharmeleon: Unlock Charmander\, then watch 20 minu
+ tes a day for 3 days.\nCharizard: Unlock Charmeleon\, then watch 20 minu
+ tes a day for 3 days.\n\nAll badge events: https://badgedatabase.com/tim
+ eline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evo-bulbasaur@badgedatabase.com
-DTSTAMP:20261016T170000Z
-DTSTART:20261016T170000Z
-DTEND:20270130T225900Z
-SUMMARY:Evolution for Bulbasaur (Ivysaur\, Venusaur)
-DESCRIPTION:Ivysaur: Unlock Bulbasaur\, then watch 20 minutes a day for 3
-  days.\nVenusaur: Unlock Ivysaur\, then watch 20 minutes a day for 3 day
- s.\n\nAll badge events: https://badgedatabase.com/timeline/
+UID:evo-charmander-end@badgedatabase.com
+DTSTAMP:20270130T225900Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Evolution for Charmander (Charmeleon\, Charizard) ends tomorrow
+DESCRIPTION:Evolution for Charmander (Charmeleon\, Charizard) ends on Jan
+  30\, 22:59 UTC.\n\nCharmeleon: Unlock Charmander\, then watch 20 minute
+ s a day for 3 days.\nCharizard: Unlock Charmeleon\, then watch 20 minute
+ s a day for 3 days.\n\nAll badge events: https://badgedatabase.com/timel
+ ine/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:evo-squirtle@badgedatabase.com
+UID:evo-bulbasaur-start@badgedatabase.com
 DTSTAMP:20261016T170000Z
-DTSTART:20261016T170000Z
-DTEND:20270130T225900Z
-SUMMARY:Evolution for Squirtle (Wartortle\, Blastoise)
-DESCRIPTION:Wartortle: Unlock Squirtle\, then watch 20 minutes a day for 
- 3 days.\nBlastoise: Unlock Wartortle\, then watch 20 minutes a day for 3
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Evolution for Bulbasaur (Ivysaur\, Venusaur) starts tomorrow
+DESCRIPTION:Evolution for Bulbasaur (Ivysaur\, Venusaur) starts on Oct 16
+ \, 17:00 UTC.\n\nIvysaur: Unlock Bulbasaur\, then watch 20 minutes a day
+  for 3 days.\nVenusaur: Unlock Ivysaur\, then watch 20 minutes a day for
+  3 days.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evo-bulbasaur-end@badgedatabase.com
+DTSTAMP:20270130T225900Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Evolution for Bulbasaur (Ivysaur\, Venusaur) ends tomorrow
+DESCRIPTION:Evolution for Bulbasaur (Ivysaur\, Venusaur) ends on Jan 30\,
+  22:59 UTC.\n\nIvysaur: Unlock Bulbasaur\, then watch 20 minutes a day f
+ or 3 days.\nVenusaur: Unlock Ivysaur\, then watch 20 minutes a day for 3
   days.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cyberpunk-2077@badgedatabase.com
+UID:evo-squirtle-start@badgedatabase.com
+DTSTAMP:20261016T170000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:Evolution for Squirtle (Wartortle\, Blastoise) starts tomorrow
+DESCRIPTION:Evolution for Squirtle (Wartortle\, Blastoise) starts on Oct 
+ 16\, 17:00 UTC.\n\nWartortle: Unlock Squirtle\, then watch 20 minutes a 
+ day for 3 days.\nBlastoise: Unlock Wartortle\, then watch 20 minutes a d
+ ay for 3 days.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:evo-squirtle-end@badgedatabase.com
+DTSTAMP:20270130T225900Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Evolution for Squirtle (Wartortle\, Blastoise) ends tomorrow
+DESCRIPTION:Evolution for Squirtle (Wartortle\, Blastoise) ends on Jan 30
+ \, 22:59 UTC.\n\nWartortle: Unlock Squirtle\, then watch 20 minutes a da
+ y for 3 days.\nBlastoise: Unlock Wartortle\, then watch 20 minutes a day
+  for 3 days.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyberpunk-2077-start@badgedatabase.com
 DTSTAMP:20261019T220100Z
-DTSTART:20261019T220100Z
-DTEND:20261020T220000Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
 SUMMARY:Cyberpunk: Edgerunners 2 (Edgerunners D\, Edgerunners Talia\, Edg
- erunners Weak)
-DESCRIPTION:Edgerunners D: Watch 15 minutes on twitch.tv/cdprojektred or 
- twitch.tv/cdprojektredjapan.\nEdgerunners Talia: Watch 15 minutes on twi
- tch.tv/cdprojektred or twitch.tv/cdprojektredjapan.\nEdgerunners Weak: W
- atch 15 minutes on twitch.tv/cdprojektred or twitch.tv/cdprojektredjapan
- .\n\nAll badge events: https://badgedatabase.com/timeline/
+ erunners Weak) starts tomorrow
+DESCRIPTION:Cyberpunk: Edgerunners 2 (Edgerunners D\, Edgerunners Talia\,
+  Edgerunners Weak) starts on Oct 19\, 22:01 UTC.\n\nEdgerunners D: Watch
+  15 minutes on twitch.tv/cdprojektred or twitch.tv/cdprojektredjapan.\nE
+ dgerunners Talia: Watch 15 minutes on twitch.tv/cdprojektred or twitch.t
+ v/cdprojektredjapan.\nEdgerunners Weak: Watch 15 minutes on twitch.tv/cd
+ projektred or twitch.tv/cdprojektredjapan.\n\nAll badge events: https://
+ badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Cyberpunk 2077
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:beagoldfish@badgedatabase.com
+UID:cyberpunk-2077-end@badgedatabase.com
+DTSTAMP:20261020T220000Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Cyberpunk: Edgerunners 2 (Edgerunners D\, Edgerunners Talia\, Edg
+ erunners Weak) ends tomorrow
+DESCRIPTION:Cyberpunk: Edgerunners 2 (Edgerunners D\, Edgerunners Talia\,
+  Edgerunners Weak) ends on Oct 20\, 22:00 UTC.\n\nEdgerunners D: Watch 1
+ 5 minutes on twitch.tv/cdprojektred or twitch.tv/cdprojektredjapan.\nEdg
+ erunners Talia: Watch 15 minutes on twitch.tv/cdprojektred or twitch.tv/
+ cdprojektredjapan.\nEdgerunners Weak: Watch 15 minutes on twitch.tv/cdpr
+ ojektred or twitch.tv/cdprojektredjapan.\n\nAll badge events: https://ba
+ dgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Cyberpunk 2077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beagoldfish-start@badgedatabase.com
 DTSTAMP:20261020T190000Z
-DTSTART:20261020T190000Z
-DTEND:20261103T195959Z
-SUMMARY:Apple TV (BeAGoldfish\, BelieveInRichmond)
-DESCRIPTION:BeAGoldfish: Subscribe (Tier 1) or gift a Tier 1 sub on any c
- hannel.\nBelieveInRichmond: Subscribe (Tier 1) or gift a Tier 1 sub on a
- ny channel.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+SUMMARY:Apple TV (BeAGoldfish\, BelieveInRichmond) starts tomorrow
+DESCRIPTION:Apple TV (BeAGoldfish\, BelieveInRichmond) starts on Oct 20\,
+  19:00 UTC.\n\nBeAGoldfish: Subscribe (Tier 1) or gift a Tier 1 sub on a
+ ny channel.\nBelieveInRichmond: Subscribe (Tier 1) or gift a Tier 1 sub 
+ on any channel.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:qsmp-2-season-2@badgedatabase.com
+UID:beagoldfish-end@badgedatabase.com
+DTSTAMP:20261103T195959Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Apple TV (BeAGoldfish\, BelieveInRichmond) ends tomorrow
+DESCRIPTION:Apple TV (BeAGoldfish\, BelieveInRichmond) ends on Nov 3\, 19
+ :59 UTC.\n\nBeAGoldfish: Subscribe (Tier 1) or gift a Tier 1 sub on any 
+ channel.\nBelieveInRichmond: Subscribe (Tier 1) or gift a Tier 1 sub on 
+ any channel.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:qsmp-2-season-2-start@badgedatabase.com
 DTSTAMP:20261021T130000Z
-DTSTART:20261021T130000Z
-DTEND:20261118T125900Z
-SUMMARY:QSMP 2 Season 2 (QSMP2)
-DESCRIPTION:QSMP2: Watch 1 hour on twitch.tv/qsmp\, twitch.tv/quackity or
-  twitch.tv/quackitytoo (QSMP category).\n\nAll badge events: https://bad
- gedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:QSMP 2 Season 2 (QSMP2) starts tomorrow
+DESCRIPTION:QSMP 2 Season 2 (QSMP2) starts on Oct 21\, 13:00 UTC.\n\nQSMP
+ 2: Watch 1 hour on twitch.tv/qsmp\, twitch.tv/quackity or twitch.tv/quac
+ kitytoo (QSMP category).\n\nAll badge events: https://badgedatabase.com/
+ timeline/
 URL:https://badgedatabase.com/badges/qsmp2/
 CATEGORIES:QSMP
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:witchspire@badgedatabase.com
+UID:qsmp-2-season-2-end@badgedatabase.com
+DTSTAMP:20261118T125900Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:QSMP 2 Season 2 (QSMP2) ends tomorrow
+DESCRIPTION:QSMP 2 Season 2 (QSMP2) ends on Nov 18\, 12:59 UTC.\n\nQSMP2:
+  Watch 1 hour on twitch.tv/qsmp\, twitch.tv/quackity or twitch.tv/quacki
+ tytoo (QSMP category).\n\nAll badge events: https://badgedatabase.com/ti
+ meline/
+URL:https://badgedatabase.com/badges/qsmp2/
+CATEGORIES:QSMP
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:witchspire-start@badgedatabase.com
 DTSTAMP:20261021T160000Z
-DTSTART:20261021T160000Z
-DTEND:20261031T075900Z
-SUMMARY:Witchspire (Gold Stamp\, Witchspire Logo\, Witch Hat)
-DESCRIPTION:Gold Stamp: Watch 240 minutes in the category.\nWitchspire Lo
- go: Watch 60 minutes in the category.\nWitch Hat: Subscribe (Tier 1) or 
- gift a Tier 1 sub in the category.\n\nAll badge events: https://badgedat
- abase.com/timeline/
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Witchspire (Gold Stamp\, Witchspire Logo\, Witch Hat) starts tomo
+ rrow
+DESCRIPTION:Witchspire (Gold Stamp\, Witchspire Logo\, Witch Hat) starts 
+ on Oct 21\, 16:00 UTC.\n\nGold Stamp: Watch 240 minutes in the category.
+ \nWitchspire Logo: Watch 60 minutes in the category.\nWitch Hat: Subscri
+ be (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge events: h
+ ttps://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Witchspire
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:cyberpunk-2077-the-mox@badgedatabase.com
+UID:witchspire-end@badgedatabase.com
+DTSTAMP:20261031T075900Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:Witchspire (Gold Stamp\, Witchspire Logo\, Witch Hat) ends tomorr
+ ow
+DESCRIPTION:Witchspire (Gold Stamp\, Witchspire Logo\, Witch Hat) ends on
+  Oct 31\, 07:59 UTC.\n\nGold Stamp: Watch 240 minutes in the category.\n
+ Witchspire Logo: Watch 60 minutes in the category.\nWitch Hat: Subscribe
+  (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge events: htt
+ ps://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Witchspire
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cyberpunk-2077-the-mox-start@badgedatabase.com
 DTSTAMP:20261022T100000Z
-DTSTART:20261022T100000Z
-DTEND:20261119T095900Z
-SUMMARY:Cyberpunk 2077: The Mox (The Mox)
-DESCRIPTION:The Mox: Subscribe (Tier 1) or gift a Tier 1 sub in the categ
- ory.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Cyberpunk 2077: The Mox (The Mox) starts tomorrow
+DESCRIPTION:Cyberpunk 2077: The Mox (The Mox) starts on Oct 22\, 10:00 UT
+ C.\n\nThe Mox: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\
+ n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/the-mox/
 CATEGORIES:Cyberpunk 2077
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gray-zone-warfare-gold@badgedatabase.com
+UID:cyberpunk-2077-the-mox-end@badgedatabase.com
+DTSTAMP:20261119T095900Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Cyberpunk 2077: The Mox (The Mox) ends tomorrow
+DESCRIPTION:Cyberpunk 2077: The Mox (The Mox) ends on Nov 19\, 09:59 UTC.
+ \n\nThe Mox: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\
+ nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/the-mox/
+CATEGORIES:Cyberpunk 2077
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gray-zone-warfare-gold-start@badgedatabase.com
 DTSTAMP:20261022T160000Z
-DTSTART:20261022T160000Z
-DTEND:20261106T125800Z
-SUMMARY:Gray Zone Warfare (Gray Zone Warfare (Gold))
-DESCRIPTION:Gray Zone Warfare (Gold): Subscribe (Tier 1) or gift a Tier 1
-  sub on one of the 38 participating Gray Zone Warfare channels.\n\nAll b
- adge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Gray Zone Warfare (Gray Zone Warfare (Gold)) starts tomorrow
+DESCRIPTION:Gray Zone Warfare (Gray Zone Warfare (Gold)) starts on Oct 22
+ \, 16:00 UTC.\n\nGray Zone Warfare (Gold): Subscribe (Tier 1) or gift a 
+ Tier 1 sub on one of the 38 participating Gray Zone Warfare channels.\n\
+ nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/gray-zone-warfare-gold/
 CATEGORIES:Gray Zone Warfare
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:call-of-duty-modern-warfare-4@badgedatabase.com
+UID:gray-zone-warfare-gold-end@badgedatabase.com
+DTSTAMP:20261106T125800Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Gray Zone Warfare (Gray Zone Warfare (Gold)) ends tomorrow
+DESCRIPTION:Gray Zone Warfare (Gray Zone Warfare (Gold)) ends on Nov 6\, 
+ 12:58 UTC.\n\nGray Zone Warfare (Gold): Subscribe (Tier 1) or gift a Tie
+ r 1 sub on one of the 38 participating Gray Zone Warfare channels.\n\nAl
+ l badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/gray-zone-warfare-gold/
+CATEGORIES:Gray Zone Warfare
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:call-of-duty-modern-warfare-4-start@badgedatabase.com
 DTSTAMP:20261023T170000Z
-DTSTART:20261023T170000Z
-DTEND:20261113T175900Z
-SUMMARY:Call of Duty: Modern Warfare 4 (Modern Warfare 4)
-DESCRIPTION:Modern Warfare 4: Subscribe (Tier 1) or gift a Tier 1 sub in 
- the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Call of Duty: Modern Warfare 4 (Modern Warfare 4) starts tomorrow
+DESCRIPTION:Call of Duty: Modern Warfare 4 (Modern Warfare 4) starts on O
+ ct 23\, 17:00 UTC.\n\nModern Warfare 4: Subscribe (Tier 1) or gift a Tie
+ r 1 sub in the category.\n\nAll badge events: https://badgedatabase.com/
+ timeline/
 URL:https://badgedatabase.com/badges/modern-warfare-4/
 CATEGORIES:Call of Duty: Modern Warfare 4
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hunt-showdown-1896@badgedatabase.com
+UID:call-of-duty-modern-warfare-4-end@badgedatabase.com
+DTSTAMP:20261113T175900Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Call of Duty: Modern Warfare 4 (Modern Warfare 4) ends tomorrow
+DESCRIPTION:Call of Duty: Modern Warfare 4 (Modern Warfare 4) ends on Nov
+  13\, 17:59 UTC.\n\nModern Warfare 4: Subscribe (Tier 1) or gift a Tier 
+ 1 sub in the category.\n\nAll badge events: https://badgedatabase.com/ti
+ meline/
+URL:https://badgedatabase.com/badges/modern-warfare-4/
+CATEGORIES:Call of Duty: Modern Warfare 4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hunt-showdown-1896-start@badgedatabase.com
 DTSTAMP:20261026T145400Z
-DTSTART:20261026T145400Z
-DTEND:20261109T135900Z
-SUMMARY:Hunt: Showdown 1896 (Hunt Red\, Hunt White)
-DESCRIPTION:Hunt Red: Subscribe (Tier 1) or gift a Tier 1 sub in the cate
- gory.\nHunt White: Watch 15 minutes in the category.\n\nAll badge events
- : https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:Hunt: Showdown 1896 (Hunt Red\, Hunt White) starts tomorrow
+DESCRIPTION:Hunt: Showdown 1896 (Hunt Red\, Hunt White) starts on Oct 26\
+ , 14:54 UTC.\n\nHunt Red: Subscribe (Tier 1) or gift a Tier 1 sub in the
+  category.\nHunt White: Watch 15 minutes in the category.\n\nAll badge e
+ vents: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Hunt: Showdown 1896
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lol-worlds-2026-fans@badgedatabase.com
+UID:hunt-showdown-1896-end@badgedatabase.com
+DTSTAMP:20261109T135900Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Hunt: Showdown 1896 (Hunt Red\, Hunt White) ends tomorrow
+DESCRIPTION:Hunt: Showdown 1896 (Hunt Red\, Hunt White) ends on Nov 9\, 1
+ 3:59 UTC.\n\nHunt Red: Subscribe (Tier 1) or gift a Tier 1 sub in the ca
+ tegory.\nHunt White: Watch 15 minutes in the category.\n\nAll badge even
+ ts: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Hunt: Showdown 1896
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lol-worlds-2026-fans-start@badgedatabase.com
 DTSTAMP:20261027T160000Z
-DTSTART:20261027T160000Z
-DTEND:20261107T155900Z
-SUMMARY:Worlds 2026: True Damage Fan (True Damage Fan)
-DESCRIPTION:True Damage Fan: Watch 30 minutes in the category.\n\nAll bad
- ge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Worlds 2026: True Damage Fan (True Damage Fan) starts tomorrow
+DESCRIPTION:Worlds 2026: True Damage Fan (True Damage Fan) starts on Oct 
+ 27\, 16:00 UTC.\n\nTrue Damage Fan: Watch 30 minutes in the category.\n\
+ nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/true-damage-fan/
 CATEGORIES:League of Legends
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ffxiv@badgedatabase.com
+UID:lol-worlds-2026-fans-end@badgedatabase.com
+DTSTAMP:20261107T155900Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Worlds 2026: True Damage Fan (True Damage Fan) ends tomorrow
+DESCRIPTION:Worlds 2026: True Damage Fan (True Damage Fan) ends on Nov 7\
+ , 15:59 UTC.\n\nTrue Damage Fan: Watch 30 minutes in the category.\n\nAl
+ l badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/true-damage-fan/
+CATEGORIES:League of Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ffxiv-start@badgedatabase.com
 DTSTAMP:20261030T150000Z
-DTSTART:20261030T150000Z
-DTEND:20261101T145800Z
-SUMMARY:Final Fantasy XIV Fan Festival 2026 JP (Alpha Chat) (Alpha Chat)
-DESCRIPTION:Alpha Chat: Watch 1 hour in the category.\n\nAll badge events
- : https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Final Fantasy XIV Fan Festival 2026 JP (Alpha Chat) (Alpha Chat) 
+ starts tomorrow
+DESCRIPTION:Final Fantasy XIV Fan Festival 2026 JP (Alpha Chat) (Alpha Ch
+ at) starts on Oct 30\, 15:00 UTC.\n\nAlpha Chat: Watch 1 hour in the cat
+ egory.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/final-fantasy-xiv-fan-festival-2026-
  jp---alpha-chat/
 CATEGORIES:FINAL FANTASY XIV ONLINE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ffxiv-quest-complete-chat@badgedatabase.com
+UID:ffxiv-end@badgedatabase.com
+DTSTAMP:20261101T145800Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Final Fantasy XIV Fan Festival 2026 JP (Alpha Chat) (Alpha Chat) 
+ ends tomorrow
+DESCRIPTION:Final Fantasy XIV Fan Festival 2026 JP (Alpha Chat) (Alpha Ch
+ at) ends on Nov 1\, 14:58 UTC.\n\nAlpha Chat: Watch 1 hour in the catego
+ ry.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/final-fantasy-xiv-fan-festival-2026-
+ jp---alpha-chat/
+CATEGORIES:FINAL FANTASY XIV ONLINE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ffxiv-quest-complete-chat-start@badgedatabase.com
 DTSTAMP:20261030T150100Z
-DTSTART:20261030T150100Z
-DTEND:20261101T145800Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
 SUMMARY:Final Fantasy XIV Fan Festival 2026 JP (Quest Complete Chat) (Que
- st Complete Chat)
-DESCRIPTION:Quest Complete Chat: Watch 1 hour on twitch.tv/finalfantasyxi
- v (FINAL FANTASY XIV ONLINE category).\n\nAll badge events: https://badg
- edatabase.com/timeline/
+ st Complete Chat) starts tomorrow
+DESCRIPTION:Final Fantasy XIV Fan Festival 2026 JP (Quest Complete Chat) 
+ (Quest Complete Chat) starts on Oct 30\, 15:01 UTC.\n\nQuest Complete Ch
+ at: Watch 1 hour on twitch.tv/finalfantasyxiv (FINAL FANTASY XIV ONLINE 
+ category).\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/final-fantasy-xiv-fan-festival-2026-
  jp---quest-complete-chat/
 CATEGORIES:FINAL FANTASY XIV ONLINE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dbd-halloween-2026@badgedatabase.com
+UID:ffxiv-quest-complete-chat-end@badgedatabase.com
+DTSTAMP:20261101T145800Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Final Fantasy XIV Fan Festival 2026 JP (Quest Complete Chat) (Que
+ st Complete Chat) ends tomorrow
+DESCRIPTION:Final Fantasy XIV Fan Festival 2026 JP (Quest Complete Chat) 
+ (Quest Complete Chat) ends on Nov 1\, 14:58 UTC.\n\nQuest Complete Chat:
+  Watch 1 hour on twitch.tv/finalfantasyxiv (FINAL FANTASY XIV ONLINE cat
+ egory).\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/final-fantasy-xiv-fan-festival-2026-
+ jp---quest-complete-chat/
+CATEGORIES:FINAL FANTASY XIV ONLINE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbd-halloween-2026-start@badgedatabase.com
 DTSTAMP:20261030T210000Z
-DTSTART:20261030T210000Z
-DTEND:20261109T075800Z
-SUMMARY:Dead by Daylight (DbD Halloween 2026)
-DESCRIPTION:DbD Halloween 2026: Subscribe (Tier 1) or gift a Tier 1 sub i
- n the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Dead by Daylight (DbD Halloween 2026) starts tomorrow
+DESCRIPTION:Dead by Daylight (DbD Halloween 2026) starts on Oct 30\, 21:0
+ 0 UTC.\n\nDbD Halloween 2026: Subscribe (Tier 1) or gift a Tier 1 sub in
+  the category.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/dbd-halloween-2026/
 CATEGORIES:Dead by Daylight
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:elden-q3@badgedatabase.com
+UID:dbd-halloween-2026-end@badgedatabase.com
+DTSTAMP:20261109T075800Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Dead by Daylight (DbD Halloween 2026) ends tomorrow
+DESCRIPTION:Dead by Daylight (DbD Halloween 2026) ends on Nov 9\, 07:58 U
+ TC.\n\nDbD Halloween 2026: Subscribe (Tier 1) or gift a Tier 1 sub in th
+ e category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/dbd-halloween-2026/
+CATEGORIES:Dead by Daylight
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elden-q3-start@badgedatabase.com
 DTSTAMP:20261102T070000Z
-DTSTART:20261102T070000Z
-DTEND:20261130T065900Z
-SUMMARY:Questline 3: Path of the Elden Lord (Warrior Jar Alexander)
-DESCRIPTION:Warrior Jar Alexander: Subscribe (Tier 1) or gift a Tier 1 su
- b in the category.\n\nAll badge events: https://badgedatabase.com/timeli
- ne/
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Questline 3: Path of the Elden Lord (Warrior Jar Alexander) start
+ s tomorrow
+DESCRIPTION:Questline 3: Path of the Elden Lord (Warrior Jar Alexander) s
+ tarts on Nov 2\, 07:00 UTC.\n\nWarrior Jar Alexander: Subscribe (Tier 1)
+  or gift a Tier 1 sub in the category.\n\nAll badge events: https://badg
+ edatabase.com/timeline/
 URL:https://badgedatabase.com/badges/warrior-jar-alexander/
 CATEGORIES:ELDEN RING
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wow-forever@badgedatabase.com
+UID:elden-q3-end@badgedatabase.com
+DTSTAMP:20261130T065900Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Questline 3: Path of the Elden Lord (Warrior Jar Alexander) ends 
+ tomorrow
+DESCRIPTION:Questline 3: Path of the Elden Lord (Warrior Jar Alexander) e
+ nds on Nov 30\, 06:59 UTC.\n\nWarrior Jar Alexander: Subscribe (Tier 1) 
+ or gift a Tier 1 sub in the category.\n\nAll badge events: https://badge
+ database.com/timeline/
+URL:https://badgedatabase.com/badges/warrior-jar-alexander/
+CATEGORIES:ELDEN RING
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wow-forever-start@badgedatabase.com
 DTSTAMP:20261104T160000Z
-DTSTART:20261104T160000Z
-DTEND:20261201T075800Z
-SUMMARY:World of Warcraft: Forever (Horde\, Alliance)
-DESCRIPTION:Horde: Subscribe (Tier 1) or gift a Tier 1 sub in the categor
- y.\nAlliance: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n
- \nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:World of Warcraft: Forever (Horde\, Alliance) starts tomorrow
+DESCRIPTION:World of Warcraft: Forever (Horde\, Alliance) starts on Nov 4
+ \, 16:00 UTC.\n\nHorde: Subscribe (Tier 1) or gift a Tier 1 sub in the c
+ ategory.\nAlliance: Subscribe (Tier 1) or gift a Tier 1 sub in the categ
+ ory.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:World of Warcraft
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:payday-3@badgedatabase.com
+UID:wow-forever-end@badgedatabase.com
+DTSTAMP:20261201T075800Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:World of Warcraft: Forever (Horde\, Alliance) ends tomorrow
+DESCRIPTION:World of Warcraft: Forever (Horde\, Alliance) ends on Dec 1\,
+  07:58 UTC.\n\nHorde: Subscribe (Tier 1) or gift a Tier 1 sub in the cat
+ egory.\nAlliance: Subscribe (Tier 1) or gift a Tier 1 sub in the categor
+ y.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:World of Warcraft
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:payday-3-start@badgedatabase.com
 DTSTAMP:20261106T120000Z
-DTSTART:20261106T120000Z
-DTEND:20261127T115900Z
-SUMMARY:PAYDAY 3 (Joy\, Clover\, KawaiiDozer\, Pearl)
-DESCRIPTION:Joy: Watch 90 minutes in the category.\nClover: Watch 30 minu
- tes in the category.\nKawaiiDozer: Subscribe (Tier 1) or gift a Tier 1 s
- ub in the category.\nPearl: Watch 60 minutes in the category.\n\nAll bad
- ge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:PAYDAY 3 (Joy\, Clover\, KawaiiDozer\, Pearl) starts tomorrow
+DESCRIPTION:PAYDAY 3 (Joy\, Clover\, KawaiiDozer\, Pearl) starts on Nov 6
+ \, 12:00 UTC.\n\nJoy: Watch 90 minutes in the category.\nClover: Watch 3
+ 0 minutes in the category.\nKawaiiDozer: Subscribe (Tier 1) or gift a Ti
+ er 1 sub in the category.\nPearl: Watch 60 minutes in the category.\n\nA
+ ll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:PAYDAY 3
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lol-worlds-2026-pentakill@badgedatabase.com
+UID:payday-3-end@badgedatabase.com
+DTSTAMP:20261127T115900Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:PAYDAY 3 (Joy\, Clover\, KawaiiDozer\, Pearl) ends tomorrow
+DESCRIPTION:PAYDAY 3 (Joy\, Clover\, KawaiiDozer\, Pearl) ends on Nov 27\
+ , 11:59 UTC.\n\nJoy: Watch 90 minutes in the category.\nClover: Watch 30
+  minutes in the category.\nKawaiiDozer: Subscribe (Tier 1) or gift a Tie
+ r 1 sub in the category.\nPearl: Watch 60 minutes in the category.\n\nAl
+ l badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:PAYDAY 3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lol-worlds-2026-pentakill-start@badgedatabase.com
 DTSTAMP:20261107T160000Z
-DTSTART:20261107T160000Z
-DTEND:20261113T155900Z
-SUMMARY:Worlds 2026: Pentakill Fan (Pentakill Fan)
-DESCRIPTION:Pentakill Fan: Watch 30 minutes in the category.\n\nAll badge
-  events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Worlds 2026: Pentakill Fan (Pentakill Fan) starts tomorrow
+DESCRIPTION:Worlds 2026: Pentakill Fan (Pentakill Fan) starts on Nov 7\, 
+ 16:00 UTC.\n\nPentakill Fan: Watch 30 minutes in the category.\n\nAll ba
+ dge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/pentakill-fan/
 CATEGORIES:League of Legends
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:streamer-awards-2026-vote-nov@badgedatabase.com
+UID:lol-worlds-2026-pentakill-end@badgedatabase.com
+DTSTAMP:20261113T155900Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Worlds 2026: Pentakill Fan (Pentakill Fan) ends tomorrow
+DESCRIPTION:Worlds 2026: Pentakill Fan (Pentakill Fan) ends on Nov 13\, 1
+ 5:59 UTC.\n\nPentakill Fan: Watch 30 minutes in the category.\n\nAll bad
+ ge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/pentakill-fan/
+CATEGORIES:League of Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:streamer-awards-2026-vote-nov-start@badgedatabase.com
 DTSTAMP:20261112T170000Z
-DTSTART:20261112T170000Z
-DTEND:20261113T075900Z
-SUMMARY:The Streamer Awards 2026 (November) (Streamer Awards 2026 Vote)
-DESCRIPTION:Streamer Awards 2026 Vote: Watch 15 minutes on twitch.tv/qtci
- nderella in The Streamer Awards category.\n\nAll badge events: https://b
- adgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:The Streamer Awards 2026 (November) (Streamer Awards 2026 Vote) s
+ tarts tomorrow
+DESCRIPTION:The Streamer Awards 2026 (November) (Streamer Awards 2026 Vot
+ e) starts on Nov 12\, 17:00 UTC.\n\nStreamer Awards 2026 Vote: Watch 15 
+ minutes on twitch.tv/qtcinderella in The Streamer Awards category.\n\nAl
+ l badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/streamer-awards-2026-vote/
 CATEGORIES:The Streamer Awards
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:unity-guilds@badgedatabase.com
+UID:streamer-awards-2026-vote-nov-end@badgedatabase.com
+DTSTAMP:20261113T075900Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:The Streamer Awards 2026 (November) (Streamer Awards 2026 Vote) e
+ nds tomorrow
+DESCRIPTION:The Streamer Awards 2026 (November) (Streamer Awards 2026 Vot
+ e) ends on Nov 13\, 07:59 UTC.\n\nStreamer Awards 2026 Vote: Watch 15 mi
+ nutes on twitch.tv/qtcinderella in The Streamer Awards category.\n\nAll 
+ badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/streamer-awards-2026-vote/
+CATEGORIES:The Streamer Awards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unity-guilds-start@badgedatabase.com
 DTSTAMP:20261113T000000Z
-DTSTART:20261113T000000Z
-DTEND:20270107T235900Z
-SUMMARY:Unity Guilds (Unity Guilds)
-DESCRIPTION:Unity Guilds: For streamers only: be a Partner or Affiliate\,
-  complete the Streamer Survey in your dashboard\, apply to a Unity Guild
-  (Asian\, Black\, Disability\, Indigenous\, Latin\, Pride or Women's) be
- fore January 8\, 2027\, get accepted and join the Discord server.\n\nAll
-  badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Unity Guilds (Unity Guilds) starts tomorrow
+DESCRIPTION:Unity Guilds (Unity Guilds) starts on Nov 13\, 00:00 UTC.\n\n
+ Unity Guilds: For streamers only: be a Partner or Affiliate\, complete t
+ he Streamer Survey in your dashboard\, apply to a Unity Guild (Asian\, B
+ lack\, Disability\, Indigenous\, Latin\, Pride or Women's) before Januar
+ y 8\, 2027\, get accepted and join the Discord server.\n\nAll badge even
+ ts: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:minecraft-golden-frog@badgedatabase.com
+UID:unity-guilds-end@badgedatabase.com
+DTSTAMP:20270107T235900Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Unity Guilds (Unity Guilds) ends tomorrow
+DESCRIPTION:Unity Guilds (Unity Guilds) ends on Jan 7\, 23:59 UTC.\n\nUni
+ ty Guilds: For streamers only: be a Partner or Affiliate\, complete the 
+ Streamer Survey in your dashboard\, apply to a Unity Guild (Asian\, Blac
+ k\, Disability\, Indigenous\, Latin\, Pride or Women's) before January 8
+ \, 2027\, get accepted and join the Discord server.\n\nAll badge events:
+  https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:minecraft-golden-frog-start@badgedatabase.com
 DTSTAMP:20261113T030000Z
-DTSTART:20261113T030000Z
-DTEND:20261113T055900Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
 SUMMARY:The Streamer Awards 2026: Minecraft Golden Frog (Minecraft Golden
-  Frog)
-DESCRIPTION:Minecraft Golden Frog: Watch 15 minutes on twitch.tv/qtcinder
- ella in The Streamer Awards category.\n\nAll badge events: https://badge
- database.com/timeline/
+  Frog) starts tomorrow
+DESCRIPTION:The Streamer Awards 2026: Minecraft Golden Frog (Minecraft Go
+ lden Frog) starts on Nov 13\, 03:00 UTC.\n\nMinecraft Golden Frog: Watch
+  15 minutes on twitch.tv/qtcinderella in The Streamer Awards category.\n
+ \nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/minecraft-golden-frog/
 CATEGORIES:The Streamer Awards
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lol-worlds-2026-kda@badgedatabase.com
+UID:minecraft-golden-frog-end@badgedatabase.com
+DTSTAMP:20261113T055900Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:The Streamer Awards 2026: Minecraft Golden Frog (Minecraft Golden
+  Frog) ends tomorrow
+DESCRIPTION:The Streamer Awards 2026: Minecraft Golden Frog (Minecraft Go
+ lden Frog) ends on Nov 13\, 05:59 UTC.\n\nMinecraft Golden Frog: Watch 1
+ 5 minutes on twitch.tv/qtcinderella in The Streamer Awards category.\n\n
+ All badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/minecraft-golden-frog/
+CATEGORIES:The Streamer Awards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lol-worlds-2026-kda-start@badgedatabase.com
 DTSTAMP:20261113T160000Z
-DTSTART:20261113T160000Z
-DTEND:20261115T155900Z
-SUMMARY:Worlds 2026: K/DA Fan (K/DA Fan)
-DESCRIPTION:K/DA Fan: Watch 30 minutes in the category.\n\nAll badge even
- ts: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Worlds 2026: K/DA Fan (K/DA Fan) starts tomorrow
+DESCRIPTION:Worlds 2026: K/DA Fan (K/DA Fan) starts on Nov 13\, 16:00 UTC
+ .\n\nK/DA Fan: Watch 30 minutes in the category.\n\nAll badge events: ht
+ tps://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/kda-fan/
 CATEGORIES:League of Legends
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jordan-x-space-jam-nov13@badgedatabase.com
+UID:lol-worlds-2026-kda-end@badgedatabase.com
+DTSTAMP:20261115T155900Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Worlds 2026: K/DA Fan (K/DA Fan) ends tomorrow
+DESCRIPTION:Worlds 2026: K/DA Fan (K/DA Fan) ends on Nov 15\, 15:59 UTC.\
+ n\nK/DA Fan: Watch 30 minutes in the category.\n\nAll badge events: http
+ s://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/kda-fan/
+CATEGORIES:League of Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jordan-x-space-jam-nov13-start@badgedatabase.com
 DTSTAMP:20261113T202500Z
-DTSTART:20261113T202500Z
-DTEND:20261114T075900Z
-SUMMARY:Space Jam's 30th Anniversary (Nov 13) (Jordan x Space Jam)
-DESCRIPTION:Jordan x Space Jam: Watch 15 minutes on twitch.tv/samham.\n\n
- All badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Space Jam's 30th Anniversary (Nov 13) (Jordan x Space Jam) starts
+  tomorrow
+DESCRIPTION:Space Jam's 30th Anniversary (Nov 13) (Jordan x Space Jam) st
+ arts on Nov 13\, 20:25 UTC.\n\nJordan x Space Jam: Watch 15 minutes on t
+ witch.tv/samham.\n\nAll badge events: https://badgedatabase.com/timeline
+ /
 URL:https://badgedatabase.com/badges/jordan-x-space-jam/
 CATEGORIES:IRL
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:metaphor-refantazio@badgedatabase.com
+UID:jordan-x-space-jam-nov13-end@badgedatabase.com
+DTSTAMP:20261114T075900Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Space Jam's 30th Anniversary (Nov 13) (Jordan x Space Jam) ends t
+ omorrow
+DESCRIPTION:Space Jam's 30th Anniversary (Nov 13) (Jordan x Space Jam) en
+ ds on Nov 14\, 07:59 UTC.\n\nJordan x Space Jam: Watch 15 minutes on twi
+ tch.tv/samham.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/jordan-x-space-jam/
+CATEGORIES:IRL
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:metaphor-refantazio-start@badgedatabase.com
 DTSTAMP:20261114T180000Z
-DTSTART:20261114T180000Z
-DTEND:20261212T175900Z
-SUMMARY:Metaphor: ReFantazio (Gallica)
-DESCRIPTION:Gallica: Subscribe (Tier 1) or gift a Tier 1 sub in the categ
- ory.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Metaphor: ReFantazio (Gallica) starts tomorrow
+DESCRIPTION:Metaphor: ReFantazio (Gallica) starts on Nov 14\, 18:00 UTC.\
+ n\nGallica: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\n
+ All badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/gallica/
 CATEGORIES:Metaphor: ReFantazio
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jordan-x-space-jam-nov14@badgedatabase.com
+UID:metaphor-refantazio-end@badgedatabase.com
+DTSTAMP:20261212T175900Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Metaphor: ReFantazio (Gallica) ends tomorrow
+DESCRIPTION:Metaphor: ReFantazio (Gallica) ends on Dec 12\, 17:59 UTC.\n\
+ nGallica: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAl
+ l badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/gallica/
+CATEGORIES:Metaphor: ReFantazio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jordan-x-space-jam-nov14-start@badgedatabase.com
 DTSTAMP:20261114T181500Z
-DTSTART:20261114T181500Z
-DTEND:20261114T192900Z
-SUMMARY:Space Jam's 30th Anniversary (Nov 14) (Jordan x Space Jam)
-DESCRIPTION:Jordan x Space Jam: Watch 15 minutes on twitch.tv/realkatieb\
- , twitch.tv/itspikaaa or twitch.tv/samham.\n\nAll badge events: https://
- badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Space Jam's 30th Anniversary (Nov 14) (Jordan x Space Jam) starts
+  tomorrow
+DESCRIPTION:Space Jam's 30th Anniversary (Nov 14) (Jordan x Space Jam) st
+ arts on Nov 14\, 18:15 UTC.\n\nJordan x Space Jam: Watch 15 minutes on t
+ witch.tv/realkatieb\, twitch.tv/itspikaaa or twitch.tv/samham.\n\nAll ba
+ dge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/jordan-x-space-jam/
 CATEGORIES:IRL
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jordan-x-space-jam@badgedatabase.com
+UID:jordan-x-space-jam-nov14-end@badgedatabase.com
+DTSTAMP:20261114T192900Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Space Jam's 30th Anniversary (Nov 14) (Jordan x Space Jam) ends t
+ omorrow
+DESCRIPTION:Space Jam's 30th Anniversary (Nov 14) (Jordan x Space Jam) en
+ ds on Nov 14\, 19:29 UTC.\n\nJordan x Space Jam: Watch 15 minutes on twi
+ tch.tv/realkatieb\, twitch.tv/itspikaaa or twitch.tv/samham.\n\nAll badg
+ e events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/jordan-x-space-jam/
+CATEGORIES:IRL
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jordan-x-space-jam-start@badgedatabase.com
 DTSTAMP:20261115T220000Z
-DTSTART:20261115T220000Z
-DTEND:20261115T224500Z
-SUMMARY:Space Jam's 30th Anniversary (Jordan x Space Jam)
-DESCRIPTION:Jordan x Space Jam: Watch 15 minutes on one of the two eligib
- le channels (not named yet).\n\nAll badge events: https://badgedatabase.
- com/timeline/
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Space Jam's 30th Anniversary (Jordan x Space Jam) starts tomorrow
+DESCRIPTION:Space Jam's 30th Anniversary (Jordan x Space Jam) starts on N
+ ov 15\, 22:00 UTC.\n\nJordan x Space Jam: Watch 15 minutes on one of the
+  two eligible channels (not named yet).\n\nAll badge events: https://bad
+ gedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/jordan-x-space-jam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:doom-the-dark-ages@badgedatabase.com
+UID:jordan-x-space-jam-end@badgedatabase.com
+DTSTAMP:20261115T224500Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Space Jam's 30th Anniversary (Jordan x Space Jam) ends tomorrow
+DESCRIPTION:Space Jam's 30th Anniversary (Jordan x Space Jam) ends on Nov
+  15\, 22:45 UTC.\n\nJordan x Space Jam: Watch 15 minutes on one of the t
+ wo eligible channels (not named yet).\n\nAll badge events: https://badge
+ database.com/timeline/
+URL:https://badgedatabase.com/badges/jordan-x-space-jam/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:doom-the-dark-ages-start@badgedatabase.com
 DTSTAMP:20261116T170000Z
-DTSTART:20261116T170000Z
-DTEND:20261211T165900Z
-SUMMARY:DOOM: The Dark Ages (DOOM: The Dark Ages)
-DESCRIPTION:DOOM: The Dark Ages: Subscribe (Tier 1) or gift a Tier 1 sub 
- in the category.\n\nAll badge events: https://badgedatabase.com/timeline
- /
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:DOOM: The Dark Ages (DOOM: The Dark Ages) starts tomorrow
+DESCRIPTION:DOOM: The Dark Ages (DOOM: The Dark Ages) starts on Nov 16\, 
+ 17:00 UTC.\n\nDOOM: The Dark Ages: Subscribe (Tier 1) or gift a Tier 1 s
+ ub in the category.\n\nAll badge events: https://badgedatabase.com/timel
+ ine/
 URL:https://badgedatabase.com/badges/doom-the-dark-ages/
 CATEGORIES:DOOM: The Dark Ages
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gta-6@badgedatabase.com
+UID:doom-the-dark-ages-end@badgedatabase.com
+DTSTAMP:20261211T165900Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:DOOM: The Dark Ages (DOOM: The Dark Ages) ends tomorrow
+DESCRIPTION:DOOM: The Dark Ages (DOOM: The Dark Ages) ends on Dec 11\, 16
+ :59 UTC.\n\nDOOM: The Dark Ages: Subscribe (Tier 1) or gift a Tier 1 sub
+  in the category.\n\nAll badge events: https://badgedatabase.com/timelin
+ e/
+URL:https://badgedatabase.com/badges/doom-the-dark-ages/
+CATEGORIES:DOOM: The Dark Ages
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gta-6-start@badgedatabase.com
 DTSTAMP:20261118T110000Z
-DTSTART:20261118T110000Z
-DTEND:20261201T075900Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
 SUMMARY:Grand Theft Auto VI (Welcome 2 Miami\, Scored Big\, Bleed Miami\,
   Purple Chain\, Bronze Chain\, Silver Chain\, Gold Chain\, Diamond Chain
- \, Miami Chain\, Golden Iguana)
-DESCRIPTION:Welcome 2 Miami: Each Tier 1 sub (or gift) in the category gi
- ves one random Heist badge + emote\; 3 subs give all.\nScored Big: Each 
- Tier 1 sub (or gift) in the category gives one random Heist badge + emot
- e\; 3 subs give all.\nBleed Miami: Each Tier 1 sub (or gift) in the cate
- gory gives one random Heist badge + emote\; 3 subs give all.\nPurple Cha
- in: Watch 1 hour a day in the category for 1 day.\nBronze Chain: Watch 1
-  hour a day in the category for 2 days.\nSilver Chain: Watch 1 hour a da
- y in the category for 3 days.\nGold Chain: Watch 1 hour a day in the cat
- egory for 4 days.\nDiamond Chain: Watch 1 hour a day in the category for
-  5 days.\nMiami Chain: Watch 1 hour a day in the category for 6 days.\nG
- olden Iguana: Collect every GTAVI badge and emote.\n\nAll badge events: 
- https://badgedatabase.com/timeline/
+ \, Miami Chain\, Golden Iguana) starts tomorrow
+DESCRIPTION:Grand Theft Auto VI (Welcome 2 Miami\, Scored Big\, Bleed Mia
+ mi\, Purple Chain\, Bronze Chain\, Silver Chain\, Gold Chain\, Diamond C
+ hain\, Miami Chain\, Golden Iguana) starts on Nov 18\, 11:00 UTC.\n\nWel
+ come 2 Miami: Each Tier 1 sub (or gift) in the category gives one random
+  Heist badge + emote\; 3 subs give all.\nScored Big: Each Tier 1 sub (or
+  gift) in the category gives one random Heist badge + emote\; 3 subs giv
+ e all.\nBleed Miami: Each Tier 1 sub (or gift) in the category gives one
+  random Heist badge + emote\; 3 subs give all.\nPurple Chain: Watch 1 ho
+ ur a day in the category for 1 day.\nBronze Chain: Watch 1 hour a day in
+  the category for 2 days.\nSilver Chain: Watch 1 hour a day in the categ
+ ory for 3 days.\nGold Chain: Watch 1 hour a day in the category for 4 da
+ ys.\nDiamond Chain: Watch 1 hour a day in the category for 5 days.\nMiam
+ i Chain: Watch 1 hour a day in the category for 6 days.\nGolden Iguana: 
+ Collect every GTAVI badge and emote.\n\nAll badge events: https://badged
+ atabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Grand Theft Auto VI
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:osrs-hardcore-worlds@badgedatabase.com
+UID:gta-6-end@badgedatabase.com
+DTSTAMP:20261201T075900Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Grand Theft Auto VI (Welcome 2 Miami\, Scored Big\, Bleed Miami\,
+  Purple Chain\, Bronze Chain\, Silver Chain\, Gold Chain\, Diamond Chain
+ \, Miami Chain\, Golden Iguana) ends tomorrow
+DESCRIPTION:Grand Theft Auto VI (Welcome 2 Miami\, Scored Big\, Bleed Mia
+ mi\, Purple Chain\, Bronze Chain\, Silver Chain\, Gold Chain\, Diamond C
+ hain\, Miami Chain\, Golden Iguana) ends on Dec 1\, 07:59 UTC.\n\nWelcom
+ e 2 Miami: Each Tier 1 sub (or gift) in the category gives one random He
+ ist badge + emote\; 3 subs give all.\nScored Big: Each Tier 1 sub (or gi
+ ft) in the category gives one random Heist badge + emote\; 3 subs give a
+ ll.\nBleed Miami: Each Tier 1 sub (or gift) in the category gives one ra
+ ndom Heist badge + emote\; 3 subs give all.\nPurple Chain: Watch 1 hour 
+ a day in the category for 1 day.\nBronze Chain: Watch 1 hour a day in th
+ e category for 2 days.\nSilver Chain: Watch 1 hour a day in the category
+  for 3 days.\nGold Chain: Watch 1 hour a day in the category for 4 days.
+ \nDiamond Chain: Watch 1 hour a day in the category for 5 days.\nMiami C
+ hain: Watch 1 hour a day in the category for 6 days.\nGolden Iguana: Col
+ lect every GTAVI badge and emote.\n\nAll badge events: https://badgedata
+ base.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Grand Theft Auto VI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:osrs-hardcore-worlds-start@badgedatabase.com
 DTSTAMP:20261118T130400Z
-DTSTART:20261118T130400Z
-DTEND:20261130T235900Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
 SUMMARY:Old School RuneScape Hardcore Worlds (RuneScape Bones\, RuneScape
-  Gnome Plush)
-DESCRIPTION:RuneScape Bones: Watch 60 minutes in the category.\nRuneScape
-  Gnome Plush: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n
- \nAll badge events: https://badgedatabase.com/timeline/
+  Gnome Plush) starts tomorrow
+DESCRIPTION:Old School RuneScape Hardcore Worlds (RuneScape Bones\, RuneS
+ cape Gnome Plush) starts on Nov 18\, 13:04 UTC.\n\nRuneScape Bones: Watc
+ h 60 minutes in the category.\nRuneScape Gnome Plush: Subscribe (Tier 1)
+  or gift a Tier 1 sub in the category.\n\nAll badge events: https://badg
+ edatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Old School RuneScape
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:jordan-x-space-jam-nov19@badgedatabase.com
+UID:osrs-hardcore-worlds-end@badgedatabase.com
+DTSTAMP:20261130T235900Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Old School RuneScape Hardcore Worlds (RuneScape Bones\, RuneScape
+  Gnome Plush) ends tomorrow
+DESCRIPTION:Old School RuneScape Hardcore Worlds (RuneScape Bones\, RuneS
+ cape Gnome Plush) ends on Nov 30\, 23:59 UTC.\n\nRuneScape Bones: Watch 
+ 60 minutes in the category.\nRuneScape Gnome Plush: Subscribe (Tier 1) o
+ r gift a Tier 1 sub in the category.\n\nAll badge events: https://badged
+ atabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Old School RuneScape
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:jordan-x-space-jam-nov19-start@badgedatabase.com
 DTSTAMP:20261119T200000Z
-DTSTART:20261119T200000Z
-DTEND:20261120T205900Z
-SUMMARY:Space Jam's 30th Anniversary (Nov 19) (Jordan x Space Jam)
-DESCRIPTION:Jordan x Space Jam: Watch 15 minutes on twitch.tv/samham in t
- he Grand Theft Auto VI category.\n\nAll badge events: https://badgedatab
- ase.com/timeline/
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Space Jam's 30th Anniversary (Nov 19) (Jordan x Space Jam) starts
+  tomorrow
+DESCRIPTION:Space Jam's 30th Anniversary (Nov 19) (Jordan x Space Jam) st
+ arts on Nov 19\, 20:00 UTC.\n\nJordan x Space Jam: Watch 15 minutes on t
+ witch.tv/samham in the Grand Theft Auto VI category.\n\nAll badge events
+ : https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/jordan-x-space-jam/
 CATEGORIES:Grand Theft Auto VI
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:osrs-santa-hat@badgedatabase.com
+UID:jordan-x-space-jam-nov19-end@badgedatabase.com
+DTSTAMP:20261120T205900Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Space Jam's 30th Anniversary (Nov 19) (Jordan x Space Jam) ends t
+ omorrow
+DESCRIPTION:Space Jam's 30th Anniversary (Nov 19) (Jordan x Space Jam) en
+ ds on Nov 20\, 20:59 UTC.\n\nJordan x Space Jam: Watch 15 minutes on twi
+ tch.tv/samham in the Grand Theft Auto VI category.\n\nAll badge events: 
+ https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/jordan-x-space-jam/
+CATEGORIES:Grand Theft Auto VI
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:osrs-santa-hat-start@badgedatabase.com
 DTSTAMP:20261201T000000Z
-DTSTART:20261201T000000Z
-DTEND:20261227T235900Z
-SUMMARY:Old School RuneScape (RuneScape Santa Hat)
-DESCRIPTION:RuneScape Santa Hat: Watch 60 minutes in the category.\n\nAll
-  badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Old School RuneScape (RuneScape Santa Hat) starts tomorrow
+DESCRIPTION:Old School RuneScape (RuneScape Santa Hat) starts on Dec 1\, 
+ 00:00 UTC.\n\nRuneScape Santa Hat: Watch 60 minutes in the category.\n\n
+ All badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/runescape-santa-hat/
 CATEGORIES:Old School RuneScape
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:together-for-good-2026@badgedatabase.com
+UID:osrs-santa-hat-end@badgedatabase.com
+DTSTAMP:20261227T235900Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Old School RuneScape (RuneScape Santa Hat) ends tomorrow
+DESCRIPTION:Old School RuneScape (RuneScape Santa Hat) ends on Dec 27\, 2
+ 3:59 UTC.\n\nRuneScape Santa Hat: Watch 60 minutes in the category.\n\nA
+ ll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/runescape-santa-hat/
+CATEGORIES:Old School RuneScape
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-for-good-2026-start@badgedatabase.com
 DTSTAMP:20261201T080000Z
-DTSTART:20261201T080000Z
-DTEND:20261214T080000Z
-SUMMARY:Together For Good 2026 (Giving\, Giving-er\, Giving-est)
-DESCRIPTION:Giving: Donate $5 or more to an eligible charity during Toget
- her for Good 2026. You will get your badge after a week.\nGiving-er: Don
- ate $50 or more to an eligible charity during Together for Good 2026. Yo
- u will get your badge after a week.\nGiving-est: Donate $100 or more to 
- an eligible charity during Together for Good 2026. You will get your bad
- ge after a week.\n\nAll badge events: https://badgedatabase.com/timeline
- /
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Together For Good 2026 (Giving\, Giving-er\, Giving-est) starts t
+ omorrow
+DESCRIPTION:Together For Good 2026 (Giving\, Giving-er\, Giving-est) star
+ ts on Dec 1\, 08:00 UTC.\n\nGiving: Donate $5 or more to an eligible cha
+ rity during Together for Good 2026. You will get your badge after a week
+ .\nGiving-er: Donate $50 or more to an eligible charity during Together 
+ for Good 2026. You will get your badge after a week.\nGiving-est: Donate
+  $100 or more to an eligible charity during Together for Good 2026. You 
+ will get your badge after a week.\n\nAll badge events: https://badgedata
+ base.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Charity streams
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:witcher-3-wild-hunt-remastered@badgedatabase.com
+UID:together-for-good-2026-end@badgedatabase.com
+DTSTAMP:20261214T080000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Together For Good 2026 (Giving\, Giving-er\, Giving-est) ends tom
+ orrow
+DESCRIPTION:Together For Good 2026 (Giving\, Giving-er\, Giving-est) ends
+  on Dec 14\, 08:00 UTC.\n\nGiving: Donate $5 or more to an eligible char
+ ity during Together for Good 2026. You will get your badge after a week.
+ \nGiving-er: Donate $50 or more to an eligible charity during Together f
+ or Good 2026. You will get your badge after a week.\nGiving-est: Donate 
+ $100 or more to an eligible charity during Together for Good 2026. You w
+ ill get your badge after a week.\n\nAll badge events: https://badgedatab
+ ase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Charity streams
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:witcher-3-wild-hunt-remastered-start@badgedatabase.com
 DTSTAMP:20261201T110400Z
-DTSTART:20261201T110400Z
-DTEND:20261214T105900Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
 SUMMARY:The Witcher 3: Wild Hunt – Remastered (Witcher Holidays Ciri\, 
- Witcher Holidays Geralt)
-DESCRIPTION:Witcher Holidays Ciri: Subscribe (Tier 1) or gift a Tier 1 su
- b in the category.\nWitcher Holidays Geralt: Watch 30 minutes in the cat
- egory.\n\nAll badge events: https://badgedatabase.com/timeline/
+ Witcher Holidays Geralt) starts tomorrow
+DESCRIPTION:The Witcher 3: Wild Hunt – Remastered (Witcher Holidays Cir
+ i\, Witcher Holidays Geralt) starts on Dec 1\, 11:04 UTC.\n\nWitcher Hol
+ idays Ciri: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\nWi
+ tcher Holidays Geralt: Watch 30 minutes in the category.\n\nAll badge ev
+ ents: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:The Witcher 3: Wild Hunt Remastered
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:two-point-museum@badgedatabase.com
+UID:witcher-3-wild-hunt-remastered-end@badgedatabase.com
+DTSTAMP:20261214T105900Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Witcher 3: Wild Hunt – Remastered (Witcher Holidays Ciri\, 
+ Witcher Holidays Geralt) ends tomorrow
+DESCRIPTION:The Witcher 3: Wild Hunt – Remastered (Witcher Holidays Cir
+ i\, Witcher Holidays Geralt) ends on Dec 14\, 10:59 UTC.\n\nWitcher Holi
+ days Ciri: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\nWit
+ cher Holidays Geralt: Watch 30 minutes in the category.\n\nAll badge eve
+ nts: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:The Witcher 3: Wild Hunt Remastered
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:two-point-museum-start@badgedatabase.com
 DTSTAMP:20261201T150000Z
-DTSTART:20261201T150000Z
-DTEND:20261229T145800Z
-SUMMARY:Two Point Museum (Two Point Dino\, Two Point Pet Rock)
-DESCRIPTION:Two Point Dino: Subscribe (Tier 1) or gift a Tier 1 sub in th
- e category.\nTwo Point Pet Rock: Watch 30 minutes in the category.\n\nAl
- l badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Two Point Museum (Two Point Dino\, Two Point Pet Rock) starts tom
+ orrow
+DESCRIPTION:Two Point Museum (Two Point Dino\, Two Point Pet Rock) starts
+  on Dec 1\, 15:00 UTC.\n\nTwo Point Dino: Subscribe (Tier 1) or gift a T
+ ier 1 sub in the category.\nTwo Point Pet Rock: Watch 30 minutes in the 
+ category.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Two Point Museum
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fallout-76-world-pets@badgedatabase.com
+UID:two-point-museum-end@badgedatabase.com
+DTSTAMP:20261229T145800Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Two Point Museum (Two Point Dino\, Two Point Pet Rock) ends tomor
+ row
+DESCRIPTION:Two Point Museum (Two Point Dino\, Two Point Pet Rock) ends o
+ n Dec 29\, 14:58 UTC.\n\nTwo Point Dino: Subscribe (Tier 1) or gift a Ti
+ er 1 sub in the category.\nTwo Point Pet Rock: Watch 30 minutes in the c
+ ategory.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Two Point Museum
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fallout-76-world-pets-start@badgedatabase.com
 DTSTAMP:20261201T170000Z
-DTSTART:20261201T170000Z
-DTEND:20261228T165900Z
-SUMMARY:Fallout 76 (Fallout 76: World Pets)
-DESCRIPTION:Fallout 76: World Pets: Subscribe (Tier 1) or gift a Tier 1 s
- ub in the category.\n\nAll badge events: https://badgedatabase.com/timel
- ine/
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Fallout 76 (Fallout 76: World Pets) starts tomorrow
+DESCRIPTION:Fallout 76 (Fallout 76: World Pets) starts on Dec 1\, 17:00 U
+ TC.\n\nFallout 76: World Pets: Subscribe (Tier 1) or gift a Tier 1 sub i
+ n the category.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/fallout-76-world-pets/
 CATEGORIES:Fallout 76
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:clixmas@badgedatabase.com
+UID:fallout-76-world-pets-end@badgedatabase.com
+DTSTAMP:20261228T165900Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Fallout 76 (Fallout 76: World Pets) ends tomorrow
+DESCRIPTION:Fallout 76 (Fallout 76: World Pets) ends on Dec 28\, 16:59 UT
+ C.\n\nFallout 76: World Pets: Subscribe (Tier 1) or gift a Tier 1 sub in
+  the category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/fallout-76-world-pets/
+CATEGORIES:Fallout 76
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:clixmas-start@badgedatabase.com
 DTSTAMP:20261202T080000Z
-DTSTART:20261202T080000Z
-DTEND:20261213T232900Z
-SUMMARY:Clixmas (Clixmas\, Santa Clix)
-DESCRIPTION:Clixmas: Watch Clix's channel for 3 hours during Clixmas.\nSa
- nta Clix: Gift 3 Tier 1 subs in Clix's channel during Clixmas.\n\nAll ba
- dge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Clixmas (Clixmas\, Santa Clix) starts tomorrow
+DESCRIPTION:Clixmas (Clixmas\, Santa Clix) starts on Dec 2\, 08:00 UTC.\n
+ \nClixmas: Watch Clix's channel for 3 hours during Clixmas.\nSanta Clix:
+  Gift 3 Tier 1 subs in Clix's channel during Clixmas.\n\nAll badge event
+ s: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Special Events
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:runescape-december@badgedatabase.com
+UID:clixmas-end@badgedatabase.com
+DTSTAMP:20261213T232900Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Clixmas (Clixmas\, Santa Clix) ends tomorrow
+DESCRIPTION:Clixmas (Clixmas\, Santa Clix) ends on Dec 13\, 23:29 UTC.\n\
+ nClixmas: Watch Clix's channel for 3 hours during Clixmas.\nSanta Clix: 
+ Gift 3 Tier 1 subs in Clix's channel during Clixmas.\n\nAll badge events
+ : https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Special Events
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:runescape-december-start@badgedatabase.com
 DTSTAMP:20261202T110000Z
-DTSTART:20261202T110000Z
-DTEND:20261217T235900Z
-SUMMARY:RuneScape (RuneScape Quest Icon)
-DESCRIPTION:RuneScape Quest Icon: Watch 60 minutes in the RuneScape categ
- ory.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:RuneScape (RuneScape Quest Icon) starts tomorrow
+DESCRIPTION:RuneScape (RuneScape Quest Icon) starts on Dec 2\, 11:00 UTC.
+ \n\nRuneScape Quest Icon: Watch 60 minutes in the RuneScape category.\n\
+ nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/runescape-quest-icon/
 CATEGORIES:RuneScape
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ace-combat-8-tasha@badgedatabase.com
+UID:runescape-december-end@badgedatabase.com
+DTSTAMP:20261217T235900Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:RuneScape (RuneScape Quest Icon) ends tomorrow
+DESCRIPTION:RuneScape (RuneScape Quest Icon) ends on Dec 17\, 23:59 UTC.\
+ n\nRuneScape Quest Icon: Watch 60 minutes in the RuneScape category.\n\n
+ All badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/runescape-quest-icon/
+CATEGORIES:RuneScape
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ace-combat-8-tasha-start@badgedatabase.com
 DTSTAMP:20261203T080000Z
-DTSTART:20261203T080000Z
-DTEND:20261231T075900Z
-SUMMARY:ACE COMBAT 8: WINGS OF THEVE (ACE COMBAT 8 Tasha)
-DESCRIPTION:ACE COMBAT 8 Tasha: Subscribe or gift a Tier 1 sub in the ACE
-  COMBAT 8: WINGS OF THEVE category.\n\nAll badge events: https://badgeda
- tabase.com/timeline/
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:ACE COMBAT 8: WINGS OF THEVE (ACE COMBAT 8 Tasha) starts tomorrow
+DESCRIPTION:ACE COMBAT 8: WINGS OF THEVE (ACE COMBAT 8 Tasha) starts on D
+ ec 3\, 08:00 UTC.\n\nACE COMBAT 8 Tasha: Subscribe or gift a Tier 1 sub 
+ in the ACE COMBAT 8: WINGS OF THEVE category.\n\nAll badge events: https
+ ://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/ace-combat-8-tasha/
 CATEGORIES:ACE COMBAT 8: WINGS OF THEVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mega-man@badgedatabase.com
+UID:ace-combat-8-tasha-end@badgedatabase.com
+DTSTAMP:20261231T075900Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:ACE COMBAT 8: WINGS OF THEVE (ACE COMBAT 8 Tasha) ends tomorrow
+DESCRIPTION:ACE COMBAT 8: WINGS OF THEVE (ACE COMBAT 8 Tasha) ends on Dec
+  31\, 07:59 UTC.\n\nACE COMBAT 8 Tasha: Subscribe or gift a Tier 1 sub i
+ n the ACE COMBAT 8: WINGS OF THEVE category.\n\nAll badge events: https:
+ //badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/ace-combat-8-tasha/
+CATEGORIES:ACE COMBAT 8: WINGS OF THEVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mega-man-start@badgedatabase.com
 DTSTAMP:20261204T080000Z
-DTSTART:20261204T080000Z
-DTEND:20261219T075900Z
-SUMMARY:Capcom (Mega Man)
-DESCRIPTION:Mega Man: Subscribe (Tier 1) or gift a Tier 1 sub in one of t
- he 10 eligible Capcom categories.\n\nAll badge events: https://badgedata
- base.com/timeline/
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Capcom (Mega Man) starts tomorrow
+DESCRIPTION:Capcom (Mega Man) starts on Dec 4\, 08:00 UTC.\n\nMega Man: S
+ ubscribe (Tier 1) or gift a Tier 1 sub in one of the 10 eligible Capcom 
+ categories.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/mega-man/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aion-2@badgedatabase.com
+UID:mega-man-end@badgedatabase.com
+DTSTAMP:20261219T075900Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Capcom (Mega Man) ends tomorrow
+DESCRIPTION:Capcom (Mega Man) ends on Dec 19\, 07:59 UTC.\n\nMega Man: Su
+ bscribe (Tier 1) or gift a Tier 1 sub in one of the 10 eligible Capcom c
+ ategories.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/mega-man/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aion-2-start@badgedatabase.com
 DTSTAMP:20261204T080000Z
-DTSTART:20261204T080000Z
-DTEND:20261219T075800Z
-SUMMARY:Aion 2 Season 2 Launch (Aion 2)
-DESCRIPTION:Aion 2: Subscribe or gift a Tier 1 sub in the AION 2 category
- .\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Aion 2 Season 2 Launch (Aion 2) starts tomorrow
+DESCRIPTION:Aion 2 Season 2 Launch (Aion 2) starts on Dec 4\, 08:00 UTC.\
+ n\nAion 2: Subscribe or gift a Tier 1 sub in the AION 2 category.\n\nAll
+  badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/aion-2/
 CATEGORIES:AION 2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:fast53@badgedatabase.com
+UID:aion-2-end@badgedatabase.com
+DTSTAMP:20261219T075800Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Aion 2 Season 2 Launch (Aion 2) ends tomorrow
+DESCRIPTION:Aion 2 Season 2 Launch (Aion 2) ends on Dec 19\, 07:58 UTC.\n
+ \nAion 2: Subscribe or gift a Tier 1 sub in the AION 2 category.\n\nAll 
+ badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/aion-2/
+CATEGORIES:AION 2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fast53-start@badgedatabase.com
 DTSTAMP:20261204T080000Z
-DTSTART:20261204T080000Z
-DTEND:20261207T075900Z
-SUMMARY:Fast 53 (Fast53)
-DESCRIPTION:Fast53: Watch 10 hours in the Fast53 category.\n\nAll badge e
- vents: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Fast 53 (Fast53) starts tomorrow
+DESCRIPTION:Fast 53 (Fast53) starts on Dec 4\, 08:00 UTC.\n\nFast53: Watc
+ h 10 hours in the Fast53 category.\n\nAll badge events: https://badgedat
+ abase.com/timeline/
 URL:https://badgedatabase.com/badges/fast53/
 CATEGORIES:Fast53
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:marvel-rivals@badgedatabase.com
+UID:fast53-end@badgedatabase.com
+DTSTAMP:20261207T075900Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Fast 53 (Fast53) ends tomorrow
+DESCRIPTION:Fast 53 (Fast53) ends on Dec 7\, 07:59 UTC.\n\nFast53: Watch 
+ 10 hours in the Fast53 category.\n\nAll badge events: https://badgedatab
+ ase.com/timeline/
+URL:https://badgedatabase.com/badges/fast53/
+CATEGORIES:Fast53
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marvel-rivals-start@badgedatabase.com
 DTSTAMP:20261204T080000Z
-DTSTART:20261204T080000Z
-DTEND:20261219T075800Z
-SUMMARY:Marvel Rivals (Jeff-Pool)
-DESCRIPTION:Jeff-Pool: Subscribe or gift a Tier 1 sub in the Marvel Rival
- s category.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Marvel Rivals (Jeff-Pool) starts tomorrow
+DESCRIPTION:Marvel Rivals (Jeff-Pool) starts on Dec 4\, 08:00 UTC.\n\nJef
+ f-Pool: Subscribe or gift a Tier 1 sub in the Marvel Rivals category.\n\
+ nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/jeff-pool/
 CATEGORIES:Marvel Rivals
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:elden-q4@badgedatabase.com
+UID:marvel-rivals-end@badgedatabase.com
+DTSTAMP:20261219T075800Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Marvel Rivals (Jeff-Pool) ends tomorrow
+DESCRIPTION:Marvel Rivals (Jeff-Pool) ends on Dec 19\, 07:58 UTC.\n\nJeff
+ -Pool: Subscribe or gift a Tier 1 sub in the Marvel Rivals category.\n\n
+ All badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/jeff-pool/
+CATEGORIES:Marvel Rivals
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elden-q4-start@badgedatabase.com
 DTSTAMP:20261204T080000Z
-DTSTART:20261204T080000Z
-DTEND:20270101T075900Z
-SUMMARY:Elden Ring (St. Trina)
-DESCRIPTION:St. Trina: Subscribe or gift a Tier 1 sub in the ELDEN RING c
- ategory.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Elden Ring (St. Trina) starts tomorrow
+DESCRIPTION:Elden Ring (St. Trina) starts on Dec 4\, 08:00 UTC.\n\nSt. Tr
+ ina: Subscribe or gift a Tier 1 sub in the ELDEN RING category.\n\nAll b
+ adge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/st-trina/
 CATEGORIES:ELDEN RING
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:gran-turismo-7@badgedatabase.com
+UID:elden-q4-end@badgedatabase.com
+DTSTAMP:20270101T075900Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Elden Ring (St. Trina) ends tomorrow
+DESCRIPTION:Elden Ring (St. Trina) ends on Jan 1\, 07:59 UTC.\n\nSt. Trin
+ a: Subscribe or gift a Tier 1 sub in the ELDEN RING category.\n\nAll bad
+ ge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/st-trina/
+CATEGORIES:ELDEN RING
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gran-turismo-7-start@badgedatabase.com
 DTSTAMP:20261205T080000Z
-DTSTART:20261205T080000Z
-DTEND:20261219T075900Z
-SUMMARY:Gran Turismo (2026 GTWS Finals - Skyline)
-DESCRIPTION:2026 GTWS Finals - Skyline: Subscribe (Tier 1) or gift a Tier
-  1 sub in the Gran Turismo 7 category.\n\nAll badge events: https://badg
- edatabase.com/timeline/
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Gran Turismo (2026 GTWS Finals - Skyline) starts tomorrow
+DESCRIPTION:Gran Turismo (2026 GTWS Finals - Skyline) starts on Dec 5\, 0
+ 8:00 UTC.\n\n2026 GTWS Finals - Skyline: Subscribe (Tier 1) or gift a Ti
+ er 1 sub in the Gran Turismo 7 category.\n\nAll badge events: https://ba
+ dgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/2026-gtws-finals---skyline/
 CATEGORIES:Gran Turismo 7
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:arc-raiders@badgedatabase.com
+UID:gran-turismo-7-end@badgedatabase.com
+DTSTAMP:20261219T075900Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Gran Turismo (2026 GTWS Finals - Skyline) ends tomorrow
+DESCRIPTION:Gran Turismo (2026 GTWS Finals - Skyline) ends on Dec 19\, 07
+ :59 UTC.\n\n2026 GTWS Finals - Skyline: Subscribe (Tier 1) or gift a Tie
+ r 1 sub in the Gran Turismo 7 category.\n\nAll badge events: https://bad
+ gedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/2026-gtws-finals---skyline/
+CATEGORIES:Gran Turismo 7
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:arc-raiders-start@badgedatabase.com
 DTSTAMP:20261208T110000Z
-DTSTART:20261208T110000Z
-DTEND:20270105T105900Z
-SUMMARY:Arc Raiders (ARC Duck\, ARC Logo)
-DESCRIPTION:ARC Duck: Subscribe (Tier 1) or gift a Tier 1 sub in the ARC 
- Raiders category.\nARC Logo: Watch 30 minutes in the ARC Raiders categor
- y.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Arc Raiders (ARC Duck\, ARC Logo) starts tomorrow
+DESCRIPTION:Arc Raiders (ARC Duck\, ARC Logo) starts on Dec 8\, 11:00 UTC
+ .\n\nARC Duck: Subscribe (Tier 1) or gift a Tier 1 sub in the ARC Raider
+ s category.\nARC Logo: Watch 30 minutes in the ARC Raiders category.\n\n
+ All badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:ARC Raiders
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dragonwilds-prayer-icon@badgedatabase.com
+UID:arc-raiders-end@badgedatabase.com
+DTSTAMP:20270105T105900Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Arc Raiders (ARC Duck\, ARC Logo) ends tomorrow
+DESCRIPTION:Arc Raiders (ARC Duck\, ARC Logo) ends on Jan 5\, 10:59 UTC.\
+ n\nARC Duck: Subscribe (Tier 1) or gift a Tier 1 sub in the ARC Raiders 
+ category.\nARC Logo: Watch 30 minutes in the ARC Raiders category.\n\nAl
+ l badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:ARC Raiders
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dragonwilds-prayer-icon-start@badgedatabase.com
 DTSTAMP:20261208T120000Z
-DTSTART:20261208T120000Z
-DTEND:20261219T235900Z
-SUMMARY:RuneScape: Dragonwilds (Dragonwilds Prayer Icon)
-DESCRIPTION:Dragonwilds Prayer Icon: Watch an eligible RuneScape: Dragonw
- ilds stream celebrating the launch of Luminance (the Prayer skill).\n\nA
- ll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:RuneScape: Dragonwilds (Dragonwilds Prayer Icon) starts tomorrow
+DESCRIPTION:RuneScape: Dragonwilds (Dragonwilds Prayer Icon) starts on De
+ c 8\, 12:00 UTC.\n\nDragonwilds Prayer Icon: Watch an eligible RuneScape
+ : Dragonwilds stream celebrating the launch of Luminance (the Prayer ski
+ ll).\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/dragonwilds-prayer-icon/
 CATEGORIES:RuneScape: Dragonwilds
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:twitch-recap-2026@badgedatabase.com
+UID:dragonwilds-prayer-icon-end@badgedatabase.com
+DTSTAMP:20261219T235900Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:RuneScape: Dragonwilds (Dragonwilds Prayer Icon) ends tomorrow
+DESCRIPTION:RuneScape: Dragonwilds (Dragonwilds Prayer Icon) ends on Dec 
+ 19\, 23:59 UTC.\n\nDragonwilds Prayer Icon: Watch an eligible RuneScape:
+  Dragonwilds stream celebrating the launch of Luminance (the Prayer skil
+ l).\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/dragonwilds-prayer-icon/
+CATEGORIES:RuneScape: Dragonwilds
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:twitch-recap-2026-start@badgedatabase.com
 DTSTAMP:20261208T140000Z
-DTSTART:20261208T140000Z
-DTEND:20270108T140000Z
-SUMMARY:Twitch Recap (Purple Recap\, Silver Recap\, Gold Recap)
-DESCRIPTION:Purple Recap: Unlock Silver Recap\, then watch 20 minutes a d
- ay for 2 days.\nSilver Recap: View your 2026 Twitch Recap at twitch.tv/a
- nnual-recap.\nGold Recap: Unlock Purple Recap\, then watch 20 minutes a 
- day for 2 days.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Twitch Recap (Purple Recap\, Silver Recap\, Gold Recap) starts to
+ morrow
+DESCRIPTION:Twitch Recap (Purple Recap\, Silver Recap\, Gold Recap) start
+ s on Dec 8\, 14:00 UTC.\n\nPurple Recap: Unlock Silver Recap\, then watc
+ h 20 minutes a day for 2 days.\nSilver Recap: View your 2026 Twitch Reca
+ p at twitch.tv/annual-recap.\nGold Recap: Unlock Purple Recap\, then wat
+ ch 20 minutes a day for 2 days.\n\nAll badge events: https://badgedataba
+ se.com/timeline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:apex-legends@badgedatabase.com
+UID:twitch-recap-2026-end@badgedatabase.com
+DTSTAMP:20270108T140000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Twitch Recap (Purple Recap\, Silver Recap\, Gold Recap) ends tomo
+ rrow
+DESCRIPTION:Twitch Recap (Purple Recap\, Silver Recap\, Gold Recap) ends 
+ on Jan 8\, 14:00 UTC.\n\nPurple Recap: Unlock Silver Recap\, then watch 
+ 20 minutes a day for 2 days.\nSilver Recap: View your 2026 Twitch Recap 
+ at twitch.tv/annual-recap.\nGold Recap: Unlock Purple Recap\, then watch
+  20 minutes a day for 2 days.\n\nAll badge events: https://badgedatabase
+ .com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:apex-legends-start@badgedatabase.com
 DTSTAMP:20261208T180000Z
-DTSTART:20261208T180000Z
-DTEND:20261218T175900Z
-SUMMARY:Apex Legends (Apex Sigil\, Predator Icon)
-DESCRIPTION:Apex Sigil: Watch 30 minutes in the Apex Legends category.\nP
- redator Icon: Subscribe or gift a Tier 1 sub in the Apex Legends categor
- y.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Apex Legends (Apex Sigil\, Predator Icon) starts tomorrow
+DESCRIPTION:Apex Legends (Apex Sigil\, Predator Icon) starts on Dec 8\, 1
+ 8:00 UTC.\n\nApex Sigil: Watch 30 minutes in the Apex Legends category.\
+ nPredator Icon: Subscribe or gift a Tier 1 sub in the Apex Legends categ
+ ory.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Apex Legends
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:warframe-tau@badgedatabase.com
+UID:apex-legends-end@badgedatabase.com
+DTSTAMP:20261218T175900Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Apex Legends (Apex Sigil\, Predator Icon) ends tomorrow
+DESCRIPTION:Apex Legends (Apex Sigil\, Predator Icon) ends on Dec 18\, 17
+ :59 UTC.\n\nApex Sigil: Watch 30 minutes in the Apex Legends category.\n
+ Predator Icon: Subscribe or gift a Tier 1 sub in the Apex Legends catego
+ ry.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Apex Legends
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:warframe-tau-start@badgedatabase.com
 DTSTAMP:20261209T170000Z
-DTSTART:20261209T170000Z
-DTEND:20261223T165900Z
-SUMMARY:Warframe Tau (Brysko\, Xenoflora)
-DESCRIPTION:Brysko: Subscribe (Tier 1) or gift a Tier 1 sub in the Warfra
- me category.\nXenoflora: Watch 30 minutes in the Warframe category.\n\nA
- ll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Warframe Tau (Brysko\, Xenoflora) starts tomorrow
+DESCRIPTION:Warframe Tau (Brysko\, Xenoflora) starts on Dec 9\, 17:00 UTC
+ .\n\nBrysko: Subscribe (Tier 1) or gift a Tier 1 sub in the Warframe cat
+ egory.\nXenoflora: Watch 30 minutes in the Warframe category.\n\nAll bad
+ ge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Warframe
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:rust@badgedatabase.com
+UID:warframe-tau-end@badgedatabase.com
+DTSTAMP:20261223T165900Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Warframe Tau (Brysko\, Xenoflora) ends tomorrow
+DESCRIPTION:Warframe Tau (Brysko\, Xenoflora) ends on Dec 23\, 16:59 UTC.
+ \n\nBrysko: Subscribe (Tier 1) or gift a Tier 1 sub in the Warframe cate
+ gory.\nXenoflora: Watch 30 minutes in the Warframe category.\n\nAll badg
+ e events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Warframe
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:rust-start@badgedatabase.com
 DTSTAMP:20261209T190000Z
-DTSTART:20261209T190000Z
-DTEND:20270103T075800Z
-SUMMARY:RUST (Rustmas 2026)
-DESCRIPTION:Rustmas 2026: Subscribe (Tier 1) or gift a Tier 1 sub in the 
- category.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:RUST (Rustmas 2026) starts tomorrow
+DESCRIPTION:RUST (Rustmas 2026) starts on Dec 9\, 19:00 UTC.\n\nRustmas 2
+ 026: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll bad
+ ge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/rustmas-2026/
 CATEGORIES:Rust
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dungeons-and-dragons@badgedatabase.com
+UID:rust-end@badgedatabase.com
+DTSTAMP:20270103T075800Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:RUST (Rustmas 2026) ends tomorrow
+DESCRIPTION:RUST (Rustmas 2026) ends on Jan 3\, 07:58 UTC.\n\nRustmas 202
+ 6: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge
+  events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/rustmas-2026/
+CATEGORIES:Rust
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dungeons-and-dragons-start@badgedatabase.com
 DTSTAMP:20261209T200000Z
-DTSTART:20261209T200000Z
-DTEND:20261231T075800Z
-SUMMARY:Dungeons & Dragons (D&D Red Dragon\, D&D Mimic)
-DESCRIPTION:D&D Red Dragon: Watch 30 minutes on the dnd channel.\nD&D Mim
- ic: Subscribe (Tier 1) or gift a Tier 1 sub in the Dungeons & Dragons ca
- tegory.\n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Dungeons & Dragons (D&D Red Dragon\, D&D Mimic) starts tomorrow
+DESCRIPTION:Dungeons & Dragons (D&D Red Dragon\, D&D Mimic) starts on Dec
+  9\, 20:00 UTC.\n\nD&D Red Dragon: Watch 30 minutes on the dnd channel.\
+ nD&D Mimic: Subscribe (Tier 1) or gift a Tier 1 sub in the Dungeons & Dr
+ agons category.\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Dungeons & Dragons
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:psyduck-golduck@badgedatabase.com
+UID:dungeons-and-dragons-end@badgedatabase.com
+DTSTAMP:20261231T075800Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Dungeons & Dragons (D&D Red Dragon\, D&D Mimic) ends tomorrow
+DESCRIPTION:Dungeons & Dragons (D&D Red Dragon\, D&D Mimic) ends on Dec 3
+ 1\, 07:58 UTC.\n\nD&D Red Dragon: Watch 30 minutes on the dnd channel.\n
+ D&D Mimic: Subscribe (Tier 1) or gift a Tier 1 sub in the Dungeons & Dra
+ gons category.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Dungeons & Dragons
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:psyduck-golduck-start@badgedatabase.com
 DTSTAMP:20261210T180000Z
-DTSTART:20261210T180000Z
-DTEND:20270302T080000Z
-SUMMARY:Psyduck & Golduck (Psyduck\, Golduck)
-DESCRIPTION:Psyduck: Subscribe or gift a Tier 1 sub\, watch 20 minutes be
- fore Jan 1\, 06:00 UTC\, then watch 20 minutes a day for 2 more days\, t
- o open a blue Great Ball. It unlocks one of Psyduck\, Slowpoke or Munchl
- ax\, a 1 in 3 chance for each.\nGolduck: Unlock Psyduck\, then watch 20 
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Psyduck & Golduck (Psyduck\, Golduck) starts tomorrow
+DESCRIPTION:Psyduck & Golduck (Psyduck\, Golduck) starts on Dec 10\, 18:0
+ 0 UTC.\n\nPsyduck: Subscribe or gift a Tier 1 sub\, watch 20 minutes bef
+ ore Jan 1\, 06:00 UTC\, then watch 20 minutes a day for 2 more days\, to
+  open a blue Great Ball. It unlocks one of Psyduck\, Slowpoke or Munchla
+ x\, a 1 in 3 chance for each.\nGolduck: Unlock Psyduck\, then watch 20 m
+ inutes a day for 3 days.\n\nAll badge events: https://badgedatabase.com/
+ timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:psyduck-golduck-end@badgedatabase.com
+DTSTAMP:20270302T080000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Psyduck & Golduck (Psyduck\, Golduck) ends tomorrow
+DESCRIPTION:Psyduck & Golduck (Psyduck\, Golduck) ends on Mar 2\, 08:00 U
+ TC.\n\nPsyduck: Subscribe or gift a Tier 1 sub\, watch 20 minutes before
+  Jan 1\, 06:00 UTC\, then watch 20 minutes a day for 2 more days\, to op
+ en a blue Great Ball. It unlocks one of Psyduck\, Slowpoke or Munchlax\,
+  a 1 in 3 chance for each.\nGolduck: Unlock Psyduck\, then watch 20 minu
+ tes a day for 3 days.\n\nAll badge events: https://badgedatabase.com/tim
+ eline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:piplup-evolutions-start@badgedatabase.com
+DTSTAMP:20261210T180000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Piplup & evolutions (Piplup\, Prinplup\, Empoleon) starts tomorro
+ w
+DESCRIPTION:Piplup & evolutions (Piplup\, Prinplup\, Empoleon) starts on 
+ Dec 10\, 18:00 UTC.\n\nPiplup: Watch 20 minutes before Jan 1\, 06:00 UTC
+ \, then watch 20 minutes a day for 2 more days\, to open a Poke Ball\, w
+ hich unlocks Piplup.\nPrinplup: Unlock Piplup\, then watch 20 minutes a 
+ day for 3 days.\nEmpoleon: Unlock Prinplup\, then watch 20 minutes a day
+  for 3 days.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:piplup-evolutions-end@badgedatabase.com
+DTSTAMP:20270302T080000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Piplup & evolutions (Piplup\, Prinplup\, Empoleon) ends tomorrow
+DESCRIPTION:Piplup & evolutions (Piplup\, Prinplup\, Empoleon) ends on Ma
+ r 2\, 08:00 UTC.\n\nPiplup: Watch 20 minutes before Jan 1\, 06:00 UTC\, 
+ then watch 20 minutes a day for 2 more days\, to open a Poke Ball\, whic
+ h unlocks Piplup.\nPrinplup: Unlock Piplup\, then watch 20 minutes a day
+  for 3 days.\nEmpoleon: Unlock Prinplup\, then watch 20 minutes a day fo
+ r 3 days.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:munchlax-snorlax-start@badgedatabase.com
+DTSTAMP:20261210T180000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Munchlax & Snorlax (Munchlax\, Snorlax) starts tomorrow
+DESCRIPTION:Munchlax & Snorlax (Munchlax\, Snorlax) starts on Dec 10\, 18
+ :00 UTC.\n\nMunchlax: Subscribe or gift a Tier 1 sub\, watch 20 minutes 
+ before Jan 1\, 06:00 UTC\, then watch 20 minutes a day for 2 more days\,
+  to open a blue Great Ball. It unlocks one of Psyduck\, Slowpoke or Munc
+ hlax\, a 1 in 3 chance for each.\nSnorlax: Unlock Munchlax\, then watch 
+ 20 minutes a day for 3 days.\n\nAll badge events: https://badgedatabase.
+ com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:munchlax-snorlax-end@badgedatabase.com
+DTSTAMP:20270302T080000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Munchlax & Snorlax (Munchlax\, Snorlax) ends tomorrow
+DESCRIPTION:Munchlax & Snorlax (Munchlax\, Snorlax) ends on Mar 2\, 08:00
+  UTC.\n\nMunchlax: Subscribe or gift a Tier 1 sub\, watch 20 minutes bef
+ ore Jan 1\, 06:00 UTC\, then watch 20 minutes a day for 2 more days\, to
+  open a blue Great Ball. It unlocks one of Psyduck\, Slowpoke or Munchla
+ x\, a 1 in 3 chance for each.\nSnorlax: Unlock Munchlax\, then watch 20 
  minutes a day for 3 days.\n\nAll badge events: https://badgedatabase.com
  /timeline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:piplup-evolutions@badgedatabase.com
+UID:slowpoke-slowbro-start@badgedatabase.com
 DTSTAMP:20261210T180000Z
-DTSTART:20261210T180000Z
-DTEND:20270302T080000Z
-SUMMARY:Piplup & evolutions (Piplup\, Prinplup\, Empoleon)
-DESCRIPTION:Piplup: Watch 20 minutes before Jan 1\, 06:00 UTC\, then watc
- h 20 minutes a day for 2 more days\, to open a Poke Ball\, which unlocks
-  Piplup.\nPrinplup: Unlock Piplup\, then watch 20 minutes a day for 3 da
- ys.\nEmpoleon: Unlock Prinplup\, then watch 20 minutes a day for 3 days.
- \n\nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Slowpoke & Slowbro (Slowpoke\, Slowbro) starts tomorrow
+DESCRIPTION:Slowpoke & Slowbro (Slowpoke\, Slowbro) starts on Dec 10\, 18
+ :00 UTC.\n\nSlowpoke: Subscribe or gift a Tier 1 sub\, watch 20 minutes 
+ before Jan 1\, 06:00 UTC\, then watch 20 minutes a day for 2 more days\,
+  to open a blue Great Ball. It unlocks one of Psyduck\, Slowpoke or Munc
+ hlax\, a 1 in 3 chance for each.\nSlowbro: Unlock Slowpoke\, then watch 
+ 20 minutes a day for 3 days.\n\nAll badge events: https://badgedatabase.
+ com/timeline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:munchlax-snorlax@badgedatabase.com
-DTSTAMP:20261210T180000Z
-DTSTART:20261210T180000Z
-DTEND:20270302T080000Z
-SUMMARY:Munchlax & Snorlax (Munchlax\, Snorlax)
-DESCRIPTION:Munchlax: Subscribe or gift a Tier 1 sub\, watch 20 minutes b
- efore Jan 1\, 06:00 UTC\, then watch 20 minutes a day for 2 more days\, 
- to open a blue Great Ball. It unlocks one of Psyduck\, Slowpoke or Munch
- lax\, a 1 in 3 chance for each.\nSnorlax: Unlock Munchlax\, then watch 2
- 0 minutes a day for 3 days.\n\nAll badge events: https://badgedatabase.c
- om/timeline/
+UID:slowpoke-slowbro-end@badgedatabase.com
+DTSTAMP:20270302T080000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Slowpoke & Slowbro (Slowpoke\, Slowbro) ends tomorrow
+DESCRIPTION:Slowpoke & Slowbro (Slowpoke\, Slowbro) ends on Mar 2\, 08:00
+  UTC.\n\nSlowpoke: Subscribe or gift a Tier 1 sub\, watch 20 minutes bef
+ ore Jan 1\, 06:00 UTC\, then watch 20 minutes a day for 2 more days\, to
+  open a blue Great Ball. It unlocks one of Psyduck\, Slowpoke or Munchla
+ x\, a 1 in 3 chance for each.\nSlowbro: Unlock Slowpoke\, then watch 20 
+ minutes a day for 3 days.\n\nAll badge events: https://badgedatabase.com
+ /timeline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:slowpoke-slowbro@badgedatabase.com
-DTSTAMP:20261210T180000Z
-DTSTART:20261210T180000Z
-DTEND:20270302T080000Z
-SUMMARY:Slowpoke & Slowbro (Slowpoke\, Slowbro)
-DESCRIPTION:Slowpoke: Subscribe or gift a Tier 1 sub\, watch 20 minutes b
- efore Jan 1\, 06:00 UTC\, then watch 20 minutes a day for 2 more days\, 
- to open a blue Great Ball. It unlocks one of Psyduck\, Slowpoke or Munch
- lax\, a 1 in 3 chance for each.\nSlowbro: Unlock Slowpoke\, then watch 2
- 0 minutes a day for 3 days.\n\nAll badge events: https://badgedatabase.c
- om/timeline/
-URL:https://badgedatabase.com/timeline/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:the-cube@badgedatabase.com
+UID:the-cube-start@badgedatabase.com
 DTSTAMP:20261211T003000Z
-DTSTART:20261211T003000Z
-DTEND:20261211T042900Z
-SUMMARY:The Game Awards (The CUBE)
-DESCRIPTION:The CUBE: Watch 45 minutes in the The Game Awards category.\n
- \nAll badge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:The Game Awards (The CUBE) starts tomorrow
+DESCRIPTION:The Game Awards (The CUBE) starts on Dec 11\, 00:30 UTC.\n\nT
+ he CUBE: Watch 45 minutes in the The Game Awards category.\n\nAll badge 
+ events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/the-cube/
 CATEGORIES:The Game Awards
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:sea-of-thieves@badgedatabase.com
+UID:the-cube-end@badgedatabase.com
+DTSTAMP:20261211T042900Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:The Game Awards (The CUBE) ends tomorrow
+DESCRIPTION:The Game Awards (The CUBE) ends on Dec 11\, 04:29 UTC.\n\nThe
+  CUBE: Watch 45 minutes in the The Game Awards category.\n\nAll badge ev
+ ents: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/the-cube/
+CATEGORIES:The Game Awards
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sea-of-thieves-start@badgedatabase.com
 DTSTAMP:20261211T100000Z
-DTSTART:20261211T100000Z
-DTEND:20261230T095900Z
-SUMMARY:Sea of Thieves (Festive Gift\, Festive Skull)
-DESCRIPTION:Festive Gift: Subscribe or gift 2 Tier 1 subs in the Sea of T
- hieves category.\nFestive Skull: Subscribe or gift 3 Tier 1 subs in the 
- Sea of Thieves category.\n\nAll badge events: https://badgedatabase.com/
- timeline/
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Sea of Thieves (Festive Gift\, Festive Skull) starts tomorrow
+DESCRIPTION:Sea of Thieves (Festive Gift\, Festive Skull) starts on Dec 1
+ 1\, 10:00 UTC.\n\nFestive Gift: Subscribe or gift 2 Tier 1 subs in the S
+ ea of Thieves category.\nFestive Skull: Subscribe or gift 3 Tier 1 subs 
+ in the Sea of Thieves category.\n\nAll badge events: https://badgedataba
+ se.com/timeline/
 URL:https://badgedatabase.com/timeline/
 CATEGORIES:Sea of Thieves
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:eft@badgedatabase.com
+UID:sea-of-thieves-end@badgedatabase.com
+DTSTAMP:20261230T095900Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Sea of Thieves (Festive Gift\, Festive Skull) ends tomorrow
+DESCRIPTION:Sea of Thieves (Festive Gift\, Festive Skull) ends on Dec 30\
+ , 09:59 UTC.\n\nFestive Gift: Subscribe or gift 2 Tier 1 subs in the Sea
+  of Thieves category.\nFestive Skull: Subscribe or gift 3 Tier 1 subs in
+  the Sea of Thieves category.\n\nAll badge events: https://badgedatabase
+ .com/timeline/
+URL:https://badgedatabase.com/timeline/
+CATEGORIES:Sea of Thieves
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eft-start@badgedatabase.com
 DTSTAMP:20261211T150000Z
-DTSTART:20261211T150000Z
-DTEND:20261225T145900Z
-SUMMARY:Escape From Tarkov (Extraction_in)
-DESCRIPTION:Extraction_in: Watch 15 minutes in the category.\n\nAll badge
-  events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Escape From Tarkov (Extraction_in) starts tomorrow
+DESCRIPTION:Escape From Tarkov (Extraction_in) starts on Dec 11\, 15:00 U
+ TC.\n\nExtraction_in: Watch 15 minutes in the category.\n\nAll badge eve
+ nts: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/extractionin/
 CATEGORIES:Escape from Tarkov
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:merlies@badgedatabase.com
+UID:eft-end@badgedatabase.com
+DTSTAMP:20261225T145900Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Escape From Tarkov (Extraction_in) ends tomorrow
+DESCRIPTION:Escape From Tarkov (Extraction_in) ends on Dec 25\, 14:59 UTC
+ .\n\nExtraction_in: Watch 15 minutes in the category.\n\nAll badge event
+ s: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/extractionin/
+CATEGORIES:Escape from Tarkov
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:merlies-start@badgedatabase.com
 DTSTAMP:20261214T010000Z
-DTSTART:20261214T010000Z
-DTEND:20270110T225900Z
-SUMMARY:The Merlies (Merlies)
-DESCRIPTION:Merlies: Watch 30 minutes in The Merlies category.\n\nAll bad
- ge events: https://badgedatabase.com/timeline/
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:The Merlies (Merlies) starts tomorrow
+DESCRIPTION:The Merlies (Merlies) starts on Dec 14\, 01:00 UTC.\n\nMerlie
+ s: Watch 30 minutes in The Merlies category.\n\nAll badge events: https:
+ //badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/merlies/
 CATEGORIES:The Merlies
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:world-of-tanks@badgedatabase.com
+UID:merlies-end@badgedatabase.com
+DTSTAMP:20270110T225900Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:The Merlies (Merlies) ends tomorrow
+DESCRIPTION:The Merlies (Merlies) ends on Jan 10\, 22:59 UTC.\n\nMerlies:
+  Watch 30 minutes in The Merlies category.\n\nAll badge events: https://
+ badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/merlies/
+CATEGORIES:The Merlies
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-tanks-start@badgedatabase.com
 DTSTAMP:20261214T160000Z
-DTSTART:20261214T160000Z
-DTEND:20261221T155900Z
-SUMMARY:World of Tanks (Support a Streamer 2027)
-DESCRIPTION:Support a Streamer 2027: Subscribe (Tier 1) or gift a Tier 1 
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:World of Tanks (Support a Streamer 2027) starts tomorrow
+DESCRIPTION:World of Tanks (Support a Streamer 2027) starts on Dec 14\, 1
+ 6:00 UTC.\n\nSupport a Streamer 2027: Subscribe (Tier 1) or gift a Tier 
+ 1 sub in the category.\n\nAll badge events: https://badgedatabase.com/ti
+ meline/
+URL:https://badgedatabase.com/badges/support-a-streamer-2027/
+CATEGORIES:World of Tanks
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:world-of-tanks-end@badgedatabase.com
+DTSTAMP:20261221T155900Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:World of Tanks (Support a Streamer 2027) ends tomorrow
+DESCRIPTION:World of Tanks (Support a Streamer 2027) ends on Dec 21\, 15:
+ 59 UTC.\n\nSupport a Streamer 2027: Subscribe (Tier 1) or gift a Tier 1 
  sub in the category.\n\nAll badge events: https://badgedatabase.com/time
  line/
 URL:https://badgedatabase.com/badges/support-a-streamer-2027/
@@ -1375,29 +3033,62 @@ CATEGORIES:World of Tanks
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:bonus-round-2026@badgedatabase.com
+UID:bonus-round-2026-start@badgedatabase.com
 DTSTAMP:20261218T180000Z
-DTSTART:20261218T180000Z
-DTEND:20270101T075900Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
 SUMMARY:Bonus Round Gifter Badges (Epic Gifter 2026\, Ultra Gifter 2026\,
-  Ultimate Gifter 2026)
-DESCRIPTION:Epic Gifter 2026: Reach Level 1 on a streamer's Gifting Count
- er by gifting Tier 1 subs.\nUltra Gifter 2026: Reach Level 6 on a stream
- er's Gifting Counter by gifting Tier 1 subs.\nUltimate Gifter 2026: Reac
- h Level 9 on a streamer's Gifting Counter by gifting Tier 1 subs.\n\nAll
-  badge events: https://badgedatabase.com/timeline/
+  Ultimate Gifter 2026) starts tomorrow
+DESCRIPTION:Bonus Round Gifter Badges (Epic Gifter 2026\, Ultra Gifter 20
+ 26\, Ultimate Gifter 2026) starts on Dec 18\, 18:00 UTC.\n\nEpic Gifter 
+ 2026: Reach Level 1 on a streamer's Gifting Counter by gifting Tier 1 su
+ bs.\nUltra Gifter 2026: Reach Level 6 on a streamer's Gifting Counter by
+  gifting Tier 1 subs.\nUltimate Gifter 2026: Reach Level 9 on a streamer
+ 's Gifting Counter by gifting Tier 1 subs.\n\nAll badge events: https://
+ badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:twitchcon-berlin@badgedatabase.com
+UID:bonus-round-2026-end@badgedatabase.com
+DTSTAMP:20270101T075900Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Bonus Round Gifter Badges (Epic Gifter 2026\, Ultra Gifter 2026\,
+  Ultimate Gifter 2026) ends tomorrow
+DESCRIPTION:Bonus Round Gifter Badges (Epic Gifter 2026\, Ultra Gifter 20
+ 26\, Ultimate Gifter 2026) ends on Jan 1\, 07:59 UTC.\n\nEpic Gifter 202
+ 6: Reach Level 1 on a streamer's Gifting Counter by gifting Tier 1 subs.
+ \nUltra Gifter 2026: Reach Level 6 on a streamer's Gifting Counter by gi
+ fting Tier 1 subs.\nUltimate Gifter 2026: Reach Level 9 on a streamer's 
+ Gifting Counter by gifting Tier 1 subs.\n\nAll badge events: https://bad
+ gedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:twitchcon-berlin-start@badgedatabase.com
 DTSTAMP:20270522T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:TwitchCon 2027 Berlin (TwitchCon Berlin badges) starts tomorrow
+DESCRIPTION:TwitchCon 2027 Berlin (TwitchCon Berlin badges) starts on May
+  22 (time not announced).\n\nTwitchCon Berlin badges: TwitchCon always s
+ hips its own badges\, expected again this year.\n\nAll badge events: htt
+ ps://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/timeline/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:twitchcon-berlin-end@badgedatabase.com
+DTSTAMP:20270523T235900Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
-SUMMARY:TwitchCon 2027 Berlin (TwitchCon Berlin badges)
-DESCRIPTION:Twitch has not announced the exact times yet.\n\nTwitchCon Be
- rlin badges: TwitchCon always ships its own badges\, expected again this
-  year.\n\nAll badge events: https://badgedatabase.com/timeline/
+SUMMARY:TwitchCon 2027 Berlin (TwitchCon Berlin badges) ends tomorrow
+DESCRIPTION:TwitchCon 2027 Berlin (TwitchCon Berlin badges) ends on May 2
+ 3 (time not announced).\n\nTwitchCon Berlin badges: TwitchCon always shi
+ ps its own badges\, expected again this year.\n\nAll badge events: https
+ ://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT

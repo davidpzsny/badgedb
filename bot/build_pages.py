@@ -333,22 +333,27 @@ def ics_feed(events, by_img, now):
             "X-WR-CALDESC:Every Twitch global badge event with its start and end time\\, from badgedatabase.com",
             "REFRESH-INTERVAL;VALUE=DURATION:PT3H", "X-PUBLISHED-TTL:PT3H"]
     keep_from = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=90)).isoformat()
+    def dt(iso): return datetime.datetime.fromisoformat(iso.replace("Z", "+00:00"))
     for ev in sorted([e for e in events if e.get("start") and e.get("end")], key=lambda e: e["start"]):
         if is_stale(ev, by_img, now) or ev["end"].replace("Z", "+00:00") < keep_from: continue   # the last 90 days and everything ahead
-        all_day = bool(ev.get("time_tba"))
         names = [b.get("name", "") for b in ev.get("badges", [])]
         sets = [(by_img.get(b.get("img")) or {}).get("set") for b in ev.get("badges", [])]
         url = f"{SITE}/badges/{sets[0]}/" if len(sets) == 1 and sets[0] else f"{SITE}/timeline/"
         lines = [f"{b.get('name','')}: {b.get('how','')}" for b in ev.get("badges", [])]
-        desc = "\n".join(lines + ["", f"All badge events: {SITE}/timeline/"])
-        if ev.get("time_tba"): desc = "Twitch has not announced the exact times yet.\n\n" + desc
-        body = ["BEGIN:VEVENT", f"UID:{ev['id']}@badgedatabase.com", f"DTSTAMP:{stamp(ev['start'], False)}",
-                f"DTSTART;VALUE=DATE:{stamp(ev['start'], True)}" if all_day else f"DTSTART:{stamp(ev['start'], False)}",
-                f"DTEND;VALUE=DATE:{stamp(ev['end'], True)}" if all_day else f"DTEND:{stamp(ev['end'], False)}",
-                f"SUMMARY:{esc(ev.get('name'))} ({esc(', '.join(names))})" if names else f"SUMMARY:{esc(ev.get('name'))}",
-                f"DESCRIPTION:{esc(desc)}", f"URL:{url}", "TRANSP:TRANSPARENT"]
-        if real_cat(ev.get("category")): body.insert(-1, f"CATEGORIES:{esc(ev['category'])}")
-        rows += body + ["END:VEVENT"]
+        title = f"{ev.get('name')} ({', '.join(names)})" if names else str(ev.get("name"))
+        # one all-day reminder the day before it opens and one the day before it closes, instead of a bar across the whole run
+        for kind, iso, word in (("start", ev["start"], "starts"), ("end", ev["end"], "ends")):
+            at = dt(iso)
+            d = (at - datetime.timedelta(days=1)).strftime("%Y%m%d")
+            dend = at.strftime("%Y%m%d")
+            when = at.strftime("%b %-d, %H:%M UTC") if not ev.get("time_tba") else at.strftime("%b %-d") + " (time not announced)"
+            desc = "\n".join([f"{title} {word} on {when}.", ""] + lines + ["", f"All badge events: {SITE}/timeline/"])
+            rows += ["BEGIN:VEVENT", f"UID:{ev['id']}-{kind}@badgedatabase.com", f"DTSTAMP:{stamp(iso, False)}",
+                     f"DTSTART;VALUE=DATE:{d}", f"DTEND;VALUE=DATE:{dend}",
+                     f"SUMMARY:{esc(title)} {word} tomorrow",
+                     f"DESCRIPTION:{esc(desc)}", f"URL:{url}"]
+            if real_cat(ev.get("category")): rows.append(f"CATEGORIES:{esc(ev['category'])}")
+            rows += ["TRANSP:TRANSPARENT", "END:VEVENT"]
     rows.append("END:VCALENDAR")
     return "\r\n".join(x for line in rows for x in fold(line)) + "\r\n"
 

@@ -15,7 +15,7 @@
     "items": [
       {
         "type": "new",
-        "text": "You can subscribe to the badge events in your own calendar. Add to calendar on the Timeline page gives you a feed for Apple Calendar, Google Calendar or Outlook that updates itself: new events appear and changed dates move on their own."
+        "text": "You can subscribe to the badge events in your own calendar. Add to calendar on the Timeline page gives you a feed for Apple Calendar, Google Calendar or Outlook that updates itself. Each event puts one all-day note in your calendar the day before it opens and one the day before it closes, so nothing paints across whole weeks."
       }
     ]
   },
