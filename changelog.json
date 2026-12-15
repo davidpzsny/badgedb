@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-15",
+    "title": "Mobile menu fix",
+    "items": [
+      {
+        "type": "fixed",
+        "text": "On phones the menu opened as a thin strip instead of the full list. The blurred header was cutting the panel off, so it is now a solid bar while the menu is open."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
     "title": "Calendar feed",
     "items": [
       {

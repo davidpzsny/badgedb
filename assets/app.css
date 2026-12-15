@@ -1297,6 +1297,8 @@ h3{font-weight:650;letter-spacing:-.01em}
 @media (max-width:880px){
   h1{font-size:34px} h2{font-size:23px;margin:56px 0 14px}
   .side{background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  /* a blurred header is a containing block for the fixed menu panel, so the blur goes while the menu is open */
+  .side.open{background:var(--bg-2);-webkit-backdrop-filter:none;backdrop-filter:none}
   .menu-btn,.tu-m .tu-login{background:transparent;border-color:var(--line-2);border-radius:999px}
   .qs-btn{border-radius:999px}
   .hero2{grid-template-columns:minmax(0,1fr);gap:28px;padding:30px 0 32px}
