@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-15",
+    "title": "Bonus Round times",
+    "items": [
+      {
+        "type": "improved",
+        "text": "Bonus Round Gifter Badges now has its exact times: Dec 18 18:00 UTC to Jan 1 07:59 UTC. The badges are earned by gifting Tier 1 subs on a streamer's Gifting Counter."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
     "title": "Bonus Round gifter badges",
     "items": [
       {
