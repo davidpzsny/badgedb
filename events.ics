@@ -2969,6 +2969,32 @@ CATEGORIES:World of Tanks
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:nioh-3-start@badgedatabase.com
+DTSTAMP:20261217T050000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Starts tomorrow: Nioh 3
+DESCRIPTION:Nioh 3 (Chijiko) starts on Dec 17\, 05:00 UTC.\n\nChijiko: Su
+ bscribe or gift a Tier 1 sub in the Nioh 3 category.\n\nAll badge events
+ : https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/chijiko/
+CATEGORIES:Nioh 3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nioh-3-end@badgedatabase.com
+DTSTAMP:20261231T075800Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Ends tomorrow: Nioh 3
+DESCRIPTION:Nioh 3 (Chijiko) ends on Dec 31\, 07:58 UTC.\n\nChijiko: Subs
+ cribe or gift a Tier 1 sub in the Nioh 3 category.\n\nAll badge events: 
+ https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/chijiko/
+CATEGORIES:Nioh 3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bonus-round-2026-start@badgedatabase.com
 DTSTAMP:20261218T180000Z
 DTSTART;VALUE=DATE:20261217
