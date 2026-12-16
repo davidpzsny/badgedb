@@ -2432,5 +2432,31 @@
   "set": "proto-man",
   "posted": "2026-12-16T07:35:23+00:00",
   "replied": true
+ },
+ "live:proto-man": {
+  "tweet": "2133312557595414857",
+  "title": "Proto Man",
+  "set": "proto-man",
+  "sets": [
+   "proto-man"
+  ],
+  "titles": [
+   "Proto Man"
+  ],
+  "posted": "2026-12-16T21:25:26+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
+ },
+ "ending:proto-man": {
+  "tweet": "",
+  "title": "Proto Man",
+  "set": "proto-man",
+  "replied": "discord only",
+  "posted": "2026-12-16T21:25:26+00:00"
+ },
+ "stream:320292330711": {
+  "login": "jessecox",
+  "event": "proto-man",
+  "posted": "2026-12-16T21:25:35+00:00"
  }
 }
