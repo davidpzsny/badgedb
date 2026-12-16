@@ -134,5 +134,9 @@
  "bonus-round-2026": {
   "id": "1582176756909998251",
   "sig": "[{\"description\": \"\\u2022 Epic Gifter 2026: Reach Level 1 on a streamer's Gifting Counter by gifting Tier 1 subs.\\n\\u2022 Ultra Gifter 2026: Reach Level 6 on a streamer's Gifting Counter by gifting Tier 1 subs.\\n\\u2022 Ultimate Gifter 2026: Reach Level 9 on a streamer's Gifting Counter by gifting Tier 1 subs.\\n\\nDetails and all dates: https://badgedatabase.com/badges/epic-gifter-2026/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/epic-gifter-2026/\"}, \"name\": \"Bonus Round Gifter Badges\", \"scheduled_end_time\": \"2027-01-01T07:59:00Z\"}, \"2026-12-18T18:00:00Z\"]"
+ },
+ "nioh-3": {
+  "id": "1582695139149881405",
+  "sig": "[{\"description\": \"\\u2022 Chijiko: Subscribe or gift a Tier 1 sub in the Nioh 3 category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/chijiko/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/chijiko/\"}, \"name\": \"Nioh 3\", \"scheduled_end_time\": \"2026-12-31T07:58:00Z\"}, \"2026-12-17T05:00:00Z\"]"
  }
 }
