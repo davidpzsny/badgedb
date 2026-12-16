@@ -350,7 +350,7 @@ def ics_feed(events, by_img, now):
             desc = "\n".join([f"{title} {word} on {when}.", ""] + lines + ["", f"All badge events: {SITE}/timeline/"])
             rows += ["BEGIN:VEVENT", f"UID:{ev['id']}-{kind}@badgedatabase.com", f"DTSTAMP:{stamp(iso, False)}",
                      f"DTSTART;VALUE=DATE:{d}", f"DTEND;VALUE=DATE:{dend}",
-                     f"SUMMARY:{esc(title)} {word} tomorrow",
+                     f"SUMMARY:{esc(('Starts' if kind == 'start' else 'Ends') + ' tomorrow: ' + str(ev.get('name')))}",
                      f"DESCRIPTION:{esc(desc)}", f"URL:{url}"]
             if real_cat(ev.get("category")): rows.append(f"CATEGORIES:{esc(ev['category'])}")
             rows += ["TRANSP:TRANSPARENT", "END:VEVENT"]
