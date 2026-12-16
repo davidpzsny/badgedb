@@ -2969,6 +2969,30 @@ CATEGORIES:World of Tanks
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:proto-man-start@badgedatabase.com
+DTSTAMP:20261216T210000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Starts tomorrow: Mega Man Anniversary Special
+DESCRIPTION:Mega Man Anniversary Special (Proto Man) starts on Dec 16\, 2
+ 1:00 UTC.\n\nProto Man: Watch 15 minutes on one of the 9 eligible channe
+ ls.\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/proto-man/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:proto-man-end@badgedatabase.com
+DTSTAMP:20261216T235400Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Ends tomorrow: Mega Man Anniversary Special
+DESCRIPTION:Mega Man Anniversary Special (Proto Man) ends on Dec 16\, 23:
+ 54 UTC.\n\nProto Man: Watch 15 minutes on one of the 9 eligible channels
+ .\n\nAll badge events: https://badgedatabase.com/timeline/
+URL:https://badgedatabase.com/badges/proto-man/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:nioh-3-start@badgedatabase.com
 DTSTAMP:20261217T050000Z
 DTSTART;VALUE=DATE:20261216

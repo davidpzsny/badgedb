@@ -1,18 +1,32 @@
 [
   {
     "id": "proto-man",
-    "name": "Proto Man",
-    "category": "Unknown",
-    "start": "",
-    "end": "",
+    "name": "Mega Man Anniversary Special",
+    "category": "Any",
+    "start": "2026-12-16T21:00:00Z",
+    "end": "2026-12-16T23:54:00Z",
     "badges": [
       {
         "name": "Proto Man",
         "img": "411a3fc2-565c-47ca-bfd1-a14850e3d737",
-        "how": "Watch a stream.",
+        "how": "Watch 15 minutes on one of the 9 eligible channels.",
         "cost": "free",
-        "desc": "This badge was earned by watching the 2026 Mega Man Anniversary Stream."
+        "desc": "This badge was earned by watching the 2026 Mega Man Anniversary Stream.",
+        "how_src": "manual"
       }
+    ],
+    "name_src": "manual",
+    "dates_src": "manual",
+    "channels": [
+      "CapcomUSA",
+      "Capcom_Germany",
+      "Capcom_Es",
+      "KarimCheese",
+      "mcd00dle",
+      "whoischelsea",
+      "Scott_Falco",
+      "JesseCox",
+      "DechartGames"
     ]
   },
   {
