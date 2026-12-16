@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-16",
+    "title": "D&D stream times",
+    "items": [
+      {
+        "type": "improved",
+        "text": "Dungeons & Dragons: the Red Dragon badge only counts while the /dnd channel is live, so the page now lists the official stream times (Dec 17, 24 and 31 at 02:30 UTC) and the reported replay slots."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
     "title": "Nioh 3 dates",
     "items": [
       {
