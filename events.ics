@@ -2991,6 +2991,34 @@ CATEGORIES:Nioh 3
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:marvel-rivals-2-start@badgedatabase.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Starts tomorrow: Marvel Rivals
+DESCRIPTION:Marvel Rivals (Marvel Rivals Frogjolnir) starts on Dec 18 (ti
+ me not announced).\n\nMarvel Rivals Frogjolnir: Watch 2 hours in the Mar
+ vel Rivals category.\n\nAll badge events: https://badgedatabase.com/time
+ line/
+URL:https://badgedatabase.com/badges/marvel-rivals-frogjolnir/
+CATEGORIES:Marvel Rivals
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:marvel-rivals-2-end@badgedatabase.com
+DTSTAMP:20261231T235900Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Ends tomorrow: Marvel Rivals
+DESCRIPTION:Marvel Rivals (Marvel Rivals Frogjolnir) ends on Dec 31 (time
+  not announced).\n\nMarvel Rivals Frogjolnir: Watch 2 hours in the Marve
+ l Rivals category.\n\nAll badge events: https://badgedatabase.com/timeli
+ ne/
+URL:https://badgedatabase.com/badges/marvel-rivals-frogjolnir/
+CATEGORIES:Marvel Rivals
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:bonus-round-2026-start@badgedatabase.com
 DTSTAMP:20261218T180000Z
 DTSTART;VALUE=DATE:20261217
