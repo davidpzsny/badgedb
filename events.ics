@@ -252,34 +252,6 @@ CATEGORIES:WARDOGS
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:onimusha-start@badgedatabase.com
-DTSTAMP:20260904T040000Z
-DTSTART;VALUE=DATE:20260903
-DTEND;VALUE=DATE:20260904
-SUMMARY:Starts tomorrow: Onimusha: Way of the Sword
-DESCRIPTION:Onimusha: Way of the Sword (Onimusha Armament) starts on Sep 
- 4\, 04:00 UTC.\n\nOnimusha Armament: Subscribe (Tier 1) or gift a Tier 1
-  sub in the category.\n\nAll badge events: https://badgedatabase.com/tim
- eline/
-URL:https://badgedatabase.com/badges/onimusha-armament/
-CATEGORIES:Onimusha: Way of the Sword
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:onimusha-end@badgedatabase.com
-DTSTAMP:20260918T035900Z
-DTSTART;VALUE=DATE:20260917
-DTEND;VALUE=DATE:20260918
-SUMMARY:Ends tomorrow: Onimusha: Way of the Sword
-DESCRIPTION:Onimusha: Way of the Sword (Onimusha Armament) ends on Sep 18
- \, 03:59 UTC.\n\nOnimusha Armament: Subscribe (Tier 1) or gift a Tier 1 
- sub in the category.\n\nAll badge events: https://badgedatabase.com/time
- line/
-URL:https://badgedatabase.com/badges/onimusha-armament/
-CATEGORIES:Onimusha: Way of the Sword
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:nopixel-start@badgedatabase.com
 DTSTAMP:20260908T040000Z
 DTSTART;VALUE=DATE:20260907
