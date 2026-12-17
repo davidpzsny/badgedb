@@ -138,5 +138,9 @@
  "nioh-3": {
   "id": "1582695139149881405",
   "sig": "[{\"description\": \"\\u2022 Chijiko: Subscribe or gift a Tier 1 sub in the Nioh 3 category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/chijiko/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/chijiko/\"}, \"name\": \"Nioh 3\", \"scheduled_end_time\": \"2026-12-31T07:58:00Z\"}, \"2026-12-17T05:00:00Z\"]"
+ },
+ "marvel-rivals-2": {
+  "id": "1583082709050204313",
+  "sig": "[{\"description\": \"\\u2022 Marvel Rivals Frogjolnir: Watch 2 hours in the Marvel Rivals category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/marvel-rivals-frogjolnir/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/marvel-rivals-frogjolnir/\"}, \"name\": \"Marvel Rivals\", \"scheduled_end_time\": \"2026-12-31T23:59:00Z\"}, \"2026-12-18T00:00:00Z\"]"
  }
 }
