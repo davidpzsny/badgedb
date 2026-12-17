@@ -2540,5 +2540,28 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-17T14:35:34+00:00"
+ },
+ "ending:apex-legends": {
+  "tweet": "",
+  "title": "Apex Sigil",
+  "set": "apex-sigil",
+  "replied": "discord only",
+  "posted": "2026-12-17T18:00:45+00:00"
+ },
+ "xending:apex-legends": {
+  "tweet": "2133623460798808160",
+  "title": "Apex Sigil",
+  "set": "apex-sigil",
+  "sets": [
+   "apex-sigil",
+   "predator-icon"
+  ],
+  "titles": [
+   "Apex Sigil",
+   "Predator Icon"
+  ],
+  "posted": "2026-12-17T18:00:49+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
