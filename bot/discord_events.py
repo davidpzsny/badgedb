@@ -65,6 +65,8 @@ def sync_discord_events(events, live, site, make_card=None, status=print, root="
     errors = []
 
     for ev in events:
+        if ev.get("time_tba") or ev.get("end_tba"):              # the times are a guess: no Discord event until Twitch confirms them
+            continue
         if not ev.get("id") or not ev.get("start") or not ev.get("end"):
             continue
         start, end = _dt(ev["start"]), _dt(ev["end"])

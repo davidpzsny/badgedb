@@ -695,7 +695,7 @@ def announce_live(events, live):
     for ev in post_parts(events):
         if not ev.get("start") or not ev.get("end") or f"live:{ev['id']}" in posts: continue
         if "#" in ev["id"] and f"live:{ev['id'].split('#')[0]}" in posts: continue   # already posted as one event
-        if ev.get("time_tba"): continue                          # only the days are known: the start time is a guess
+        if ev.get("time_tba") or ev.get("end_tba"): continue     # the times are a guess: announce it only once Twitch confirms them
         start, end = _dt(ev["start"]), _dt(ev["end"])
         if end <= now: continue
         mins = (start - now).total_seconds() / 60
@@ -906,6 +906,8 @@ def announce_streams(ours, live_events, events, max_posts=5):
         url = f"https://twitch.tv/{r['login']}"
         if ev is None:
             title, desc, color = f"{r['name']} is live on Twitch!", r.get("title") or "", 0x9146FF
+        elif ev.get("time_tba") or ev.get("end_tba"):
+            continue                                                # guessed event times: no badge alert until they are confirmed
         else:
             title = f"{r['name']} is live: {ev.get('name')} badge"
             desc = (r.get("title") or "") + f"\n\nWatch this channel to earn the badge. All badge events: {site_url()}/"
