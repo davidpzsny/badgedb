@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-18",
+    "title": "7TV tab fixes",
+    "items": [
+      {
+        "type": "fixed",
+        "text": "Opening the 7TV tab from the menu showed an empty list until you reloaded the page. It now fills itself the same way the rest of the site does."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
     "title": "7TV details",
     "items": [
       {

@@ -232,8 +232,30 @@ function pathKey(){ let p = location.pathname.replace(/index\.html$/,''); if(!p.
 })();
 function navigate(url){ if(url !== location.pathname) history.pushState(null, '', url); route(); }
 // 7TV page: the rows are rendered into the page by the build, this only filters and sorts them
+let S7 = null;
+// the rows are rendered by the build, but an in-site click lands on an empty section: fill it from 7tv.json
+async function fill7(){
+  const grid = document.getElementById('grid7'), pgrid = document.getElementById('grid7p');
+  if(!grid || grid.children.length) return;
+  try{ S7 = S7 || await (await fetch('/7tv.json', {cache:'no-cache'})).json(); }catch(e){ return; }
+  const kind = b => { const tags = (b.tags || []).join(' ').toLowerCase(), n = (b.name || '').toLowerCase();
+    if(tags.includes('sub') || n.startsWith('7tv subscriber')) return 'sub';
+    if(/admin|moderator|contributor|translator|owner|helper|event coordinator/.test(n)) return 'staff';
+    return 'event'; };
+  const day7 = d => d ? new Date(d + 'T00:00:00Z').toLocaleDateString(undefined, {year:'numeric', month:'short', day:'numeric', timeZone:'UTC'}) : '';
+  grid.innerHTML = (S7.badges || []).map(b => {
+    const meta = [b.desc && b.desc.toLowerCase() !== b.name.toLowerCase() ? b.desc : '', day7(b.added)].filter(Boolean).join(' · ');
+    return `<div class="brow s7row go" tabindex="0" role="button" data-n="${esc(b.name.toLowerCase())}" data-t="${esc((b.tags||[]).join(' ').toLowerCase())}" data-a="${esc(b.added||'')}" data-k="${kind(b)}" data-id="${esc(b.id)}" data-title="${esc(b.name)}" data-desc="${esc(b.desc||'')}" data-tg="${esc((b.tags||[]).join(', '))}">
+      <span class="tile s7tile"><img src="https://cdn.7tv.app/badge/${esc(b.id)}/2x.webp" srcset="https://cdn.7tv.app/badge/${esc(b.id)}/3x.webp 1.5x" alt="${esc(b.name)}" loading="lazy" width="36" height="36"></span>
+      <span class="t"><span class="n">${esc(b.name)}</span><span class="m">${esc(meta)}</span></span></div>`; }).join('');
+  if(pgrid) pgrid.innerHTML = (S7.paints || []).map((pt, i) => {
+    const style = `background-image:${pt.css}` + (pt.shadow ? `;filter:${pt.shadow}` : '');
+    return `<div class="p7row go${i < 60 ? '' : ' p7hid'}" tabindex="0" role="button" data-n="${esc((pt.name||'').toLowerCase())}" data-a="${esc(pt.added||'')}" data-id="${esc(pt.id)}" data-title="${esc(pt.name||'')}" data-style="${esc(style)}">
+      <span class="p7name" style="${esc(style)}">${esc(pt.name || 'Paint')}</span><span class="p7meta">${esc(day7(pt.added))}</span></div>`; }).join('');
+}
 function wire7(){
   const grid = document.getElementById('grid7'); if(!grid || grid.dataset.wired) return;
+  if(!grid.children.length){ fill7().then(() => wire7()); return; }
   grid.dataset.wired = "1";
   const q = document.getElementById('q7'), count = document.getElementById('s7Count');
   const pgrid = document.getElementById('grid7p'), more = document.getElementById('s7More');
