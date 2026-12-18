@@ -59,6 +59,9 @@ jobs:
         env:
           TWITCH_CHARITY_TOKEN: ${{ secrets.TWITCH_CHARITY_TOKEN }}
         run: python bot/charity.py
+      - name: 7TV badges
+        continue-on-error: true
+        run: python bot/sevtv.py
       - name: Build SEO pages (one page per badge, sitemap)
         env:
           SITE_URL: ${{ vars.SITE_URL }}

@@ -1517,3 +1517,9 @@ h1 .pill.removed{vertical-align:middle;font-size:.32em;margin-left:10px}
 .ctx-list li::marker{color:var(--acc)}
 .ctx-fig{display:block;margin-top:14px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
 .ctx-fig img{display:block;width:100%;height:auto}
+
+/* 7TV badge list */
+.s7row{cursor:default}
+.s7row:hover{border-color:var(--line-2)}
+.s7tile{display:grid;place-items:center;background:var(--chip);border-radius:10px}
+.s7tile img{image-rendering:auto;max-width:36px;height:auto}

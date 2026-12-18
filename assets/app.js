@@ -221,7 +221,7 @@ const isFile = location.protocol === "file:";
 const redirectUri = () => location.origin + location.pathname;
 
 /* ---------- routing (real URLs, no #) ---------- */
-const PATHS = {"/":"home","/timeline/":"timeline","/badges/":"global","/channel/":"channel","/categories/":"categories","/stats/":"stats","/emotes/":"emotes","/popularity/":"popularity","/faq/":"faq","/legal/":"legal","/contact/":"contact","/changelog/":"changelog","/leaderboard/":"leaderboard","/privacy/":"privacy","/terms/":"terms","/admin/":"admin","/charity/":"charity"};
+const PATHS = {"/":"home","/timeline/":"timeline","/badges/":"global","/channel/":"channel","/categories/":"categories","/stats/":"stats","/emotes/":"emotes","/7tv/":"seventv","/popularity/":"popularity","/faq/":"faq","/legal/":"legal","/contact/":"contact","/changelog/":"changelog","/leaderboard/":"leaderboard","/privacy/":"privacy","/terms/":"terms","/admin/":"admin","/charity/":"charity"};
 const LEGACY = {home:"/",timeline:"/timeline/",global:"/badges/",channel:"/channel/",faq:"/faq/",privacy:"/privacy/",terms:"/terms/",admin:"/admin/"};
 function pathKey(){ let p = location.pathname.replace(/index\.html$/,''); if(!p.endsWith('/')) p += '/'; return p; }
 // old #links keep working: /#global -> /badges/, /#badge/x -> /badges/x/
@@ -231,6 +231,35 @@ function pathKey(){ let p = location.pathname.replace(/index\.html$/,''); if(!p.
   if(p) history.replaceState(null, '', p);
 })();
 function navigate(url){ if(url !== location.pathname) history.pushState(null, '', url); route(); }
+// 7TV page: the rows are rendered into the page by the build, this only filters and sorts them
+function wire7(){
+  const grid = document.getElementById('grid7'); if(!grid || grid.dataset.wired) return;
+  grid.dataset.wired = "1";
+  const q = document.getElementById('q7'), count = document.getElementById('s7Count');
+  const rows = [...grid.children], state = { q: "", sort: "added", show: "all" };
+  const apply = () => {
+    const needle = state.q.trim().toLowerCase();
+    let shown = 0;
+    rows.forEach(r => {
+      const hit = !needle || r.dataset.n.includes(needle) || (r.dataset.t || "").includes(needle);
+      const kind = r.dataset.k;
+      const ok = hit && (state.show === "all" || state.show === kind);
+      r.hidden = !ok; if(ok) shown++;
+    });
+    const by = { added: (a, b) => (b.dataset.a || "").localeCompare(a.dataset.a || ""),
+                 oldest: (a, b) => (a.dataset.a || "").localeCompare(b.dataset.a || ""),
+                 name: (a, b) => a.dataset.n.localeCompare(b.dataset.n) };
+    [...rows].sort(by[state.sort]).forEach(r => grid.appendChild(r));
+    if(count) count.textContent = `${shown} of ${rows.length} badges`;
+  };
+  if(q) q.addEventListener('input', () => { state.q = q.value; apply(); });
+  [['sSort7', 'sort'], ['sFilter7', 'show']].forEach(([id, key]) => {
+    const seg = document.getElementById(id); if(!seg) return;
+    seg.addEventListener('click', ev => { const b = ev.target.closest('button'); if(!b) return;
+      [...seg.querySelectorAll('button')].forEach(x => x.classList.toggle('on', x === b)); state[key] = b.dataset.v; apply(); });
+  });
+  apply();
+}
 function route(){
   const p = pathKey(); let h = PATHS[p], m, set = null;
   if(!h && (m = p.match(/^\/badges\/([^/]+)\/$/))){ set = decodeURIComponent(m[1]);
@@ -245,8 +274,9 @@ function route(){
   if(h === "changelog"){ loadChangelog(); clMarkSeen(); }
   if(h==="admin"){ renderAdmin(); if(ADM.token && !ADM.events.length) admLoad(); }
   if(h==="popularity") maybeLivePopularity();
+  if(h==="seventv") wire7();
   $$('[data-page]').forEach(s => s.hidden = s.dataset.page !== h);
-  const TITLES = {charity:"Charity stream for St. Jude | Badge Database",categories:"Top Twitch Categories Right Now | Badge Database", contact:"Contact | Badge Database", changelog:"Changelog | Badge Database", leaderboard:"Badge Leaderboard (Coming Soon) | Badge Database", notfound:"Page not found | Badge Database", legal:"Legal Notice | Badge Database", stats:"Twitch Badge Statistics | Badge Database", emotes:"Twitch Global Emotes – Full List | Badge Database", popularity:"Twitch Badge Popularity – Most Used Badges | Badge Database", home:"Badge Database – Every Twitch Badge & When to Get It", timeline:"Timeline – Twitch Badges Available Now | Badge Database",
+  const TITLES = {charity:"Charity stream for St. Jude | Badge Database",categories:"Top Twitch Categories Right Now | Badge Database", contact:"Contact | Badge Database", changelog:"Changelog | Badge Database", leaderboard:"Badge Leaderboard (Coming Soon) | Badge Database", notfound:"Page not found | Badge Database", legal:"Legal Notice | Badge Database", stats:"Twitch Badge Statistics | Badge Database", emotes:"Twitch Global Emotes – Full List | Badge Database", seventv:"7TV Badges – Full List | Badge Database", popularity:"Twitch Badge Popularity – Most Used Badges | Badge Database", home:"Badge Database – Every Twitch Badge & When to Get It", timeline:"Timeline – Twitch Badges Available Now | Badge Database",
     global:"All Twitch Global Badges | Badge Database", channel:"Twitch Channel Badges | Badge Database", faq:"FAQ – Twitch Badges | Badge Database",
     privacy:"Privacy Policy | Badge Database", terms:"Terms of Service | Badge Database", admin:"Admin | Badge Database"};
   if(h==="badge"){ const bb = set && globalBadges.find(x=>x.set===set); if(bb) document.title = bb.name+" – Twitch Badge | Badge Database"; }

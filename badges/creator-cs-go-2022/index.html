@@ -32,9 +32,9 @@
 <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://static-cdn.jtvnw.net">
 <script>/* theme before first paint: badgedb_theme = light | dark | system (default dark) */(function(){try{var t=localStorage.getItem("badgedb_theme")||"dark",l=t==="light"||(t==="system"&&matchMedia("(prefers-color-scheme: light)").matches);document.documentElement.setAttribute("data-theme",l?"light":"dark");if(l){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#F5F4F9");}}catch(e){}})();</script>
-<link rel="stylesheet" href="/assets/app.css?v=ca8055fdfa">
+<link rel="stylesheet" href="/assets/app.css?v=3b4246cfa3">
 <meta name="twitch-client-id" content="nqfd84n7ko17trxgtfepmsw5ys3375">
-<meta name="changelog-latest" content="2026-12-18.0287">
+<meta name="changelog-latest" content="2026-12-18.0288">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://badgedatabase.com/"}, {"@type": "ListItem", "position": 2, "name": "Global Badges", "item": "https://badgedatabase.com/badges/"}, {"@type": "ListItem", "position": 3, "name": "CS:GO Week Brazil 2022"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "CS:GO Week Brazil 2022 – Twitch Global Badge", "description": "CS:GO Week Brazil 2022 is a Twitch global badge. Streamed during CS:GO Week Brazil 2022", "url": "https://badgedatabase.com/badges/creator-cs-go-2022/", "primaryImageOfPage": {"@type": "ImageObject", "url": "https://static-cdn.jtvnw.net/badges/v1/a2ea6df9-ac0a-4956-bfe9-e931f50b94fa/3"}, "isPartOf": {"@type": "WebSite", "name": "Badge Database", "url": "https://badgedatabase.com/"}}</script>
 </head>
@@ -57,6 +57,7 @@
       <a href="/badges/" data-route="global"><img src="https://static-cdn.jtvnw.net/badges/v1/bd444ec6-8f34-4bf9-91f4-af1e3428d80f/3" alt=""><span class="tw-g">Global </span>Badges <span class="count" id="cGlobal"></span></a>
       <a href="/channel/" data-route="channel"><img src="https://static-cdn.jtvnw.net/badges/v1/5d9f2208-5dd8-11e7-8513-2ff4adfae661/3" alt="">Channel Badges <span class="count" id="cChannel">7712</span></a>
       <a href="/emotes/" data-route="emotes"><img src="https://static-cdn.jtvnw.net/emoticons/v2/25/default/dark/2.0" alt=""><span class="tw-g">Global </span>Emotes <span class="count" id="cEmotes"></span></a>
+      <a href="/7tv/" data-route="seventv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M9 18l6-12"/></svg>7TV Badges <span class="count" id="c7"></span></a>
     </nav>
     <nav class="nav group" aria-label="Insights">
       <h6>Insights</h6>
@@ -322,6 +323,25 @@
         <details><summary>How do I get a Twitch global emote?</summary><p>You don't need to do anything: global emotes are available to everyone automatically. Type the name in any chat or pick it from the emote menu. Limited-time emotes disappear again when their event ends — those are listed under <b>Removed</b>.</p></details>
         <details><summary>How do I get notified about new emotes?</summary><p>The list is checked against Twitch every 15 minutes. Follow <a href="https://x.com/BadgeDatabase" target="_blank" rel="noopener">@BadgeDatabase on X</a> or join the <a href="https://discord.gg/badgedatabase" target="_blank" rel="noopener">Discord</a> to hear about new badges and emotes.</p></details>
         <details><summary>Why do some emotes have no “added” date?</summary><p>Twitch doesn't publish when an emote was added. Badge Database records the date the first time it sees a new emote, so emotes that already existed before tracking started have no date.</p></details>
+      </div>
+    </section>
+
+    <section data-page="seventv" hidden>
+      <div class="crumbs"><a href="/">Home</a><span>/</span>7TV<span>/</span>Badges</div>
+      <div class="page-head"><div><h1>7TV Badges</h1><p class="lead">Every badge on 7TV, the chat extension, from the subscriber tiers to event and country badges. The list is pulled straight from 7TV, so new ones turn up here on their own.</p></div></div>
+      <div class="toolbar">
+        <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q7" type="search" placeholder="Search 7TV badges…" autocomplete="off"></label>
+        <div class="seg" id="sSort7"><span class="lbl">Sort</span><button data-v="added" class="on">Newest</button><button data-v="oldest">Oldest</button><button data-v="name">A–Z</button></div>
+        <div class="seg" id="sFilter7"><span class="lbl">Show</span><button data-v="all" class="on">All</button><button data-v="event">Events</button><button data-v="sub">Subscriber</button></div>
+      </div>
+      <div class="count-line" id="s7Count"></div>
+      <div class="blist" id="grid7"></div>
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details><summary>What is 7TV?</summary><p>7TV is a browser extension and app that adds its own emotes and cosmetics to Twitch, YouTube and Kick chat. Its badges sit next to the ones Twitch itself gives out, and only people who have the extension can see them.</p></details>
+        <details><summary>How do I get a 7TV badge?</summary><p>Most of them come with a 7TV subscription, which hands out a new tier every few months. The rest are event badges: gifting drives, prediction games and seasonal campaigns that 7TV runs for a limited time. Country badges are handed out by the 7TV team.</p></details>
+        <details><summary>Are these Twitch badges?</summary><p>No. 7TV badges are shown by the 7TV extension, not by Twitch, and they do not appear for viewers without it. Twitch's own badges are on the <a href="/badges/">global badge list</a>.</p></details>
+        <details><summary>Where does this list come from?</summary><p>Straight from 7TV's public API. The dates are the badge's creation time, read from its id, so they are the day 7TV made the badge, not always the day it was handed out.</p></details>
       </div>
     </section>
 
@@ -660,6 +680,6 @@
   </div>
 </div>
 
-<script src="/assets/app.js?v=ca8055fdfa"></script>
+<script src="/assets/app.js?v=3b4246cfa3"></script>
 </body>
 </html>

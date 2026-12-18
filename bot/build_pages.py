@@ -497,6 +497,30 @@ def categories_page(top):
                 "categories", fills=({'<div class="cat-grid" id="catGrid"><div class="empty">Loading…</div></div>': f'<div class="cat-grid" id="catGrid">{cards}</div>', **fills_note} if cards else None),
                 jsonld=[crumbs_ld(("Home", "/"), ("Top Categories", None))])
 
+SEVENTV_IMG = "https://cdn.7tv.app/badge/{}/{}x.webp"
+def seventv_page():
+    """7TV's own badges: the data comes from bot/sevtv.py, the rows are rendered here so the page works without JS."""
+    data = load("7tv.json", {}) or {}
+    rows = data.get("badges") or []
+    def kind(b):
+        tags, name = " ".join(b.get("tags") or []).lower(), b["name"].lower()
+        if "sub" in tags or name.startswith("7tv subscriber"): return "sub"
+        if any(w in name for w in ("admin", "moderator", "contributor", "translator", "owner", "helper", "event coordinator")): return "staff"
+        return "event"
+    items = []
+    for b in rows:
+        tags = " ".join(b.get("tags") or []).lower()
+        meta = " · ".join(x for x in [b.get("desc") if b.get("desc", "").lower() != b["name"].lower() else "", day(b.get("added")) if b.get("added") else ""] if x)
+        items.append(f'<div class="brow s7row" data-n="{e(b["name"].lower())}" data-t="{e(tags)}" data-a="{e(b.get("added") or "")}" data-k="{kind(b)}">'
+                     f'<span class="tile s7tile"><img src="{SEVENTV_IMG.format(e(b["id"]), 2)}" srcset="{SEVENTV_IMG.format(e(b["id"]), 3)} 1.5x, {SEVENTV_IMG.format(e(b["id"]), 4)} 2x" alt="{e(b["name"])}" loading="lazy" width="36" height="36"></span>'
+                     f'<span class="t"><span class="n">{e(b["name"])}</span><span class="m">{e(meta)}</span></span></div>')
+    grid = f'<div class="blist" id="grid7">{"".join(items)}</div>'
+    return page("/7tv/", f"{len(rows)} 7TV Badges – Full List | Badge Database",
+                f"Every one of the {len(rows)} badges on 7TV: subscriber tiers, event badges and country badges, with the date each one was created.",
+                "seventv", fills={'<div class="blist" id="grid7"></div>': grid,
+                                  '<div class="count-line" id="s7Count"></div>': f'<div class="count-line" id="s7Count">{len(rows)} badges</div>'},
+                jsonld=[crumbs_ld(("Home", "/"), ("7TV Badges", None))])
+
 def faq_page():
     qa = re.findall(r'<details(?: open)?><summary>(.*?)</summary><div class="a">(.*?)</div></details>', TEMPLATE, flags=re.S)
     strip = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s))
@@ -540,6 +564,7 @@ def main():
     changed += write("badges/index.html", global_page(sets, ev_of, by_img, now))
     changed += write("timeline/index.html", timeline_page(events, by_img, now))
     changed += write("events.ics", ics_feed(events, by_img, now))
+    changed += write("7tv/index.html", seventv_page())
     changed += write("channel/index.html", channel_page(load("channel-badges.json", [])))
     changed += write("emotes/index.html", emotes_page(load("emotes.json", [])))
     changed += write("popularity/index.html", popularity_page(sets, pop))
