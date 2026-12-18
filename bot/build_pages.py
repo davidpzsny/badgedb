@@ -585,6 +585,46 @@ def s7_item_page(it, paint, siblings):
                       jsonld=[crumbs_ld(("Home", "/"), ("7TV Badges & Paints", "/7tv/"), (name, None))],
                       image=None if paint else img)
 
+def chat_lines(events, now):
+    """Short plain-text lines a chat bot can read: one file per command, under Twitch's 500 character limit."""
+    import datetime as _dt
+    nd = _dt.datetime.fromisoformat(now.replace("Z", "+00:00"))
+    def left(iso):
+        d = _dt.datetime.fromisoformat(iso.replace("Z", "+00:00")) - nd
+        h, m = divmod(int(d.total_seconds()) // 60, 60)
+        return f"{h // 24}d {h % 24}h" if h >= 24 else (f"{h}h {m}m" if h else f"{m}m")
+    def names(ev): return ", ".join(b.get("name", "") for b in ev.get("badges", []))
+    NOT_FOR_VIEWERS = {"unity-guilds"}          # streamer-only events: nothing for chat to collect
+    ok = lambda e: e.get("id") not in NOT_FOR_VIEWERS
+    live  = [e for e in events if ok(e) and status(e, now) == "live" and e.get("end")]
+    soon  = [e for e in events if ok(e) and status(e, now) == "soon" and e.get("start")
+             and (_dt.datetime.fromisoformat(e["start"].replace("Z", "+00:00")) - nd).days < 21]
+    live.sort(key=lambda e: e["end"]); soon.sort(key=lambda e: e["start"])
+    free  = [e for e in live if any(b.get("cost") == "free" for b in e.get("badges", []))]
+    ending = [e for e in live if (_dt.datetime.fromisoformat(e["end"].replace("Z", "+00:00")) - nd).total_seconds() < 48 * 3600]
+    def pack(items, fmt, empty, cap=460):
+        out = []
+        for e in items:
+            piece = fmt(e)
+            if sum(len(x) + 3 for x in out) + len(piece) > cap: out.append("…"); break
+            out.append(piece)
+        return " · ".join(out) if out else empty
+    files = {
+      "chat/active.txt":  pack(live, lambda e: f"{names(e)} ({left(e['end'])} left)", "No badges are active right now."),
+      "chat/soon.txt":    pack(soon, lambda e: f"{names(e)} (in {left(e['start'])})", "Nothing announced for the next days."),
+      "chat/ending.txt":  pack(ending, lambda e: f"{names(e)} ends in {left(e['end'])}", "Nothing ends in the next 48 hours."),
+      "chat/free.txt":    pack(free, lambda e: f"{names(e)} ({left(e['end'])} left)", "No free badges are active right now."),
+    }
+    # one rotating line for a chat timer: what is ending soonest, then what is next
+    bits = []
+    if ending: bits.append(f"Ending soon: {names(ending[0])} in {left(ending[0]['end'])}")
+    elif live: bits.append(f"Active now: {names(live[0])} ({left(live[0]['end'])} left)")
+    if soon: bits.append(f"Next up: {names(soon[0])} in {left(soon[0]['start'])}")
+    bits.append("Full list: badgedatabase.com/timeline/ (!badges !soon)")
+    files["chat/timer.txt"] = " · ".join(bits)
+    files["chat/count.txt"] = f"{len(live)} badge events active, {sum(len(e.get('badges', [])) for e in live)} badges to collect right now."
+    return files
+
 def faq_page():
     qa = re.findall(r'<details(?: open)?><summary>(.*?)</summary><div class="a">(.*?)</div></details>', TEMPLATE, flags=re.S)
     strip = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s))
@@ -628,6 +668,7 @@ def main():
     changed += write("badges/index.html", global_page(sets, ev_of, by_img, now))
     changed += write("timeline/index.html", timeline_page(events, by_img, now))
     changed += write("events.ics", ics_feed(events, by_img, now))
+    for _p, _t in chat_lines(events, now).items(): changed += write(_p, _t + "\n")
     changed += write("7tv/index.html", seventv_page())
     s7 = load("7tv.json", {}) or {}
     s7_paths = []
