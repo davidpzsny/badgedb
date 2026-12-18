@@ -84,8 +84,8 @@ jobs:
             # -X ours: where someone else changed the same lines meanwhile (e.g. events.json from /admin/), their version
             # wins; everything else this run saved (posts.json above all) is kept, so nothing is posted twice
             if ! git pull -q --rebase -X ours; then
-              git rebase --abort
-              echo "::warning::Files were uploaded while the bot was running - this run's save is skipped, the next run (15 min) redoes it."
+              git rebase --abort 2>/dev/null || true     # nothing to abort when the pull failed on the network
+              echo "::warning::Could not pull (uploads while the bot ran, or GitHub was unreachable) - the next run redoes this save."
               exit 0
             fi
             if git push -q; then echo "Saved."; exit 0; fi
