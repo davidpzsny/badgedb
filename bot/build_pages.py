@@ -621,6 +621,19 @@ def chat_lines(events, now):
     elif live: bits.append(f"Active now: {names(live[0])} ({left(live[0]['end'])} left)")
     if soon: bits.append(f"Next up: {names(soon[0])} in {left(soon[0]['start'])}")
     bits.append("Full list: badgedatabase.com/timeline/ (!badges !soon)")
+    def cmd_list(items):
+        seen, out = set(), []
+        for e in items:
+            c = (e.get("cmd") or "").strip().lower()
+            if c and c not in seen: seen.add(c); out.append("!" + c.upper())
+        return " ".join(out)
+    newest = sorted(live, key=lambda e: e.get("start") or "", reverse=True)
+    files["chat/commands.txt"] = (f"🚨 ACTIVE BADGES: {cmd_list(newest)} 🚨 Free only: !FREE 🚨 Sub only: !PAID 🚨 Upcoming: !SOON 🚨 Full list: badgedatabase.com/timeline"
+                                  if cmd_list(newest) else "No badges are active right now. Full list: badgedatabase.com/timeline")
+    files["chat/commands-free.txt"] = f"🆓 FREE BADGES (no sub needed): {cmd_list([e for e in newest if any(b.get('cost') == 'free' for b in e.get('badges', []))])} 🆓 Paid badges: !PAID 🆓 Full list: badgedatabase.com/timeline"
+    files["chat/commands-paid.txt"] = f"💰 SUB/GIFT BADGES: {cmd_list([e for e in newest if any(b.get('cost') == 'paid' for b in e.get('badges', []))])} 💰 Free badges: !FREE 💰 PRIME SUBS DO NOT COUNT: !PRIME 💰 Full list: badgedatabase.com/timeline"
+    files["chat/commands-soon.txt"] = (f"🔜 UPCOMING: {cmd_list(soon)} 🔜 Dates: badgedatabase.com/timeline" if cmd_list(soon)
+                                       else "🔜 Nothing announced yet. Full list: badgedatabase.com/timeline")
     files["chat/timer.txt"] = " · ".join(bits)
     files["chat/count.txt"] = f"{len(live)} badge events active, {sum(len(e.get('badges', [])) for e in live)} badges to collect right now."
     return files

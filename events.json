@@ -15,7 +15,8 @@
         "how_src": "manual"
       }
     ],
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "frog"
   },
   {
     "id": "proto-man",
@@ -114,7 +115,8 @@
     ],
     "channel": "any",
     "name_src": "manual",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "arc"
   },
   {
     "id": "gran-turismo-7",
@@ -134,7 +136,8 @@
     ],
     "channel": "any",
     "name_src": "manual",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "gt"
   },
   {
     "id": "warframe-tau",
@@ -162,7 +165,8 @@
         "how_src": "manual"
       }
     ],
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "wf"
   },
   {
     "id": "dungeons-and-dragons",
@@ -193,7 +197,8 @@
       }
     ],
     "dates_src": "manual",
-    "note": "The Red Dragon badge can only be claimed while the /dnd channel is actually live. The official streams run at 02:30 UTC on December 17, December 24 and December 31. Replays are reported on Tuesdays at 02:30 and on Saturdays around 02:30 and 16:45 UTC, but those are not confirmed. The Mimic badge needs no stream, any Dungeons & Dragons creator counts."
+    "note": "The Red Dragon badge can only be claimed while the /dnd channel is actually live. The official streams run at 02:30 UTC on December 17, December 24 and December 31. Replays are reported on Tuesdays at 02:30 and on Saturdays around 02:30 and 16:45 UTC, but those are not confirmed. The Mimic badge needs no stream, any Dungeons & Dragons creator counts.",
+    "cmd": "dnd"
   },
   {
     "id": "merlies",
@@ -213,7 +218,8 @@
     ],
     "channel": "any",
     "name_src": "manual",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "merlies"
   },
   {
     "id": "mega-man",
@@ -245,7 +251,8 @@
       "Dragon's Dogma II",
       "Dragon's Dogma: Dark Arisen",
       "Mega Man 11"
-    ]
+    ],
+    "cmd": "capcom"
   },
   {
     "id": "aion-2",
@@ -265,7 +272,8 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "aion"
   },
   {
     "id": "nioh-3",
@@ -285,7 +293,8 @@
     ],
     "channel": "any",
     "name_src": "manual",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "nioh"
   },
   {
     "id": "fast53",
@@ -325,7 +334,8 @@
     ],
     "channel": "any",
     "name_src": "manual",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "rivals"
   },
   {
     "id": "ace-combat-8-tasha",
@@ -345,7 +355,8 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "ace"
   },
   {
     "id": "psyduck-golduck",
@@ -374,7 +385,8 @@
     "name_src": "manual",
     "channel": "any",
     "dates_src": "manual",
-    "note": "The sub and the first 20 minutes have to be done before Jan 1, 06:00 UTC. After that only the evolutions are left."
+    "note": "The sub and the first 20 minutes have to be done before Jan 1, 06:00 UTC. After that only the evolutions are left.",
+    "cmd": "poke2"
   },
   {
     "id": "piplup-evolutions",
@@ -413,7 +425,8 @@
     "dates_src": "manual",
     "twitch_campaign": "668eb1c7-2ad8-4727-83c7-31103733ed55",
     "about": "Go to a participating live channel in the following Categories: Pokémon FireRed/LeafGreen, Pokémon Pokopia, Pokémon UNITE, Pokémon Champions, Pokémon GO, Pokémon Legends: Z-A, Pokémon Scarlet/Violet, Pokémon Trading Card Game Pocket, Pokémon Trading Card Game, Pokémon Trading Card Game Live, Pokémon: Diamond/Pearl Twitch, Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums and Zoos, Co-working & Studying, Makers & Craftingm Trading Cards and Collectibles\nBuy a sub to earn a Great Ball\nProgress Poké Balls and Great Balls to unlock Pokémon badges\nWatch 20 minutes over 3 days to open a Great Ball\nWatch 20 minutes over 3 days to open a Poké Ball\nDisclaimer: Great Balls and Poke Balls must be opened within 30 days of the campaign ending. Holiday Pokemon evolutions must be completed by March 1, 2027.",
-    "note": "The first 20 minutes have to be watched before Jan 1, 06:00 UTC. After that only the evolutions are left."
+    "note": "The first 20 minutes have to be watched before Jan 1, 06:00 UTC. After that only the evolutions are left.",
+    "cmd": "poke2"
   },
   {
     "id": "munchlax-snorlax",
@@ -442,7 +455,8 @@
     "name_src": "manual",
     "channel": "any",
     "dates_src": "manual",
-    "note": "The sub and the first 20 minutes have to be done before Jan 1, 06:00 UTC. After that only the evolutions are left."
+    "note": "The sub and the first 20 minutes have to be done before Jan 1, 06:00 UTC. After that only the evolutions are left.",
+    "cmd": "poke2"
   },
   {
     "id": "slowpoke-slowbro",
@@ -471,7 +485,8 @@
     "name_src": "manual",
     "channel": "any",
     "dates_src": "manual",
-    "note": "The sub and the first 20 minutes have to be done before Jan 1, 06:00 UTC. After that only the evolutions are left."
+    "note": "The sub and the first 20 minutes have to be done before Jan 1, 06:00 UTC. After that only the evolutions are left.",
+    "cmd": "poke2"
   },
   {
     "id": "twitch-recap-2026",
@@ -508,7 +523,8 @@
     "name_src": "manual",
     "channel": "any",
     "note": "Silver: view your 2026 Twitch Recap. Purple: Silver plus 20 minutes a day for 2 days. Gold: Purple plus 20 minutes a day for 2 days.",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "recap"
   },
   {
     "id": "apex-legends",
@@ -535,7 +551,8 @@
       }
     ],
     "channel": "any",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "apex"
   },
   {
     "id": "clixmas",
@@ -586,7 +603,8 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "tarkov"
   },
   {
     "id": "sea-of-thieves",
@@ -614,7 +632,8 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "sot"
   },
   {
     "id": "rust",
@@ -633,7 +652,8 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "rust"
   },
   {
     "id": "dragonwilds-prayer-icon",
@@ -652,7 +672,8 @@
       }
     ],
     "name_src": "manual",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "dw"
   },
   {
     "id": "witcher-3-wild-hunt-remastered",
@@ -703,7 +724,8 @@
       }
     ],
     "dates_src": "manual",
-    "channel": "any"
+    "channel": "any",
+    "cmd": "tpm"
   },
   {
     "id": "world-of-tanks",
@@ -723,7 +745,8 @@
     ],
     "name_src": "manual",
     "channel": "any",
-    "dates_src": "manual"
+    "dates_src": "manual",
+    "cmd": "wot"
   },
   {
     "id": "fallout-76-world-pets",
@@ -743,7 +766,8 @@
     ],
     "dates_src": "manual",
     "name_src": "manual",
-    "channel": "any"
+    "channel": "any",
+    "cmd": "f76"
   },
   {
     "id": "together-for-good-2026",
@@ -828,7 +852,8 @@
         "how_src": "manual"
       }
     ],
-    "channel": "any"
+    "channel": "any",
+    "cmd": "santa"
   },
   {
     "id": "runescape-december",
@@ -1823,7 +1848,8 @@
       "Pokémon Trading Card Game Pocket",
       "Pokémon Trading Card Game Live"
     ],
-    "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The Night Out Ball can no longer be earned (watching ended Oct 24, buying Oct 25), but a ball already earned can still be opened until Nov 23, 22:59 UTC to get Gastly. Haunter and Gengar can be evolved until Jan 30, 2027."
+    "note": "Counts in 20 categories: Just Chatting, DJs, Art, Special Events, Sports, Music, Talk Shows & Podcasts, Animals, Aquariums, and Zoos, Co-working & Studying, Makers & Crafting and 10 Pokémon game categories. The Night Out Ball can no longer be earned (watching ended Oct 24, buying Oct 25), but a ball already earned can still be opened until Nov 23, 22:59 UTC to get Gastly. Haunter and Gengar can be evolved until Jan 30, 2027.",
+    "cmd": "pokemon"
   },
   {
     "id": "vaultbreakers",
@@ -2648,7 +2674,8 @@
     ],
     "dates_src": "manual",
     "note": "The St. Trina badge is earned in the ELDEN RING category.",
-    "name_src": "manual"
+    "name_src": "manual",
+    "cmd": "trina"
   },
   {
     "id": "twitchcon-berlin",
@@ -2708,7 +2735,8 @@
       "Pokémon Trading Card Game",
       "Pokémon Trading Card Game Pocket",
       "Pokémon Trading Card Game Live"
-    ]
+    ],
+    "cmd": "pokefp"
   },
   {
     "id": "evo-charmander",
@@ -2759,7 +2787,8 @@
       "Pokémon Trading Card Game",
       "Pokémon Trading Card Game Pocket",
       "Pokémon Trading Card Game Live"
-    ]
+    ],
+    "cmd": "pokefp"
   },
   {
     "id": "evo-bulbasaur",
@@ -2810,7 +2839,8 @@
       "Pokémon Trading Card Game",
       "Pokémon Trading Card Game Pocket",
       "Pokémon Trading Card Game Live"
-    ]
+    ],
+    "cmd": "pokefp"
   },
   {
     "id": "evo-squirtle",
@@ -2861,7 +2891,8 @@
       "Pokémon Trading Card Game",
       "Pokémon Trading Card Game Pocket",
       "Pokémon Trading Card Game Live"
-    ]
+    ],
+    "cmd": "pokefp"
   },
   {
     "id": "wasteland",
@@ -3014,6 +3045,7 @@
     "dates_src": "manual",
     "channel": "any",
     "note": "The Gifting Counter hands out emotes as well as badges:\n- Level 1: Epic Gifter badge, plus the PowerUpDoomL and PowerUpDoomR emotes\n- Level 4: the EyesOfDoom and ForeverGrateful emotes\n- Level 6: Ultra Gifter badge, plus the NaughtyList emote\n- Level 9: Ultimate Gifter badge, plus the StarPower emote",
-    "note_img": "/assets/events/bonus-round-2026.jpg"
+    "note_img": "/assets/events/bonus-round-2026.jpg",
+    "cmd": "bonus"
   }
 ]
