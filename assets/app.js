@@ -1196,7 +1196,7 @@ function openEvent(id){
   const bset = b => (globalBadges.find(x=>x.imgId===b.img)||{}).set || "", go = b => bset(b) ? ` class="go" data-badge="${esc(bset(b))}" data-type="global" role="link" tabindex="0" title="Open badge"` : '';
   open(`<div class="hero-img">${ev.badges.map(b=>`<span${go(b)}>${tile({...b,img:cdn(b.img)})}</span>`).join('')}</div><h3>${esc(ev.name)}</h3><div class="sub">${esc(ev.category)}</div>${cd}
     <dl class="kv"><dt>Status</dt><dd>${{live:"Active now",soon:"Upcoming",ended:"Ended",tba:"Date not announced"}[st]}${st!=="ended"?specTag(ev):''}</dd><dt>Starts</dt><dd>${fmtWhen(ev.start, ev.time_tba)}</dd><dt>Ends</dt><dd>${fmtWhen(ev.end, ev.time_tba || ev.end_tba)}</dd></dl>
-    ${ev.note?`<p class="hint">${esc(ev.note)}</p>`:''}
+    ${ev.note?noteHtml(ev.note, 'hint'):''}
     <div class="badgelist">${ev.badges.map(b=>`<div${go(b)}>${tile({...b,img:cdn(b.img)})}<span><b>${esc(b.name)}</b><span>${esc(b.how)}</span></span><span class="pill ${b.cost}" style="margin-left:auto;flex:none">${{free:"Free",paid:"Paid",na:"TBA"}[b.cost]}</span>${bset(b)?'<span class="chev" aria-hidden="true">›</span>':''}</div>`).join('')}</div>
     ${watchNowHtml(ev)}
     <div class="actions">${remindHtml(ev)}${!/any|unknown|twitch|eligible/i.test(ev.category)?`<a class="btn" target="_blank" rel="noopener" href="${catUrl(ev.category)}">Open category on Twitch</a>`:''}<button class="btn ghost" data-copy="${esc(ev.name)} — ${esc(ev.badges.map(b=>b.name+': '+b.how).join(' | '))} (${fmt(ev.start)} – ${fmt(ev.end)})">Copy summary</button>${calendarMenu(ev)}</div>`);
@@ -1401,7 +1401,7 @@ function renderBadgePage(set){
         ${ev?`<div class="actions" style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn" data-ev="${ev.ev.id}">Open event</button>${calendarMenu(ev.ev)}</div>`:''}
       </div>
       ${othersCard}
-      <div class="card2"><h3>Context</h3>${ctxArt(cat, v.img, ev ? ev.ev.name : b.name)}<p class="ctx">${context?esc(context):"No additional context yet. Follow twitch.tv/badge_db for updates."}${rm?` <a href="/badges/${esc(rm.see)}/">See the ${esc(rm.seeName)}</a>`:''}</p>
+      <div class="card2"><h3>Context</h3>${ctxArt(cat, v.img, ev ? ev.ev.name : b.name)}${rm||!context?`<p class="ctx">${context?esc(context):"No additional context yet. Follow twitch.tv/badge_db for updates."}${rm?` <a href="/badges/${esc(rm.see)}/">See the ${esc(rm.seeName)}</a>`:''}</p>`:noteHtml(context, 'ctx')}${ev&&ev.ev.note_img?`<a class="ctx-fig" href="${esc(ev.ev.note_img)}" target="_blank" rel="noopener"><img src="${esc(ev.ev.note_img)}" alt="${esc(ev.ev.name)} rewards" loading="lazy"></a>`:''}
         <h3 style="margin-top:18px">History</h3><dl class="kv2"><dt>Added</dt><dd>${b.added?fmt(b.added):"Before tracking started"}</dd>${rm?`<dt>Removed</dt><dd>${fmt(rm.date)}</dd>`:''}</dl>
         <div class="actions" style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap"><a class="btn ghost" href="${esc(v.img)}" target="_blank" rel="noopener">Open image</a><button class="btn ghost" data-copy="${esc(v.img)}">Copy image URL</button><button class="btn ghost" data-copy="${esc(location.origin+'/badges/'+encodeURIComponent(b.set)+'/')}">Copy page link</button><a class="report-link" href="/contact/?topic=fix&badge=${encodeURIComponent(b.name)}&link=${encodeURIComponent(location.origin+'/badges/'+encodeURIComponent(b.set)+'/')}" style="align-self:center;margin-left:auto">Report a mistake</a></div>
       </div>
@@ -1781,6 +1781,14 @@ function charityDone(els, c){
       <div class="ch-foot"><p class="ch-note">Thank you to everyone who donated. Every donation went straight to ${nm}, with no cut taken by Twitch.</p></div>`;
     el.hidden = false;
   });
+}
+// a note may be several lines; lines starting with "- " become a list so long notes stay readable
+function noteHtml(text, cls){
+  const lines = String(text || "").split("\n").map(l => l.trim()).filter(Boolean);
+  let out = "", bullets = [];
+  const flush = () => { if(bullets.length){ out += `<ul class="ctx-list">${bullets.join("")}</ul>`; bullets = []; } };
+  lines.forEach(l => { if(l.startsWith("- ")) bullets.push(`<li>${esc(l.slice(2))}</li>`); else { flush(); out += `<p class="${cls}">${esc(l)}</p>`; } });
+  flush(); return out;
 }
 function renderCharityPage(){                      // /charity/: the Together For Good badges, straight from events.json
   const box = document.getElementById('chBadges'); if(!box) return;

@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-18",
+    "title": "Bonus Round reward chart",
+    "items": [
+      {
+        "type": "new",
+        "text": "The Bonus Round badge pages now show Twitch's own Gifting Counter reward chart, and the level by level rundown is a list instead of one long paragraph."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
     "title": "Bonus Round reward levels",
     "items": [
       {

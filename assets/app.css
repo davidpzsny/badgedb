@@ -1510,3 +1510,10 @@ h1 .pill.removed{vertical-align:middle;font-size:.32em;margin-left:10px}
 .ics-url{font-size:12px}
 .ics-url code{font-size:11.5px;word-break:break-all}
 @media (max-width:640px){.ics-pop{right:0;left:auto;width:min(330px,calc(100vw - 24px))}}
+
+/* event note: a list and the official reward chart stay readable */
+.ctx-list{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:14.5px;line-height:1.75}
+.ctx-list li{margin:3px 0}
+.ctx-list li::marker{color:var(--acc)}
+.ctx-fig{display:block;margin-top:14px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ctx-fig img{display:block;width:100%;height:auto}

@@ -285,6 +285,15 @@ def badge_page(s, ev, evb, related, now, stale=False):
              ("Started", ev_time(ev, "start") if ev and ev.get("start") else ("Not recorded" if not ev and eventish else "—")),
              ("Ends", ev_time(ev, "end") if ev and ev.get("end") else ("Not recorded" if not ev and eventish else "—"))]
     dl = lambda rows: '<dl class="kv2">' + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows) + "</dl>"
+    def note_html(text):
+        """A note may be several lines; lines that start with "- " become a list, so a long note stays readable."""
+        out, bullets = [], []
+        for line in [l.strip() for l in str(text).split("\n") if l.strip()]:
+            if line.startswith("- "): bullets.append(f"<li>{e(line[2:])}</li>"); continue
+            if bullets: out.append("<ul class=\"ctx-list\">" + "".join(bullets) + "</ul>"); bullets = []
+            out.append(f'<p class="ctx">{e(line)}</p>')
+        if bullets: out.append('<ul class="ctx-list">' + "".join(bullets) + "</ul>")
+        return "".join(out)
     context = (ev or {}).get("about") or (ev or {}).get("note") or (
         f'This badge was added to promote {ev["name"]}{f" in {len(cats)} eligible categories" if cats else " in the " + cat + " category" if real_cat(cat) else ""} on Twitch.' if ev else "No additional context yet. Follow twitch.tv/badge_db for updates.")
     rel = ""
@@ -295,7 +304,7 @@ def badge_page(s, ev, evb, related, now, stale=False):
   <div class="card2"><h3>Images</h3><div class="sizes" style="--bp-bg:#18181b">{sizes}</div>{vers}</div>
   <div class="card2"><h3>Details</h3>{dl(details)}</div>
   <div class="card2"><h3>Availability</h3>{dl(avail)}</div>
-  <div class="card2"><h3>Context</h3>{ctx_art(cat, CDN.format(s["img"]), ev["name"] if ev else s["name"])}<p class="ctx">{e(rm["why"]) + f' <a href="/badges/{e(rm["see"])}/">See the {e(rm["see_name"])}</a>' if rm else e(context)}</p><h3 style="margin-top:18px">History</h3>{dl([("Added", day(s["added"]) or "Before tracking started")] + ([("Removed", day(rm["date"]))] if rm else []))}</div>
+  <div class="card2"><h3>Context</h3>{ctx_art(cat, CDN.format(s["img"]), ev["name"] if ev else s["name"])}{f'<p class="ctx">{e(rm["why"])} <a href="/badges/{e(rm["see"])}/">See the {e(rm["see_name"])}</a></p>' if rm else note_html(context)}{f'<a class="ctx-fig" href="{e(ev["note_img"])}" target="_blank" rel="noopener"><img src="{e(ev["note_img"])}" alt="{e(ev["name"])} rewards" loading="lazy" width="1280" height="720"></a>' if ev and ev.get("note_img") else ""}<h3 style="margin-top:18px">History</h3>{dl([("Added", day(s["added"]) or "Before tracking started")] + ([("Removed", day(rm["date"]))] if rm else []))}</div>
 </div>{rel}"""
     ld_page = {"@context": "https://schema.org", "@type": "WebPage", "name": f"{s['name']} – Twitch Global Badge", "description": meta,
                "url": f"{SITE}/badges/{s['set']}/", "primaryImageOfPage": {"@type": "ImageObject", "url": CDN.format(s["img"])},

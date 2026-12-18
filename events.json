@@ -3013,6 +3013,7 @@
     "name_src": "manual",
     "dates_src": "manual",
     "channel": "any",
-    "note": "The Gifting Counter also hands out emotes. Level 1: the Epic Gifter badge plus the PowerUpDoomL and PowerUpDoomR emotes. Level 4: the EyesOfDoom and ForeverGrateful emotes. Level 6: the Ultra Gifter badge plus the NaughtyList emote. Level 9: the Ultimate Gifter badge plus the StarPower emote."
+    "note": "The Gifting Counter hands out emotes as well as badges:\n- Level 1: Epic Gifter badge, plus the PowerUpDoomL and PowerUpDoomR emotes\n- Level 4: the EyesOfDoom and ForeverGrateful emotes\n- Level 6: Ultra Gifter badge, plus the NaughtyList emote\n- Level 9: Ultimate Gifter badge, plus the StarPower emote",
+    "note_img": "/assets/events/bonus-round-2026.jpg"
   }
 ]
