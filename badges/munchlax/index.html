@@ -32,7 +32,7 @@
 <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://static-cdn.jtvnw.net">
 <script>/* theme before first paint: badgedb_theme = light | dark | system (default dark) */(function(){try{var t=localStorage.getItem("badgedb_theme")||"dark",l=t==="light"||(t==="system"&&matchMedia("(prefers-color-scheme: light)").matches);document.documentElement.setAttribute("data-theme",l?"light":"dark");if(l){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#F5F4F9");}}catch(e){}})();</script>
-<link rel="stylesheet" href="/assets/app.css?v=3b4246cfa3">
+<link rel="stylesheet" href="/assets/app.css?v=8f16e5092a">
 <meta name="twitch-client-id" content="nqfd84n7ko17trxgtfepmsw5ys3375">
 <meta name="changelog-latest" content="2026-12-18.0288">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://badgedatabase.com/"}, {"@type": "ListItem", "position": 2, "name": "Global Badges", "item": "https://badgedatabase.com/badges/"}, {"@type": "ListItem", "position": 3, "name": "Munchlax"}]}</script>
@@ -328,17 +328,21 @@
 
     <section data-page="seventv" hidden>
       <div class="crumbs"><a href="/">Home</a><span>/</span>7TV<span>/</span>Badges</div>
-      <div class="page-head"><div><h1>7TV Badges</h1><p class="lead">Every badge on 7TV, the chat extension, from the subscriber tiers to event and country badges. The list is pulled straight from 7TV, so new ones turn up here on their own.</p></div></div>
+      <div class="page-head"><div><h1>7TV Badges &amp; Paints</h1><p class="lead">Every badge and name paint on 7TV, the chat extension, from the subscriber tiers to event and country badges. The list is pulled straight from 7TV, so new ones turn up here on their own.</p></div></div>
       <div class="toolbar">
         <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q7" type="search" placeholder="Search 7TV badges…" autocomplete="off"></label>
         <div class="seg" id="sSort7"><span class="lbl">Sort</span><button data-v="added" class="on">Newest</button><button data-v="oldest">Oldest</button><button data-v="name">A–Z</button></div>
         <div class="seg" id="sFilter7"><span class="lbl">Show</span><button data-v="all" class="on">All</button><button data-v="event">Events</button><button data-v="sub">Subscriber</button></div>
+        <div class="seg" id="sKind7"><button data-v="badges" class="on">Badges</button><button data-v="paints">Paints</button></div>
       </div>
       <div class="count-line" id="s7Count"></div>
       <div class="blist" id="grid7"></div>
+      <div class="p7grid" id="grid7p"></div>
+      <div class="more-wrap" id="s7More"></div>
       <h2>FAQ</h2>
       <div class="faq">
         <details><summary>What is 7TV?</summary><p>7TV is a browser extension and app that adds its own emotes and cosmetics to Twitch, YouTube and Kick chat. Its badges sit next to the ones Twitch itself gives out, and only people who have the extension can see them.</p></details>
+        <details><summary>What are paints?</summary><p>Paints are the other half of 7TV cosmetics: a gradient, pattern or animation applied to your name in chat. Like badges, only people running the extension see them, and most come with a 7TV subscription or a limited-time event.</p></details>
         <details><summary>How do I get a 7TV badge?</summary><p>Most of them come with a 7TV subscription, which hands out a new tier every few months. The rest are event badges: gifting drives, prediction games and seasonal campaigns that 7TV runs for a limited time. Country badges are handed out by the 7TV team.</p></details>
         <details><summary>Are these Twitch badges?</summary><p>No. 7TV badges are shown by the 7TV extension, not by Twitch, and they do not appear for viewers without it. Twitch's own badges are on the <a href="/badges/">global badge list</a>.</p></details>
         <details><summary>Where does this list come from?</summary><p>Straight from 7TV's public API. The dates are the badge's creation time, read from its id, so they are the day 7TV made the badge, not always the day it was handed out.</p></details>
@@ -680,6 +684,6 @@
   </div>
 </div>
 
-<script src="/assets/app.js?v=3b4246cfa3"></script>
+<script src="/assets/app.js?v=8f16e5092a"></script>
 </body>
 </html>

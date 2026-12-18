@@ -1523,3 +1523,11 @@ h1 .pill.removed{vertical-align:middle;font-size:.32em;margin-left:10px}
 .s7row:hover{border-color:var(--line-2)}
 .s7tile{display:grid;place-items:center;background:var(--chip);border-radius:10px}
 .s7tile img{image-rendering:auto;max-width:36px;height:auto}
+
+/* 7TV paints */
+.p7grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:4px}
+.p7row{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.p7row.p7hid{display:none}
+.p7name{font-size:19px;font-weight:800;line-height:1.3;word-break:break-word;background-size:cover;background-position:center;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.p7meta{font-size:12px;color:var(--muted)}
+@media (max-width:640px){.p7grid{grid-template-columns:1fr 1fr}.p7name{font-size:17px}}

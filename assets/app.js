@@ -236,27 +236,43 @@ function wire7(){
   const grid = document.getElementById('grid7'); if(!grid || grid.dataset.wired) return;
   grid.dataset.wired = "1";
   const q = document.getElementById('q7'), count = document.getElementById('s7Count');
-  const rows = [...grid.children], state = { q: "", sort: "added", show: "all" };
+  const pgrid = document.getElementById('grid7p'), more = document.getElementById('s7More');
+  const prows = pgrid ? [...pgrid.children] : [];
+  const rows = [...grid.children], state = { q: "", sort: "added", show: "all", kind: "badges" };
+  const by = () => ({ added: (a, b) => (b.dataset.a || "").localeCompare(a.dataset.a || ""),
+                      oldest: (a, b) => (a.dataset.a || "").localeCompare(b.dataset.a || ""),
+                      name: (a, b) => a.dataset.n.localeCompare(b.dataset.n) })[state.sort];
+  let pLimit = 60;
   const apply = () => {
-    const needle = state.q.trim().toLowerCase();
+    const needle = state.q.trim().toLowerCase(), paints = state.kind === "paints";
+    const filt = document.getElementById('sFilter7');
+    if(filt) filt.hidden = paints;
+    grid.hidden = paints; if(pgrid) pgrid.hidden = !paints;
     let shown = 0;
-    rows.forEach(r => {
-      const hit = !needle || r.dataset.n.includes(needle) || (r.dataset.t || "").includes(needle);
-      const kind = r.dataset.k;
-      const ok = hit && (state.show === "all" || state.show === kind);
-      r.hidden = !ok; if(ok) shown++;
-    });
-    const by = { added: (a, b) => (b.dataset.a || "").localeCompare(a.dataset.a || ""),
-                 oldest: (a, b) => (a.dataset.a || "").localeCompare(b.dataset.a || ""),
-                 name: (a, b) => a.dataset.n.localeCompare(b.dataset.n) };
-    [...rows].sort(by[state.sort]).forEach(r => grid.appendChild(r));
-    if(count) count.textContent = `${shown} of ${rows.length} badges`;
+    if(paints){
+      const hits = prows.filter(r => !needle || r.dataset.n.includes(needle));
+      prows.forEach(r => r.classList.add('p7hid'));
+      hits.sort(by()).forEach((r, i) => { pgrid.appendChild(r); if(i < pLimit) r.classList.remove('p7hid'); });
+      shown = Math.min(hits.length, pLimit);
+      if(count) count.textContent = `${shown} of ${hits.length} paints`;
+      if(more) more.innerHTML = hits.length > pLimit ? '<button class="btn ghost" data-more7>Show more paints</button>' : '';
+    } else {
+      rows.forEach(r => {
+        const hit = !needle || r.dataset.n.includes(needle) || (r.dataset.t || "").includes(needle);
+        const ok = hit && (state.show === "all" || state.show === r.dataset.k);
+        r.hidden = !ok; if(ok) shown++;
+      });
+      [...rows].sort(by()).forEach(r => grid.appendChild(r));
+      if(count) count.textContent = `${shown} of ${rows.length} badges`;
+      if(more) more.innerHTML = '';
+    }
   };
+  if(more) more.addEventListener('click', ev => { if(ev.target.closest('[data-more7]')){ pLimit += 120; apply(); } });
   if(q) q.addEventListener('input', () => { state.q = q.value; apply(); });
-  [['sSort7', 'sort'], ['sFilter7', 'show']].forEach(([id, key]) => {
+  [['sSort7', 'sort'], ['sFilter7', 'show'], ['sKind7', 'kind']].forEach(([id, key]) => {
     const seg = document.getElementById(id); if(!seg) return;
     seg.addEventListener('click', ev => { const b = ev.target.closest('button'); if(!b) return;
-      [...seg.querySelectorAll('button')].forEach(x => x.classList.toggle('on', x === b)); state[key] = b.dataset.v; apply(); });
+      [...seg.querySelectorAll('button')].forEach(x => x.classList.toggle('on', x === b)); state[key] = b.dataset.v; if(key === 'kind') pLimit = 60; apply(); });
   });
   apply();
 }

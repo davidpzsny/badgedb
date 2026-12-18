@@ -508,6 +508,7 @@ def seventv_page():
     """7TV's own badges: the data comes from bot/sevtv.py, the rows are rendered here so the page works without JS."""
     data = load("7tv.json", {}) or {}
     rows = data.get("badges") or []
+    paints_n = len(data.get("paints") or [])
     def kind(b):
         tags, name = " ".join(b.get("tags") or []).lower(), b["name"].lower()
         if "sub" in tags or name.startswith("7tv subscriber"): return "sub"
@@ -521,9 +522,18 @@ def seventv_page():
                      f'<span class="tile s7tile"><img src="{SEVENTV_IMG.format(e(b["id"]), 2)}" srcset="{SEVENTV_IMG.format(e(b["id"]), 3)} 1.5x, {SEVENTV_IMG.format(e(b["id"]), 4)} 2x" alt="{e(b["name"])}" loading="lazy" width="36" height="36"></span>'
                      f'<span class="t"><span class="n">{e(b["name"])}</span><span class="m">{e(meta)}</span></span></div>')
     grid = f'<div class="blist" id="grid7">{"".join(items)}</div>'
-    return page("/7tv/", f"{len(rows)} 7TV Badges – Full List | Badge Database",
-                f"Every one of the {len(rows)} badges on 7TV: subscriber tiers, event badges and country badges, with the date each one was created.",
+    paints = data.get("paints") or []
+    pit = []
+    for i, pt in enumerate(paints):
+        style = f'background-image:{pt["css"]}' + (f';filter:{pt["shadow"]}' if pt.get("shadow") else "")
+        pit.append(f'<div class="p7row{"" if i < 60 else " p7hid"}" data-n="{e(pt["name"].lower())}" data-a="{e(pt.get("added") or "")}">'
+                   f'<span class="p7name" style="{e(style)}">{e(pt["name"] or "Paint")}</span>'
+                   f'<span class="p7meta">{e(day(pt.get("added")) if pt.get("added") else "")}</span></div>')
+    pgrid = f'<div class="p7grid" id="grid7p" hidden>{"".join(pit)}</div>'
+    return page("/7tv/", f"{len(rows)} 7TV Badges and {len(paints)} Paints – Full List | Badge Database",
+                f"Every one of the {len(rows)} badges and {len(paints)} name paints on 7TV: subscriber tiers, event cosmetics and country badges, with the date each one was created.",
                 "seventv", fills={'<div class="blist" id="grid7"></div>': grid,
+                                  '<div class="p7grid" id="grid7p"></div>': pgrid,
                                   '<div class="count-line" id="s7Count"></div>': f'<div class="count-line" id="s7Count">{len(rows)} badges</div>'},
                 jsonld=[crumbs_ld(("Home", "/"), ("7TV Badges", None))])
 
