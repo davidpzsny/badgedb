@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-18",
+    "title": "Credits and a charity flash",
+    "items": [
+      {
+        "type": "fixed",
+        "text": "The Charity menu item no longer flashes up for a moment on page load when no fundraiser is running."
+      },
+      {
+        "type": "improved",
+        "text": "The footer and the 7TV page now state plainly that Badge Database is an independent fan project with no affiliation to Twitch, 7TV or Discord, and credit 7TV for the badge and paint data."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
     "title": "7TV tab fixes",
     "items": [
       {
