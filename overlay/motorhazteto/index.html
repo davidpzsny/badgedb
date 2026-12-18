@@ -207,7 +207,7 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 </div>
 
 <script>
-const OVERLAY_V = "2026-12-10.1";
+const OVERLAY_V = "2026-12-18.1";
 // footer: the X handle and the Discord invite take turns every 8 seconds
 setInterval(() => { document.getElementById('socX').classList.toggle('off'); document.getElementById('socDc').classList.toggle('off'); }, 8000);   // bump together with version.json after every change
 
@@ -414,19 +414,20 @@ function groupBadges(rows){
 function evByImg(){ const map = {}; (site.events || []).forEach(ev => (ev.badges || []).forEach(b => { if(b.img) map[b.img] = { ev, b }; })); return map; }
 const REMOVED = {'runescape-sant-hat': '2026-11-23'};   // badges Twitch removed again: greyed out with REMOVED, never counted (same list as the site)
 const ARCHIVE_ONLY = Object.keys(REMOVED);
+// counter badges, not timed events: the site keeps them off the timeline, so they must not show up as TBA here either
 function siteCounts(now){                     // same rules as the site: badge counts, TBA older than 21 days = ended
   const evs = site.events; if(!evs) return null;
   const STALE = 21 * 864e5, badges = site.badges || [], byImg = evByImg();
   const st = e => !e.start ? 'tba' : now > Date.parse(e.end) ? 'ended' : now < Date.parse(e.start) || (e.time_tba && (e.badges || []).every(b => !b.img)) ? 'soon' : 'live';
   const added = ev => (ev.badges || []).map(b => (badges.find(g => g.imgs.includes(b.img)) || {}).added).filter(Boolean).sort()[0];
   const stale = ev => { if(ev.start) return false; const a = added(ev); return !!a && now - Date.parse(a) > STALE; };
-  const orphans = badges.filter(b => !b.imgs.some(i => byImg[i]) && !ARCHIVE_ONLY.includes(b.set) && b.added && now - Date.parse(b.added) < STALE);
+  const orphans = badges.filter(b => !b.imgs.some(i => byImg[i]) && !ARCHIVE_ONLY.includes(b.set) && !NOT_LISTED.has(b.set) && b.added && now - Date.parse(b.added) < STALE);
   const live = evs.filter(e => st(e) === 'live'), n = list => list.reduce((s, e) => s + (e.badges || []).length, 0);
   return { active: n(live), upcoming: n(evs.filter(e => st(e) === 'soon')), tba: n(evs.filter(e => st(e) === 'tba' && !stale(e))) + orphans.length,
            free: live.reduce((s, e) => s + (e.badges || []).filter(b => b.cost === 'free').length, 0) };
 }
 const NEW_DAYS = 7;                            // badges younger than this get the NEW tag in the left column
-const NOT_LISTED = new Set(['pinata-mvp', 'pinata-breaker']);   // Hype Train Piñata: can't be earned, keep out of "Added in the last 14 days"
+const NOT_LISTED = new Set(['pinata-mvp', 'pinata-breaker', 'epic-gifter-2026', 'ultra-gifter-2026', 'ultimate-gifter-2026', 'sub-gift-leader', 'sub-gifter']);
 function siteItems(now){                      // every badge set added in the last 14 days, newest first
   const badges = site.badges; if(!badges) return null;
   const pop = site.pop || {}, sdb = site.sdb || {}, byImg = evByImg(), cutoff = now - 14 * 864e5;
