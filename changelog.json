@@ -1,11 +1,11 @@
 [
   {
     "date": "2026-12-18",
-    "title": "7TV badges",
+    "title": "7TV badges and paints",
     "items": [
       {
         "type": "new",
-        "text": "New tab: 7TV Badges lists every badge from the 7TV chat extension, with its creation date, and keeps itself up to date from 7TV. Search it, sort it, or narrow it to events or subscriber tiers."
+        "text": "New tab: 7TV lists every badge and every name paint from the 7TV chat extension, with the date each was created, and keeps itself up to date from 7TV. Search it, sort it, or narrow the badges to events or subscriber tiers."
       }
     ]
   },
