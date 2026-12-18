@@ -1537,7 +1537,8 @@ h1 .pill.removed{vertical-align:middle;font-size:.32em;margin-left:10px}
 .s7hero{font-size:34px;font-weight:800;line-height:1.2;margin-bottom:16px;word-break:break-word;background-size:cover;background-position:center;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 /* 7TV wordmark in the navigation */
 .navmark{display:none;place-items:center;min-width:30px;height:19px;padding:0 5px;border-radius:5px;background:var(--purple);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.02em;flex:none}
-@media (max-width:880px){.navmark{display:inline-grid}.n7txt{display:none}}
+.n7rest{display:none}
+@media (max-width:880px){.navmark{display:inline-grid}.n7txt{display:none}.n7rest{display:inline}}
 /* footer small print: the credits read as links */
 .sf-bottom a{color:var(--text);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:2px;transition:color .15s,text-decoration-color .15s}
 .sf-bottom a:hover{color:var(--purple-2);text-decoration-color:var(--purple-2)}
