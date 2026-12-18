@@ -1,6 +1,20 @@
 [
   {
     "date": "2026-12-18",
+    "title": "7TV pages and calendar links",
+    "items": [
+      {
+        "type": "new",
+        "text": "Every 7TV badge and paint now has its own page, with its preview, description, tags, creation date and id, and they are all in the sitemap."
+      },
+      {
+        "type": "improved",
+        "text": "Add to calendar now sits on the badge pages too, and the FAQ explains the subscribable feed that keeps your calendar in sync."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
     "title": "Policies updated",
     "items": [
       {
