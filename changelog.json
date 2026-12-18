@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-18",
+    "title": "Policies updated",
+    "items": [
+      {
+        "type": "improved",
+        "text": "The Legal Notice, Privacy Policy and Terms now cover the 7TV badges and paints: where the data comes from, that the images load from 7TV servers, and that Badge Database has no affiliation with 7TV, Twitch or Discord."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
     "title": "Credits and a charity flash",
     "items": [
       {
