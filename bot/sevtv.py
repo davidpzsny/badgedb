@@ -32,6 +32,18 @@ def fetch(query=None):
     if data.get("errors"): raise RuntimeError(str(data["errors"])[:300])
     return data["data"]
 
+def slugify(name, used, uid):
+    base = "".join(ch if ch.isalnum() else "-" for ch in (name or "").lower()).strip("-")
+    while "--" in base: base = base.replace("--", "-")
+    base = base or "item"
+    slug = base
+    if slug in used: slug = f"{base}-{uid[-4:].lower()}"
+    i = 2
+    while slug in used:
+        slug = f"{base}-{i}"; i += 1
+    used.add(slug)
+    return slug
+
 def hexc(c):
     h = (c or {}).get("hex") or ""
     return h if h.startswith("#") else ("#" + h if h else "")
@@ -75,6 +87,8 @@ def main():
         rows.append({"id": b["id"], "name": b["name"], "desc": b.get("description") or "",
                      "tags": [t for t in (b.get("tags") or []) if t], "added": ulid_time(b["id"])})
     rows.sort(key=lambda r: (r["added"], r["name"]), reverse=True)
+    used = set()
+    for r in rows: r["slug"] = slugify(r["name"], used, r["id"])
     paints = []
     try:
         for p in fetch(PAINTS)["paints"]["paints"]:
@@ -83,6 +97,8 @@ def main():
             paints.append({"id": p["id"], "name": p.get("name") or "", "added": ulid_time(p["id"]),
                            "css": css, "shadow": paint_shadow(p.get("data"))})
         paints.sort(key=lambda r: (r["added"], r["name"]), reverse=True)
+        pused = set()
+        for r in paints: r["slug"] = slugify(r["name"], pused, r["id"])
     except Exception as err:
         print("7TV paints failed:", err)
         paints = (json.loads((ROOT / "7tv.json").read_text()).get("paints") or []) if (ROOT / "7tv.json").exists() else []

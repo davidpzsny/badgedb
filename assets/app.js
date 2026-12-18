@@ -245,13 +245,13 @@ async function fill7(){
   const day7 = d => d ? new Date(d + 'T00:00:00Z').toLocaleDateString(undefined, {year:'numeric', month:'short', day:'numeric', timeZone:'UTC'}) : '';
   grid.innerHTML = (S7.badges || []).map(b => {
     const meta = [b.desc && b.desc.toLowerCase() !== b.name.toLowerCase() ? b.desc : '', day7(b.added)].filter(Boolean).join(' · ');
-    return `<div class="brow s7row go" tabindex="0" role="button" data-n="${esc(b.name.toLowerCase())}" data-t="${esc((b.tags||[]).join(' ').toLowerCase())}" data-a="${esc(b.added||'')}" data-k="${kind(b)}" data-id="${esc(b.id)}" data-title="${esc(b.name)}" data-desc="${esc(b.desc||'')}" data-tg="${esc((b.tags||[]).join(', '))}">
+    return `<a class="brow s7row go" href="/7tv/${esc(b.slug||'')}/" data-n="${esc(b.name.toLowerCase())}" data-t="${esc((b.tags||[]).join(' ').toLowerCase())}" data-a="${esc(b.added||'')}" data-k="${kind(b)}">
       <span class="tile s7tile"><img src="https://cdn.7tv.app/badge/${esc(b.id)}/2x.webp" srcset="https://cdn.7tv.app/badge/${esc(b.id)}/3x.webp 1.5x" alt="${esc(b.name)}" loading="lazy" width="36" height="36"></span>
-      <span class="t"><span class="n">${esc(b.name)}</span><span class="m">${esc(meta)}</span></span></div>`; }).join('');
+      <span class="t"><span class="n">${esc(b.name)}</span><span class="m">${esc(meta)}</span></span></a>`; }).join('');
   if(pgrid) pgrid.innerHTML = (S7.paints || []).map((pt, i) => {
     const style = `background-image:${pt.css}` + (pt.shadow ? `;filter:${pt.shadow}` : '');
-    return `<div class="p7row go${i < 60 ? '' : ' p7hid'}" tabindex="0" role="button" data-n="${esc((pt.name||'').toLowerCase())}" data-a="${esc(pt.added||'')}" data-id="${esc(pt.id)}" data-title="${esc(pt.name||'')}" data-style="${esc(style)}">
-      <span class="p7name" style="${esc(style)}">${esc(pt.name || 'Paint')}</span><span class="p7meta">${esc(day7(pt.added))}</span></div>`; }).join('');
+    return `<a class="p7row go${i < 60 ? '' : ' p7hid'}" href="/7tv/paint/${esc(pt.slug||'')}/" data-n="${esc((pt.name||'').toLowerCase())}" data-a="${esc(pt.added||'')}">
+      <span class="p7name" style="${esc(style)}">${esc(pt.name || 'Paint')}</span><span class="p7meta">${esc(day7(pt.added))}</span></a>`; }).join('');
 }
 function wire7(){
   const grid = document.getElementById('grid7'); if(!grid || grid.dataset.wired) return;
@@ -290,29 +290,6 @@ function wire7(){
     }
   };
   if(more) more.addEventListener('click', ev => { if(ev.target.closest('[data-more7]')){ pLimit += 120; apply(); } });
-  const fmt7 = d => d ? new Date(d + "T00:00:00Z").toLocaleDateString(undefined, {year:'numeric', month:'short', day:'numeric', timeZone:'UTC'}) : "";
-  const kindName = { sub: "Subscriber tier", staff: "7TV team", event: "Event or shop" };
-  const openRow = el => {
-    const d = el.dataset, paint = el.classList.contains('p7row');
-    const art = paint ? `<div class="s7hero" style="${esc(d.style)}">${esc(d.title || "Paint")}</div>`
-                      : `<div class="hero-img"><span class="tile s7tile" style="width:96px;height:96px"><img src="https://cdn.7tv.app/badge/${esc(d.id)}/3x.webp" alt="${esc(d.title)}" width="72" height="72"></span></div>`;
-    open(`${art}<h3>${esc(d.title)}</h3>
-      ${!paint && d.desc && d.desc.toLowerCase() !== (d.title || "").toLowerCase() ? `<p class="sub">${esc(d.desc)}</p>` : ""}
-      <dl class="kv">
-        <dt>Type</dt><dd>${paint ? "Name paint" : "Badge" + (kindName[d.k] ? " · " + kindName[d.k] : "")}</dd>
-        <dt>Created</dt><dd>${fmt7(d.a) || "Unknown"}</dd>
-        ${!paint && d.tg ? `<dt>Tags</dt><dd>${esc(d.tg)}</dd>` : ""}
-        <dt>7TV ID</dt><dd><code>${esc(d.id)}</code></dd>
-      </dl>
-      <div class="actions">${paint ? "" : `<a class="btn ghost" href="https://cdn.7tv.app/badge/${esc(d.id)}/4x.webp" target="_blank" rel="noopener">Open image</a>`}
-        <a class="btn ghost" href="https://7tv.app" target="_blank" rel="noopener">7TV ↗</a></div>
-      <p class="sub" style="margin-top:16px">Shown in chat only for people running the 7TV extension.</p>`);
-  };
-  [grid, pgrid].forEach(g => { if(!g) return;
-    g.addEventListener('click', ev => { const r = ev.target.closest('.go'); if(r) openRow(r); });
-    g.addEventListener('keydown', ev => { if(ev.key === 'Enter' || ev.key === ' '){ const r = ev.target.closest('.go'); if(r){ ev.preventDefault(); openRow(r); } } });
-  });
-  if(q) q.addEventListener('input', () => { state.q = q.value; apply(); });
   [['sSort7', 'sort'], ['sFilter7', 'show'], ['sKind7', 'kind']].forEach(([id, key]) => {
     const seg = document.getElementById(id); if(!seg) return;
     seg.addEventListener('click', ev => { const b = ev.target.closest('button'); if(!b) return;
@@ -320,11 +297,46 @@ function wire7(){
   });
   apply();
 }
+async function renderS7Item(slug, paint){
+  const box = document.getElementById('s7Item'), crumb = document.getElementById('s7Crumb');
+  if(!box) return;
+  try{ S7 = S7 || await (await fetch('/7tv.json', {cache:'no-cache'})).json(); }catch(e){ return; }
+  const list = (paint ? S7.paints : S7.badges) || [], i = list.findIndex(x => x.slug === slug), it = list[i];
+  if(!it){ box.innerHTML = '<div class="page-head"><div><h1>Not found</h1><p class="lead">This 7TV cosmetic is not in the list. <a href="/7tv/">Back to all 7TV badges and paints</a>.</p></div></div>'; return; }
+  document.title = `${it.name} – 7TV ${paint ? "Paint" : "Badge"} | Badge Database`;
+  if(crumb) crumb.textContent = it.name;
+  const img = n => `https://cdn.7tv.app/badge/${it.id}/${n}x.webp`;
+  const style = paint ? `background-image:${it.css}` + (it.shadow ? `;filter:${it.shadow}` : "") : "";
+  const kindTxt = paint ? "Name paint" : "Badge · " + ({sub:"Subscriber tier", staff:"7TV team", event:"Event or shop"}[(() => {
+    const tags = (it.tags || []).join(' ').toLowerCase(), nm = it.name.toLowerCase();
+    return tags.includes('sub') || nm.startsWith('7tv subscriber') ? 'sub'
+      : /admin|moderator|contributor|translator|owner|helper|event coordinator/.test(nm) ? 'staff' : 'event'; })()]);
+  const dayTxt = it.added ? new Date(it.added + 'T00:00:00Z').toLocaleDateString(undefined, {year:'numeric', month:'short', day:'numeric', timeZone:'UTC'}) : "Unknown";
+  const desc = (it.desc || "").trim();
+  const sib = list.slice(Math.max(0, i - 3), i + 4).filter(o => o !== it).slice(0, 6);
+  box.innerHTML = `<div class="page-head"><div><h1>${esc(it.name)}</h1><p class="lead">${desc && desc.toLowerCase() !== it.name.toLowerCase() ? esc(desc) : `A 7TV ${paint ? "name paint" : "badge"}, shown in chat for everyone running the 7TV extension.`}</p></div></div>
+    <div class="bp-grid">
+      <div class="card2"><h3>${paint ? "Preview" : "Image"}</h3>
+        ${paint ? `<div class="s7hero big" style="${esc(style)}">${esc(it.name)}</div>`
+                : `<div class="hero-img"><span class="tile s7tile" style="width:128px;height:128px"><img src="${img(4)}" alt="${esc(it.name)}" width="96" height="96"></span></div>
+                   <p class="sub" style="margin-top:12px"><a href="${img(4)}" target="_blank" rel="noopener">Open full size ↗</a></p>`}</div>
+      <div class="card2"><h3>Details</h3><dl class="kv2">
+        <dt>Type</dt><dd>${esc(kindTxt)}</dd><dt>Created</dt><dd>${esc(dayTxt)}</dd>
+        <dt>Tags</dt><dd>${(it.tags || []).length ? esc(it.tags.join(', ')) : "—"}</dd>
+        <dt>7TV ID</dt><dd><code>${esc(it.id)}</code></dd></dl></div>
+    </div>
+    <p class="attrib">This is a 7TV cosmetic, not a Twitch badge: it is only visible to people who use the <a href="https://7tv.app/" target="_blank" rel="noopener">7TV</a> extension. Data and artwork come from 7TV and its creators. Badge Database is an independent fan project with no affiliation to 7TV.</p>
+    ${sib.length ? `<h2>More 7TV ${paint ? "paints" : "badges"}</h2><div class="blist">` + sib.map(o => `<a class="brow go" href="/7tv/${paint ? "paint/" : ""}${esc(o.slug)}/">` +
+      (paint ? `<span class="tile s7tile"><span class="p7name" style="background-image:${esc(o.css)};font-size:15px">${esc((o.name||'').slice(0,3))}</span></span>`
+             : `<span class="tile s7tile"><img src="https://cdn.7tv.app/badge/${esc(o.id)}/2x.webp" alt="" loading="lazy" width="36" height="36"></span>`) +
+      `<span class="t"><span class="n">${esc(o.name)}</span><span class="m">${esc(o.added || '')}</span></span></a>`).join('') + '</div>' : ''}`;
+}
 function route(){
   const p = pathKey(); let h = PATHS[p], m, set = null;
   if(!h && (m = p.match(/^\/badges\/([^/]+)\/$/))){ set = decodeURIComponent(m[1]);
     const known = globalBadges.find(x => x.set === set) || globalBadges.find(x => x.imgId === set);
     if(READY && !known) h = "notfound"; else { if(READY) renderBadgePage(set); h = "badge"; } }
+  else if(!h && (m = p.match(/^\/7tv\/(paint\/)?([^/]+)\/$/))){ h = "s7item"; renderS7Item(decodeURIComponent(m[2]), !!m[1]); }
   else if(!h && (m = p.match(/^\/channel\/([^/]+)\/$/))){ const id = decodeURIComponent(m[1]);
     if(CH_READY && !channelBadges.find(x => x.imgId === id)) h = "notfound"; else { if(channelBadges.length) renderChannelBadgePage(id); h = "badge"; } }
   if(!h) h = p === "/" ? "home" : "notfound";
@@ -335,12 +347,13 @@ function route(){
   if(h==="admin"){ renderAdmin(); if(ADM.token && !ADM.events.length) admLoad(); }
   if(h==="popularity") maybeLivePopularity();
   if(h==="seventv") wire7();
+  if(h==="s7item" && !document.getElementById("s7Item").children.length) renderS7Item(pathKey().replace(/^\/7tv\/(paint\/)?/, "").replace(/\/$/, ""), /^\/7tv\/paint\//.test(pathKey()));
   $$('[data-page]').forEach(s => s.hidden = s.dataset.page !== h);
   const TITLES = {charity:"Charity stream for St. Jude | Badge Database",categories:"Top Twitch Categories Right Now | Badge Database", contact:"Contact | Badge Database", changelog:"Changelog | Badge Database", leaderboard:"Badge Leaderboard (Coming Soon) | Badge Database", notfound:"Page not found | Badge Database", legal:"Legal Notice | Badge Database", stats:"Twitch Badge Statistics | Badge Database", emotes:"Twitch Global Emotes – Full List | Badge Database", seventv:"7TV Badges & Paints – Full List | Badge Database", popularity:"Twitch Badge Popularity – Most Used Badges | Badge Database", home:"Badge Database – Every Twitch Badge & When to Get It", timeline:"Timeline – Twitch Badges Available Now | Badge Database",
     global:"All Twitch Global Badges | Badge Database", channel:"Twitch Channel Badges | Badge Database", faq:"FAQ – Twitch Badges | Badge Database",
     privacy:"Privacy Policy | Badge Database", terms:"Terms of Service | Badge Database", admin:"Admin | Badge Database"};
   if(h==="badge"){ const bb = set && globalBadges.find(x=>x.set===set); if(bb) document.title = bb.name+" – Twitch Badge | Badge Database"; }
-  else document.title = TITLES[h] || TITLES.home;
+  else if(h !== "s7item") document.title = TITLES[h] || TITLES.home;   // the 7TV item page sets its own title
   $$('.nav a, .bnav a').forEach(a => a.classList.toggle('on', a.dataset.route === h || (h === 'badge' && a.closest('.bnav') && a.dataset.route === 'global')));
   if(p !== routedPath) closeDrawer();          // a new page closes the drawer; data arriving later (live.json, …) re-renders without closing it
   routedPath = p;

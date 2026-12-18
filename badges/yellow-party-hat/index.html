@@ -32,7 +32,7 @@
 <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://static-cdn.jtvnw.net">
 <script>/* theme before first paint: badgedb_theme = light | dark | system (default dark) */(function(){try{var t=localStorage.getItem("badgedb_theme")||"dark",l=t==="light"||(t==="system"&&matchMedia("(prefers-color-scheme: light)").matches);document.documentElement.setAttribute("data-theme",l?"light":"dark");if(l){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#F5F4F9");}}catch(e){}})();</script>
-<link rel="stylesheet" href="/assets/app.css?v=8caf634807">
+<link rel="stylesheet" href="/assets/app.css?v=573bf3e852">
 <meta name="twitch-client-id" content="nqfd84n7ko17trxgtfepmsw5ys3375">
 <meta name="changelog-latest" content="2026-12-18.0293">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://badgedatabase.com/"}, {"@type": "ListItem", "position": 2, "name": "Global Badges", "item": "https://badgedatabase.com/badges/"}, {"@type": "ListItem", "position": 3, "name": "Yellow Party Hat"}]}</script>
@@ -324,6 +324,11 @@
         <details><summary>How do I get notified about new emotes?</summary><p>The list is checked against Twitch every 15 minutes. Follow <a href="https://x.com/BadgeDatabase" target="_blank" rel="noopener">@BadgeDatabase on X</a> or join the <a href="https://discord.gg/badgedatabase" target="_blank" rel="noopener">Discord</a> to hear about new badges and emotes.</p></details>
         <details><summary>Why do some emotes have no “added” date?</summary><p>Twitch doesn't publish when an emote was added. Badge Database records the date the first time it sees a new emote, so emotes that already existed before tracking started have no date.</p></details>
       </div>
+    </section>
+
+    <section data-page="s7item" hidden>
+      <div class="crumbs"><a href="/">Home</a><span>/</span><a href="/7tv/">7TV</a><span>/</span><span id="s7Crumb">Badge</span></div>
+      <div id="s7Item"></div>
     </section>
 
     <section data-page="seventv" hidden>
@@ -688,6 +693,6 @@
   </div>
 </div>
 
-<script src="/assets/app.js?v=8caf634807"></script>
+<script src="/assets/app.js?v=573bf3e852"></script>
 </body>
 </html>

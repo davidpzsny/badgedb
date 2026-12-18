@@ -518,19 +518,17 @@ def seventv_page():
     for b in rows:
         tags = " ".join(b.get("tags") or []).lower()
         meta = " · ".join(x for x in [b.get("desc") if b.get("desc", "").lower() != b["name"].lower() else "", day(b.get("added")) if b.get("added") else ""] if x)
-        items.append(f'<div class="brow s7row go" tabindex="0" role="button" data-n="{e(b["name"].lower())}" data-t="{e(tags)}" data-a="{e(b.get("added") or "")}" data-k="{kind(b)}"'
-                     f' data-id="{e(b["id"])}" data-title="{e(b["name"])}" data-desc="{e(b.get("desc") or "")}" data-tg="{e(", ".join(b.get("tags") or []))}">'
+        items.append(f'<a class="brow s7row go" href="/7tv/{e(b.get("slug") or "")}/" data-n="{e(b["name"].lower())}" data-t="{e(tags)}" data-a="{e(b.get("added") or "")}" data-k="{kind(b)}">'
                      f'<span class="tile s7tile"><img src="{SEVENTV_IMG.format(e(b["id"]), 2)}" srcset="{SEVENTV_IMG.format(e(b["id"]), 3)} 1.5x, {SEVENTV_IMG.format(e(b["id"]), 4)} 2x" alt="{e(b["name"])}" loading="lazy" width="36" height="36"></span>'
-                     f'<span class="t"><span class="n">{e(b["name"])}</span><span class="m">{e(meta)}</span></span></div>')
+                     f'<span class="t"><span class="n">{e(b["name"])}</span><span class="m">{e(meta)}</span></span></a>')
     grid = f'<div class="blist" id="grid7">{"".join(items)}</div>'
     paints = data.get("paints") or []
     pit = []
     for i, pt in enumerate(paints):
         style = f'background-image:{pt["css"]}' + (f';filter:{pt["shadow"]}' if pt.get("shadow") else "")
-        pit.append(f'<div class="p7row go{"" if i < 60 else " p7hid"}" tabindex="0" role="button" data-n="{e(pt["name"].lower())}" data-a="{e(pt.get("added") or "")}"'
-                   f' data-id="{e(pt["id"])}" data-title="{e(pt["name"])}" data-style="{e(style)}">'
+        pit.append(f'<a class="p7row go{"" if i < 60 else " p7hid"}" href="/7tv/paint/{e(pt.get("slug") or "")}/" data-n="{e(pt["name"].lower())}" data-a="{e(pt.get("added") or "")}">'
                    f'<span class="p7name" style="{e(style)}">{e(pt["name"] or "Paint")}</span>'
-                   f'<span class="p7meta">{e(day(pt.get("added")) if pt.get("added") else "")}</span></div>')
+                   f'<span class="p7meta">{e(day(pt.get("added")) if pt.get("added") else "")}</span></a>')
     pgrid = f'<div class="p7grid" id="grid7p" hidden>{"".join(pit)}</div>'
     return page("/7tv/", f"{len(rows)} 7TV Badges and {len(paints)} Paints – Full List | Badge Database",
                 f"Every one of the {len(rows)} badges and {len(paints)} name paints on 7TV: subscriber tiers, event cosmetics and country badges, with the date each one was created.",
@@ -538,6 +536,54 @@ def seventv_page():
                                   '<div class="p7grid" id="grid7p"></div>': pgrid,
                                   '<div class="count-line" id="s7Count"></div>': f'<div class="count-line" id="s7Count">{len(rows)} badges</div>'},
                 jsonld=[crumbs_ld(("Home", "/"), ("7TV Badges", None))])
+
+def s7_kind(b):
+    tags, name = " ".join(b.get("tags") or []).lower(), (b.get("name") or "").lower()
+    if "sub" in tags or name.startswith("7tv subscriber"): return "sub"
+    if any(w in name for w in ("admin", "moderator", "contributor", "translator", "owner", "helper", "event coordinator")): return "staff"
+    return "event"
+
+S7_KIND_NAME = {"sub": "Subscriber tier", "staff": "7TV team", "event": "Event or shop"}
+
+def s7_item_page(it, paint, siblings):
+    """One page per 7TV badge or paint, so each one can be found and linked on its own."""
+    name, uid = it["name"], it["id"]
+    path = f"/7tv/paint/{it['slug']}/" if paint else f"/7tv/{it['slug']}/"
+    img = SEVENTV_IMG.format(uid, 4)
+    kind = "paint" if paint else s7_kind(it)
+    style = f'background-image:{it["css"]}' + (f';filter:{it["shadow"]}' if it.get("shadow") else "") if paint else ""
+    hero = (f'<div class="s7hero big" style="{e(style)}">{e(name)}</div>' if paint else
+            f'<div class="hero-img"><span class="tile s7tile" style="width:128px;height:128px"><img src="{e(img)}" alt="{e(name)}" width="96" height="96"></span></div>')
+    desc = (it.get("desc") or "").strip()
+    rows = [("Type", "Name paint" if paint else "Badge · " + S7_KIND_NAME[kind]),
+            ("Created", day(it.get("added")) or "Unknown"),
+            ("Tags", e(", ".join(it.get("tags") or [])) if it.get("tags") else "—"),
+            ("7TV ID", f'<code>{e(uid)}</code>')]
+    dl = '<dl class="kv2">' + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows) + "</dl>"
+    rel = ""
+    if siblings:
+        rel = ('<h2>More 7TV ' + ("paints" if paint else "badges") + '</h2><div class="blist">' +
+               "".join(f'<a class="brow go" href="/7tv/{"paint/" if paint else ""}{e(o["slug"])}/">'
+                       + (f'<span class="tile s7tile"><span class="p7name" style="background-image:{e(o["css"])};font-size:15px">{e(o["name"][:3])}</span></span>' if paint
+                          else f'<span class="tile s7tile"><img src="{SEVENTV_IMG.format(e(o["id"]), 2)}" alt="" loading="lazy" width="36" height="36"></span>')
+                       + f'<span class="t"><span class="n">{e(o["name"])}</span><span class="m">{e(day(o.get("added")) or "")}</span></span></a>'
+                       for o in siblings) + "</div>")
+    what = ("name paint" if paint else "badge")
+    body = f"""<div class="page-head"><div><h1>{e(name)}</h1><p class="lead">{e(desc) if desc and desc.lower() != name.lower() else f"A 7TV {what}, shown in chat for everyone running the 7TV extension."}</p></div></div>
+<div class="bp-grid">
+  <div class="card2"><h3>{"Preview" if paint else "Image"}</h3>{hero}{"" if paint else f'<p class="sub" style="margin-top:12px"><a href="{e(img)}" target="_blank" rel="noopener">Open full size ↗</a></p>'}</div>
+  <div class="card2"><h3>Details</h3>{dl}</div>
+</div>
+<p class="attrib">This is a 7TV cosmetic, not a Twitch badge: it is only visible to people who use the <a href="https://7tv.app/" target="_blank" rel="noopener">7TV</a> extension. Data and artwork come from 7TV and its creators. Badge Database is an independent fan project with no affiliation to 7TV.</p>
+{rel}"""
+    title = f"{name} – 7TV {'Paint' if paint else 'Badge'} | Badge Database"
+    meta = (f"{name}: a 7TV {what}" + (f", {desc}" if desc and desc.lower() != name.lower() else "") +
+            (f", created {day(it.get('added'))}" if it.get("added") else "") + ". Only visible with the 7TV extension.")
+    return path, page(path, title, meta[:300], "s7item",
+                      fills={'<div id="s7Item"></div>': f'<div id="s7Item">{body}</div>',
+                             '<span id="s7Crumb">Badge</span>': f'<span id="s7Crumb">{e(name)}</span>'},
+                      jsonld=[crumbs_ld(("Home", "/"), ("7TV Badges & Paints", "/7tv/"), (name, None))],
+                      image=None if paint else img)
 
 def faq_page():
     qa = re.findall(r'<details(?: open)?><summary>(.*?)</summary><div class="a">(.*?)</div></details>', TEMPLATE, flags=re.S)
@@ -583,6 +629,15 @@ def main():
     changed += write("timeline/index.html", timeline_page(events, by_img, now))
     changed += write("events.ics", ics_feed(events, by_img, now))
     changed += write("7tv/index.html", seventv_page())
+    s7 = load("7tv.json", {}) or {}
+    s7_paths = []
+    for paint, items in ((False, s7.get("badges") or []), (True, s7.get("paints") or [])):
+        for i, it in enumerate(items):
+            if not it.get("slug"): continue
+            sib = [o for o in items[max(0, i - 3):i + 4] if o is not it and o.get("slug")][:6]
+            path, html_ = s7_item_page(it, paint, sib)
+            changed += write(path.strip("/") + "/index.html", html_)
+            s7_paths.append((path, it.get("added") or None))
     changed += write("channel/index.html", channel_page(load("channel-badges.json", [])))
     changed += write("emotes/index.html", emotes_page(load("emotes.json", [])))
     changed += write("popularity/index.html", popularity_page(sets, pop))
@@ -608,6 +663,7 @@ def main():
             ("/leaderboard/", None, "weekly", "0.5"),
             ("/changelog/", max((r.get("date", "") for r in changelog if isinstance(r, dict)), default="") or None, "weekly", "0.4")]
     urls += [(f"/badges/{s['set']}/", s["added"] or None, "weekly", "0.7") for s in sets]
+    urls += [(p_, lm, "monthly", "0.5") for p_, lm in s7_paths]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u, lm, cf, pr in urls:
         sm.append(f"  <url><loc>{SITE}{u}</loc>{f'<lastmod>{lm}</lastmod>' if lm else ''}<changefreq>{cf}</changefreq><priority>{pr}</priority></url>")

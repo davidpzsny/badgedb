@@ -1546,3 +1546,5 @@ h1 .pill.removed{vertical-align:middle;font-size:.32em;margin-left:10px}
 .attrib a:hover{color:var(--purple-2);text-decoration-color:var(--purple-2)}
 
 .attrib{margin:18px 0 0;color:var(--muted);font-size:13px;line-height:1.6;max-width:70ch}
+.s7hero.big{font-size:44px;margin:6px 0 0}
+a.s7row,a.p7row{text-decoration:none;color:inherit}
