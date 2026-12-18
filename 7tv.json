@@ -1,0 +1,1538 @@
+{
+ "updated": "2026-12-18T13:40:36Z",
+ "badges": [
+  {
+   "id": "01MA2D72HW5F0B1FFR0HW6W2T7",
+   "name": "Swag Santa",
+   "desc": "Swag Santa",
+   "tags": [
+    "swag",
+    "santa",
+    "glasses",
+    "xmas-2026",
+    "shop",
+    "event"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "01MA1WE1CZ5KDG10SRDXGCYTAK",
+   "name": "Stocking",
+   "desc": "Stocking",
+   "tags": [
+    "stocking",
+    "red",
+    "xmas-2026",
+    "event",
+    "shop"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "01MA1WDG5GNPG0D3ZNQ06NXHNX",
+   "name": "Snowman",
+   "desc": "Snowman",
+   "tags": [
+    "white",
+    "snow",
+    "xmas-2026",
+    "shop",
+    "event",
+    "snowman"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "01MA2SSX62QB6C4Y6TD2TTKG7T",
+   "name": "Snowglobe",
+   "desc": "Snowglobe",
+   "tags": [
+    "snowglobe",
+    "aurora",
+    "xmas-2026",
+    "event",
+    "shop"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "01MA1WCVFCK5M1H58X2SNXSEC7",
+   "name": "Santa",
+   "desc": "Santa",
+   "tags": [
+    "santa",
+    "red",
+    "white",
+    "xmas-2026",
+    "shop",
+    "event"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "01MA1WC481BF2XHNXS75H8PEZ4",
+   "name": "Reindeer",
+   "desc": "Reindeer",
+   "tags": [
+    "reindeer",
+    "brown",
+    "xmas-2026",
+    "cute",
+    "event",
+    "shop"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "01MA1WB8B8VQ76HDX9TCRCBW3K",
+   "name": "Mistletoe",
+   "desc": "Mistletoe",
+   "tags": [
+    "mistletoe",
+    "green",
+    "xmas-2026",
+    "plant",
+    "event",
+    "shop"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "01MA1WXTS5348MP422M6SMZAEA",
+   "name": "Drunk Santa",
+   "desc": "Drunk Santa",
+   "tags": [
+    "drunk",
+    "santa",
+    "red",
+    "xmas-2026",
+    "event",
+    "shop"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "01MA1WAKBPCGPBGSGF78AP1DHB",
+   "name": "Candy Cane",
+   "desc": "Candy Cane",
+   "tags": [
+    "candy",
+    "cane",
+    "candy-cane",
+    "xmas-2026",
+    "event",
+    "shop"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "01MA1W9GSQNFKXF378BSW665QJ",
+   "name": "Bad Santa",
+   "desc": "Bad Santa",
+   "tags": [
+    "santa",
+    "bad",
+    "xmas-2026",
+    "event",
+    "shop"
+   ],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "01M9GPDWQAV94P4TQT6DMWZ2Q9",
+   "name": "NNYS 2026 Show Night",
+   "desc": "Show Night Badge",
+   "tags": [],
+   "added": "2026-12-10"
+  },
+  {
+   "id": "01M8VNWQPNHBDRFGHJQZ799274",
+   "name": "NNYS 2026 Golden Gondola",
+   "desc": "NNYS 2026 Golden Gondola",
+   "tags": [
+    "nnys"
+   ],
+   "added": "2026-12-02"
+  },
+  {
+   "id": "01M89KXB0MXDPJF3M19NZT55V6",
+   "name": "Turkey",
+   "desc": "Turkey",
+   "tags": [
+    "turkey",
+    "thanksgiving",
+    "shop",
+    "chicken",
+    "event",
+    "2026"
+   ],
+   "added": "2026-11-25"
+  },
+  {
+   "id": "01M89KYDBMCSHMME7PVD7QMAVA",
+   "name": "Pumpkin Pie",
+   "desc": "Pumpkin Pie",
+   "tags": [
+    "pie",
+    "pumpkin",
+    "event",
+    "orange",
+    "thanksgiving",
+    "2026"
+   ],
+   "added": "2026-11-25"
+  },
+  {
+   "id": "01M8AA7VB1F52H79D2F6BV1T98",
+   "name": "PAWS",
+   "desc": "paws at you",
+   "tags": [],
+   "added": "2026-11-25"
+  },
+  {
+   "id": "01M89KZ178EPGAM6KXVBD6T9SK",
+   "name": "Mushroom",
+   "desc": "Mushroom",
+   "tags": [
+    "mushroom",
+    "event",
+    "red",
+    "2026",
+    "thanksgiving"
+   ],
+   "added": "2026-11-25"
+  },
+  {
+   "id": "01M89KZZCXXDH6MWT1RPC96NJY",
+   "name": "Fallen Leaf",
+   "desc": "Fallen Leaf",
+   "tags": [
+    "leaf",
+    "orange",
+    "2026",
+    "event",
+    "thanksgiving"
+   ],
+   "added": "2026-11-25"
+  },
+  {
+   "id": "01M89M0H4AXVJ69F0XNBRB86H2",
+   "name": "Chicken",
+   "desc": "Chicken",
+   "tags": [
+    "chicken",
+    "2026",
+    "orange",
+    "cooked",
+    "event",
+    "thanksgiving"
+   ],
+   "added": "2026-11-25"
+  },
+  {
+   "id": "01M7Q2BQ0N7RPM39WYENAEGAWC",
+   "name": "Miami Sunset",
+   "desc": "Miami Sunset Event",
+   "tags": [
+    "event",
+    "6tv",
+    "pink",
+    "miami",
+    "sunset"
+   ],
+   "added": "2026-11-18"
+  },
+  {
+   "id": "01M6Y1Z77V64TT3K871BPKWAQM",
+   "name": "NNYS 2026",
+   "desc": "For NNYS 2026 event",
+   "tags": [
+    "nnys",
+    "red",
+    "event"
+   ],
+   "added": "2026-11-08"
+  },
+  {
+   "id": "01M5YV7SZHT616DKV3FC5M2850",
+   "name": "Job Application",
+   "desc": "Something you really need",
+   "tags": [
+    "job",
+    "white",
+    "halloween"
+   ],
+   "added": "2026-10-27"
+  },
+  {
+   "id": "01M5YV6ME4M2NXBYMF8XCC8W8S",
+   "name": "Jack-O'-Lantern",
+   "desc": "I think it belongs to jack",
+   "tags": [
+    "orange",
+    "pumpkin",
+    "halloween"
+   ],
+   "added": "2026-10-27"
+  },
+  {
+   "id": "01M5YV5EGZFDE8K82NYR98CZ83",
+   "name": "Ghost",
+   "desc": "Booo!",
+   "tags": [
+    "white",
+    "ghost",
+    "halloween"
+   ],
+   "added": "2026-10-27"
+  },
+  {
+   "id": "01M5YSQB8TANE5B8VJ1FXCHSP1",
+   "name": "Evil Cat",
+   "desc": "a very evil cat",
+   "tags": [
+    "cat",
+    "black",
+    "gifting"
+   ],
+   "added": "2026-10-27"
+  },
+  {
+   "id": "01M5YV4VH2CZ5362WW213VJ70N",
+   "name": "Cauldron",
+   "desc": "Something used for magic",
+   "tags": [
+    "cauldron",
+    "grey",
+    "halloween"
+   ],
+   "added": "2026-10-27"
+  },
+  {
+   "id": "01M5YV3JC85KDW4PAKEHKJEAAG",
+   "name": "Bat",
+   "desc": "A bat in it's natural habitat",
+   "tags": [
+    "bat",
+    "black",
+    "halloween"
+   ],
+   "added": "2026-10-27"
+  },
+  {
+   "id": "01M506Y6KYZ4YVNVP0RCT02KC6",
+   "name": "Waterdrop",
+   "desc": "One with water",
+   "tags": [
+    "blue",
+    "water",
+    "shop"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M4ZJYPV8XNRDVP7ZFQ2X0XEM",
+   "name": "Uganda",
+   "desc": "Uganda's National Flag Badge",
+   "tags": [
+    "uganda",
+    "uga"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M506XPKKADBX2NSM1APDMHXM",
+   "name": "Sword",
+   "desc": "Crafted with the finest materials",
+   "tags": [
+    "grey",
+    "weapon",
+    "sword",
+    "shop"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M506X4MK0BCYW45AV9V0ZHMH",
+   "name": "Stealthy",
+   "desc": "Sneak past the guards",
+   "tags": [
+    "yellow",
+    "box",
+    "shop"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M506WBKV0TC3ZRJZMM99NJF1",
+   "name": "Sniffa",
+   "desc": "Smell inspection dog",
+   "tags": [
+    "dog",
+    "sniff",
+    "shop"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M4ZJY2PFG3PF55VPZNC08BAW",
+   "name": "Rwanda",
+   "desc": "Rwanda's National Flag Badge",
+   "tags": [
+    "rwanda",
+    "rwa"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M506VNSGKBR04Q3002HN57YK",
+   "name": "Rubber Ducky",
+   "desc": "Cleanest duck in the world",
+   "tags": [
+    "duck",
+    "yellow",
+    "shop"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M4ZJXM56K1SYMZR57RHPEXB9",
+   "name": "Poland",
+   "desc": "Poland's National Flag Badge",
+   "tags": [
+    "poland",
+    "pol"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M506V540GAK3E1Z9G5FW0RQA",
+   "name": "Meowdy",
+   "desc": "The darn tootinist",
+   "tags": [
+    "cowboy",
+    "cat",
+    "shop"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M506TE20DSDHK6TKMW0XM6AG",
+   "name": "Leaf",
+   "desc": "One with nature",
+   "tags": [
+    "green",
+    "leaf",
+    "shop"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M4ZKM7MADV6K5SET8MYYPZ13",
+   "name": "Italy",
+   "desc": "Italy's National Flag Badge",
+   "tags": [
+    "italy",
+    "ita"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M506SVQJAK02KRF6B99Z2BK1",
+   "name": "Hero",
+   "desc": "Ready to save the world",
+   "tags": [
+    "green",
+    "hero",
+    "shop"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M506SCSKY72FHA3FB88D6V58",
+   "name": "Health Potion",
+   "desc": "Only use if your health is low!",
+   "tags": [
+    "red",
+    "potion",
+    "shop"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M506RETY4N7VAKGD1B1F19BK",
+   "name": "Gamer",
+   "desc": "God Gamers use this",
+   "tags": [
+    "controller",
+    "purple",
+    "shop",
+    "gamer"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M506QQ3QQ6X67D5XY5253XJ9",
+   "name": "Flaming",
+   "desc": "One with fire",
+   "tags": [
+    "fire",
+    "flame",
+    "shop",
+    "orange"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M506NG7PVVM4377YSZCWTW7G",
+   "name": "Fishy",
+   "desc": "A little fish in the deep sea",
+   "tags": [
+    "fish",
+    "shop",
+    "blue"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M4ZJWDTWZBTKNH7NM3A2DFDD",
+   "name": "Denmark",
+   "desc": "Denmark's National Flag Badge",
+   "tags": [
+    "denmark",
+    "dnk"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M506MW5EVSVT0Q5C5TVRHN0A",
+   "name": "Cutely",
+   "desc": "A cute fashionista",
+   "tags": [
+    "cute",
+    "shop",
+    "pink"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M4ZJV31Z665RHG50B9V7C1Q0",
+   "name": "Albania",
+   "desc": "Albania's National Flag Badge",
+   "tags": [
+    "albania",
+    "alb"
+   ],
+   "added": "2026-10-15"
+  },
+  {
+   "id": "01M3Q4RTMNFHTT58VNTFH8152G",
+   "name": "Foxy",
+   "desc": "For those who migrated",
+   "tags": [
+    "stripe-migration"
+   ],
+   "added": "2026-09-29"
+  },
+  {
+   "id": "01M32DMVBEA9GK53DSQ4HS16R5",
+   "name": "peepoLuv",
+   "desc": "Part of the peepoLuv Shop Bundle",
+   "tags": [
+    "giveaway"
+   ],
+   "added": "2026-09-21"
+  },
+  {
+   "id": "01KYQHQ7FVRR3X4S0F2KG74207",
+   "name": "XDX",
+   "desc": "XDX badge",
+   "tags": [
+    "xdx",
+    "event",
+    "redeem"
+   ],
+   "added": "2026-07-29"
+  },
+  {
+   "id": "01KYPVMDV9V1DQPS0ZVBZS3JKX",
+   "name": "7TV Subscriber - 5 Years, 9 Months",
+   "desc": "7TV Subscriber (5 Years, 9 Months)",
+   "tags": [
+    "sub69"
+   ],
+   "added": "2026-07-29"
+  },
+  {
+   "id": "01KYPVK4H88GMQHJGB5FVJYBKW",
+   "name": "7TV Subscriber - 5 Years, 6 Months",
+   "desc": "7TV Subscriber (5 Years, 6 Months)",
+   "tags": [
+    "sub66"
+   ],
+   "added": "2026-07-29"
+  },
+  {
+   "id": "01KYPVH0BYGZWP5YHC44R4S8D7",
+   "name": "7TV Subscriber - 5 Years, 3 Months",
+   "desc": "7TV Subscriber (5 Years, 3 Months)",
+   "tags": [
+    "sub63"
+   ],
+   "added": "2026-07-29"
+  },
+  {
+   "id": "01KYPVDF2V4GRS8F0DE4KATREY",
+   "name": "7TV Subscriber - 5 Years",
+   "desc": "7TV Subscriber (5 Years)",
+   "tags": [
+    "sub60"
+   ],
+   "added": "2026-07-29"
+  },
+  {
+   "id": "01KWGY64GZ8JCS53JJS9MCY4FK",
+   "name": "July 4th 2026",
+   "desc": "July 4th 2026",
+   "tags": [],
+   "added": "2026-07-02"
+  },
+  {
+   "id": "01KVAB8DSDNK1BF41JSB557ARP",
+   "name": "Uzbekistan",
+   "desc": "Uzbekistan",
+   "tags": [],
+   "added": "2026-06-17"
+  },
+  {
+   "id": "01KVAAVSF9RTF3QE15941RN9SR",
+   "name": "Portugal",
+   "desc": "Portugal",
+   "tags": [],
+   "added": "2026-06-17"
+  },
+  {
+   "id": "01KVAB671WC15FZ24385GPXXF8",
+   "name": "Panama",
+   "desc": "Panama",
+   "tags": [],
+   "added": "2026-06-17"
+  },
+  {
+   "id": "01KVAB4NEGSM3BNEV0X23EES4N",
+   "name": "Ghana",
+   "desc": "Ghana",
+   "tags": [],
+   "added": "2026-06-17"
+  },
+  {
+   "id": "01KVAAZDKB0ME583PYG0GVGC42",
+   "name": "England",
+   "desc": "England",
+   "tags": [],
+   "added": "2026-06-17"
+  },
+  {
+   "id": "01KVAAXPDFK6202GVY0G5B226P",
+   "name": "DR Congo",
+   "desc": "DR Congo",
+   "tags": [],
+   "added": "2026-06-17"
+  },
+  {
+   "id": "01KVAB2TGJ8CC8AF6AXH8QW0QQ",
+   "name": "Croatia",
+   "desc": "Croatia",
+   "tags": [],
+   "added": "2026-06-17"
+  },
+  {
+   "id": "01KVABA7Q6HGCGTNSC84SXEBSF",
+   "name": "Colombia",
+   "desc": "Colombia",
+   "tags": [],
+   "added": "2026-06-17"
+  },
+  {
+   "id": "01KV7S2EW0D9PKX6PADWCR2CD8",
+   "name": "Senegal",
+   "desc": "Senegal",
+   "tags": [],
+   "added": "2026-06-16"
+  },
+  {
+   "id": "01KV7S5R9QC539X5F9Q0HWRPGF",
+   "name": "Norway",
+   "desc": "Norway",
+   "tags": [],
+   "added": "2026-06-16"
+  },
+  {
+   "id": "01KV7SDDXKCAHWZJXZQWVP1C30",
+   "name": "Jordan",
+   "desc": "Jordan",
+   "tags": [
+    "jordan"
+   ],
+   "added": "2026-06-16"
+  },
+  {
+   "id": "01KV7S47KTSW3K2080YZKTS8PM",
+   "name": "Iraq",
+   "desc": "Iraq",
+   "tags": [],
+   "added": "2026-06-16"
+  },
+  {
+   "id": "01KV7S10JSFPGTYX3TNF9GXCY0",
+   "name": "France",
+   "desc": "France",
+   "tags": [],
+   "added": "2026-06-16"
+  },
+  {
+   "id": "01KV7SBMZ8TKWQ9FANE5WWY1YK",
+   "name": "Austria",
+   "desc": "Austria",
+   "tags": [],
+   "added": "2026-06-16"
+  },
+  {
+   "id": "01KV7S7NFKYPT782K040HEBA3N",
+   "name": "Argentina",
+   "desc": "Argentina",
+   "tags": [],
+   "added": "2026-06-16"
+  },
+  {
+   "id": "01KV7S9V5EEA7EH56AFCKA27YV",
+   "name": "Algeria",
+   "desc": "Algeria",
+   "tags": [],
+   "added": "2026-06-16"
+  },
+  {
+   "id": "01KV57T7W45ASA2H8Y6V4CWEVM",
+   "name": "Uruguay",
+   "desc": "Uruguay",
+   "tags": [],
+   "added": "2026-06-15"
+  },
+  {
+   "id": "01KV579Z1WKS86QKAG4YRHTAGM",
+   "name": "Spain",
+   "desc": "Spain",
+   "tags": [],
+   "added": "2026-06-15"
+  },
+  {
+   "id": "01KV57JNXGT1R7N6FJAZWKHVG5",
+   "name": "Saudi Arabia",
+   "desc": "Saudi Arabia",
+   "tags": [],
+   "added": "2026-06-15"
+  },
+  {
+   "id": "01KV57YC4YAHH8X2QAF5Z1QW4D",
+   "name": "New Zealand",
+   "desc": "New Zealand",
+   "tags": [],
+   "added": "2026-06-15"
+  },
+  {
+   "id": "01KV57WA7WE7792AWQS6FNPAYQ",
+   "name": "Iran",
+   "desc": "Iran",
+   "tags": [],
+   "added": "2026-06-15"
+  },
+  {
+   "id": "01KV57GMGBK5V3S7VTVC07P3A5",
+   "name": "Egypt",
+   "desc": "Egypt",
+   "tags": [],
+   "added": "2026-06-15"
+  },
+  {
+   "id": "01KV57CA80868QGDDKMDWYG0AD",
+   "name": "Cabo Verde",
+   "desc": "Cabo Verde",
+   "tags": [],
+   "added": "2026-06-15"
+  },
+  {
+   "id": "01KV57EPKZ6Q0H8V3GFP311Z3Y",
+   "name": "Belgium",
+   "desc": "Belgium",
+   "tags": [],
+   "added": "2026-06-15"
+  },
+  {
+   "id": "01KV1CGMKZYGY10Z7CJNEPNGHS",
+   "name": "Turkey",
+   "desc": "Turkey",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV1CJFZ47DEBJEZ69BRKRXMG",
+   "name": "Tunisia",
+   "desc": "Tunisia",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV06C4S1YBQF8P8YFQSE9S5R",
+   "name": "Switzerland",
+   "desc": "Switzerland",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV1CPFQDW440628TRPKTVZPY",
+   "name": "Sweden",
+   "desc": "Sweden",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV06N60HJWQH12ENYA8TED6M",
+   "name": "Scotland",
+   "desc": "Scotland",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV069H178K51J25TSGRTDDX9",
+   "name": "Qatar",
+   "desc": "Qatar",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV1CRP16YQ1Y6M84QV7CBYGZ",
+   "name": "Netherlands",
+   "desc": "Netherlands",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV06G6GN6YCNCBXNNR43V1K6",
+   "name": "Morocco",
+   "desc": "Morocco",
+   "tags": [
+    "morroco"
+   ],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV1CVJFZ3064N4NP7A4R8GAX",
+   "name": "Japan",
+   "desc": "Japan",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV1CEQ8NGPVDRM7N9TBEBER7",
+   "name": "Ivory Coast",
+   "desc": "Ivory Coast",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV06K03RKQPRF10KTMZXBBSC",
+   "name": "Haiti",
+   "desc": "Haiti",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV1CT5KA2CBW7Q0VX8W9A627",
+   "name": "Germany",
+   "desc": "Germany",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV1C9AV2NMN9NE329KPSD5H3",
+   "name": "Ecuador",
+   "desc": "Ecuador",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV1CMPDD1X6CRH2YWDF63Q2T",
+   "name": "Curacao",
+   "desc": "Curacao",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV06EB8YGJZRX4WBTJZ62GC6",
+   "name": "Brazil",
+   "desc": "Brazil",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KV1CC9N5R1RG1TGHK0T42WZN",
+   "name": "Australia",
+   "desc": "Australia",
+   "tags": [],
+   "added": "2026-06-13"
+  },
+  {
+   "id": "01KTXY7KWQ2RPR18Y5YMNPBVNR",
+   "name": "USA",
+   "desc": "USA",
+   "tags": [
+    "usa"
+   ],
+   "added": "2026-06-12"
+  },
+  {
+   "id": "01KTXYGRQRX0KBSJ3XQ28PVVQ9",
+   "name": "Paraguay",
+   "desc": "Paraguay",
+   "tags": [],
+   "added": "2026-06-12"
+  },
+  {
+   "id": "01KTVDT23P164PT41896M1SFM2",
+   "name": "South Korea",
+   "desc": "South Korea",
+   "tags": [],
+   "added": "2026-06-11"
+  },
+  {
+   "id": "01KTVDRJQQAQZYC1PXD4ZRX5VT",
+   "name": "Czechia",
+   "desc": "Czechia",
+   "tags": [],
+   "added": "2026-06-11"
+  },
+  {
+   "id": "01KTVDQ1939VN1GVN0ZE7XAV0H",
+   "name": "Canada",
+   "desc": "Canada",
+   "tags": [],
+   "added": "2026-06-11"
+  },
+  {
+   "id": "01KTVDNG6WYC0N95Z6ZP3VB6BQ",
+   "name": "Bosnia",
+   "desc": "Bosnia",
+   "tags": [],
+   "added": "2026-06-11"
+  },
+  {
+   "id": "01KTPNGCVGHBED09AZENCTX3RR",
+   "name": "South Africa",
+   "desc": "South Africa",
+   "tags": [],
+   "added": "2026-06-09"
+  },
+  {
+   "id": "01KTPNEKN9ZN09P34HRE3PTZFJ",
+   "name": "Mexico",
+   "desc": "Mexico",
+   "tags": [],
+   "added": "2026-06-09"
+  },
+  {
+   "id": "01KMRP6RSZHBZ8R0JAZK6A8EPA",
+   "name": "Bunni",
+   "desc": "Bunni",
+   "tags": [],
+   "added": "2026-03-27"
+  },
+  {
+   "id": "01KHK4KRBFABAFH4YF6ZA6KT03",
+   "name": "Translator (Black)",
+   "desc": "7TV Translator",
+   "tags": [],
+   "added": "2026-02-16"
+  },
+  {
+   "id": "01KH9H6MEQMRS1N2S3HT3TJ9JQ",
+   "name": "Valentine's Gifter 2026",
+   "desc": "Valentine 2026 Gifter",
+   "tags": [],
+   "added": "2026-02-12"
+  },
+  {
+   "id": "01KCEQKHXY2WYWAQZM0QHQXRQ5",
+   "name": "X-MAS 2025",
+   "desc": "X-MAS 2025 Badge",
+   "tags": [],
+   "added": "2025-12-14"
+  },
+  {
+   "id": "01KB4X7XGZWPSJBP7FTFSRGZ90",
+   "name": "NNYS 2025",
+   "desc": "NNYS 2025 Badge",
+   "tags": [],
+   "added": "2025-11-28"
+  },
+  {
+   "id": "01K8NMQYSKVW3EQ6R001SZ185S",
+   "name": "CS2 Gold",
+   "desc": "CS2 Gold Predictor",
+   "tags": [],
+   "added": "2025-10-28"
+  },
+  {
+   "id": "01K8NMY136A3A9NT80000S15V7",
+   "name": "CS2 Diamond",
+   "desc": "CS2 Diamond Predictor",
+   "tags": [],
+   "added": "2025-10-28"
+  },
+  {
+   "id": "01K7C9HJDTYC0A9D1DX9YGQFAM",
+   "name": "Ruby Predictor",
+   "desc": "Ruby Predictor Badge",
+   "tags": [],
+   "added": "2025-10-12"
+  },
+  {
+   "id": "01K7C9D55TY03E1SV9W4YF3VX1",
+   "name": "CS2 Pickems Glorp",
+   "desc": "CS2 Pickems Glorp Badge",
+   "tags": [],
+   "added": "2025-10-12"
+  },
+  {
+   "id": "01K7CEFEDBTYAR49KVVZ2VRJ3Q",
+   "name": "CS2 Event Viewer (10 Hours)",
+   "desc": "CS2 Event Viewer (10 Hours) Badge",
+   "tags": [],
+   "added": "2025-10-12"
+  },
+  {
+   "id": "01K7C9FGTXV4EBRV6K4H1ZTECK",
+   "name": "Black Pearl Predictor",
+   "desc": "Black Pearl Predictor Badge",
+   "tags": [],
+   "added": "2025-10-12"
+  },
+  {
+   "id": "01K4AMN7KK9D8G1B9GSK7RC289",
+   "name": "7TV Subscriber - 4 Years, 9 Months",
+   "desc": "7TV Subscriber (4 Years, 9 Months)",
+   "tags": [
+    "sub57"
+   ],
+   "added": "2025-09-04"
+  },
+  {
+   "id": "01K4AMH4DTZWY38A3W30G7EGE7",
+   "name": "7TV Subscriber - 4 Years, 6 Months",
+   "desc": "7TV Subscriber (4 Years, 6 Months)",
+   "tags": [
+    "sub54"
+   ],
+   "added": "2025-09-04"
+  },
+  {
+   "id": "01K4AMDYXT0YV9Q7XXM8C5TG9S",
+   "name": "7TV Subscriber - 4 Years, 3 Months",
+   "desc": "7TV Subscriber (4 Years, 3 Months)",
+   "tags": [
+    "sub51"
+   ],
+   "added": "2025-09-04"
+  },
+  {
+   "id": "01K4AM485ZQ49E3Q9GX8G60KFH",
+   "name": "7TV Subscriber - 4 Years",
+   "desc": "7TV Subscriber (4 Years)",
+   "tags": [
+    "sub48"
+   ],
+   "added": "2025-09-04"
+  },
+  {
+   "id": "01JZX7H1H6QERDGF8QRA2ZAKPW",
+   "name": "Summer Gifter 2025",
+   "desc": "Summer Gifter Badge",
+   "tags": [],
+   "added": "2025-07-11"
+  },
+  {
+   "id": "01JVCHJ35125AVFSKTHY4KS8K8",
+   "name": "Helper",
+   "desc": "Helper",
+   "tags": [],
+   "added": "2025-05-16"
+  },
+  {
+   "id": "01JT9HVM9HJVFC142XHKCJ7GFK",
+   "name": "Helper (old)",
+   "desc": "Helper (old)",
+   "tags": [],
+   "added": "2025-05-02"
+  },
+  {
+   "id": "01JS46RMAJ4ZHAPZWW5VHVZKD7",
+   "name": "Easter Gifter 2025",
+   "desc": "Easter Gifter 2025",
+   "tags": [],
+   "added": "2025-04-18"
+  },
+  {
+   "id": "01JS2KBYGBFZ946S4DVQ25S1FJ",
+   "name": "Easter Gifter 2025 (old)",
+   "desc": "Easter Gifter 2025 (old)",
+   "tags": [],
+   "added": "2025-04-17"
+  },
+  {
+   "id": "01JM3F4N2Y65KKHDGWDEDFTJNA",
+   "name": "Valentine's Gifter 2025",
+   "desc": "Valentine Gift Event",
+   "tags": [],
+   "added": "2025-02-15"
+  },
+  {
+   "id": "01JJQECTG04J5J6QE1BCATE6JN",
+   "name": "CS2 Silver",
+   "desc": "CS2 Silver Predictor",
+   "tags": [],
+   "added": "2025-01-28"
+  },
+  {
+   "id": "01JJQEA3655687JWHG7P9CV3W8",
+   "name": "CS2 Bronze",
+   "desc": "CS2 Bronze Predictor",
+   "tags": [],
+   "added": "2025-01-28"
+  },
+  {
+   "id": "01JJQEDT21JXF1JM4F1P805VTK",
+   "name": "CS Gold",
+   "desc": "CS Gold Predictor",
+   "tags": [],
+   "added": "2025-01-28"
+  },
+  {
+   "id": "01JJQEENE6CJ6KR70CBCF39ACN",
+   "name": "CS Diamond",
+   "desc": "CS Diamond Predictor",
+   "tags": [],
+   "added": "2025-01-28"
+  },
+  {
+   "id": "01JJJ74CRHZBRMCM8F4Y2WBN6R",
+   "name": "Minecraft Event Winner",
+   "desc": "Minecraft Event Winner",
+   "tags": [],
+   "added": "2025-01-26"
+  },
+  {
+   "id": "01JFQV88ENDHWA3TXJHVVT0BQJ",
+   "name": "X-MAS 2024 (ANIMATED)",
+   "desc": "Christmas Gifting 2024 (animated)",
+   "tags": [],
+   "added": "2024-12-22"
+  },
+  {
+   "id": "01JFQTDZWXH6NF9G50T3KB5C0V",
+   "name": "Minecraft Gifter (10 Subs)",
+   "desc": "Minecraft Gifter (10 Subs)",
+   "tags": [],
+   "added": "2024-12-22"
+  },
+  {
+   "id": "01JFQTXN0EFQ9K6Y1TXQRHPA8W",
+   "name": "Enchanted Netherite Border",
+   "desc": "Minecraft Sub Gift Event",
+   "tags": [],
+   "added": "2024-12-22"
+  },
+  {
+   "id": "01JFQTXCRE600BMC0214W6KHMF",
+   "name": "Enchanted Glint",
+   "desc": "Christmas Gifting 2024 (10 Gifter)",
+   "tags": [],
+   "added": "2024-12-22"
+  },
+  {
+   "id": "01JFQTX2N45DSA992YKT3143VT",
+   "name": "Enchanted Diamond",
+   "desc": "Minecraft Sub Gift Event",
+   "tags": [],
+   "added": "2024-12-22"
+  },
+  {
+   "id": "01JF1J3N4Z4BNQRQWMC6YCQXMC",
+   "name": "X-MAS 2024",
+   "desc": "Christmas Gifting 2024 (static)",
+   "tags": [],
+   "added": "2024-12-14"
+  },
+  {
+   "id": "01JF2VMDBWMZDXZKF4D33VM2S8",
+   "name": "NNYS Golden Gondola",
+   "desc": "NNYS Golden Gondola",
+   "tags": [],
+   "added": "2024-12-14"
+  },
+  {
+   "id": "01JEY956QEPVSFKH7KWS9V6HMQ",
+   "name": "NNYS 2024",
+   "desc": "NNYS 2024",
+   "tags": [],
+   "added": "2024-12-12"
+  },
+  {
+   "id": "01JAT9BPCRSDK1BQSM17278GJN",
+   "name": "7TV Subscriber - 3 Years, 9 Months",
+   "desc": "7TV Subscriber (3 Years, 9 Months)",
+   "tags": [
+    "sub45"
+   ],
+   "added": "2024-10-22"
+  },
+  {
+   "id": "01JAT9BH1BBRB8Q45AJVVND54R",
+   "name": "7TV Subscriber - 3 Years, 6 Months",
+   "desc": "7TV Subscriber (3 Years, 6 Months)",
+   "tags": [
+    "sub42"
+   ],
+   "added": "2024-10-22"
+  },
+  {
+   "id": "01JAT9BASQDPE5VV0PMXRYND9E",
+   "name": "7TV Subscriber - 3 Years, 3 Months",
+   "desc": "7TV Subscriber (3 Years, 3 Months)",
+   "tags": [
+    "sub39"
+   ],
+   "added": "2024-10-22"
+  },
+  {
+   "id": "01JAT9B20KQK8DK8FT13XV83YC",
+   "name": "7TV Subscriber - 3 Years",
+   "desc": "7TV Subscriber (3 Years)",
+   "tags": [
+    "sub36"
+   ],
+   "added": "2024-10-22"
+  },
+  {
+   "id": "01J3NE47QG0005HBMZNTDDVZYV",
+   "name": "Owner",
+   "desc": "7TV Owner",
+   "tags": [
+    "owner"
+   ],
+   "added": "2024-07-25"
+  },
+  {
+   "id": "01HHF46WW0000FZJESD3JH08B4",
+   "name": "NNYS 2023",
+   "desc": "7TV x NNYS 2023",
+   "tags": [
+    "nnys2023"
+   ],
+   "added": "2023-12-12"
+  },
+  {
+   "id": "01HAN85TJ80005BQNQ9X83D3T0",
+   "name": "7TV September Sub Event 2023",
+   "desc": "7TV September Sub Event 2023",
+   "tags": [
+    "xsubtember23"
+   ],
+   "added": "2023-09-18"
+  },
+  {
+   "id": "01H85EF8DR00020G66EN3RFP9G",
+   "name": "7TV Subscriber - 2 Years, 9 Months",
+   "desc": "7TV Subscriber (2 Years, 9 Months)",
+   "tags": [
+    "sub33"
+   ],
+   "added": "2023-08-18"
+  },
+  {
+   "id": "01H85EC5SG00020G66EN3RFP9F",
+   "name": "7TV Subscriber - 2 Years, 6 Months",
+   "desc": "7TV Subscriber (2 Years, 6 Months)",
+   "tags": [
+    "sub30"
+   ],
+   "added": "2023-08-18"
+  },
+  {
+   "id": "01H85D5AM800020G66EN3RFP9A",
+   "name": "7TV Subscriber - 2 Years, 3 Months",
+   "desc": "7TV Subscriber (2 Years, 3 Months)",
+   "tags": [
+    "sub27"
+   ],
+   "added": "2023-08-18"
+  },
+  {
+   "id": "01H85BS7G000020G66EN3RFP99",
+   "name": "7TV Subscriber - 2 Years",
+   "desc": "7TV Subscriber (2 Years)",
+   "tags": [
+    "sub24"
+   ],
+   "added": "2023-08-18"
+  },
+  {
+   "id": "01GXP5DNHR000CV9HPMT8GM9JZ",
+   "name": "7TV Subscriber - 1 Year, 9 Months",
+   "desc": "7TV Subscriber (1 Year, 9 Months)",
+   "tags": [
+    "sub21"
+   ],
+   "added": "2023-04-10"
+  },
+  {
+   "id": "01GN112WSG000937HX60E55YM4",
+   "name": "XMAS Gifter",
+   "desc": "7TV XMAS Gifter (2022)",
+   "tags": [
+    "xmasgift"
+   ],
+   "added": "2022-12-24"
+  },
+  {
+   "id": "01GJGS2XY00002GRV318PGDRKV",
+   "name": "7TV Subscriber - 1 Year, 6 Months",
+   "desc": "7TV Subscriber (1 Year, 6 Months)",
+   "tags": [
+    "sub18"
+   ],
+   "added": "2022-11-22"
+  },
+  {
+   "id": "01GJGRX0FG0002GRV318PGDRKT",
+   "name": "7TV Subscriber - 1 Year, 3 Months",
+   "desc": "7TV Subscriber (1 Year, 3 Months)",
+   "tags": [
+    "sub15"
+   ],
+   "added": "2022-11-22"
+  },
+  {
+   "id": "01GF1YBDFR000DVC9C9H7Q0YHZ",
+   "name": "Event Coordinator",
+   "desc": "7TV Event Coordinator",
+   "tags": [
+    "events"
+   ],
+   "added": "2022-10-10"
+  },
+  {
+   "id": "01GAFGTXQ0000E8VNG1S1RMTC4",
+   "name": "Translator (White)",
+   "desc": "7TV Translator",
+   "tags": [
+    "translator"
+   ],
+   "added": "2022-08-15"
+  },
+  {
+   "id": "01GAFGNFWG000E8VNG1S1RMTC2",
+   "name": "Dino",
+   "desc": "Dino",
+   "tags": [
+    "kathy"
+   ],
+   "added": "2022-08-15"
+  },
+  {
+   "id": "01GAFGGTF8000E8VNG1S1RMTC1",
+   "name": "Contributor",
+   "desc": "7TV Contributor",
+   "tags": [
+    "contributor"
+   ],
+   "added": "2022-08-15"
+  },
+  {
+   "id": "01GAFA46M0000E8VNG1S1RMTBG",
+   "name": "Subscriber - Founder",
+   "desc": "7TV Subscriber (Founder)",
+   "tags": [
+    "subfounder"
+   ],
+   "added": "2022-08-14"
+  },
+  {
+   "id": "01GAFARYP0000E8VNG1S1RMTBJ",
+   "name": "Moderator",
+   "desc": "7TV Moderator",
+   "tags": [
+    "mod"
+   ],
+   "added": "2022-08-14"
+  },
+  {
+   "id": "01GAFAKCYG000E8VNG1S1RMTBH",
+   "name": "Admin",
+   "desc": "7TV Admin",
+   "tags": [
+    "admin"
+   ],
+   "added": "2022-08-14"
+  },
+  {
+   "id": "01GAF9E5HG000E8VNG1S1RMTBE",
+   "name": "7TV Subscriber - 9 Months",
+   "desc": "7TV Subscriber (9 Months)",
+   "tags": [
+    "sub9"
+   ],
+   "added": "2022-08-14"
+  },
+  {
+   "id": "01GAF9BTB8000E8VNG1S1RMTBD",
+   "name": "7TV Subscriber - 6 Months",
+   "desc": "7TV Subscriber (6 Months)",
+   "tags": [
+    "sub6"
+   ],
+   "added": "2022-08-14"
+  },
+  {
+   "id": "01GAF994D8000E8VNG1S1RMTBC",
+   "name": "7TV Subscriber - 3 Months",
+   "desc": "7TV Subscriber (3 Months)",
+   "tags": [
+    "sub3"
+   ],
+   "added": "2022-08-14"
+  },
+  {
+   "id": "01GAF95ZTG000E8VNG1S1RMTBB",
+   "name": "7TV Subscriber - 2 Months",
+   "desc": "7TV Subscriber (2 Months)",
+   "tags": [
+    "sub2"
+   ],
+   "added": "2022-08-14"
+  },
+  {
+   "id": "01GAF9GYD8000E8VNG1S1RMTBF",
+   "name": "7TV Subscriber - 1 Year",
+   "desc": "7TV Subscriber (1 Year)",
+   "tags": [
+    "sub12"
+   ],
+   "added": "2022-08-14"
+  },
+  {
+   "id": "01GAF8RWW8000E8VNG1S1RMTBA",
+   "name": "7TV Subscriber - 1 Month",
+   "desc": "7TV Subscriber (1 Month)",
+   "tags": [
+    "sub1"
+   ],
+   "added": "2022-08-14"
+  },
+  {
+   "id": "01G09ZZ6M000005RZWJQ2XQYEE",
+   "name": "Translator, V2",
+   "desc": "7TV Translator",
+   "tags": [],
+   "added": "2022-04-10"
+  },
+  {
+   "id": "01FNXRX9HG0005RKDHEQMRMQN4",
+   "name": "7TV Subscriber - 9 Months, V2",
+   "desc": "7TV Subscriber (9 Months)",
+   "tags": [
+    "sub9"
+   ],
+   "added": "2021-12-02"
+  },
+  {
+   "id": "01FNXRJNPG0005RKDHEQMRMQN3",
+   "name": "7TV Subscriber - 6 Months, V2",
+   "desc": "7TV Subscriber (6 Months)",
+   "tags": [
+    "sub6"
+   ],
+   "added": "2021-12-02"
+  },
+  {
+   "id": "01FNXR7R300005RKDHEQMRMQN2",
+   "name": "7TV Subscriber - 3 Months, V2",
+   "desc": "7TV Subscriber (3 Months)",
+   "tags": [
+    "sub3"
+   ],
+   "added": "2021-12-02"
+  },
+  {
+   "id": "01FNXRZDX00005RKDHEQMRMQN5",
+   "name": "7TV Subscriber - 1 Year, V2",
+   "desc": "7TV Subscriber (1 Year)",
+   "tags": [
+    "sub12"
+   ],
+   "added": "2021-12-02"
+  },
+  {
+   "id": "01FNXQY7D00005RKDHEQMRMQN1",
+   "name": "7TV Subscriber - 1 Month, V2",
+   "desc": "7TV Subscriber (1 Month)",
+   "tags": [
+    "sub1"
+   ],
+   "added": "2021-12-02"
+  },
+  {
+   "id": "01FEGX9TZR000E2A0BEAW5DD6M",
+   "name": "Subscriber - Founder, V2",
+   "desc": "7TV Subscriber (Founder)",
+   "tags": [
+    "subfounder"
+   ],
+   "added": "2021-09-01"
+  },
+  {
+   "id": "01F915ZNMR000B1B24Q19K3ZHB",
+   "name": "Contributor, V2",
+   "desc": "7TV Contributor",
+   "tags": [
+    "contributor"
+   ],
+   "added": "2021-06-25"
+  },
+  {
+   "id": "01F8H56KSR000FJPFSJJHW714W",
+   "name": "Moderator, V2",
+   "desc": "7TV Moderator",
+   "tags": [
+    "mod"
+   ],
+   "added": "2021-06-19"
+  },
+  {
+   "id": "01F8H55JK8000FJPFSJJHW714V",
+   "name": "Dungeon Mistress, V2",
+   "desc": "7TV Dungeon Mistress",
+   "tags": [
+    "kathy"
+   ],
+   "added": "2021-06-19"
+  },
+  {
+   "id": "01F8H53RZG000FJPFSJJHW714T",
+   "name": "Admin, V2",
+   "desc": "7TV Admin",
+   "tags": [
+    "admin"
+   ],
+   "added": "2021-06-19"
+  }
+ ]
+}
