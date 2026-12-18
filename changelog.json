@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-18",
+    "title": "7TV details",
+    "items": [
+      {
+        "type": "improved",
+        "text": "Click any 7TV badge or paint to open its details: the description, what kind of cosmetic it is, its tags, the date it was created and its 7TV id."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
     "title": "7TV badges and paints",
     "items": [
       {

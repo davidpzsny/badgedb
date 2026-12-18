@@ -268,6 +268,28 @@ function wire7(){
     }
   };
   if(more) more.addEventListener('click', ev => { if(ev.target.closest('[data-more7]')){ pLimit += 120; apply(); } });
+  const fmt7 = d => d ? new Date(d + "T00:00:00Z").toLocaleDateString(undefined, {year:'numeric', month:'short', day:'numeric', timeZone:'UTC'}) : "";
+  const kindName = { sub: "Subscriber tier", staff: "7TV team", event: "Event or shop" };
+  const openRow = el => {
+    const d = el.dataset, paint = el.classList.contains('p7row');
+    const art = paint ? `<div class="s7hero" style="${esc(d.style)}">${esc(d.title || "Paint")}</div>`
+                      : `<div class="hero-img"><span class="tile s7tile" style="width:96px;height:96px"><img src="https://cdn.7tv.app/badge/${esc(d.id)}/3x.webp" alt="${esc(d.title)}" width="72" height="72"></span></div>`;
+    open(`${art}<h3>${esc(d.title)}</h3>
+      ${!paint && d.desc && d.desc.toLowerCase() !== (d.title || "").toLowerCase() ? `<p class="sub">${esc(d.desc)}</p>` : ""}
+      <dl class="kv">
+        <dt>Type</dt><dd>${paint ? "Name paint" : "Badge" + (kindName[d.k] ? " · " + kindName[d.k] : "")}</dd>
+        <dt>Created</dt><dd>${fmt7(d.a) || "Unknown"}</dd>
+        ${!paint && d.tg ? `<dt>Tags</dt><dd>${esc(d.tg)}</dd>` : ""}
+        <dt>7TV ID</dt><dd><code>${esc(d.id)}</code></dd>
+      </dl>
+      <div class="actions">${paint ? "" : `<a class="btn ghost" href="https://cdn.7tv.app/badge/${esc(d.id)}/4x.webp" target="_blank" rel="noopener">Open image</a>`}
+        <a class="btn ghost" href="https://7tv.app" target="_blank" rel="noopener">7TV ↗</a></div>
+      <p class="sub" style="margin-top:16px">Shown in chat only for people running the 7TV extension.</p>`);
+  };
+  [grid, pgrid].forEach(g => { if(!g) return;
+    g.addEventListener('click', ev => { const r = ev.target.closest('.go'); if(r) openRow(r); });
+    g.addEventListener('keydown', ev => { if(ev.key === 'Enter' || ev.key === ' '){ const r = ev.target.closest('.go'); if(r){ ev.preventDefault(); openRow(r); } } });
+  });
   if(q) q.addEventListener('input', () => { state.q = q.value; apply(); });
   [['sSort7', 'sort'], ['sFilter7', 'show'], ['sKind7', 'kind']].forEach(([id, key]) => {
     const seg = document.getElementById(id); if(!seg) return;

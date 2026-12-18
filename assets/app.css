@@ -1531,3 +1531,7 @@ h1 .pill.removed{vertical-align:middle;font-size:.32em;margin-left:10px}
 .p7name{font-size:19px;font-weight:800;line-height:1.3;word-break:break-word;background-size:cover;background-position:center;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .p7meta{font-size:12px;color:var(--muted)}
 @media (max-width:640px){.p7grid{grid-template-columns:1fr 1fr}.p7name{font-size:17px}}
+
+.s7row.go,.p7row.go{cursor:pointer;transition:border-color .15s,background .15s}
+.s7row.go:hover,.p7row.go:hover,.s7row.go:focus-visible,.p7row.go:focus-visible{border-color:var(--purple);outline:none}
+.s7hero{font-size:34px;font-weight:800;line-height:1.2;margin-bottom:16px;word-break:break-word;background-size:cover;background-position:center;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}

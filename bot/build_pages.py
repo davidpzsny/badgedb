@@ -518,7 +518,8 @@ def seventv_page():
     for b in rows:
         tags = " ".join(b.get("tags") or []).lower()
         meta = " · ".join(x for x in [b.get("desc") if b.get("desc", "").lower() != b["name"].lower() else "", day(b.get("added")) if b.get("added") else ""] if x)
-        items.append(f'<div class="brow s7row" data-n="{e(b["name"].lower())}" data-t="{e(tags)}" data-a="{e(b.get("added") or "")}" data-k="{kind(b)}">'
+        items.append(f'<div class="brow s7row go" tabindex="0" role="button" data-n="{e(b["name"].lower())}" data-t="{e(tags)}" data-a="{e(b.get("added") or "")}" data-k="{kind(b)}"'
+                     f' data-id="{e(b["id"])}" data-title="{e(b["name"])}" data-desc="{e(b.get("desc") or "")}" data-tg="{e(", ".join(b.get("tags") or []))}">'
                      f'<span class="tile s7tile"><img src="{SEVENTV_IMG.format(e(b["id"]), 2)}" srcset="{SEVENTV_IMG.format(e(b["id"]), 3)} 1.5x, {SEVENTV_IMG.format(e(b["id"]), 4)} 2x" alt="{e(b["name"])}" loading="lazy" width="36" height="36"></span>'
                      f'<span class="t"><span class="n">{e(b["name"])}</span><span class="m">{e(meta)}</span></span></div>')
     grid = f'<div class="blist" id="grid7">{"".join(items)}</div>'
@@ -526,7 +527,8 @@ def seventv_page():
     pit = []
     for i, pt in enumerate(paints):
         style = f'background-image:{pt["css"]}' + (f';filter:{pt["shadow"]}' if pt.get("shadow") else "")
-        pit.append(f'<div class="p7row{"" if i < 60 else " p7hid"}" data-n="{e(pt["name"].lower())}" data-a="{e(pt.get("added") or "")}">'
+        pit.append(f'<div class="p7row go{"" if i < 60 else " p7hid"}" tabindex="0" role="button" data-n="{e(pt["name"].lower())}" data-a="{e(pt.get("added") or "")}"'
+                   f' data-id="{e(pt["id"])}" data-title="{e(pt["name"])}" data-style="{e(style)}">'
                    f'<span class="p7name" style="{e(style)}">{e(pt["name"] or "Paint")}</span>'
                    f'<span class="p7meta">{e(day(pt.get("added")) if pt.get("added") else "")}</span></div>')
     pgrid = f'<div class="p7grid" id="grid7p" hidden>{"".join(pit)}</div>'
