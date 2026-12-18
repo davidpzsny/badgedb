@@ -141,6 +141,12 @@ _idx = open(_idx_path, encoding="utf-8").read()
 if _versioned(_idx) != _idx:
     open(_idx_path, "w", encoding="utf-8").write(_versioned(_idx))
 TEMPLATE = open(_idx_path, encoding="utf-8").read()
+_s7 = len((load("7tv.json", {}) or {}).get("badges") or [])          # the nav shows how many 7TV badges there are
+if _s7:
+    import re as _re
+    _old = TEMPLATE
+    TEMPLATE = _re.sub(r'(<span class="count" id="c7">)[^<]*(</span>)', lambda m: m.group(1) + str(_s7) + m.group(2), TEMPLATE)
+    if TEMPLATE != _old: open(_idx_path, "w", encoding="utf-8").write(TEMPLATE)   # the home page is served from this file
 
 def _meta(h, attr, key, value):
     pat = re.compile(r'(<meta\s+' + attr + r'="' + re.escape(key) + r'"\s+content=")[^"]*(")')
@@ -586,7 +592,7 @@ def main():
     changed += write("legal/index.html", page("/legal/", "Legal Notice | Badge Database",
                      "Operator, contact, hosting, trademark notice, content removal requests and data sources of Badge Database.", "legal"))
     urls = [("/", now[:10], "hourly", "1.0"), ("/timeline/", now[:10], "hourly", "0.9"), ("/badges/", now[:10], "daily", "0.9"),
-            ("/channel/", now[:10], "daily", "0.8"), ("/emotes/", now[:10], "daily", "0.8"), ("/popularity/", now[:10], "daily", "0.8"), ("/stats/", now[:10], "daily", "0.7"), ("/categories/", now[:10], "hourly", "0.7"), ("/faq/", None, "monthly", "0.5"), ("/charity/", now[:10], "daily", "0.6"), ("/legal/", None, "yearly", "0.2"), ("/contact/", None, "yearly", "0.3"),
+            ("/channel/", now[:10], "daily", "0.8"), ("/emotes/", now[:10], "daily", "0.8"), ("/7tv/", now[:10], "daily", "0.7"), ("/popularity/", now[:10], "daily", "0.8"), ("/stats/", now[:10], "daily", "0.7"), ("/categories/", now[:10], "hourly", "0.7"), ("/faq/", None, "monthly", "0.5"), ("/charity/", now[:10], "daily", "0.6"), ("/legal/", None, "yearly", "0.2"), ("/contact/", None, "yearly", "0.3"),
             ("/leaderboard/", None, "weekly", "0.5"),
             ("/changelog/", max((r.get("date", "") for r in changelog if isinstance(r, dict)), default="") or None, "weekly", "0.4")]
     urls += [(f"/badges/{s['set']}/", s["added"] or None, "weekly", "0.7") for s in sets]
