@@ -2563,5 +2563,61 @@
   "posted": "2026-12-17T18:00:49+00:00",
   "replied": true,
   "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "ending:gran-turismo-7": {
+  "tweet": "",
+  "title": "2026 GTWS Finals - Skyline",
+  "set": "2026-gtws-finals---skyline",
+  "replied": "discord only",
+  "posted": "2026-12-18T08:00:43+00:00"
+ },
+ "ending:mega-man": {
+  "tweet": "",
+  "title": "Mega Man",
+  "set": "mega-man",
+  "replied": "discord only",
+  "posted": "2026-12-18T08:00:43+00:00"
+ },
+ "ending:aion-2": {
+  "tweet": "",
+  "title": "Aion 2",
+  "set": "aion-2",
+  "replied": "discord only",
+  "posted": "2026-12-18T08:00:43+00:00"
+ },
+ "ending:marvel-rivals": {
+  "tweet": "",
+  "title": "Jeff-Pool",
+  "set": "jeff-pool",
+  "replied": "discord only",
+  "posted": "2026-12-18T08:00:43+00:00"
+ },
+ "xending:aion-2": {
+  "tweet": "2133834848011698546",
+  "title": "Aion 2",
+  "set": "aion-2",
+  "sets": [
+   "aion-2"
+  ],
+  "titles": [
+   "Aion 2"
+  ],
+  "posted": "2026-12-18T08:00:48+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "xending:marvel-rivals": {
+  "tweet": "2133834854735213044",
+  "title": "Jeff-Pool",
+  "set": "jeff-pool",
+  "sets": [
+   "jeff-pool"
+  ],
+  "titles": [
+   "Jeff-Pool"
+  ],
+  "posted": "2026-12-18T08:00:49+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
