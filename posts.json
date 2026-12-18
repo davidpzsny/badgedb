@@ -2647,5 +2647,37 @@
   "posted": "2026-12-18T08:05:24+00:00",
   "replied": true,
   "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "live:marvel-rivals-2": {
+  "tweet": "2133985795564327159",
+  "title": "Marvel Rivals Frogjolnir",
+  "set": "marvel-rivals-frogjolnir",
+  "sets": [
+   "marvel-rivals-frogjolnir"
+  ],
+  "titles": [
+   "Marvel Rivals Frogjolnir"
+  ],
+  "posted": "2026-12-18T18:00:43+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
+ },
+ "live:bonus-round-2026": {
+  "tweet": "2133985830490247493",
+  "title": "Epic Gifter 2026",
+  "set": "epic-gifter-2026",
+  "sets": [
+   "epic-gifter-2026",
+   "ultra-gifter-2026",
+   "ultimate-gifter-2026"
+  ],
+  "titles": [
+   "Epic Gifter 2026",
+   "Ultra Gifter 2026",
+   "Ultimate Gifter 2026"
+  ],
+  "posted": "2026-12-18T18:00:49+00:00",
+  "replied": true,
+  "reply": "Objective, channels and exact dates: {url}"
  }
 }
