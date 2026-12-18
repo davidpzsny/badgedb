@@ -350,16 +350,14 @@ def ics_feed(events, by_img, now):
         url = f"{SITE}/badges/{sets[0]}/" if len(sets) == 1 and sets[0] else f"{SITE}/timeline/"
         lines = [f"{b.get('name','')}: {b.get('how','')}" for b in ev.get("badges", [])]
         title = f"{ev.get('name')} ({', '.join(names)})" if names else str(ev.get("name"))
-        # one all-day reminder the day before it opens and one the day before it closes, instead of a bar across the whole run
-        for kind, iso, word in (("start", ev["start"], "starts"), ("end", ev["end"], "ends")):
+        # one short timed entry at the exact start and one at the exact end: calendars convert UTC to local time
+        if ev.get("time_tba") or ev.get("end_tba"): continue        # no guessed times in the feed
+        for kind, iso, word in (("start", ev["start"], "Starts"), ("end", ev["end"], "Ends")):
             at = dt(iso)
-            d = (at - datetime.timedelta(days=1)).strftime("%Y%m%d")
-            dend = at.strftime("%Y%m%d")
-            when = at.strftime("%b %-d, %H:%M UTC") if not ev.get("time_tba") else at.strftime("%b %-d") + " (time not announced)"
-            desc = "\n".join([f"{title} {word} on {when}.", ""] + lines + ["", f"All badge events: {SITE}/timeline/"])
+            desc = "\n".join([f"{title} {word.lower()} at {at.strftime('%b %-d, %H:%M')} UTC.", ""] + lines + ["", f"All badge events: {SITE}/timeline/"])
             rows += ["BEGIN:VEVENT", f"UID:{ev['id']}-{kind}@badgedatabase.com", f"DTSTAMP:{stamp(iso, False)}",
-                     f"DTSTART;VALUE=DATE:{d}", f"DTEND;VALUE=DATE:{dend}",
-                     f"SUMMARY:{esc(('Starts' if kind == 'start' else 'Ends') + ' tomorrow: ' + str(ev.get('name')))}",
+                     f"DTSTART:{stamp(iso, False)}", f"DTEND:{(at + datetime.timedelta(minutes=15)).strftime('%Y%m%dT%H%M%SZ')}",
+                     f"SUMMARY:{esc(word + ': ' + str(ev.get('name')))}",
                      f"DESCRIPTION:{esc(desc)}", f"URL:{url}"]
             if real_cat(ev.get("category")): rows.append(f"CATEGORIES:{esc(ev['category'])}")
             rows += ["TRANSP:TRANSPARENT", "END:VEVENT"]

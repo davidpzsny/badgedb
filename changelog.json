@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-18",
+    "title": "Calendar feed times",
+    "items": [
+      {
+        "type": "improved",
+        "text": "The calendar feed now puts a short entry at the exact start and the exact end of each event, in your own time zone, instead of all-day notes the day before. Events whose times Twitch has not announced stay out until they are known."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
     "title": "Bonus Round reward chart",
     "items": [
       {
