@@ -118,32 +118,6 @@ URL:https://badgedatabase.com/badges/subtember-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lego-harley-start@badgedatabase.com
-DTSTAMP:20260901T070000Z
-DTSTART:20260901T070000Z
-DTEND:20260901T071500Z
-SUMMARY:Starts: LEGO Batman: Harley
-DESCRIPTION:LEGO Batman: Harley (Harley Mayhem) starts at Sep 1\, 07:00 U
- TC.\n\nHarley Mayhem: Subscribe (Tier 1) or gift a Tier 1 sub in the cat
- egory.\n\nAll badge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/harley-mayhem/
-CATEGORIES:LEGO Batman: Legacy of the Dark Knight
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lego-harley-end@badgedatabase.com
-DTSTAMP:20260920T065900Z
-DTSTART:20260920T065900Z
-DTEND:20260920T071400Z
-SUMMARY:Ends: LEGO Batman: Harley
-DESCRIPTION:LEGO Batman: Harley (Harley Mayhem) ends at Sep 20\, 06:59 UT
- C.\n\nHarley Mayhem: Subscribe (Tier 1) or gift a Tier 1 sub in the cate
- gory.\n\nAll badge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/harley-mayhem/
-CATEGORIES:LEGO Batman: Legacy of the Dark Knight
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:elden-q1-start@badgedatabase.com
 DTSTAMP:20260901T070000Z
 DTSTART:20260901T070000Z
