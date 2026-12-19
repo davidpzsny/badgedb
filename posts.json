@@ -2679,5 +2679,26 @@
   "posted": "2026-12-18T18:00:49+00:00",
   "replied": true,
   "reply": "Objective, channels and exact dates: {url}"
+ },
+ "ending:dragonwilds-prayer-icon": {
+  "tweet": "",
+  "title": "Dragonwilds Prayer Icon",
+  "set": "dragonwilds-prayer-icon",
+  "replied": "discord only",
+  "posted": "2026-12-19T00:00:32+00:00"
+ },
+ "xending:dragonwilds-prayer-icon": {
+  "tweet": "2134076392199602275",
+  "title": "Dragonwilds Prayer Icon",
+  "set": "dragonwilds-prayer-icon",
+  "sets": [
+   "dragonwilds-prayer-icon"
+  ],
+  "titles": [
+   "Dragonwilds Prayer Icon"
+  ],
+  "posted": "2026-12-19T00:00:37+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
