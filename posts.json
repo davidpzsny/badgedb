@@ -2705,5 +2705,26 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-19T14:33:17+00:00"
+ },
+ "ending:world-of-tanks": {
+  "tweet": "",
+  "title": "Support a Streamer 2027",
+  "set": "support-a-streamer-2027",
+  "replied": "discord only",
+  "posted": "2026-12-20T16:00:34+00:00"
+ },
+ "xending:world-of-tanks": {
+  "tweet": "2134680382653993460",
+  "title": "Support a Streamer 2027",
+  "set": "support-a-streamer-2027",
+  "sets": [
+   "support-a-streamer-2027"
+  ],
+  "titles": [
+   "Support a Streamer 2027"
+  ],
+  "posted": "2026-12-20T16:00:39+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
