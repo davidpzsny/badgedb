@@ -72,7 +72,7 @@ jobs:
           git config user.name "badgedb-bot"
           git config user.email "bot@users.noreply.github.com"
           for f in index.html badges.json events.json channel-badges.json channels-state.json emotes.json popularity.json posts.json status.json top-categories.json category-art.json discord-events.json live.json charity.json \
-                   badges timeline channel charity emotes popularity stats categories faq privacy terms legal contact changelog leaderboard assets sitemap.xml robots.txt 404.html events.ics; do
+                   badges timeline channel charity emotes popularity stats categories faq privacy terms legal contact changelog leaderboard assets sitemap.xml robots.txt 404.html events.ics chat chat.json; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
           # anything else the build wrote (a new generated file) goes in too: left unstaged it would

@@ -594,6 +594,8 @@ def chat_lines(events, now):
         h, m = divmod(int(d.total_seconds()) // 60, 60)
         return f"{h // 24}d {h % 24}h" if h >= 24 else (f"{h}h {m}m" if h else f"{m}m")
     def names(ev): return ", ".join(b.get("name", "") for b in ev.get("badges", []))
+    note = load("chat.json", {}) or {}                     # a hand-written line for the quiet periods, with its own expiry
+    if note.get("until") and note["until"] < now[:10]: note = {}
     NOT_FOR_VIEWERS = {"unity-guilds"}          # streamer-only events: nothing for chat to collect
     ok = lambda e: e.get("id") not in NOT_FOR_VIEWERS
     live  = [e for e in events if ok(e) and status(e, now) == "live" and e.get("end")]
@@ -611,7 +613,7 @@ def chat_lines(events, now):
         return " · ".join(out) if out else empty
     files = {
       "chat/active.txt":  pack(live, lambda e: f"{names(e)} ({left(e['end'])} left)", "No badges are active right now."),
-      "chat/soon.txt":    pack(soon, lambda e: f"{names(e)} (in {left(e['start'])})", "No new badge events have been announced yet. Active ones: !badges"),
+      "chat/soon.txt":    pack(soon, lambda e: f"{names(e)} (in {left(e['start'])})", note.get("soon") or "No new badge events have been announced yet. Active ones: !badges"),
       "chat/ending.txt":  pack(ending, lambda e: f"{names(e)} ends in {left(e['end'])}", "Nothing ends in the next 48 hours."),
       "chat/free.txt":    pack(free, lambda e: f"{names(e)} ({left(e['end'])} left)", "No free badges are active right now."),
     }
@@ -620,7 +622,7 @@ def chat_lines(events, now):
     if ending: bits.append(f"Ending soon: {names(ending[0])} in {left(ending[0]['end'])}")
     elif live: bits.append(f"Active now: {names(live[0])} ({left(live[0]['end'])} left)")
     if soon: bits.append(f"Next up: {names(soon[0])} in {left(soon[0]['start'])}")
-    elif live: bits.append("Nothing new announced yet, see !badges")
+    elif live: bits.append(note.get("next") or "Nothing new announced yet, see !badges")
     bits.append("Full list: badgedatabase.com/timeline/ (!badges !soon)")
     def cmd_list(items):
         seen, out = set(), []
