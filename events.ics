@@ -383,34 +383,6 @@ CATEGORIES:RuneScape: Dragonwilds
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blue-creeper-boss-start@badgedatabase.com
-DTSTAMP:20260917T180000Z
-DTSTART:20260917T180000Z
-DTEND:20260917T181500Z
-SUMMARY:Starts: TGS 2026: Blue Creeper Boss
-DESCRIPTION:TGS 2026: Blue Creeper Boss (Blue Creeper Boss) starts at Sep
-  17\, 18:00 UTC.\n\nBlue Creeper Boss: Subscribe (Tier 1) or gift a Tier
-  1 sub to a streamer live in the Minecraft category.\n\nAll badge events
- : https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/blue-creeper-boss/
-CATEGORIES:Minecraft
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blue-creeper-boss-end@badgedatabase.com
-DTSTAMP:20260922T065800Z
-DTSTART:20260922T065800Z
-DTEND:20260922T071300Z
-SUMMARY:Ends: TGS 2026: Blue Creeper Boss
-DESCRIPTION:TGS 2026: Blue Creeper Boss (Blue Creeper Boss) ends at Sep 2
- 2\, 06:58 UTC.\n\nBlue Creeper Boss: Subscribe (Tier 1) or gift a Tier 1
-  sub to a streamer live in the Minecraft category.\n\nAll badge events: 
- https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/blue-creeper-boss/
-CATEGORIES:Minecraft
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wsci-start@badgedatabase.com
 DTSTAMP:20260919T160000Z
 DTSTART:20260919T160000Z
