@@ -1,0 +1,10 @@
+/* December theme: snow and a hat on the logo. Switched on by app.js between Dec 1 and Jan 2, so it clears itself. */
+.xmas .brand>img{position:relative}
+.xmas .brand{position:relative}
+.xmas .brand::after{content:"";position:absolute;left:-5px;top:-9px;width:26px;height:22px;pointer-events:none;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 34'><path d='M5 26c2-13 10-21 19-21 7 0 11 5 11 10 0 6-5 9-10 10-7 1-13 1-20 1z' fill='%23E23B3B'/><ellipse cx='34' cy='28' rx='6' ry='5.5' fill='%23fff'/><rect x='2' y='24' width='30' height='8' rx='4' fill='%23fff'/></svg>") center/contain no-repeat;
+  transform:rotate(-12deg)}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+#snow i{position:absolute;top:-12px;color:#fff;opacity:.55;font-size:12px;line-height:1;animation:snowfall linear infinite;text-shadow:0 0 6px rgba(255,255,255,.45)}
+@keyframes snowfall{0%{transform:translate3d(0,-20px,0) rotate(0)}100%{transform:translate3d(14px,102vh,0) rotate(220deg)}}
+@media (prefers-reduced-motion:reduce){#snow{display:none}}

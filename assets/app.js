@@ -331,6 +331,28 @@ async function renderS7Item(slug, paint){
              : `<span class="tile s7tile"><img src="https://cdn.7tv.app/badge/${esc(o.id)}/2x.webp" alt="" loading="lazy" width="36" height="36"></span>`) +
       `<span class="t"><span class="n">${esc(o.name)}</span><span class="m">${esc(o.added || '')}</span></span></a>`).join('') + '</div>' : ''}`;
 }
+// December: a little snow and a hat on the logo, on by date so nobody has to switch it off
+(function xmas(){
+  const d = new Date(), m = d.getMonth(), day = d.getDate();
+  if(!(m === 11 || (m === 0 && day <= 2))) return;
+  const start = () => {
+    document.body.classList.add('xmas');
+    if(document.getElementById('snow')) return;
+    const box = document.createElement('div'); box.id = 'snow'; box.setAttribute('aria-hidden', 'true');
+    for(let i = 0; i < 26; i++){
+      const f = document.createElement('i');
+      f.textContent = ['❄', '❅', '•'][i % 3];
+      f.style.left = (Math.random() * 100).toFixed(2) + '%';
+      f.style.fontSize = (8 + Math.random() * 10).toFixed(1) + 'px';
+      f.style.opacity = (0.25 + Math.random() * 0.4).toFixed(2);
+      f.style.animationDuration = (9 + Math.random() * 13).toFixed(1) + 's';
+      f.style.animationDelay = (-Math.random() * 20).toFixed(1) + 's';
+      box.appendChild(f);
+    }
+    document.body.appendChild(box);
+  };
+  document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', start) : start();
+})();
 function route(){
   const p = pathKey(); let h = PATHS[p], m, set = null;
   if(!h && (m = p.match(/^\/badges\/([^/]+)\/$/))){ set = decodeURIComponent(m[1]);

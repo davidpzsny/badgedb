@@ -142,6 +142,11 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 .foot .vsep{width:1px;height:30px;background:#26262b}
 .foot .site{display:flex;align-items:center;justify-content:flex-end;gap:12px}
 .foot .site img{width:32px;height:32px;border-radius:7px;object-fit:cover;display:block;flex:none}
+
+/* December theme: snow over the overlay, switched on by date so it clears itself after Jan 2 */
+#snow{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
+#snow i{position:absolute;top:-14px;color:#fff;font-style:normal;line-height:1;text-shadow:0 0 8px rgba(255,255,255,.5);animation:snowfall linear infinite}
+@keyframes snowfall{0%{transform:translate3d(0,-24px,0) rotate(0)}100%{transform:translate3d(26px,110vh,0) rotate(240deg)}}
 </style>
 </head>
 <body>
@@ -207,7 +212,7 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 </div>
 
 <script>
-const OVERLAY_V = "2026-12-18.1";
+const OVERLAY_V = "2026-12-21.1";
 // footer: the X handle and the Discord invite take turns every 8 seconds
 setInterval(() => { document.getElementById('socX').classList.toggle('off'); document.getElementById('socDc').classList.toggle('off'); }, 8000);   // bump together with version.json after every change
 
@@ -744,6 +749,24 @@ setInterval(render, 1000);
 loadStats(); setInterval(loadStats, 300000);
 loadCategory(); setInterval(loadCategory, 30000);   // the header follows a category change within about half a minute
 setInterval(checkVersion, 30000); setTimeout(checkVersion, 5000);
+
+/* December: light snowfall, on by date */
+(function(){
+  const d = new Date(), m = d.getMonth();
+  if(!(m === 11 || (m === 0 && d.getDate() <= 2))) return;
+  const box = document.createElement('div'); box.id = 'snow';
+  for(let i = 0; i < 34; i++){
+    const f = document.createElement('i');
+    f.textContent = ['\u2744', '\u2745', '\u2022'][i % 3];
+    f.style.left = (Math.random() * 100).toFixed(2) + '%';
+    f.style.fontSize = (10 + Math.random() * 16).toFixed(1) + 'px';
+    f.style.opacity = (0.3 + Math.random() * 0.45).toFixed(2);
+    f.style.animationDuration = (11 + Math.random() * 15).toFixed(1) + 's';
+    f.style.animationDelay = (-Math.random() * 26).toFixed(1) + 's';
+    box.appendChild(f);
+  }
+  document.body.appendChild(box);
+})();
 </script>
 </body>
 </html>

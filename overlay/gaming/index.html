@@ -161,6 +161,11 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 .tick .soc .xi{width:40px;height:40px;border-radius:9px;background:#000;border:1px solid #2a2a2e;display:grid;place-items:center;flex:none}
 .tick .soc .xi.dc{background:#5865F2;border-color:#5865F2}
 .tick .sep{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3F3F46}
+
+/* December theme: snow over the overlay, switched on by date so it clears itself after Jan 2 */
+#snow{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
+#snow i{position:absolute;top:-14px;color:#fff;font-style:normal;line-height:1;text-shadow:0 0 8px rgba(255,255,255,.5);animation:snowfall linear infinite}
+@keyframes snowfall{0%{transform:translate3d(0,-24px,0) rotate(0)}100%{transform:translate3d(26px,110vh,0) rotate(240deg)}}
 </style>
 </head>
 <body>
@@ -509,6 +514,24 @@ setInterval(() => {                                  // starting soon: next even
   document.getElementById('nextCount').textContent = `${nextIdx + 1}/${rows.length}`;
 }, NEXT_MS); setInterval(tickCountdowns, 1000);
 checkVersion(); setInterval(checkVersion, 120e3);
+
+/* December: light snowfall, on by date */
+(function(){
+  const d = new Date(), m = d.getMonth();
+  if(!(m === 11 || (m === 0 && d.getDate() <= 2))) return;
+  const box = document.createElement('div'); box.id = 'snow';
+  for(let i = 0; i < 34; i++){
+    const f = document.createElement('i');
+    f.textContent = ['\u2744', '\u2745', '\u2022'][i % 3];
+    f.style.left = (Math.random() * 100).toFixed(2) + '%';
+    f.style.fontSize = (10 + Math.random() * 16).toFixed(1) + 'px';
+    f.style.opacity = (0.3 + Math.random() * 0.45).toFixed(2);
+    f.style.animationDuration = (11 + Math.random() * 15).toFixed(1) + 's';
+    f.style.animationDelay = (-Math.random() * 26).toFixed(1) + 's';
+    box.appendChild(f);
+  }
+  document.body.appendChild(box);
+})();
 </script>
 </body>
 </html>
