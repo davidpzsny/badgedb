@@ -611,7 +611,7 @@ def chat_lines(events, now):
         return " · ".join(out) if out else empty
     files = {
       "chat/active.txt":  pack(live, lambda e: f"{names(e)} ({left(e['end'])} left)", "No badges are active right now."),
-      "chat/soon.txt":    pack(soon, lambda e: f"{names(e)} (in {left(e['start'])})", "Nothing announced for the next days."),
+      "chat/soon.txt":    pack(soon, lambda e: f"{names(e)} (in {left(e['start'])})", "No new badge events have been announced yet. Active ones: !badges"),
       "chat/ending.txt":  pack(ending, lambda e: f"{names(e)} ends in {left(e['end'])}", "Nothing ends in the next 48 hours."),
       "chat/free.txt":    pack(free, lambda e: f"{names(e)} ({left(e['end'])} left)", "No free badges are active right now."),
     }
@@ -620,6 +620,7 @@ def chat_lines(events, now):
     if ending: bits.append(f"Ending soon: {names(ending[0])} in {left(ending[0]['end'])}")
     elif live: bits.append(f"Active now: {names(live[0])} ({left(live[0]['end'])} left)")
     if soon: bits.append(f"Next up: {names(soon[0])} in {left(soon[0]['start'])}")
+    elif live: bits.append("Nothing new announced yet, see !badges")
     bits.append("Full list: badgedatabase.com/timeline/ (!badges !soon)")
     def cmd_list(items):
         seen, out = set(), []
