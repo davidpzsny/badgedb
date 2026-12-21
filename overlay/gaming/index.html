@@ -166,6 +166,12 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:transparent;colo
 #snow{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden}
 #snow i{position:absolute;top:-14px;color:#fff;font-style:normal;line-height:1;text-shadow:0 0 8px rgba(255,255,255,.5);animation:snowfall linear infinite}
 @keyframes snowfall{0%{transform:translate3d(0,-24px,0) rotate(0)}100%{transform:translate3d(26px,110vh,0) rotate(240deg)}}
+
+/* a hat on the overlay logo, December only (the snow script adds the class) */
+.xmas .lw{position:relative}
+.xmas .lw::after{content:"";position:absolute;left:-13px;top:-20px;width:54px;height:46px;pointer-events:none;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 34'><path d='M5 26c2-13 10-21 19-21 7 0 11 5 11 10 0 6-5 9-10 10-7 1-13 1-20 1z' fill='%23E23B3B'/><ellipse cx='34' cy='28' rx='6' ry='5.5' fill='%23fff'/><rect x='2' y='24' width='30' height='8' rx='4' fill='%23fff'/></svg>") center/contain no-repeat;
+  transform:rotate(-14deg);filter:drop-shadow(0 2px 4px rgba(0,0,0,.5))}
 </style>
 </head>
 <body>
@@ -519,6 +525,7 @@ checkVersion(); setInterval(checkVersion, 120e3);
 (function(){
   const d = new Date(), m = d.getMonth();
   if(!(m === 11 || (m === 0 && d.getDate() <= 2))) return;
+  document.body.classList.add('xmas');
   const box = document.createElement('div'); box.id = 'snow';
   for(let i = 0; i < 34; i++){
     const f = document.createElement('i');
