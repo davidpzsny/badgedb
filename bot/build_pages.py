@@ -624,6 +624,10 @@ def chat_lines(events, now):
     if soon: bits.append(f"Next up: {names(soon[0])} in {left(soon[0]['start'])}")
     elif live: bits.append(note.get("next") or "Nothing new announced yet, see !badges")
     bits.append("Full list: badgedatabase.com/timeline/ (!badges !soon)")
+    # a seasonal greeting, live only inside its own window (UTC)
+    for sea in note.get("seasonal") or []:
+        if (sea.get("from") or "") <= now <= (sea.get("to") or "") and sea.get("text"):
+            bits.insert(0, sea["text"]); break
     def cmd_list(items):
         seen, out = set(), []
         for e in items:
