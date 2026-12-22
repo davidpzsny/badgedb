@@ -68,32 +68,6 @@ URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:resonance-start@badgedatabase.com
-DTSTAMP:20260826T160000Z
-DTSTART:20260826T160000Z
-DTEND:20260826T161500Z
-SUMMARY:Starts: Resonance: A Plague Tale Legacy
-DESCRIPTION:Resonance: A Plague Tale Legacy (Resonance Minotaur) starts a
- t Aug 26\, 16:00 UTC.\n\nResonance Minotaur: Watch 60 minutes in the cat
- egory.\n\nAll badge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/resonance-minotaur/
-CATEGORIES:Resonance: A Plague Tale Legacy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:resonance-end@badgedatabase.com
-DTSTAMP:20260923T155900Z
-DTSTART:20260923T155900Z
-DTEND:20260923T161400Z
-SUMMARY:Ends: Resonance: A Plague Tale Legacy
-DESCRIPTION:Resonance: A Plague Tale Legacy (Resonance Minotaur) ends at 
- Sep 23\, 15:59 UTC.\n\nResonance Minotaur: Watch 60 minutes in the categ
- ory.\n\nAll badge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/resonance-minotaur/
-CATEGORIES:Resonance: A Plague Tale Legacy
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:subtember-start@badgedatabase.com
 DTSTAMP:20260828T170000Z
 DTSTART:20260828T170000Z
