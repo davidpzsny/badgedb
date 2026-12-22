@@ -2731,5 +2731,28 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-21T14:35:45+00:00"
+ },
+ "ending:warframe-tau": {
+  "tweet": "",
+  "title": "Brysko",
+  "set": "brysko",
+  "replied": "discord only",
+  "posted": "2026-12-22T17:00:41+00:00"
+ },
+ "xending:warframe-tau": {
+  "tweet": "2135420298312696270",
+  "title": "Brysko",
+  "set": "brysko",
+  "sets": [
+   "brysko",
+   "xenoflora"
+  ],
+  "titles": [
+   "Brysko",
+   "Xenoflora"
+  ],
+  "posted": "2026-12-22T17:00:49+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
