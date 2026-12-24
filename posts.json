@@ -2764,5 +2764,26 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-23T09:45:36+00:00"
+ },
+ "ending:eft": {
+  "tweet": "",
+  "title": "Extraction_in",
+  "set": "extractionin",
+  "replied": "discord only",
+  "posted": "2026-12-24T15:00:43+00:00"
+ },
+ "xending:eft": {
+  "tweet": "2136114865987313833",
+  "title": "Extraction_in",
+  "set": "extractionin",
+  "sets": [
+   "extractionin"
+  ],
+  "titles": [
+   "Extraction_in"
+  ],
+  "posted": "2026-12-24T15:00:46+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
