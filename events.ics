@@ -252,32 +252,6 @@ CATEGORIES:Solasta II
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:blizzcon-start@badgedatabase.com
-DTSTAMP:20260911T170000Z
-DTSTART:20260911T170000Z
-DTEND:20260911T171500Z
-SUMMARY:Starts: BlizzCon 2026
-DESCRIPTION:BlizzCon 2026 (Diablo) starts at Sep 11\, 17:00 UTC.\n\nDiabl
- o: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge
-  events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/diablo/
-CATEGORIES:Diablo IV
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:blizzcon-end@badgedatabase.com
-DTSTAMP:20260926T165900Z
-DTSTART:20260926T165900Z
-DTEND:20260926T171400Z
-SUMMARY:Ends: BlizzCon 2026
-DESCRIPTION:BlizzCon 2026 (Diablo) ends at Sep 26\, 16:59 UTC.\n\nDiablo:
-  Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge e
- vents: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/diablo/
-CATEGORIES:Diablo IV
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lego-joker-start@badgedatabase.com
 DTSTAMP:20260912T070000Z
 DTSTART:20260912T070000Z
