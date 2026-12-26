@@ -197,7 +197,7 @@
       }
     ],
     "dates_src": "manual",
-    "note": "The Red Dragon badge can only be claimed while the /dnd channel is actually live. The official streams run at 02:30 UTC on December 17, December 24 and December 31. Replays are reported on Tuesdays at 02:30 and on Saturdays around 02:30 and 16:45 UTC, but those are not confirmed. The Mimic badge needs no stream, any Dungeons & Dragons creator counts.",
+    "note": "The Red Dragon badge can only be claimed while the /dnd channel is actually live. The last official stream runs at 02:30 UTC on December 31. Replays are reported on Tuesdays at 02:30 and on Saturdays around 02:30 and 16:45 UTC, but those are not confirmed. The Mimic badge needs no stream, any Dungeons & Dragons creator counts.",
     "cmd": "dnd"
   },
   {
