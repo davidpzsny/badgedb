@@ -2790,5 +2790,26 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-25T09:45:39+00:00"
+ },
+ "ending:osrs-santa-hat": {
+  "tweet": "",
+  "title": "RuneScape Santa Hat",
+  "set": "runescape-santa-hat",
+  "replied": "discord only",
+  "posted": "2026-12-27T00:00:37+00:00"
+ },
+ "xending:osrs-santa-hat": {
+  "tweet": "2136975538476687520",
+  "title": "RuneScape Santa Hat",
+  "set": "runescape-santa-hat",
+  "sets": [
+   "runescape-santa-hat"
+  ],
+  "titles": [
+   "RuneScape Santa Hat"
+  ],
+  "posted": "2026-12-27T00:00:47+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
