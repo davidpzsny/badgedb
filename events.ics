@@ -252,33 +252,6 @@ CATEGORIES:Solasta II
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wolverine-start@badgedatabase.com
-DTSTAMP:20260914T140000Z
-DTSTART:20260914T140000Z
-DTEND:20260914T141500Z
-SUMMARY:Starts: Marvel's Wolverine
-DESCRIPTION:Marvel's Wolverine (Marvel's Wolverine) starts at Sep 14\, 14
- :00 UTC.\n\nMarvel's Wolverine: Subscribe (Tier 1) or gift a Tier 1 sub 
- in the category.\n\nAll badge events: https://badgedatabase.com/timeline
- /
-URL:https://badgedatabase.com/badges/marvels-wolverine/
-CATEGORIES:Marvel's Wolverine
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wolverine-end@badgedatabase.com
-DTSTAMP:20260928T135900Z
-DTSTART:20260928T135900Z
-DTEND:20260928T141400Z
-SUMMARY:Ends: Marvel's Wolverine
-DESCRIPTION:Marvel's Wolverine (Marvel's Wolverine) ends at Sep 28\, 13:5
- 9 UTC.\n\nMarvel's Wolverine: Subscribe (Tier 1) or gift a Tier 1 sub in
-  the category.\n\nAll badge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/marvels-wolverine/
-CATEGORIES:Marvel's Wolverine
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dragonwilds-start@badgedatabase.com
 DTSTAMP:20260915T120000Z
 DTSTART:20260915T120000Z
