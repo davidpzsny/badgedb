@@ -252,32 +252,6 @@ CATEGORIES:Solasta II
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lego-joker-start@badgedatabase.com
-DTSTAMP:20260912T070000Z
-DTSTART:20260912T070000Z
-DTEND:20260912T071500Z
-SUMMARY:Starts: LEGO Batman: Joker
-DESCRIPTION:LEGO Batman: Joker (Joker Mayhem) starts at Sep 12\, 07:00 UT
- C.\n\nJoker Mayhem: Subscribe (Tier 1) or gift a Tier 1 sub in the categ
- ory.\n\nAll badge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/joker-mayhem/
-CATEGORIES:LEGO Batman: Legacy of the Dark Knight
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lego-joker-end@badgedatabase.com
-DTSTAMP:20260928T065900Z
-DTSTART:20260928T065900Z
-DTEND:20260928T071400Z
-SUMMARY:Ends: LEGO Batman: Joker
-DESCRIPTION:LEGO Batman: Joker (Joker Mayhem) ends at Sep 28\, 06:59 UTC.
- \n\nJoker Mayhem: Subscribe (Tier 1) or gift a Tier 1 sub in the categor
- y.\n\nAll badge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/joker-mayhem/
-CATEGORIES:LEGO Batman: Legacy of the Dark Knight
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:wolverine-start@badgedatabase.com
 DTSTAMP:20260914T140000Z
 DTSTART:20260914T140000Z
