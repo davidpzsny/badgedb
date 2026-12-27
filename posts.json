@@ -2816,5 +2816,26 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-27T09:45:33+00:00"
+ },
+ "ending:fallout-76-world-pets": {
+  "tweet": "",
+  "title": "Fallout 76: World Pets",
+  "set": "fallout-76-world-pets",
+  "replied": "discord only",
+  "posted": "2026-12-27T17:00:37+00:00"
+ },
+ "xending:fallout-76-world-pets": {
+  "tweet": "2137232220641194399",
+  "title": "Fallout 76: World Pets",
+  "set": "fallout-76-world-pets",
+  "sets": [
+   "fallout-76-world-pets"
+  ],
+  "titles": [
+   "Fallout 76: World Pets"
+  ],
+  "posted": "2026-12-27T17:00:46+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
