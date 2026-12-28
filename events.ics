@@ -92,34 +92,6 @@ URL:https://badgedatabase.com/badges/subtember-2026/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:elden-q1-start@badgedatabase.com
-DTSTAMP:20260901T070000Z
-DTSTART:20260901T070000Z
-DTEND:20260901T071500Z
-SUMMARY:Starts: Questline 1: Path of the Tarnished
-DESCRIPTION:Questline 1: Path of the Tarnished (Sorcerer Rogier) starts a
- t Sep 1\, 07:00 UTC.\n\nSorcerer Rogier: Subscribe (Tier 1) or gift a Ti
- er 1 sub in the category.\n\nAll badge events: https://badgedatabase.com
- /timeline/
-URL:https://badgedatabase.com/badges/sorcerer-rogier-elden-ring/
-CATEGORIES:ELDEN RING
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:elden-q1-end@badgedatabase.com
-DTSTAMP:20260929T065900Z
-DTSTART:20260929T065900Z
-DTEND:20260929T071400Z
-SUMMARY:Ends: Questline 1: Path of the Tarnished
-DESCRIPTION:Questline 1: Path of the Tarnished (Sorcerer Rogier) ends at 
- Sep 29\, 06:59 UTC.\n\nSorcerer Rogier: Subscribe (Tier 1) or gift a Tie
- r 1 sub in the category.\n\nAll badge events: https://badgedatabase.com/
- timeline/
-URL:https://badgedatabase.com/badges/sorcerer-rogier-elden-ring/
-CATEGORIES:ELDEN RING
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mouseathon-start@badgedatabase.com
 DTSTAMP:20260901T080000Z
 DTSTART:20260901T080000Z
@@ -223,32 +195,6 @@ DESCRIPTION:nopixel V (nopixel V Launch) ends at Sep 30\, 03:59 UTC.\n\nn
  .\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/nopixel-v-launch/
 CATEGORIES:Grand Theft Auto V
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:solasta-start@badgedatabase.com
-DTSTAMP:20260908T103000Z
-DTSTART:20260908T103000Z
-DTEND:20260908T104500Z
-SUMMARY:Starts: Solasta II
-DESCRIPTION:Solasta II (Solasta II Multiplayer) starts at Sep 8\, 10:30 U
- TC.\n\nSolasta II Multiplayer: Watch 30 minutes in the category.\n\nAll 
- badge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/solasta-2-multiplayer/
-CATEGORIES:Solasta II
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:solasta-end@badgedatabase.com
-DTSTAMP:20260929T065900Z
-DTSTART:20260929T065900Z
-DTEND:20260929T071400Z
-SUMMARY:Ends: Solasta II
-DESCRIPTION:Solasta II (Solasta II Multiplayer) ends at Sep 29\, 06:59 UT
- C.\n\nSolasta II Multiplayer: Watch 30 minutes in the category.\n\nAll b
- adge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/solasta-2-multiplayer/
-CATEGORIES:Solasta II
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
