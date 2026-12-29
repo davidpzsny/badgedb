@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:00:46Z",
+ "updated": "2026-12-29T19:15:37Z",
  "badges": [
   {
    "id": "01MA2D72HW5F0B1FFR0HW6W2T7",
@@ -1751,14 +1751,6 @@
    "slug": "unnamed-paint1"
   },
   {
-   "id": "01MB1CZZFS6CEZ9BW2Y9ZAF2SK",
-   "name": "Sparkler oA",
-   "added": "2026-12-29",
-   "css": "radial-gradient(circle, #9C9C9CFF 10.0%, #C2B200FF 30.0%, #C16610FF 50.0%, #2E3385FF 85.0%)",
-   "shadow": "drop-shadow(0px 0px 0.1px #3836ABFF)",
-   "slug": "sparkler-oa"
-  },
-  {
    "id": "01MB1JDYTSAZS3A8WN73BGQ1ZW",
    "name": "Sienna Isle oA",
    "added": "2026-12-29",
@@ -1781,6 +1773,14 @@
    "css": "linear-gradient(90deg, #324A5FFF 0%, #E2E9ECFF 25.0%, #A9BCC6FF 50.0%, #5F7A8AFF 75.0%, #F7F4ECFF 100.0%)",
    "shadow": "drop-shadow(0.5px 0.5px 1.0px #19448AFF)",
    "slug": "metallic-snow-z"
+  },
+  {
+   "id": "01MB1CZZFS6CEZ9BW2Y9ZAF2SK",
+   "name": "Frost Cavern oA",
+   "added": "2026-12-29",
+   "css": "radial-gradient(circle, #A8E9FFFF 25.0%, #06EDFEFF 50.0%, #2A3F65FF 70.0%, #373A7BFF 100.0%)",
+   "shadow": "drop-shadow(0px 0px 1.1px #002942FF)",
+   "slug": "frost-cavern-oa"
   },
   {
    "id": "01MB1301HRBF1KYXD5YT0T7D5F",
