@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:25:32Z",
+ "updated": "2026-12-29T20:15:34Z",
  "badges": [
   {
    "id": "01MA2D72HW5F0B1FFR0HW6W2T7",
@@ -1789,6 +1789,14 @@
    "css": "radial-gradient(circle, #A8E9FFFF 25.0%, #06EDFEFF 50.0%, #2A3F65FF 70.0%, #373A7BFF 100.0%)",
    "shadow": "drop-shadow(0px 0px 1.0px #002942FF)",
    "slug": "frost-cavern-oa"
+  },
+  {
+   "id": "01MB1Q1AAN02TNGEP017AMGCCY",
+   "name": "Evergreen oA",
+   "added": "2026-12-29",
+   "css": "repeating-linear-gradient(57deg, #4A9659FF 0%, #F7F7F7FF 5.0%, #1D7270FF 10.0%, #6DCA95FF 15.0%, #34B785FF 20.0%)",
+   "shadow": "drop-shadow(0px 0px 4.0px #19432FFF)",
+   "slug": "evergreen-oa"
   },
   {
    "id": "01MB1301HRBF1KYXD5YT0T7D5F",
