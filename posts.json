@@ -2870,5 +2870,28 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-29T09:50:36+00:00"
+ },
+ "ending:sea-of-thieves": {
+  "tweet": "",
+  "title": "Festive Gift",
+  "set": "festive-gift",
+  "replied": "discord only",
+  "posted": "2026-12-29T10:00:42+00:00"
+ },
+ "xending:sea-of-thieves": {
+  "tweet": "2137851297617350760",
+  "title": "Festive Gift",
+  "set": "festive-gift",
+  "sets": [
+   "festive-gift",
+   "festive-skull"
+  ],
+  "titles": [
+   "Festive Gift",
+   "Festive Skull"
+  ],
+  "posted": "2026-12-29T10:00:44+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
