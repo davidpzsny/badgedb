@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:50:41Z",
+ "updated": "2026-12-29T18:55:34Z",
  "badges": [
   {
    "id": "01MA2D72HW5F0B1FFR0HW6W2T7",
@@ -1757,6 +1757,14 @@
    "css": "radial-gradient(circle, #9C9C9CFF 10.0%, #C2B200FF 30.0%, #C16610FF 50.0%, #2E3385FF 85.0%)",
    "shadow": "drop-shadow(0px 0px 0.1px #3836ABFF)",
    "slug": "sparkler-oa"
+  },
+  {
+   "id": "01MB1JDYTSAZS3A8WN73BGQ1ZW",
+   "name": "Sienna Emerald oA",
+   "added": "2026-12-29",
+   "css": "radial-gradient(circle, #FBFF00FF 0%, #FFA200FF 29.0%, #00FF7BFF 52.0%, #4DFBFEFF 70.0%, #009DFFFF 100.0%)",
+   "shadow": "drop-shadow(0px 0px 0.1px #008A4EFF)",
+   "slug": "sienna-emerald-oa"
   },
   {
    "id": "01MB1319HM6HPEZQ84XA682J6Z",
