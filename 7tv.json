@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:55:34Z",
+ "updated": "2026-12-29T19:00:46Z",
  "badges": [
   {
    "id": "01MA2D72HW5F0B1FFR0HW6W2T7",
@@ -1760,11 +1760,11 @@
   },
   {
    "id": "01MB1JDYTSAZS3A8WN73BGQ1ZW",
-   "name": "Sienna Emerald oA",
+   "name": "Sienna Isle oA",
    "added": "2026-12-29",
    "css": "radial-gradient(circle, #FBFF00FF 0%, #FFA200FF 29.0%, #00FF7BFF 52.0%, #4DFBFEFF 70.0%, #009DFFFF 100.0%)",
    "shadow": "drop-shadow(0px 0px 0.1px #008A4EFF)",
-   "slug": "sienna-emerald-oa"
+   "slug": "sienna-isle-oa"
   },
   {
    "id": "01MB1319HM6HPEZQ84XA682J6Z",
