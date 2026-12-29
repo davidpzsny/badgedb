@@ -144,34 +144,6 @@ CATEGORIES:The Blood of Dawnwalker
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wardogs-start@badgedatabase.com
-DTSTAMP:20260903T180000Z
-DTSTART:20260903T180000Z
-DTEND:20260903T181500Z
-SUMMARY:Starts: WARDOGS
-DESCRIPTION:WARDOGS (WARDOG\, WARLORD) starts at Sep 3\, 18:00 UTC.\n\nWA
- RDOG: Watch 30 minutes in the category.\nWARLORD: Subscribe (Tier 1) or 
- gift a Tier 1 sub in the category.\n\nAll badge events: https://badgedat
- abase.com/timeline/
-URL:https://badgedatabase.com/timeline/
-CATEGORIES:WARDOGS
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wardogs-end@badgedatabase.com
-DTSTAMP:20260930T175900Z
-DTSTART:20260930T175900Z
-DTEND:20260930T181400Z
-SUMMARY:Ends: WARDOGS
-DESCRIPTION:WARDOGS (WARDOG\, WARLORD) ends at Sep 30\, 17:59 UTC.\n\nWAR
- DOG: Watch 30 minutes in the category.\nWARLORD: Subscribe (Tier 1) or g
- ift a Tier 1 sub in the category.\n\nAll badge events: https://badgedata
- base.com/timeline/
-URL:https://badgedatabase.com/timeline/
-CATEGORIES:WARDOGS
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dragonwilds-start@badgedatabase.com
 DTSTAMP:20260915T120000Z
 DTSTART:20260915T120000Z
