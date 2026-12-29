@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:45:41Z",
+ "updated": "2026-12-29T22:10:34Z",
  "badges": [
   {
    "id": "01MA2D72HW5F0B1FFR0HW6W2T7",
@@ -1797,6 +1797,14 @@
    "css": "radial-gradient(circle, #A8E9FFFF 25.0%, #06EDFEFF 50.0%, #2A3F65FF 70.0%, #373A7BFF 100.0%)",
    "shadow": "drop-shadow(0px 0px 1.0px #002942FF)",
    "slug": "frost-cavern-oa"
+  },
+  {
+   "id": "01MB1XNMH9WAXRAWM1NA94YBWQ",
+   "name": "Fondue oA",
+   "added": "2026-12-29",
+   "css": "repeating-radial-gradient(ellipse, #FFFFFFFF 0%, #FFAC38FF 15.0%, #BB7658FF 21.0%, #FFFFFFFF 40.0%)",
+   "shadow": "drop-shadow(0px 0px 1.1px #FF8800FF)",
+   "slug": "fondue-oa"
   },
   {
    "id": "01MB1Q1AAN02TNGEP017AMGCCY",
