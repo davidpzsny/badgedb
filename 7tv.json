@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:25:33Z",
+ "updated": "2026-12-29T17:20:41Z",
  "badges": [
   {
    "id": "01MA2D72HW5F0B1FFR0HW6W2T7",
@@ -1710,6 +1710,14 @@
   }
  ],
  "paints": [
+  {
+   "id": "01MB1CZZFS6CEZ9BW2Y9ZAF2SK",
+   "name": "Sparkler oA",
+   "added": "2026-12-29",
+   "css": "radial-gradient(circle, #9C9C9CFF 10.0%, #C2B200FF 30.0%, #C16610FF 50.0%, #2E3385FF 85.0%)",
+   "shadow": "drop-shadow(0px 0px 0.1px #3836ABFF)",
+   "slug": "sparkler-oa"
+  },
   {
    "id": "01MB1319HM6HPEZQ84XA682J6Z",
    "name": "Midnight Countdown Z",
