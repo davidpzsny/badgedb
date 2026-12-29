@@ -172,32 +172,6 @@ CATEGORIES:WARDOGS
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:nopixel-start@badgedatabase.com
-DTSTAMP:20260908T040000Z
-DTSTART:20260908T040000Z
-DTEND:20260908T041500Z
-SUMMARY:Starts: nopixel V
-DESCRIPTION:nopixel V (nopixel V Launch) starts at Sep 8\, 04:00 UTC.\n\n
- nopixel V Launch: Subscribe (Tier 1) or gift a Tier 1 sub in the categor
- y.\n\nAll badge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/nopixel-v-launch/
-CATEGORIES:Grand Theft Auto V
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:nopixel-end@badgedatabase.com
-DTSTAMP:20260930T035900Z
-DTSTART:20260930T035900Z
-DTEND:20260930T041400Z
-SUMMARY:Ends: nopixel V
-DESCRIPTION:nopixel V (nopixel V Launch) ends at Sep 30\, 03:59 UTC.\n\nn
- opixel V Launch: Subscribe (Tier 1) or gift a Tier 1 sub in the category
- .\n\nAll badge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/nopixel-v-launch/
-CATEGORIES:Grand Theft Auto V
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dragonwilds-start@badgedatabase.com
 DTSTAMP:20260915T120000Z
 DTSTART:20260915T120000Z
