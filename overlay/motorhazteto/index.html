@@ -154,6 +154,8 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
   background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 34'><path d='M5 26c2-13 10-21 19-21 7 0 11 5 11 10 0 6-5 9-10 10-7 1-13 1-20 1z' fill='%23E23B3B'/><ellipse cx='34' cy='28' rx='6' ry='5.5' fill='%23fff'/><rect x='2' y='24' width='30' height='8' rx='4' fill='%23fff'/></svg>") center/contain no-repeat;
   transform:rotate(-14deg);filter:drop-shadow(0 2px 4px rgba(0,0,0,.5))}
 
+.win.still{-webkit-mask-image:none;mask-image:none}
+.nonew{padding:22px 18px;border:1px solid #232327;border-radius:8px;background:#111114;color:#8d8d96;font-size:18px;line-height:1.4;text-align:center}
 /* a string of lights over the wordmark, December only */
 .xmas .wm{position:relative}
 .xmas .wm::before,.xmas .wm::after{content:"";position:absolute;left:-18px;top:-20px;width:calc(100% + 36px);height:28px;
@@ -229,7 +231,7 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 </div>
 
 <script>
-const OVERLAY_V = "2026-12-22.1";
+const OVERLAY_V = "2026-12-31.1";
 // footer: the X handle and the Discord invite take turns every 8 seconds
 setInterval(() => { document.getElementById('socX').classList.toggle('off'); document.getElementById('socDc').classList.toggle('off'); }, 8000);   // bump together with version.json after every change
 
@@ -454,7 +456,7 @@ function siteItems(now){                      // every badge set added in the la
   const badges = site.badges; if(!badges) return null;
   const pop = site.pop || {}, sdb = site.sdb || {}, byImg = evByImg(), cutoff = now - 14 * 864e5;
   const list = badges.filter(b => b.added && Date.parse(b.added) >= cutoff && !NOT_LISTED.has(b.set)).sort((a, b) => b.added.localeCompare(a.added));
-  if(!list.length) return null;
+  if(!list.length) return [];                 // the site is up, there is just nothing new
   const state = ev => !ev ? '' : !ev.start || now < Date.parse(ev.start) ? 'soon' : ev.end && now > Date.parse(ev.end) ? 'ended' : 'now';
   return list.map(b => { const e = b.imgs.map(i => byImg[i]).find(Boolean);
     const cost = e && e.b.cost && e.b.cost !== 'na' ? e.b.cost : b.free ? 'free' : '';
@@ -620,11 +622,11 @@ function autoAvailable(now){
    clock and countdowns are updated in place every second ---------- */
 const lastSig = {};
 function setList(id, html){ if(lastSig[id] !== html){ lastSig[id] = html; $(id).innerHTML = html; return true; } return false; }
-/* scrolling columns: a steady speed in pixels per second, whatever the length of the list. The events columns stand
-   still when everything fits; "Added in the last 14 days" always moves, slower. When the content changes (a new badge,
+/* scrolling columns: a steady speed in pixels per second, whatever the length of the list. A column stands
+   still when everything fits, "Added in the last 14 days" too. When the content changes (a new badge,
    user counts, an event starting) a list keeps its place instead of jumping. */
 const ROLL_SPEED = { items: 18, eventsA: 30, eventsB: 30 };
-const ROLL_ALWAYS = { items: true };               // keeps moving even when the whole list fits in the column
+const ROLL_ALWAYS = {};                            // ids listed here keep moving even when the whole list fits in the column
 const ROLL_START = { eventsB: 0.5 };                 // the second events column starts half a turn ahead
 const roll = {};                                     // id -> { html, h }
 function rollOffset(id, el){                         // how far (px) the column has scrolled within one copy
@@ -642,7 +644,9 @@ function setRoll(id, html, force){
   el.style.animation = 'none'; el.innerHTML = html;
   const h = el.scrollHeight, win = el.parentElement.clientHeight;
   roll[id] = { html, h: 0, n: 1 };
-  if(!h || (h <= win && !ROLL_ALWAYS[id])) return;   // everything fits: stand still
+  const still = !h || (h <= win && !ROLL_ALWAYS[id]);
+  el.parentElement.classList.toggle('still', still);  // no fade on the edges when nothing moves
+  if(still) return;                                  // everything fits: stand still
   const n = Math.ceil(win / h) + 1;
   el.innerHTML = html.repeat(n);                     // enough copies to fill the column all the way round
   roll[id].h = h; roll[id].n = n;
@@ -704,7 +708,7 @@ function render(){
   setRoll('eventsB', visible.slice(half).map(eventCard).join(''));
 
   const items = siteItems(now) || ITEMS;
-  setRoll('items', items.map(it => itemCard(it, now)).join(''));
+  setRoll('items', items.length ? items.map(it => itemCard(it, now)).join('') : '<div class="nonew">No new badges in the last 14 days</div>');
 
   const isActive = k => !!(bySlot[k] && bySlot[k].status === 'ACTIVE'), isSoon = k => !!(bySlot[k] && bySlot[k].status === 'UPCOMING');
   const evStart = k => { const e = evList.find(x => x.slot === k); return e && e.start ? Date.parse(e.start) : null; };
