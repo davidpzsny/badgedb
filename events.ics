@@ -116,34 +116,6 @@ URL:https://badgedatabase.com/badges/mouseathon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dawnwalker-start@badgedatabase.com
-DTSTAMP:20260903T000000Z
-DTSTART:20260903T000000Z
-DTEND:20260903T001500Z
-SUMMARY:Starts: The Blood of Dawnwalker Launch
-DESCRIPTION:The Blood of Dawnwalker Launch (Launch\, Supporter) starts at
-  Sep 3\, 00:00 UTC.\n\nLaunch: Watch 60 minutes in the category.\nSuppor
- ter: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll bad
- ge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/timeline/
-CATEGORIES:The Blood of Dawnwalker
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dawnwalker-end@badgedatabase.com
-DTSTAMP:20260930T235800Z
-DTSTART:20260930T235800Z
-DTEND:20261001T001300Z
-SUMMARY:Ends: The Blood of Dawnwalker Launch
-DESCRIPTION:The Blood of Dawnwalker Launch (Launch\, Supporter) ends at S
- ep 30\, 23:58 UTC.\n\nLaunch: Watch 60 minutes in the category.\nSupport
- er: Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badg
- e events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/timeline/
-CATEGORIES:The Blood of Dawnwalker
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dragonwilds-start@badgedatabase.com
 DTSTAMP:20260915T120000Z
 DTSTART:20260915T120000Z
