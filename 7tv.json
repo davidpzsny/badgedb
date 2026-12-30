@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:05:31Z",
+ "updated": "2026-12-30T02:25:29Z",
  "badges": [
   {
    "id": "01MA2D72HW5F0B1FFR0HW6W2T7",
@@ -1717,6 +1717,14 @@
    "css": "repeating-linear-gradient(121deg, #5733E6FF 0%, #231B98FF 10.0%, #581237FF 11.0%, #BD008AFF 21.0%)",
    "shadow": "drop-shadow(0px 0px 0.1px #5719A3FF)",
    "slug": "tyrian-oa"
+  },
+  {
+   "id": "01MB2C6071YB05F6VR6AGPNB4A",
+   "name": "Omega oA",
+   "added": "2026-12-30",
+   "css": "linear-gradient(0deg, #FFFFFFFF 19.0%, #00F0CBFF 46.0%, #444F5FFF 51.0%, #FFFFFFFF 100.0%)",
+   "shadow": "drop-shadow(0px 1.0px 0.1px #292929FF)",
+   "slug": "omega-oa"
   },
   {
    "id": "01MB1VZTC87P7PD8VRB2NTK6R9",
