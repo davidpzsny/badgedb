@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-30T12:45:34Z",
+ "updated": "2026-12-30T12:50:36Z",
  "badges": [
-  {
-   "id": "01MB3AC60N92F88R673QZK174M",
-   "name": "Sky Pops Sunset",
-   "desc": "Sky Pops Sunset",
-   "tags": [
-    "sky",
-    "orange",
-    "star",
-    "new-years",
-    "2027"
-   ],
-   "added": "2026-12-30",
-   "slug": "sky-pops-sunset"
-  },
   {
    "id": "01MB3AGGA3Y7E3G8GXQ5F0KPES",
    "name": "Sky Pops",
@@ -28,6 +14,20 @@
    ],
    "added": "2026-12-30",
    "slug": "sky-pops"
+  },
+  {
+   "id": "01MB3AC60N92F88R673QZK174M",
+   "name": "Shooting Star",
+   "desc": "Shooting Star",
+   "tags": [
+    "sky",
+    "orange",
+    "star",
+    "new-years",
+    "2027"
+   ],
+   "added": "2026-12-30",
+   "slug": "shooting-star"
   },
   {
    "id": "01MB37DAC8RBFJRQFTN7D46DM4",
