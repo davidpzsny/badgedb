@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-30T02:25:29Z",
+ "updated": "2026-12-30T10:20:37Z",
  "badges": [
+  {
+   "id": "01MB37DAC8RBFJRQFTN7D46DM4",
+   "name": "New Year 2027",
+   "desc": "New years badge for 2027",
+   "tags": [
+    "2027",
+    "new_years",
+    "shop",
+    "event"
+   ],
+   "added": "2026-12-30",
+   "slug": "new-year-2027"
+  },
   {
    "id": "01MA2D72HW5F0B1FFR0HW6W2T7",
    "name": "Swag Santa",
