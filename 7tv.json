@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T11:45:35Z",
+ "updated": "2026-12-30T11:50:36Z",
  "badges": [
   {
    "id": "01MB3AGGA3Y7E3G8GXQ5F0KPES",
-   "name": "Sky Pops Sunset Badge V2",
-   "desc": "Sky Pops Sunset Badge V2",
+   "name": "Shooting Star Alt",
+   "desc": "Shooting Star Alt",
    "tags": [
     "sky",
     "purple",
@@ -13,12 +13,12 @@
     "new-years"
    ],
    "added": "2026-12-30",
-   "slug": "sky-pops-sunset-badge-v2"
+   "slug": "shooting-star-alt"
   },
   {
    "id": "01MB3AC60N92F88R673QZK174M",
-   "name": "Sky Pops Sunset Badge",
-   "desc": "Sky Pops Sunset Badge",
+   "name": "Shooting Star",
+   "desc": "Shooting Star",
    "tags": [
     "sky",
     "orange",
@@ -27,12 +27,12 @@
     "2027"
    ],
    "added": "2026-12-30",
-   "slug": "sky-pops-sunset-badge"
+   "slug": "shooting-star"
   },
   {
    "id": "01MB37DAC8RBFJRQFTN7D46DM4",
-   "name": "New Year 2027",
-   "desc": "New years badge for 2027",
+   "name": "Midnight Celebration",
+   "desc": "New years badge for 2027 named Midnight Celebration",
    "tags": [
     "2027",
     "new_years",
@@ -40,7 +40,7 @@
     "event"
    ],
    "added": "2026-12-30",
-   "slug": "new-year-2027"
+   "slug": "midnight-celebration"
   },
   {
    "id": "01MA2D72HW5F0B1FFR0HW6W2T7",
