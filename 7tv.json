@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:15:35Z",
+ "updated": "2026-12-30T11:45:35Z",
  "badges": [
   {
    "id": "01MB3AGGA3Y7E3G8GXQ5F0KPES",
@@ -1760,11 +1760,11 @@
    "slug": "tyrian-oa"
   },
   {
-   "id": "01MB3AEW8V4M6KK35RX329X041",
+   "id": "01MB3C510B6X23QXNQFJCJ3GHY",
    "name": "Sky Pops Sunset V2",
    "added": "2026-12-30",
-   "css": "url(https://cdn.7tv.app/paint/01MB3AEW8V4M6KK35RX329X041/layer/01MB3AEW8V7N65WRZ35X72VS1D/4x.webp)",
-   "shadow": "drop-shadow(0px 1.0px 1.0px #4D1236FF) drop-shadow(0px 0px 5.0px #E2527C99)",
+   "css": "url(https://cdn.7tv.app/paint/01MB3C510B6X23QXNQFJCJ3GHY/layer/01MB3C510B82T4C50DAQZ05PTG/4x.webp)",
+   "shadow": "drop-shadow(0px 1.0px 1.0px #12032BFF) drop-shadow(0px 0px 5.0px #8A4DFFFF)",
    "slug": "sky-pops-sunset-v2"
   },
   {
