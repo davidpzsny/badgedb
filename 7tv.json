@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:05:29Z",
+ "updated": "2026-12-30T18:10:34Z",
  "badges": [
   {
    "id": "01MB3AGGA3Y7E3G8GXQ5F0KPES",
@@ -1808,14 +1808,6 @@
    "slug": "unnamed-paint4"
   },
   {
-   "id": "01MB1HZ3XNT7337715NX0G2KYG",
-   "name": "Unnamed Paint3",
-   "added": "2026-12-29",
-   "css": "linear-gradient(90deg, )",
-   "shadow": "",
-   "slug": "unnamed-paint3"
-  },
-  {
    "id": "01MB1JDYTSAZS3A8WN73BGQ1ZW",
    "name": "Sienna Isle oA",
    "added": "2026-12-29",
@@ -1830,6 +1822,14 @@
    "css": "linear-gradient(0deg, #FFFFFFFF 19.0%, #00F0CBFF 46.0%, #444F5FFF 51.0%, #FFFFFFFF 100.0%)",
    "shadow": "drop-shadow(0px 1.0px 0.1px #292929FF)",
    "slug": "omega"
+  },
+  {
+   "id": "01MB1HZ3XNT7337715NX0G2KYG",
+   "name": "New Years",
+   "added": "2026-12-29",
+   "css": "radial-gradient(circle, #45518CFF 0%, #6A4186FF 30.0%, #CD4293FF 50.0%, #FFB36BFF 100.0%)",
+   "shadow": "drop-shadow(0px 0px 0.1px #20267EFF)",
+   "slug": "new-years"
   },
   {
    "id": "01MB1319HM6HPEZQ84XA682J6Z",
