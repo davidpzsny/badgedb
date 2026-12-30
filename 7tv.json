@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:10:34Z",
+ "updated": "2026-12-30T18:15:39Z",
  "badges": [
   {
    "id": "01MB3AGGA3Y7E3G8GXQ5F0KPES",
@@ -1792,22 +1792,6 @@
    "slug": "winter-frost-oa"
   },
   {
-   "id": "01MB1HZHVE1BBX0WED14DJA600",
-   "name": "Unnamed Paint5",
-   "added": "2026-12-29",
-   "css": "linear-gradient(90deg, )",
-   "shadow": "",
-   "slug": "unnamed-paint5"
-  },
-  {
-   "id": "01MB1HZA1SVK5CGP4ZKQJKFQFX",
-   "name": "Unnamed Paint4",
-   "added": "2026-12-29",
-   "css": "linear-gradient(90deg, )",
-   "shadow": "",
-   "slug": "unnamed-paint4"
-  },
-  {
    "id": "01MB1JDYTSAZS3A8WN73BGQ1ZW",
    "name": "Sienna Isle oA",
    "added": "2026-12-29",
@@ -1872,6 +1856,14 @@
    "slug": "frost-cavern"
   },
   {
+   "id": "01MB1HZA1SVK5CGP4ZKQJKFQFX",
+   "name": "Forestry",
+   "added": "2026-12-29",
+   "css": "linear-gradient(80deg, #C9F3D7FF 0%, #9CE3B3FF 25.0%, #6FD38DFF 50.0%, #64B979FF 70.0%, #429E55FF 100.0%)",
+   "shadow": "drop-shadow(0px 0px 4.0px #0FE677FF)",
+   "slug": "forestry"
+  },
+  {
    "id": "01MB1XNMH9WAXRAWM1NA94YBWQ",
    "name": "Fondue oA",
    "added": "2026-12-29",
@@ -1886,6 +1878,14 @@
    "css": "repeating-linear-gradient(57deg, #4A9659FF 0%, #F7F7F7FF 5.0%, #1D7270FF 10.0%, #6DCA95FF 15.0%, #34B785FF 20.0%)",
    "shadow": "drop-shadow(0px 0px 4.0px #19432FFF)",
    "slug": "evergreen-oa"
+  },
+  {
+   "id": "01MB1HZHVE1BBX0WED14DJA600",
+   "name": "Chocolate",
+   "added": "2026-12-29",
+   "css": "url(https://cdn.7tv.app/paint/01MB1HZHVE1BBX0WED14DJA600/layer/01MB42F6W9DR0K0QE85CCY6ZP1/4x.webp)",
+   "shadow": "drop-shadow(0px 0px 0.1px #573725FF)",
+   "slug": "chocolate"
   },
   {
    "id": "01MB1301HRBF1KYXD5YT0T7D5F",
