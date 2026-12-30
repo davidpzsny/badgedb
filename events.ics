@@ -36,38 +36,6 @@ URL:https://badgedatabase.com/timeline/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:pokemon-start@badgedatabase.com
-DTSTAMP:20260824T170000Z
-DTSTART:20260824T170000Z
-DTEND:20260824T171500Z
-SUMMARY:Starts: Pokémon First Partners Collection
-DESCRIPTION:Pokémon First Partners Collection (Pichu\, Bulbasaur\, Charm
- ander\, Squirtle) starts at Aug 24\, 17:00 UTC.\n\nPichu: Watch 20 minut
- es a day for 3 days.\nBulbasaur: Sub / gift sub\, or watch 20 min a day 
- for 3 days (1 in 3 chance).\nCharmander: Sub / gift sub\, or watch 20 mi
- n a day for 3 days (1 in 3 chance).\nSquirtle: Sub / gift sub\, or watch
-  20 min a day for 3 days (1 in 3 chance).\n\nAll badge events: https://b
- adgedatabase.com/timeline/
-URL:https://badgedatabase.com/timeline/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:pokemon-end@badgedatabase.com
-DTSTAMP:20261001T070000Z
-DTSTART:20261001T070000Z
-DTEND:20261001T071500Z
-SUMMARY:Ends: Pokémon First Partners Collection
-DESCRIPTION:Pokémon First Partners Collection (Pichu\, Bulbasaur\, Charm
- ander\, Squirtle) ends at Oct 1\, 07:00 UTC.\n\nPichu: Watch 20 minutes 
- a day for 3 days.\nBulbasaur: Sub / gift sub\, or watch 20 min a day for
-  3 days (1 in 3 chance).\nCharmander: Sub / gift sub\, or watch 20 min a
-  day for 3 days (1 in 3 chance).\nSquirtle: Sub / gift sub\, or watch 20
-  min a day for 3 days (1 in 3 chance).\n\nAll badge events: https://badg
- edatabase.com/timeline/
-URL:https://badgedatabase.com/timeline/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:subtember-start@badgedatabase.com
 DTSTAMP:20260828T170000Z
 DTSTART:20260828T170000Z
@@ -89,30 +57,6 @@ DESCRIPTION:SUBtember 2026 (SUBtember 2026) ends at Oct 1\, 17:00 UTC.\n\
  nSUBtember 2026: Subscribe\, gift a sub\, or cheer a single Bit anywhere
  .\n\nAll badge events: https://badgedatabase.com/timeline/
 URL:https://badgedatabase.com/badges/subtember-2026/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mouseathon-start@badgedatabase.com
-DTSTAMP:20260901T080000Z
-DTSTART:20260901T080000Z
-DTEND:20260901T081500Z
-SUMMARY:Starts: Mouseathon
-DESCRIPTION:Mouseathon (Mouseathon) starts at Sep 1\, 08:00 UTC.\n\nMouse
- athon: Watch ironmouse for 15 minutes.\n\nAll badge events: https://badg
- edatabase.com/timeline/
-URL:https://badgedatabase.com/badges/mouseathon/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mouseathon-end@badgedatabase.com
-DTSTAMP:20261001T070000Z
-DTSTART:20261001T070000Z
-DTEND:20261001T071500Z
-SUMMARY:Ends: Mouseathon
-DESCRIPTION:Mouseathon (Mouseathon) ends at Oct 1\, 07:00 UTC.\n\nMouseat
- hon: Watch ironmouse for 15 minutes.\n\nAll badge events: https://badged
- atabase.com/timeline/
-URL:https://badgedatabase.com/badges/mouseathon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
