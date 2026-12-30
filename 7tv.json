@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:55:35Z",
+ "updated": "2026-12-30T18:05:29Z",
  "badges": [
   {
    "id": "01MB3AGGA3Y7E3G8GXQ5F0KPES",
@@ -1816,28 +1816,20 @@
    "slug": "unnamed-paint3"
   },
   {
-   "id": "01MB1HYY01J3QVCEBFEF8FE7HD",
-   "name": "Unnamed Paint2",
-   "added": "2026-12-29",
-   "css": "linear-gradient(90deg, )",
-   "shadow": "",
-   "slug": "unnamed-paint2"
-  },
-  {
-   "id": "01MB1HYPE5HWR4P951TSF5N4DT",
-   "name": "Unnamed Paint1",
-   "added": "2026-12-29",
-   "css": "linear-gradient(90deg, )",
-   "shadow": "",
-   "slug": "unnamed-paint1"
-  },
-  {
    "id": "01MB1JDYTSAZS3A8WN73BGQ1ZW",
    "name": "Sienna Isle oA",
    "added": "2026-12-29",
    "css": "radial-gradient(circle, #FBFF00FF 0%, #FFA200FF 29.0%, #00FF7BFF 52.0%, #4DFBFEFF 70.0%, #001EFFFF 100.0%)",
    "shadow": "drop-shadow(0px 0px 0.1px #008A4EFF)",
    "slug": "sienna-isle-oa"
+  },
+  {
+   "id": "01MB1HYPE5HWR4P951TSF5N4DT",
+   "name": "Omega",
+   "added": "2026-12-29",
+   "css": "linear-gradient(0deg, #FFFFFFFF 19.0%, #00F0CBFF 46.0%, #444F5FFF 51.0%, #FFFFFFFF 100.0%)",
+   "shadow": "drop-shadow(0px 1.0px 0.1px #292929FF)",
+   "slug": "omega"
   },
   {
    "id": "01MB1319HM6HPEZQ84XA682J6Z",
@@ -1870,6 +1862,14 @@
    "css": "radial-gradient(circle, #A8E9FFFF 25.0%, #06EDFEFF 50.0%, #2A3F65FF 70.0%, #373A7BFF 100.0%)",
    "shadow": "drop-shadow(0px 0px 1.0px #002942FF)",
    "slug": "frost-cavern-oa"
+  },
+  {
+   "id": "01MB1HYY01J3QVCEBFEF8FE7HD",
+   "name": "Frost Cavern",
+   "added": "2026-12-29",
+   "css": "radial-gradient(circle, #A8E9FFFF 25.0%, #06EDFEFF 50.0%, #2A3F65FF 70.0%, #373A7BFF 100.0%)",
+   "shadow": "drop-shadow(0px 0px 1.0px #002942FF)",
+   "slug": "frost-cavern"
   },
   {
    "id": "01MB1XNMH9WAXRAWM1NA94YBWQ",
