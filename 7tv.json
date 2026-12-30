@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:15:39Z",
+ "updated": "2026-12-30T20:10:41Z",
  "badges": [
   {
    "id": "01MB3AGGA3Y7E3G8GXQ5F0KPES",
@@ -1817,19 +1817,19 @@
   },
   {
    "id": "01MB1319HM6HPEZQ84XA682J6Z",
-   "name": "Midnight Countdown Z",
+   "name": "Midnight Countdown",
    "added": "2026-12-29",
    "css": "linear-gradient(90deg, #4F6BFFFF 0%, #9B5CFFFF 25.0%, #FFD54FFF 50.0%, #9B5CFFFF 75.0%, #4F6BFFFF 100.0%)",
    "shadow": "drop-shadow(0.5px 0.5px 1.0px #4C00FFFF)",
-   "slug": "midnight-countdown-z"
+   "slug": "midnight-countdown"
   },
   {
    "id": "01MB130P2E102F4Q3D5Q5RZVC7",
-   "name": "Metallic Snow Z",
+   "name": "Metallic Snow",
    "added": "2026-12-29",
    "css": "linear-gradient(90deg, #324A5FFF 0%, #E2E9ECFF 25.0%, #A9BCC6FF 50.0%, #5F7A8AFF 75.0%, #F7F4ECFF 100.0%)",
    "shadow": "drop-shadow(0.5px 0.5px 1.0px #19448AFF)",
-   "slug": "metallic-snow-z"
+   "slug": "metallic-snow"
   },
   {
    "id": "01MB1M1FYXXKPQ692RPB3BB227",
@@ -1889,11 +1889,11 @@
   },
   {
    "id": "01MB1301HRBF1KYXD5YT0T7D5F",
-   "name": "Champagne Stripes Z",
+   "name": "Champagne Stripes",
    "added": "2026-12-29",
    "css": "linear-gradient(115deg, #BB8E2EFF 0%, #BB8E2EFF 12.5%, #E8DD84FF 12.5%, #E8DD84FF 25.0%, #EDE6ADFF 25.0%, #EDE6ADFF 37.5%, #FFD966FF 37.5%, #FFD966FF 50.0%, #BB8E2EFF 50.0%, #BB8E2EFF 62.5%, #E8DD84FF 62.5%, #E8DD84FF 75.0%, #EDE6ADFF 75.0%, #EDE6ADFF 87.5%, #FFD966FF 87.5%, #FFD966FF 100.0%)",
    "shadow": "drop-shadow(0.5px 0.5px 1.0px #5C3B00FF)",
-   "slug": "champagne-stripes-z"
+   "slug": "champagne-stripes"
   },
   {
    "id": "01MAFSHJMW07S23GKT2TMA7F1H",
