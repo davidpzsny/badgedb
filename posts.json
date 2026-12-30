@@ -2893,5 +2893,56 @@
   "posted": "2026-12-29T10:00:44+00:00",
   "replied": true,
   "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "ending:dungeons-and-dragons": {
+  "tweet": "",
+  "title": "D&D Red Dragon",
+  "set": "dnd-red-dragon",
+  "replied": "discord only",
+  "posted": "2026-12-30T08:00:41+00:00"
+ },
+ "ending:nioh-3": {
+  "tweet": "",
+  "title": "Chijiko",
+  "set": "chijiko",
+  "replied": "discord only",
+  "posted": "2026-12-30T08:00:41+00:00"
+ },
+ "ending:ace-combat-8-tasha": {
+  "tweet": "",
+  "title": "ACE COMBAT 8 Tasha",
+  "set": "ace-combat-8-tasha",
+  "replied": "discord only",
+  "posted": "2026-12-30T08:00:41+00:00"
+ },
+ "xending:dungeons-and-dragons": {
+  "tweet": "2138183510750007708",
+  "title": "D&D Red Dragon",
+  "set": "dnd-red-dragon",
+  "sets": [
+   "dnd-red-dragon",
+   "dnd-mimic"
+  ],
+  "titles": [
+   "D&D Red Dragon",
+   "D&D Mimic"
+  ],
+  "posted": "2026-12-30T08:00:50+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "xending:nioh-3": {
+  "tweet": "2138183516756275332",
+  "title": "Chijiko",
+  "set": "chijiko",
+  "sets": [
+   "chijiko"
+  ],
+  "titles": [
+   "Chijiko"
+  ],
+  "posted": "2026-12-30T08:00:51+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
