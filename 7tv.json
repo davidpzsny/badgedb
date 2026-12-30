@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:10:34Z",
+ "updated": "2026-12-30T00:05:31Z",
  "badges": [
   {
    "id": "01MA2D72HW5F0B1FFR0HW6W2T7",
@@ -1710,6 +1710,14 @@
   }
  ],
  "paints": [
+  {
+   "id": "01MB246KPQWNMA68A9JKEPBPBS",
+   "name": "Tyrian oA",
+   "added": "2026-12-30",
+   "css": "repeating-linear-gradient(121deg, #5733E6FF 0%, #231B98FF 10.0%, #581237FF 11.0%, #BD008AFF 21.0%)",
+   "shadow": "drop-shadow(0px 0px 0.1px #5719A3FF)",
+   "slug": "tyrian-oa"
+  },
   {
    "id": "01MB1VZTC87P7PD8VRB2NTK6R9",
    "name": "Winter Frost oA",
