@@ -231,7 +231,7 @@ html,body{margin:0;padding:0;background:#000;overflow:hidden}
 </div>
 
 <script>
-const OVERLAY_V = "2026-12-31.1";
+const OVERLAY_V = "2026-12-31.2";
 // footer: the X handle and the Discord invite take turns every 8 seconds
 setInterval(() => { document.getElementById('socX').classList.toggle('off'); document.getElementById('socDc').classList.toggle('off'); }, 8000);   // bump together with version.json after every change
 
@@ -788,7 +788,12 @@ setInterval(checkVersion, 30000); setTimeout(checkVersion, 5000);
     box.appendChild(f);
   }
   document.body.appendChild(box);
+  const off = setInterval(() => {               // the stream never reloads the page, so take it down here too
+    const n = new Date(); if(n.getMonth() === 11 || (n.getMonth() === 0 && n.getDate() <= 2)) return;
+    box.remove(); document.body.classList.remove('xmas'); clearInterval(off);
+  }, 6e4);
 })();
 </script>
+<script src="../fireworks.js?v=1"></script>
 </body>
 </html>
