@@ -2963,5 +2963,54 @@
   "login": "badge_db",
   "event": "",
   "posted": "2026-12-30T14:15:32+00:00"
+ },
+ "ending:marvel-rivals-2": {
+  "tweet": "",
+  "title": "Marvel Rivals Frogjolnir",
+  "set": "marvel-rivals-frogjolnir",
+  "replied": "discord only",
+  "posted": "2026-12-31T08:00:36+00:00"
+ },
+ "ending:elden-q4": {
+  "tweet": "",
+  "title": "St Trina",
+  "set": "st-trina",
+  "replied": "discord only",
+  "posted": "2026-12-31T08:00:36+00:00"
+ },
+ "ending:bonus-round-2026": {
+  "tweet": "",
+  "title": "Epic Gifter 2026",
+  "set": "epic-gifter-2026",
+  "replied": "discord only",
+  "posted": "2026-12-31T08:00:36+00:00"
+ },
+ "xending:marvel-rivals-2": {
+  "tweet": "2138545883243540991",
+  "title": "Marvel Rivals Frogjolnir",
+  "set": "marvel-rivals-frogjolnir",
+  "sets": [
+   "marvel-rivals-frogjolnir"
+  ],
+  "titles": [
+   "Marvel Rivals Frogjolnir"
+  ],
+  "posted": "2026-12-31T08:00:46+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "xending:elden-q4": {
+  "tweet": "2138545888675147982",
+  "title": "St Trina",
+  "set": "st-trina",
+  "sets": [
+   "st-trina"
+  ],
+  "titles": [
+   "St Trina"
+  ],
+  "posted": "2026-12-31T08:00:47+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }

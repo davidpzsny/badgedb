@@ -31,10 +31,6 @@
   "id": "1577566421725220965",
   "sig": "[{\"description\": \"\\u2022 Wartortle: Unlock Squirtle, then watch 20 minutes a day for 3 days.\\n\\u2022 Blastoise: Unlock Wartortle, then watch 20 minutes a day for 3 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/wartortle/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/wartortle/\"}, \"name\": \"Evolution for Squirtle\", \"scheduled_end_time\": \"2027-01-30T22:59:00Z\"}, \"2026-10-16T17:00:00Z\"]"
  },
- "ace-combat-8-tasha": {
-  "id": "1577615482557825065",
-  "sig": "[{\"description\": \"\\u2022 ACE COMBAT 8 Tasha: Subscribe or gift a Tier 1 sub in the ACE COMBAT 8: WINGS OF THEVE category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/ace-combat-8-tasha/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/ace-combat-8-tasha/\"}, \"name\": \"ACE COMBAT 8: WINGS OF THEVE\", \"scheduled_end_time\": \"2026-12-31T07:59:00Z\"}, \"2026-12-03T08:00:00Z\"]"
- },
  "arc-raiders": {
   "id": "1579531833148711027",
   "sig": "[{\"description\": \"\\u2022 ARC Duck: Subscribe (Tier 1) or gift a Tier 1 sub in the ARC Raiders category.\\n\\u2022 ARC Logo: Watch 30 minutes in the ARC Raiders category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/arc-duck/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/arc-duck/\"}, \"name\": \"Arc Raiders\", \"scheduled_end_time\": \"2027-01-05T10:59:00Z\"}, \"2026-12-08T11:00:00Z\"]"
@@ -42,10 +38,6 @@
  "twitch-recap-2026": {
   "id": "1579887962047381625",
   "sig": "[{\"description\": \"\\u2022 Purple Recap: Unlock Silver Recap, then watch 20 minutes a day for 2 days.\\n\\u2022 Silver Recap: View your 2026 Twitch Recap at twitch.tv/annual-recap.\\n\\u2022 Gold Recap: Unlock Purple Recap, then watch 20 minutes a day for 2 days.\\n\\nDetails and all dates: https://badgedatabase.com/badges/purple-recap/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/purple-recap/\"}, \"name\": \"Twitch Recap\", \"scheduled_end_time\": \"2027-01-08T14:00:00Z\"}, \"2026-12-08T14:00:00Z\"]"
- },
- "dungeons-and-dragons": {
-  "id": "1579962177186697430",
-  "sig": "[{\"description\": \"\\u2022 D&D Red Dragon: Watch 30 minutes on the dnd channel.\\n\\u2022 D&D Mimic: Subscribe (Tier 1) or gift a Tier 1 sub in the Dungeons & Dragons category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/dnd-red-dragon/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/dnd-red-dragon/\"}, \"name\": \"Dungeons & Dragons\", \"scheduled_end_time\": \"2026-12-31T07:58:00Z\"}, \"2026-12-09T20:00:00Z\"]"
  },
  "rust": {
   "id": "1579962180579885066",
@@ -78,10 +70,6 @@
  "bonus-round-2026": {
   "id": "1582176756909998251",
   "sig": "[{\"description\": \"\\u2022 Epic Gifter 2026: Reach Level 1 on a streamer's Gifting Counter by gifting Tier 1 subs.\\n\\u2022 Ultra Gifter 2026: Reach Level 6 on a streamer's Gifting Counter by gifting Tier 1 subs.\\n\\u2022 Ultimate Gifter 2026: Reach Level 9 on a streamer's Gifting Counter by gifting Tier 1 subs.\\n\\nDetails and all dates: https://badgedatabase.com/badges/epic-gifter-2026/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/epic-gifter-2026/\"}, \"name\": \"Bonus Round Gifter Badges\", \"scheduled_end_time\": \"2027-01-01T07:59:00Z\"}, \"2026-12-18T18:00:00Z\"]"
- },
- "nioh-3": {
-  "id": "1582695139149881405",
-  "sig": "[{\"description\": \"\\u2022 Chijiko: Subscribe or gift a Tier 1 sub in the Nioh 3 category.\\n\\nDetails and all dates: https://badgedatabase.com/badges/chijiko/\\nTimeline: https://badgedatabase.com/timeline/\", \"entity_metadata\": {\"location\": \"https://badgedatabase.com/badges/chijiko/\"}, \"name\": \"Nioh 3\", \"scheduled_end_time\": \"2026-12-31T07:58:00Z\"}, \"2026-12-17T05:00:00Z\"]"
  },
  "marvel-rivals-2": {
   "id": "1583082709050204313",
