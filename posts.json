@@ -3012,5 +3012,23 @@
   "posted": "2026-12-31T08:00:47+00:00",
   "replied": true,
   "reply": "Objective, channels and the exact end time: {url}"
+ },
+ "xending:bonus-round-2026": {
+  "tweet": "2138547042440130999",
+  "title": "Epic Gifter 2026",
+  "set": "epic-gifter-2026",
+  "sets": [
+   "epic-gifter-2026",
+   "ultra-gifter-2026",
+   "ultimate-gifter-2026"
+  ],
+  "titles": [
+   "Epic Gifter 2026",
+   "Ultra Gifter 2026",
+   "Ultimate Gifter 2026"
+  ],
+  "posted": "2026-12-31T08:05:22+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
