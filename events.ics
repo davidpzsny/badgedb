@@ -62,34 +62,6 @@ CATEGORIES:RuneScape: Dragonwilds
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:wsci-start@badgedatabase.com
-DTSTAMP:20260919T160000Z
-DTSTART:20260919T160000Z
-DTEND:20260919T161500Z
-SUMMARY:Starts: 2026 World Star Challengers Invitational
-DESCRIPTION:2026 World Star Challengers Invitational (WSCI 2026) starts a
- t Sep 19\, 16:00 UTC.\n\nWSCI 2026: Subscribe (Tier 1) or gift a Tier 1 
- sub to a participating League of Legends co-streamer. Prime subs don't c
- ount.\n\nAll badge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/wsci-2026/
-CATEGORIES:League of Legends
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:wsci-end@badgedatabase.com
-DTSTAMP:20261003T035900Z
-DTSTART:20261003T035900Z
-DTEND:20261003T041400Z
-SUMMARY:Ends: 2026 World Star Challengers Invitational
-DESCRIPTION:2026 World Star Challengers Invitational (WSCI 2026) ends at 
- Oct 3\, 03:59 UTC.\n\nWSCI 2026: Subscribe (Tier 1) or gift a Tier 1 sub
-  to a participating League of Legends co-streamer. Prime subs don't coun
- t.\n\nAll badge events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/wsci-2026/
-CATEGORIES:League of Legends
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:control-resonant-start@badgedatabase.com
 DTSTAMP:20260922T140000Z
 DTSTART:20260922T140000Z
