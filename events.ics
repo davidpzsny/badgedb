@@ -286,32 +286,6 @@ CATEGORIES:Metaphor: ReFantazio
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:big-walk-start@badgedatabase.com
-DTSTAMP:20260925T070000Z
-DTSTART:20260925T070000Z
-DTEND:20260925T071500Z
-SUMMARY:Starts: Big Walk
-DESCRIPTION:Big Walk (Big Walk) starts at Sep 25\, 07:00 UTC.\n\nBig Walk
- : Subscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge 
- events: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/big-walk/
-CATEGORIES:Big Walk
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:big-walk-end@badgedatabase.com
-DTSTAMP:20261004T065800Z
-DTSTART:20261004T065800Z
-DTEND:20261004T071300Z
-SUMMARY:Ends: Big Walk
-DESCRIPTION:Big Walk (Big Walk) ends at Oct 4\, 06:58 UTC.\n\nBig Walk: S
- ubscribe (Tier 1) or gift a Tier 1 sub in the category.\n\nAll badge eve
- nts: https://badgedatabase.com/timeline/
-URL:https://badgedatabase.com/badges/big-walk/
-CATEGORIES:Big Walk
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ace-combat-8-nugget-start@badgedatabase.com
 DTSTAMP:20260928T220000Z
 DTSTART:20260928T220000Z
