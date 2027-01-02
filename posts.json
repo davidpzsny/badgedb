@@ -3035,5 +3035,26 @@
   "login": "badge_db",
   "event": "",
   "posted": "2027-01-01T14:15:31+00:00"
+ },
+ "ending:rust": {
+  "tweet": "",
+  "title": "Rustmas 2026",
+  "set": "rustmas-2026",
+  "replied": "discord only",
+  "posted": "2027-01-02T08:00:41+00:00"
+ },
+ "xending:rust": {
+  "tweet": "2139270661163843842",
+  "title": "Rustmas 2026",
+  "set": "rustmas-2026",
+  "sets": [
+   "rustmas-2026"
+  ],
+  "titles": [
+   "Rustmas 2026"
+  ],
+  "posted": "2027-01-02T08:00:46+00:00",
+  "replied": true,
+  "reply": "Objective, channels and the exact end time: {url}"
  }
 }
